@@ -1,0 +1,191 @@
+---
+name: verify
+kind: leaf
+stage: 04-verify
+triggers:
+  - verify
+  - 验证写回
+  - 验证卡片
+  - 补证
+description: >
+  验证写回 v0.1。按 collect → evidence JSONL → dry-run → apply 两阶段处理验证状态；
+  collect 只产出证据，apply 才写回卡片；单条证据不得自动升为 high / confirmed。
+---
+
+# verify v0.1
+
+## 目标
+
+让证据与写回解耦，让每次状态提升都可回溯。验证的目标不是“尽快改状态”，而是“知道为什么可以改”。
+
+## 输入
+
+- `needs_evidence`、`tentative`、`unverified` 的卡片。
+- 用户指出的冲突或待核事实。
+- `audit` / `query` 产生的待验证队列。
+- 一个当前 work package。
+
+## 执行
+
+### 1. 明确目标
+
+- 待验证对象：`card_id`。
+- 待验证范围：`claim_scope`。
+
+```text
+identity         # 对象身份是否同一
+definition       # 定义/术语边界
+date             # 年代/时间
+bibliographic     # 作者、出版、版次、ISBN/DOI
+existence        # 对象是否存在
+relation         # 关系是否成立
+```
+
+### 2. collect：只收集证据
+
+来源优先级：
+
+```text
+L1 权威机构页面 / 馆藏目录 / 原始档案
+L2 学术出版社 / 同行评议论文 / 标准
+L3 可读网页与在线展览
+L4 搜索引擎与聚合平台（只作发现渠道）
+L5 模型内部知识（只作 model_supported）
+```
+
+规则：
+
+- 阅读实际页面或文件正文，不只根据标题、摘要或 QID 判断。
+- 记录 `independence_group`；同源转载、Wikipedia 与 Wikidata 视为同一组。
+- collect 阶段禁止写卡片。
+
+### 3. 写 evidence JSONL
+
+`06-runtime/work-packages/<wp-id>/evidence.jsonl`：
+
+```json
+{
+  "evidence_id": "ev-0001",
+  "card_id": "term/choropleth-map",
+  "doc_id": "2024-author-keyword",
+  "source_url": "https://example.org/source",
+  "claim_scope": "definition",
+  "match_quality": "strong | medium | weak | none",
+  "supports": "supports | partially_supports | conflicts | unrelated",
+  "independence_group": "publisher-a",
+  "proposed": {
+    "evidence_status": "partially_verified",
+    "confidence": "medium",
+    "consensus": "tentative"
+  },
+  "add_source": {
+    "citation": "Chicago 17th citation",
+    "location": "p. 12",
+    "source_file": "01-sources/2024-author-keyword/fulltext.md"
+  },
+  "note": ""
+}
+```
+
+`add_source` 可选；只在证据来源尚未绑定到卡片时使用。
+
+### 4. 风险路由
+
+| 级别 | 条件 | 动作 |
+|---|---|---|
+| L1 | 既有卡片、`strong` / `medium` 匹配、状态提升不超过 `partially_verified` / `medium` / `tentative` | 可 dry-run 后 apply |
+| L2 | 需要语义判断、`weak` 匹配、`conflicts` | 进入 review queue，Agent 裁决 |
+| L3 | 新卡、`externally_verified`、`confirmed`、`high`、自动改 `source_count` | 不自动 apply |
+
+### 5. dry-run
+
+```bash
+python tools/apply_evidence.py --dry-run --evidence <wp>/evidence.jsonl
+```
+
+检查：
+
+- `card_id` 存在。
+- `doc_id` 对应真实来源。
+- `match_quality != none`，`supports != unrelated`。
+- 提议状态不超过策略上限。
+- `add_source` 不重复绑定。
+
+### 6. apply
+
+```bash
+python tools/apply_evidence.py --apply --evidence <wp>/evidence.jsonl
+```
+
+apply 必须：
+
+- 整批预检后原子提交；失败不留下半写状态。
+- 更新 frontmatter 的 `evidence_status`、`confidence`、`consensus`、`last_verified`、`updated`、`review_due`。
+- 更新正文 `## 证据与验证`。
+- 追加 `04-quality/verification-log.md`。
+- `source_count` 按实际去重绑定派生，不做 `+1`。
+- 遇 `externally_verified`、`confirmed`、`high` 默认拒绝；需要用户明确授权与至少两个独立证据组。
+
+### 7. 冲突
+
+当 `supports: conflicts` 或多个证据互相矛盾时，先形成 decision artifact：
+
+```yaml
+conflict_id:
+conflict_type: identity | fact | chronology | definition | relation | interpretation
+objects: []
+source_sides: []
+decision: unresolved | resolved | parallel_interpretations | deferred | rejected
+decision_rationale:
+apply_authorized: false
+```
+
+- 对象同一性先于字段合并；无法证明同一对象时保持并列。
+- 不按来源数量投票。
+- 未解决时保留 `disputed` 或 `deferred`，不得折中平均。
+- 合并、别名、迁移必须获得明确授权。
+
+## 权限
+
+| 操作 | 允许 |
+|---|---|
+| 写 evidence JSONL | 是 |
+| dry-run | 是 |
+| apply 已预检的 L1 证据 | 是 |
+| 自动提升到 high / confirmed / externally_verified | 否 |
+| 自动改 `source_count` | 否 |
+| 覆盖原始来源 | 否 |
+
+## 状态
+
+```text
+collecting
+evidence_ready
+review_required
+applied
+deferred
+blocked
+```
+
+## 产物
+
+```text
+06-runtime/work-packages/<wp-id>/evidence.jsonl
+06-runtime/work-packages/<wp-id>/apply-plan.jsonl
+04-quality/verification-log.md
+02-cards/<type>/<slug>.md            # 状态字段与验证区块
+```
+
+## 下一跳
+
+- 状态闭合 → `use`
+- 需要重新分类 → `classify`
+- 冲突未决 → 保留在 work package，等待证据
+
+## 验收
+
+- 每条 evidence 可反查到来源与目标卡片。
+- 没有越权状态提升。
+- apply 后 `source_count` 与来源绑定一致。
+- 失败/阻断项如实记录，不写 `completed`。
+- `python tools/audit.py` 无 error。

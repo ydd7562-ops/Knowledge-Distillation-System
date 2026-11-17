@@ -1,0 +1,504 @@
+{
+  "timestamp": "2026-11-11T10:36:31",
+  "rule_authority": {
+    "agents_dir_exists": true,
+    "agents_settings_exists": true,
+    "codex_hooks_exists": true,
+    "claude_entry_exists": true,
+    "claude_settings_exists": true,
+    "claude_skill_adapters_exist": true,
+    "agent_guard_exists": true,
+    "adapter_issues": [],
+    "legacy_references": 0
+  },
+  "summary": {
+    "total_units": 0,
+    "type_coverage": "0/8",
+    "base_type_coverage": "0/8",
+    "structure_node_coverage": "0/4",
+    "deprecated_type_drift": 0,
+    "hierarchy_version": "missing"
+  },
+  "structure_node_counts": {
+    "domains": 0,
+    "dimensions": 0,
+    "themes": 0,
+    "topics": 0
+  },
+  "structure_node_type_issues": [],
+  "hierarchy_structure_issues": [],
+  "hierarchy_assignment": {
+    "total_units": 0,
+    "complete_assignments": 0,
+    "units_missing_any_assignment": 0,
+    "field_coverage": {
+      "primary_domain": "0/0",
+      "primary_dimension": "0/0",
+      "primary_theme": "0/0",
+      "topic_memberships": "0/0"
+    }
+  },
+  "counts_by_type": {
+    "persons": 0,
+    "institutions": 0,
+    "places": 0,
+    "works": 0,
+    "publications": 0,
+    "terms": 0,
+    "procedures": 0,
+    "events": 0
+  },
+  "required_field_missing": {
+    "title": [],
+    "name_en": [],
+    "type": [],
+    "sources": [],
+    "created": [],
+    "updated": [],
+    "confidence": [],
+    "consensus": [],
+    "source_count": [],
+    "last_verified": [],
+    "review_due": [],
+    "version": []
+  },
+  "recommended_field_missing": {
+    "sub_type": [],
+    "tags": [],
+    "evidence_status": []
+  },
+  "recommended_field_missing_by_type": {},
+  "frontmatter_missing": [],
+  "frontmatter_malformed": [],
+  "body_only_field_issues": [],
+  "type_mismatches": [],
+  "invalid_enums": {
+    "invalid_confidence": [],
+    "invalid_consensus": []
+  },
+  "verification_semantic_issues": {
+    "l7_high_confidence": [],
+    "source_count_1_high_confidence": [],
+    "confirmed_without_external_or_multisource": [],
+    "body_status_frontmatter_conflict": [],
+    "identity_only_external_overreach": []
+  },
+  "verification_state_conflicts": [],
+  "unverified_by_type": {},
+  "migration_todo_sources": [],
+  "obsidian_syntax": [],
+  "local_file_issues": [],
+  "markdown_link_issues": [],
+  "duplicate_basenames": {},
+  "disambiguation": {
+    "duplicate_basenames": 0,
+    "duplicates_with_disambiguation": 0,
+    "duplicates_without_disambiguation": 0
+  },
+  "growth_candidate_signals": {
+    "unknown_type_dirs": [],
+    "duplicate_basename_groups": 0,
+    "type_candidate_rows": 0,
+    "dimension_candidate_rows": 0
+  },
+  "dataflow_issues": [],
+  "snapshot_disclaimer_missing": [],
+  "current_health_exists": false,
+  "governance_backlog_exists": true,
+  "chunk_meta": {
+    "total_chunks": 0,
+    "chunk_meta_missing": 0
+  },
+  "evidence_ref": {
+    "sources_with_evidence_ref": 0,
+    "sources_without_evidence_ref": 0,
+    "evidence_ref_resolvable": 0,
+    "evidence_ref_broken": 0
+  },
+  "claim_traceability": {
+    "claim_registry_exists": true,
+    "total_claims": 0,
+    "claims_with_source": 0,
+    "claims_with_source_span": 0,
+    "claims_with_supports": 0,
+    "claims_with_supported_by": 0,
+    "claims_with_statement_en": 0
+  },
+  "relation_traceability": {
+    "relation_index_exists": true,
+    "explicit_relations": 0,
+    "explicit_relations_with_evidence": 0
+  },
+  "source_hash": {
+    "total_sources": 0,
+    "source_hash_missing": 0,
+    "source_hash_drift": 0,
+    "declared_source_assets": 0,
+    "metadata_files": 0,
+    "reopened_packages": [],
+    "missing_sample": [],
+    "drift_sample": []
+  },
+  "verification_schema": {
+    "missing_evidence_status": {
+      "count": 0,
+      "files": []
+    },
+    "missing_verification_level_when_not_tentative": {
+      "count": 0,
+      "files": []
+    }
+  },
+  "recall_quality": {
+    "total_chapters": 0,
+    "chapters_without_candidate": [],
+    "chapters_without_decision": [],
+    "chapters_without_recall": [],
+    "semantic_maps_with_unresolved": [],
+    "manifests_scaffolded": 0
+  },
+  "semantic_artifact_integrity": {
+    "metric_label": "语义工件完整性",
+    "metric_boundary": "只检查覆盖工件与引用闭合，不代表语义验收",
+    "total_chapters": 0,
+    "chapters_without_reading_ledger": [],
+    "chapters_without_continuity_map": [],
+    "chapters_without_semantic_stitch_log": [],
+    "chapters_without_source_structure_map": [],
+    "chapters_without_extraction_coverage_matrix": []
+  },
+  "semantic_acceptance": {
+    "metric_kind": "unscored_agent_semantic_acceptance",
+    "total_packages": 0,
+    "legacy_packages_without_acceptance": 0,
+    "legacy_sample": [],
+    "accepted": 0,
+    "accepted_with_findings": 0,
+    "pending_or_invalid": 0,
+    "reopened_source_drift": 0,
+    "packages": []
+  },
+  "rule_drift": {
+    "findings": 30,
+    "details": [
+      {
+        "issue": "missing_referenced_file",
+        "declared_in": "AGENTS.md key entries",
+        "path": "taxonomy-registry.md"
+      },
+      {
+        "issue": "missing_referenced_file",
+        "declared_in": "AGENTS.md key entries",
+        "path": "domain-registry.md"
+      },
+      {
+        "issue": "missing_referenced_file",
+        "declared_in": "AGENTS.md key entries",
+        "path": "dimension-registry.md"
+      },
+      {
+        "issue": "missing_referenced_file",
+        "declared_in": "AGENTS.md key entries",
+        "path": "workflow-overrides.md"
+      },
+      {
+        "issue": "missing_referenced_file",
+        "declared_in": "AGENTS.md key entries",
+        "path": "naming-conventions.md"
+      },
+      {
+        "issue": "missing_referenced_file",
+        "declared_in": "AGENTS.md key entries",
+        "path": "SKILL.md"
+      },
+      {
+        "issue": "missing_referenced_file",
+        "declared_in": "AGENTS.md key entries",
+        "path": "06-runtime/state/current-health.json"
+      },
+      {
+        "issue": "missing_referenced_file",
+        "declared_in": "AGENTS.md key entries",
+        "path": "_optional-skills/README.md"
+      },
+      {
+        "issue": "missing_referenced_file",
+        "declared_in": "AGENTS.md key entries",
+        "path": "SKILL.md"
+      },
+      {
+        "issue": "verification_log_scope_unclear",
+        "file": "04-knowledge/quality/verification-log.md"
+      },
+      {
+        "issue": "active_reference_target_missing",
+        "file": "AGENTS.md",
+        "path": "06-runtime/state/current-health.json"
+      },
+      {
+        "issue": "active_reference_target_missing",
+        "file": "README.md",
+        "path": "01-domain/domain-profile"
+      },
+      {
+        "issue": "active_reference_target_missing",
+        "file": "README.md",
+        "path": "06-runtime/state/current-health.json"
+      },
+      {
+        "issue": "active_reference_target_missing",
+        "file": "01-domain/index.md",
+        "path": "04-knowledge/structure/dimension-candidates.md"
+      },
+      {
+        "issue": "active_reference_target_missing",
+        "file": "01-domain/index.md",
+        "path": "04-knowledge/structure/taxonomy/type-candidates.md"
+      },
+      {
+        "issue": "active_reference_target_missing",
+        "file": ".agents/skills/08-inspection/inspector/SKILL.md",
+        "path": "06-runtime/state/current-health.json"
+      },
+      {
+        "issue": "active_reference_target_missing",
+        "file": ".agents/skills/08-inspection/inspector/references/index-layering-contract.md",
+        "path": "04-knowledge/structure/dimension-candidates.md"
+      },
+      {
+        "issue": "active_reference_target_missing",
+        "file": ".agents/skills/08-inspection/inspector/references/index-layering-contract.md",
+        "path": "04-knowledge/structure/hierarchy/index.md"
+      },
+      {
+        "issue": "active_reference_target_missing",
+        "file": ".agents/skills/08-inspection/inspector/references/index-layering-contract.md",
+        "path": "05-outputs/index/index.md"
+      },
+      {
+        "issue": "active_reference_target_missing",
+        "file": ".agents/skills/08-inspection/inspector/references/index-layering-contract.md",
+        "path": "05-outputs/index/persons.md"
+      },
+      {
+        "issue": "active_reference_target_missing",
+        "file": ".agents/skills/08-inspection/inspector/references/index-layering-contract.md",
+        "path": "05-outputs/index/places.md"
+      },
+      {
+        "issue": "active_reference_target_missing",
+        "file": ".agents/skills/08-inspection/inspector/references/index-layering-contract.md",
+        "path": "05-outputs/index/publications.md"
+      },
+      {
+        "issue": "active_reference_target_missing",
+        "file": ".agents/skills/08-inspection/inspector/references/index-layering-contract.md",
+        "path": "05-outputs/index/works.md"
+      },
+      {
+        "issue": "active_reference_target_missing",
+        "file": ".agents/skills/08-inspection/inspector/references/index-layering-contract.md",
+        "path": "05-outputs/knowledge-graph-data.json"
+      },
+      {
+        "issue": "active_reference_target_missing",
+        "file": ".agents/skills/08-inspection/inspector/references/runtime-artifact-retention.md",
+        "path": "06-runtime/state/generated-projections-manifest.json"
+      },
+      {
+        "issue": "claim_registry_total_mismatch",
+        "file": "04-knowledge/quality/claim-registry.yml",
+        "declared": null,
+        "actual": 0
+      },
+      {
+        "issue": "output_artifact_unregistered",
+        "path": "05-outputs/exports/.gitkeep"
+      },
+      {
+        "issue": "output_artifact_unregistered",
+        "path": "05-outputs/index/.gitkeep"
+      },
+      {
+        "issue": "output_gallery_stale",
+        "file": "05-outputs/index/output-gallery.md"
+      },
+      {
+        "issue": "output_navigation_snapshot_input_missing",
+        "file": "05-outputs/index/index.md"
+      }
+    ]
+  },
+  "architecture_drift": {
+    "deprecated_type_drift": 0,
+    "deprecated_details": {},
+    "hierarchy_version": "missing",
+    "hierarchy_has_old_type_refs": false,
+    "hierarchy_has_old_statistics": false
+  },
+  "translation_health": {
+    "persons": {
+      "total": 0,
+      "coverage": {
+        "name_original": "0/0",
+        "language_original": "0/0",
+        "name_zh": "0/0",
+        "translation_status": "0/0"
+      }
+    },
+    "institutions": {
+      "total": 0,
+      "coverage": {
+        "name_original": "0/0",
+        "name_original_language": "0/0",
+        "name_zh": "0/0",
+        "translation_status": "0/0"
+      }
+    },
+    "works": {
+      "total": 0,
+      "coverage": {
+        "title_original": "0/0",
+        "title_original_language": "0/0",
+        "title_zh": "0/0"
+      }
+    },
+    "publications": {
+      "total": 0,
+      "coverage": {
+        "title_original": "0/0",
+        "title_original_language": "0/0",
+        "title_zh": "0/0"
+      }
+    },
+    "terms": {
+      "total": 0,
+      "coverage": {
+        "term_original": "0/0",
+        "term_zh": "0/0",
+        "academic_translation_status": "0/0"
+      }
+    }
+  },
+  "translation_index_integrity": {
+    "index_exists": true,
+    "expected": 0,
+    "indexed": 0,
+    "declared_total": 0,
+    "missing": [],
+    "stale": [],
+    "duplicate": [],
+    "declared_total_mismatch": false
+  },
+  "relation_health": {
+    "relation_index_exists": true,
+    "relation_index_total": 0,
+    "explicit_relation_count": 0,
+    "inferred_relation_count": 0,
+    "migrated_from_related_count": 0,
+    "weak_inference_count": 0,
+    "weak_evidence_count": 0,
+    "needs_evidence_count": 0,
+    "relation_type_coverage": "0/67"
+  },
+  "output_file_back": {
+    "total_outputs": 0,
+    "status_counts": {},
+    "deferred": 0
+  },
+  "runtime_artifact_retention": {
+    "files": 1,
+    "r1_provenance": 1,
+    "r2_validated": 0,
+    "review_required": 0,
+    "ephemeral_residue": 0,
+    "duplicate_capacity_signal": 0,
+    "metric_boundary": "容量和重复仅是信号；review_required 与 R3 残留是治理问题，不自动授权删除。"
+  },
+  "structural_health": {
+    "score_kind": "structural_contract_health",
+    "max_score": 130,
+    "total": 108,
+    "rule_authority": 20,
+    "frontmatter": 20,
+    "verification_semantics": 20,
+    "traceability": 0,
+    "dataflow": 10,
+    "report_freshness": 6,
+    "engineering_safety": 2,
+    "recall_quality": 15,
+    "semantic_artifact_integrity": 15
+  },
+  "knowledge_structure_quality": {
+    "score_kind": "knowledge_schema_and_state_integrity",
+    "max_score": 65,
+    "total": 65,
+    "disambiguation": 15,
+    "type_correctness": 10,
+    "enum_validity": 10,
+    "verification_coverage": 10,
+    "recommended_fields": 10,
+    "hierarchy_assignment": 10
+  },
+  "evidence_quality": {
+    "score_kind": "evidence_chain_integrity",
+    "max_score": 55,
+    "total": 35,
+    "evidence_ref_coverage": 0,
+    "chunk_meta_completeness": 15,
+    "source_hash_completeness": 10,
+    "verification_schema_coverage": 10
+  },
+  "knowledge_maturity": {
+    "metric_kind": "unscored_semantic_maturity",
+    "total_units": 0,
+    "source_count_distribution": {},
+    "confidence_distribution": {},
+    "consensus_distribution": {},
+    "evidence_status_distribution": {},
+    "isolated_units": {
+      "count": 0,
+      "sample": []
+    },
+    "candidate_debt": {
+      "total": 0,
+      "by_origin_type": {},
+      "by_candidate_type": {},
+      "by_state": {}
+    },
+    "candidate_inventory": {
+      "total": 0,
+      "by_origin_type": {},
+      "by_candidate_type": {},
+      "by_state": {},
+      "by_lifecycle_class": {}
+    },
+    "research_debt": {
+      "single_source_units": 0,
+      "tentative_units": 0,
+      "low_confidence_units": 0,
+      "candidates_needing_evidence": 0,
+      "units_missing_hierarchy_assignment": 0
+    }
+  },
+  "content_quality": {
+    "metric_kind": "deterministic_content_integrity",
+    "metric_boundary": "仅检查可机械判定的结构、编码、占位、链接和状态一致性；不评估语义细节密度、事实充分性或知识价值。",
+    "empty_body": 0,
+    "empty_frontmatter_values": 0,
+    "missing_sections": 0,
+    "text_corruption": 0,
+    "title_format_issues": 0,
+    "duplicate_titles": 0,
+    "cross_type_same_name": 0,
+    "body_verify_vs_fm": 0,
+    "local_file_broken": 0,
+    "body_type_residue": 0,
+    "h1_in_body": 0,
+    "english_headings": 0,
+    "placeholder_content": 0,
+    "fm_body_verify_conflict": 0,
+    "total_files": 0,
+    "total_findings": 0
+  }
+}

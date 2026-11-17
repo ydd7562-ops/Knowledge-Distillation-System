@@ -1,0 +1,181 @@
+---
+name: distill
+kind: leaf
+stage: 02-distill
+triggers:
+  - distill
+  - 阅读拆卡
+  - 拆卡
+  - 摄入来源
+description: >
+  阅读拆卡 v0.1。Agent 完整阅读来源，形成 semantic units 与候选卡；
+  检索现有卡片、claim、relation 后作出去重、冲突与类型裁决；
+  只有 approved 候选写回 02-cards/。
+---
+
+# distill v0.1
+
+## 目标
+
+把只读来源转化为可追踪的卡片候选，并在写回前完成现有知识检索与语义裁决。覆盖证明与候选召回是核心产物；卡片是结果，不是过程。
+
+## 输入
+
+- 已登记且 `access_status: acquired` 的来源。
+- 已有卡片需要补足、合并或重拆的请求。
+- 一个当前 work package（`06-runtime/work-packages/<wp-id>/`）。
+
+## 执行
+
+### 1. 确认范围
+
+- 读取 `source.md`、`assets.json` 与原始文件。
+- 明确本次覆盖的文档范围：正文、标题、图注、表格、脚注、参考文献、必要图片。
+- 范围过大时按篇幅或章节分片同一种 JSONL；不得重建空章节目录。
+
+### 2. 完整阅读
+
+- 逐段阅读，不依赖正则或实体扫描替代理解。
+- 每个阅读块记录：span、类型、读取状态、连续性、排除理由。
+- 跨页、跨段、正文—图注关系直接压缩为 semantic unit。
+
+### 3. 构建 semantic units
+
+`06-runtime/work-packages/<wp-id>/semantic-units.jsonl`：
+
+```json
+{
+  "unit_id": "su-0001",
+  "doc_id": "2024-author-keyword",
+  "span": {"start": 120, "end": 180},
+  "kind": "claim | definition | fact | description | relation-hint",
+  "summary": "压缩后的中文语义",
+  "loss_note": "压缩中可能丢失的信息",
+  "uncertainty": "none | low | medium | high"
+}
+```
+
+每个 semantic unit 必须能反查来源 span。
+
+### 4. 构建候选
+
+`candidate-ledger.jsonl` 使用统一 envelope：
+
+```json
+{
+  "candidate_id": "cand-0001",
+  "kind": "card",
+  "status": "candidate",
+  "payload": {
+    "type": "term",
+    "proposed_id": "term/choropleth-map",
+    "title": "等值区域图（Choropleth Map）",
+    "summary": "...",
+    "sources": [{"doc_id": "...", "location": "p. 12"}],
+    "structure": {"primary_domain": null, "topic_memberships": []},
+    "knowledge_match": "novel | existing_target | potential_duplicate | potential_conflict | undetermined",
+    "matched_refs": []
+  },
+  "decision": {
+    "status": "pending",
+    "rationale": "",
+    "decided_by": "agent"
+  }
+}
+```
+
+候选类型：`card`、`claim`、`relation`、`evidence`、`topic`、`theme`、`dimension`、`structure_change`。
+
+### 5. 检索与裁决
+
+每个候选必须检索：
+
+- `02-cards/` 中同类型与相邻类型对象。
+- `04-quality/claim-registry.yml` 与 `relation-index.yml`。
+- `03-structure/` 的现有归属。
+
+在 `payload.knowledge_match` 记录：
+
+```text
+novel                # 新对象
+existing_target      # 已存在，应补足而非新建
+potential_duplicate  # 可能重复，需比较
+potential_conflict   # 可能冲突，转 verify 的冲突子流程
+undetermined         # 无法判断，不得写回
+```
+
+精确匹配与召回可由脚本辅助；名称、翻译、类型、合并、重复与矛盾由 Agent 裁决。
+
+### 6. 决策
+
+候选状态只能是：
+
+```text
+candidate → needs_evidence → ready_for_review → approved → applied | no_delta
+                                     └→ deferred | rejected | blocked
+```
+
+- `approved` 才能写回。
+- `undetermined` 不得写回。
+- 零候选是合法结果，记为 `reviewed_no_candidates`。
+
+### 7. 类型化写回
+
+- 新卡：`python tools/new_card.py` 生成骨架，填入已批准内容。
+- 已有卡补足：形成 exact change-set，按字段更新。
+- claim / relation / structure：交给 `classify` 或 `verify` 的对应入口。
+
+不得建立自动决定类型的通用 writer。
+
+### 8. 收尾
+
+`summary.md` 记录：
+
+- 覆盖范围与未读项。
+- 候选数量与决策分布。
+- applied / no_delta / deferred / rejected / blocked。
+- 未解决项与下一跳。
+
+## 权限
+
+| 操作 | 允许 |
+|---|---|
+| 写入 work package 账本 | 是 |
+| 创建/更新已批准卡片 | 是 |
+| 修改 `01-sources/` | 否 |
+| 自动决定类型/合并 | 否 |
+| 自动提升验证状态 | 否 |
+
+## 状态
+
+```text
+reading             # 阅读中
+candidates_built    # 候选已建
+decision_pending    # 待裁决
+writeback_partial   # 部分写回
+completed           # 覆盖证明与写回闭合
+blocked             # 缺来源或无法裁决
+```
+
+## 产物
+
+```text
+06-runtime/work-packages/<wp-id>/semantic-units.jsonl
+06-runtime/work-packages/<wp-id>/candidate-ledger.jsonl
+06-runtime/work-packages/<wp-id>/summary.md
+02-cards/<type>/<slug>.md            # 仅 approved
+```
+
+## 下一跳
+
+- 卡片无结构归属 → `classify`
+- 证据不足或状态未验证 → `verify`
+- 全部闭合 → `use` 或结束
+
+## 验收
+
+- 每个阅读块有 semantic unit 或明确排除理由。
+- 每个候选完成现有知识检索，`knowledge_match` 非空。
+- 所有写回都能反查 candidate、decision 与来源 span。
+- 覆盖范围与未读项在 `summary.md` 中如实记录。
+- `python tools/audit.py` 无 error。

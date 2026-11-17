@@ -1,0 +1,156 @@
+---
+name: use
+kind: leaf
+stage: 05-use
+triggers:
+  - use
+  - 查询
+  - 写作
+  - 输出回溯
+  - 健康检查
+  - 治理
+description: >
+  使用与治理 v0.1。跨卡片与结构查询、规划写作、登记输出、回溯候选，
+  以及运行审计、索引、健康状态与变更记录。
+---
+
+# use v0.1
+
+## 目标
+
+在证据边界内使用知识，并把输出中新产生的可检验内容送回候选账本。输出不是知识权威源。
+
+## 输入
+
+- 查询、写作、提纲、对比、注释等请求。
+- 已持久化的输出与 `05-outputs/output-registry.yml`。
+- 审计、健康与规则审查请求。
+
+## 执行
+
+### A. 查询
+
+```text
+1. 解析问题与目标类型
+2. 搜索 02-cards/、03-structure/、04-quality/
+3. 读取命中卡片，检查 confidence / consensus / evidence_status
+4. 综合回答，显式标注来源与不确定边界
+5. 发现冲突 → 回流 verify，不在查询中改库
+```
+
+输出规则：
+
+- `low`、`tentative`、`disputed`、`unverified` 必须标注。
+- `model_supported` 必须说明不是外部验证。
+- 依赖示例或历史快照时，注明其性质。
+
+### B. 写作与输出
+
+支持：
+
+```text
+research-report | literature-review | academic-section
+argument-outline | research-outline | annotation
+concept-essay | comparison
+```
+
+流程：
+
+1. 解析主题与输出类型。
+2. 按查询步骤召回卡片与结构。
+3. 过滤或标注低置信、争议与弱证据内容。
+4. 组织论证并生成文本。
+5. 落盘到 `05-outputs/drafts/` 或 `exports/`，登记 `output-registry.yml`，初始 `file_back_status: not_reviewed`。
+
+### C. 输出回溯
+
+- 读取 output、metadata 与引用的卡片/claim/relation。
+- 区分已有知识重述、输出解释与真正的新候选。
+- 新候选进入当前 work package 的 `candidate-ledger.jsonl`。
+- 更新 `output-registry.yml` 的 `file_back_status` 与 `candidate_refs`。
+
+合法状态：
+
+```text
+not_reviewed
+reviewed_no_candidates
+candidates_deferred
+candidates_ready
+applied
+rejected
+blocked
+```
+
+规则：
+
+- 纯格式转换、导航、可视化不固定回溯。
+- 零候选必须实际完成语义回溯，记 `reviewed_no_candidates`。
+- `applied` 必须存在 candidate 与类型化写回证据。
+
+### D. 治理
+
+```bash
+python tools/audit.py
+python tools/build_index.py
+python tools/build_index.py --check
+```
+
+- `audit.py`：字段、枚举、类型目录、来源引用、结构引用、重复 ID。
+- `build_index.py`：生成 `02-cards/_index.md`、`01-sources/_catalog.md` 与 `06-runtime/state/health.json`。
+- `--check`：只读比对，发现漂移时退出码非 0。
+- 系统规则变化写入 `06-runtime/governance/change-log.md`。
+- health 分数只是运行信号，不代表知识成熟或发布就绪。
+
+### E. 定期审查
+
+- 单来源卡片、逾期 `review_due`、长期 `tentative`。
+- 孤立卡片（无结构归属、无关系）。
+- 断链、重复 ID、来源路径失效。
+- 输出登记与实际文件不一致。
+
+审查结果写入当前 work package 的 `summary.md`，不堆积日期快照。
+
+## 权限
+
+| 操作 | 允许 |
+|---|---|
+| 读取全部知识目录 | 是 |
+| 写入 `05-outputs/` 与 output registry | 是 |
+| 写入候选账本 | 是 |
+| 自动修改卡片事实 | 否 |
+| 自动提交或推送 | 否 |
+
+## 状态
+
+```text
+queried
+drafted
+output_registered
+retrospected
+audited
+closed
+```
+
+## 产物
+
+```text
+05-outputs/drafts/*
+05-outputs/exports/*
+05-outputs/output-registry.yml
+06-runtime/work-packages/<wp-id>/candidate-ledger.jsonl
+06-runtime/state/health.json
+```
+
+## 下一跳
+
+- 新发现 → `distill` 或 `classify`
+- 证据不足 → `verify`
+- 规则/结构问题 → `classify` 或在 change-log 记录后进入下一工作包
+
+## 验收
+
+- 回答标注证据边界。
+- 输出有 metadata 与真实的 `file_back_status`。
+- 新候选可反查 output 与来源。
+- 索引与 health 可重建，`--check` 无漂移。
+- 不把 health 分数当作知识成熟。

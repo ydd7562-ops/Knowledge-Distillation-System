@@ -1,0 +1,117 @@
+version: 1
+updated: 2026-11-17
+authority: knowledge-unit-taxonomy
+
+types:
+  person:
+    directory: persons
+    role: 自然人行动者
+    sub_types:
+      - designer
+      - scholar
+      - artist
+      - engineer
+      - architect
+      - philosopher
+      - explorer
+      - other
+  institution:
+    directory: institutions
+    role: 有组织结构与制度目标的集体行动者
+    sub_types:
+      - museum
+      - library
+      - archive
+      - school
+      - university
+      - publisher
+      - newspaper
+      - research_institute
+      - government_agency
+      - other
+  place:
+    directory: places
+    role: 地理坐标点或空间位置
+    sub_types:
+      - archaeological_site
+      - design_institution
+      - city
+      - geographical_region
+      - museum
+      - school
+  work:
+    directory: works
+    role: 可被观看、使用、分析的人工造物或构成物
+    sub_types: []
+  publication:
+    directory: publications
+    role: 具有书目身份的文本出版物
+    sub_types:
+      - monograph
+      - journal_article
+      - manifesto
+      - report
+      - textbook
+      - edited_volume
+  term:
+    directory: terms
+    role: 稳定术语、概念名称、原则或分类名称
+    sub_types:
+      - concept_name
+      - design_principle
+      - theoretical_framework
+      - methodology
+      - classification
+      - other
+  procedure:
+    directory: procedures
+    role: 可被执行、复用或传授的操作性知识
+    sub_types:
+      - manufacturing
+      - design_method
+      - process
+      - workflow
+      - analytical_method
+      - other
+  event:
+    directory: events
+    role: 有特定时间、地点或参与者的历史发生项
+    sub_types:
+      - historical_occurrence
+      - movement
+      - exhibition
+      - discovery
+      - experiment
+      - other
+
+structure_nodes:
+  domain:
+    directory: domains
+    level: 1
+  dimension:
+    directory: dimensions
+    level: 2
+  theme:
+    directory: themes
+    level: 3
+  topic:
+    directory: topics
+    level: 4
+
+deprecated_types:
+  concept:
+    - term
+  technique:
+    - procedure
+    - term
+  case:
+    - event
+    - topic
+  idea:
+    - claim
+    - term
+  theme:
+    - structure_node
+  conflict:
+    - frontmatter_conflicts
+    - quality

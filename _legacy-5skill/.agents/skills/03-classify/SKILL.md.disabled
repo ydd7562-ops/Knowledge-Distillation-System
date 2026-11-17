@@ -1,0 +1,158 @@
+---
+name: classify
+kind: leaf
+stage: 03-classify
+triggers:
+  - classify
+  - 分类挂载
+  - 构建层级
+  - 演化层级
+description: >
+  分类挂载 v0.1。把卡片挂入 domain → dimension → theme → topic 五级结构，
+  形成 claim / relation 候选，并在结构出现重叠、空洞或边界冲突时执行受控演化。
+---
+
+# classify v0.1
+
+## 目标
+
+让卡片进入可解释、可演化的结构，而不是自动聚类。结构是研究判断的结果，不是标签的副产品。
+
+## 输入
+
+- 新建或变更的卡片。
+- 现有 `03-structure/hierarchy.md` 与结构节点。
+- discovery / cluster 候选。
+
+## 执行
+
+### 1. 读取现状
+
+- 读取 `03-structure/hierarchy.md` 与相关节点。
+- 读取本次变化卡片，默认不重复扫描未变化对象。
+- 明确本次是“挂载”还是“结构演化”。
+
+### 2. 逐级尝试归属
+
+```text
+现有 topic → 新 topic → 新 theme → 新 dimension → 新 domain
+```
+
+- 能进入现有 topic：记录 membership，不新建节点。
+- 不能进入：建立 topic 候选。
+- 多个 topic 形成稳定问题群：建立 theme 候选。
+- 既有 theme/dimension 无法解释：才进入 dimension/domain 候选。
+- cluster 只作发现信号，不是结构节点。
+
+### 3. 记录 membership
+
+卡片 frontmatter：
+
+```yaml
+structure:
+  primary_domain: domain/<slug>
+  primary_dimension: dimension/<slug>
+  primary_theme: theme/<slug>
+  topic_memberships:
+    - topic: topic/<slug>
+      role: core | supporting | contextual | comparative
+  hierarchy_scope_note: ""
+```
+
+规则：
+
+- 一个卡片可以支持多个 topic；每个 membership 必须声明 role。
+- 一个 topic 可以组织多类卡片。
+- 不得用 tags、文件名或相似度自动裁决归属。
+
+### 4. 建立结构节点
+
+节点文件：`03-structure/<level>/<slug>.md`
+
+```markdown
+---
+id: topic/<slug>
+node_type: topic
+title: 中文名（English Name）
+summary: 1–2 句
+parent: theme/<slug>
+status: candidate | active | deprecated
+created: YYYY-MM-DD
+updated: YYYY-MM-DD
+---
+
+## 描述
+
+## 子节点
+
+## 关联卡片
+```
+
+### 5. 结构演化门槛
+
+新增 dimension / domain 需同时满足：
+
+1. 现有结构无法解释的卡片或成熟 theme 达到可复现规模。
+2. 有独立核心问题，与既有维度/领域不重叠。
+3. 能稳定组织至少 2 个下级节点。
+4. 有来源、证据、边界测试与迁移映射。
+5. 记录 unresolved items。
+
+不满足时保留候选，不修改正式结构。
+
+### 6. claim / relation 候选
+
+- claim 写入 `04-quality/claim-registry.yml`：`statement_zh`、`statement_en`、`claim_type`、`source` 或 `needs_evidence`。
+- relation 写入 `04-quality/relation-index.yml`：`relation_type`、`source_id`、`target_id`、`evidence_ref` 或 `needs_evidence`。
+- `related` 只是历史兼容字段，不得当作正式关系。
+- 正式写回先形成 exact change-set，再 dry-run / apply。
+
+### 7. 收尾
+
+- 更新 `03-structure/hierarchy.md` 的版本、日期与节点索引。
+- 结构实际变化才升版本；纯挂载用 checkpoint，不虚增版本。
+- 在 `summary.md` 记录候选、批准、延期与未解决项。
+
+## 权限
+
+| 操作 | 允许 |
+|---|---|
+| 写入已批准 structure 节点 | 是 |
+| 更新卡片 structure 字段 | 是（exact change-set） |
+| 写入 claim / relation | 是（exact change-set） |
+| 自动晋升 dimension / domain | 否 |
+| 自动把 cluster 写成结构节点 | 否 |
+
+## 状态
+
+```text
+unplaced            # 尚未归属
+placed              # 已挂载
+candidate_pending   # 结构候选待审
+structure_changed   # 已批准结构变化
+blocked             # 边界冲突未解决
+```
+
+## 产物
+
+```text
+03-structure/hierarchy.md
+03-structure/<level>/<slug>.md
+02-cards/<type>/<slug>.md           # structure 字段更新
+04-quality/claim-registry.yml
+04-quality/relation-index.yml
+```
+
+## 下一跳
+
+- 归属完成、证据待补 → `verify`
+- 结构候选未决 → 保留并在下一工作包重审
+- 需要查询或写作 → `use`
+
+## 验收
+
+- 所有非空 structure 引用可解析。
+- node_type 与目录一致，父子关系不混写。
+- 每个 Topic 至少有一个 role 明确的 membership。
+- 结构变化有 evidence、boundary test、migration 与 unresolved items。
+- `python tools/audit.py` 无 error。
