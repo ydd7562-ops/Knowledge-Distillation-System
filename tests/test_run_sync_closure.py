@@ -21,7 +21,8 @@ class SyncClosureTests(unittest.TestCase):
         self.assertIn("audit content quality", names)
         self.assertIn("audit relation consistency", names)
         self.assertIn("audit repository", names)
-        self.assertNotIn("audit system upgrade chain", names)
+        # 脚本存在即纳入（run_sync_closure 的特性探测），恢复 18 Skill 后必然触发。
+        self.assertIn("audit system upgrade chain", names)
         self.assertIn("run tests", names)
 
     def test_refresh_generated_runs_builders_before_audits(self):
@@ -32,7 +33,7 @@ class SyncClosureTests(unittest.TestCase):
         self.assertLess(names.index("build relation index"), names.index("build relation candidates"))
         self.assertLess(names.index("build relation candidates"), names.index("build discovery index"))
         self.assertLess(names.index("build translation index"), names.index("write health and backlog"))
-        self.assertNotIn("build knowledge graph data", names)
+        self.assertIn("build knowledge graph data", names)
         self.assertIn("build output gallery and navigation", names)
         self.assertLess(names.index("build discovery index"), names.index("build output gallery and navigation"))
         self.assertGreater(names.index("build output gallery and navigation"), names.index("write health and backlog"))

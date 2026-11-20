@@ -1,6 +1,8 @@
 # Knowledge Unit 字段与存储契约 v2.0
 
-本文件是 `04-knowledge/units/**/*.md` 的唯一字段与 frontmatter 存储权威。8 类 KU 为 `person`、`institution`、`place`、`work`、`publication`、`term`、`procedure`、`event`；structure node、claim 和 Cluster 不使用 KU `type`。
+本文件是 `04-knowledge/units/**/*.md` 的唯一字段与 frontmatter 存储权威。现行 12 类 KU 为 `person`、`family`、`institution`、`place`、`polity`、`work`、`architecture`、`publication`、`archive`、`term`、`procedure`、`event`；类型与枚举以 `01-domain/taxonomy-registry.yml` 为准。structure node、claim 和 Cluster 不使用 KU `type`。
+
+> 待补：`family`、`polity`、`architecture`、`archive` 四类的专有字段组尚未写入第五节。在补齐前，这四类按「一、机械必需字段」与「二、可选字段组」登记，不得自行发明字段名。
 
 ## 一、机械必需字段
 

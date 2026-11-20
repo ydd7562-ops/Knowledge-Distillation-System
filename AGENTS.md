@@ -33,7 +33,7 @@
 
 ```text
 Layer 3  Structure Nodes: domain / dimension / theme / topic -> 04-knowledge/structure/
-Layer 2a Knowledge Units: person / institution / place / work / publication / term / procedure / event -> 04-knowledge/units/
+Layer 2a Knowledge Units: person / family / institution / place / polity / work / architecture / publication / archive / term / procedure / event -> 04-knowledge/units/
 Layer 2b Assertion & Evidence: claim / source / citation / evidence -> 04-knowledge/quality/
 ```
 

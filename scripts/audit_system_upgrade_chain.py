@@ -54,7 +54,7 @@ def run_checks(base: Path = BASE) -> list[CheckResult]:
         "AGENTS.md",
         ".agents/pipeline.md",
         ".agents/skills/00-coordination/system-upgrade/SKILL.md",
-        ".agents/skills/00-coordination/system-upgrade/references/work-package-contract.md",
+        ".agents/skills/06-growth/synthesize/references/work-package-contract.md",
         ".agents/skills/08-inspection/system-review/SKILL.md",
         ".codex/hooks.json",
         ".claude/settings.json",
@@ -234,7 +234,7 @@ def run_checks(base: Path = BASE) -> list[CheckResult]:
 
     work_package = read_text(
         base,
-        ".agents/skills/00-coordination/system-upgrade/references/work-package-contract.md",
+        ".agents/skills/06-growth/synthesize/references/work-package-contract.md",
     )
     required_terms = ("candidate_id", "origin_type", "candidate_type", "evidence_refs", "reviewed_no_candidates")
     checks.append(_result(

@@ -1,6 +1,6 @@
 # 知识元正文模板 v4.0
 
-> 当前正文模板只适用于 8 类 KU：person / institution / place / work / publication / term / procedure / event。旧 ideas / concepts / techniques / cases 不再作为 KU 类型。
+> 当前正文模板适用于 12 类 KU：person / family / institution / place / polity / work / architecture / publication / archive / term / procedure / event。类型与枚举以 `01-domain/taxonomy-registry.yml` 为准；旧 ideas / concepts / techniques / cases 不再作为 KU 类型。
 
 ## 一、通用结构
 

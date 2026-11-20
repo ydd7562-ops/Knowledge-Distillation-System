@@ -6,7 +6,7 @@
 
 ## 一、对象与层级
 
-1. 基础对象为 8 类 KU、4 类 structure node 与 assertion/evidence 层；能用 `sub_type` 表达的问题不晋升为新类型。
+1. 基础对象为 12 类 KU、4 类 structure node 与 assertion/evidence 层；类型清单以 `taxonomy-registry.yml` 为准，能用 `sub_type` 表达的问题不晋升为新类型。
 2. canonical hierarchy 为 `domain -> dimension -> theme -> topic -> KU`。
 3. Level 1 Domain 由 `domain-profile.md` 声明；Dimension 由知识积累后涌现。
 4. Theme 编码由项目定义；若使用 `A.1` / `B.2` 形式，编码一旦发布不得无迁移地重用。

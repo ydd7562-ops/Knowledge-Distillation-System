@@ -15,7 +15,7 @@ import sys
 import tempfile
 
 
-EXCLUDED_DIRS = {".git", ".venv", ".tmp", "__pycache__", ".pytest_cache", "_optional-skills", "_optional-scripts"}
+EXCLUDED_DIRS = {".git", ".venv", ".tmp", "__pycache__", ".pytest_cache"}
 EXCLUDED_FILES = {"workflow-copy-manifest.json"}
 
 FIXTURES = {

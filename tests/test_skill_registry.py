@@ -13,23 +13,29 @@ class SkillRegistryTests(unittest.TestCase):
         self.assertEqual(
             sorted(registry),
             [
+                "audit-confidence",
                 "build-hierarchy",
                 "compose",
+                "encoding-check",
                 "enrich",
+                "evolve-hierarchy",
                 "ingest",
                 "inspector",
+                "knowledge-graph",
+                "lint",
                 "query",
+                "read-full",
                 "reconcile",
+                "retrospect",
                 "synthesize",
+                "system-review",
+                "system-upgrade",
                 "verify",
             ],
         )
-        self.assertEqual(len(registry), 9)
-        self.assertEqual(sum(entry["kind"] == "leaf" for entry in registry.values()), 9)
+        self.assertEqual(len(registry), 18)
+        self.assertEqual(sum(entry["kind"] == "leaf" for entry in registry.values()), 18)
         self.assertEqual(sum(entry["kind"] == "router" for entry in registry.values()), 0)
-        self.assertNotIn("system-review", registry)
-        self.assertNotIn("knowledge-graph", registry)
-        self.assertNotIn("lint", registry)
 
     def test_registry_entries_are_derived_from_skill_contracts(self):
         registry = skill_registry.build_registry()
@@ -39,10 +45,15 @@ class SkillRegistryTests(unittest.TestCase):
         self.assertNotIn("display_name", registry["synthesize"])
         self.assertIn("multi-source", registry["verify"]["triggers"])
         self.assertIn("draft-outline", registry["compose"]["triggers"])
-        self.assertIn("lint", registry["inspector"]["triggers"])
-        self.assertIn("system-review", registry["inspector"]["triggers"])
-        self.assertIn("read-full", registry["ingest"]["triggers"])
-        self.assertIn("evolve-hierarchy", registry["build-hierarchy"]["triggers"])
+        # 恢复完整 18 Skill 后，原先聚合在 inspector / ingest / build-hierarchy 上的
+        # 触发词改由各自的持有 Skill 声明。
+        self.assertIn("lint", registry["lint"]["triggers"])
+        self.assertIn("system-review", registry["system-review"]["triggers"])
+        self.assertIn("read-full", registry["read-full"]["triggers"])
+        self.assertIn("evolve-hierarchy", registry["evolve-hierarchy"]["triggers"])
+        self.assertIn("audit-confidence", registry["audit-confidence"]["triggers"])
+        self.assertIn("encoding-check", registry["encoding-check"]["triggers"])
+        self.assertIn("knowledge-graph", registry["knowledge-graph"]["triggers"])
 
     def test_external_skill_root_is_detected(self):
         with TemporaryDirectory() as temp_dir:

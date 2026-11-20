@@ -58,6 +58,28 @@ claim 存储在 quality/claim-registry.yml 索引中。
 <english-place-name-dashed>.md
 例：metropolitan-museum-of-art.md、london.md
 规则：不得与上级地点重复（如已有 london.md，不得新建 london-city.md）
+
+# family（家族）：家族英文名转写（小写、短横线）
+<family-name-dashed>.md
+例：aldobrandini-family.md、borghese-family.md
+规则：写家族名，不写成员姓名；成员各自建 person 卡，用关系连接。
+与 polity 的区别：家族问亲属、联姻与继承，政权问统治与领土。
+
+# polity（政体）：政治实体英文名（小写、短横线）
+<polity-name-dashed>.md
+例：papal-states.md、republic-of-venice.md
+规则：只收有可指认统治结构与领土的实体；文明、文化圈进 Other 池。
+与 place 的区别：polity 回答"谁在统治"，place 回答"在哪"。
+
+# architecture（建筑）：建筑英文名（小写、短横线），有建造年可加年份后缀
+<building-name-dashed>[-<year>].md
+例：pantheon.md、santa-maria-della-salute-1681.md
+规则：可进入、承载使用空间的构筑物本体；教堂内的纪念物与作品归 work。
+
+# archive（原始记录）：题名英文转写（小写、短横线）
+<title-dashed>.md
+例：montaiglon-academy-correspondence.md
+规则：活动、机构或个人留下的原始记录；已出版文本归 publication。
 ```
 
 ### 命名禁忌（必须遵守）
@@ -127,6 +149,7 @@ claim 存储在 quality/claim-registry.yml 索引中。
 
 类型、目录与 `sub_type` 枚举以 `01-domain/taxonomy-registry.yml` 为准，本文件不重复类型表或枚举。
 
+- 现行 12 类：person / family / institution / place / polity / work / architecture / publication / archive / term / procedure / event。其中 `family`、`polity`、`architecture`、`archive` 为本轮新增或升级为 Level-1 的类型；内容模板尚未写入本文件（属字段契约补齐阶段）。
 - 旧类型 `concept` / `technique` / `case` / `idea` 的映射见 yml 的 `deprecated_types`。
 - Cluster 只是发现候选，不是 structure node。
 

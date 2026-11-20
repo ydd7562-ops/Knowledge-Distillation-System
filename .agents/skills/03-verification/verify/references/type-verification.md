@@ -1,6 +1,6 @@
 # 按类型验证流程 v4.0
 
-> 本文件定义当前 8 类 Knowledge Unit 与 claim / structure node 的验证优先级。优先级不表示“命中即通过”，而表示应优先收集哪类 evidence。
+> 本文件定义当前 12 类 Knowledge Unit 与 claim / structure node 的验证优先级（类型清单以 `01-domain/taxonomy-registry.yml` 为准）。优先级不表示“命中即通过”，而表示应优先收集哪类 evidence。
 
 所有验证必须遵守：
 

@@ -40,8 +40,8 @@ Layer 3 - Structure Nodes
   目录: 04-knowledge/structure/
 
 Layer 2a - Knowledge Units
-  persons / institutions / places / works / publications
-  terms / procedures / events
+  persons / families / institutions / places / polities / works
+  architectures / publications / archives / terms / procedures / events
   目录: 04-knowledge/units/
 
 Layer 2b - Assertion & Evidence

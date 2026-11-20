@@ -34,10 +34,14 @@ RELATION_TYPE_TOTAL = len(RELATION_TYPES)
 
 BASE_UNIT_TYPES = [
     "persons",
+    "families",
     "institutions",
     "places",
+    "polities",
     "works",
+    "architectures",
     "publications",
+    "archives",
     "terms",
     "procedures",
     "events",
@@ -48,10 +52,14 @@ DEPRECATED_DIRS = ["concepts", "techniques", "cases", "ideas"]
 
 TYPE_DIR_MAP = {
     "persons": "person",
+    "families": "family",
     "institutions": "institution",
     "places": "place",
+    "polities": "polity",
     "works": "work",
+    "architectures": "architecture",
     "publications": "publication",
+    "archives": "archive",
     "terms": "term",
     "procedures": "procedure",
     "events": "event",

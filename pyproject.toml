@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "my-agent-knowledge-distillation"
-version = "1.0.0"
+version = "1.1.0"
 description = "Evidence-traceable, domain-agnostic knowledge distillation framework"
 readme = "README.md"
 requires-python = ">=3.10"

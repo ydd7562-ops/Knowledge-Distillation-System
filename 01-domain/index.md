@@ -20,7 +20,7 @@
 | 文件 | 职责 |
 |---|---|
 | `domain-profile.md` | **唯一领域声明入口**：名称、范围、核心问题、层级、类型与来源偏好 |
-| `taxonomy-registry.md` | 知识元类型体系：8 类基础类型、4 类 structure node、晋升/合并/弃用规则 |
+| `taxonomy-registry.md` | 知识元类型体系：12 类基础类型、4 类 structure node、准入闸门与晋升/合并/弃用规则 |
 | `domain-registry.md` | Level 1 Domain：实例、候选与演化边界 |
 | `dimension-registry.md` | Level 2 维度体系：候选、拆分/合并/弃用规则 |
 | `workflow-overrides.md` | 当前领域的对象、候选、层级演化与状态诚实覆盖规则 |
@@ -30,7 +30,8 @@
 
 | 文件 | 职责 |
 |---|---|
-| `04-knowledge/structure/taxonomy/type-candidates.md` | 类型候选观察队列（按需创建，不预置空文件） |
+| `04-knowledge/structure/taxonomy/other-pool.yml` | 类型层待定池：十二类都归不进去的对象；不建卡、不计入类型统计，达到阈值触发涌现判断 |
+| `04-knowledge/structure/taxonomy/type-candidates.md` | 类型候选观察队列（按需创建，不预置空文件；来源为待定池的涌现裁决） |
 | `04-knowledge/structure/dimension-candidates.md` | 维度候选观察队列（按需创建，不预置空文件） |
 
 ## 四、实例化步骤

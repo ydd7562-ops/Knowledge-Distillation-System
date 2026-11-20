@@ -50,16 +50,20 @@ hierarchy:
 
 ## 四、知识元类型
 
-8 类知识元默认全部启用。若明确不需要某类，可在此声明，但仍保留目录：
+12 类知识元默认全部启用，类型清单以 `taxonomy-registry.yml` 为准。若明确不需要某类，可在此声明，但仍保留目录：
 
 ```yaml
 ku_types:
   enabled:
     - person
+    - family
     - institution
     - place
+    - polity
     - work
+    - architecture
     - publication
+    - archive
     - term
     - procedure
     - event

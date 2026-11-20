@@ -19,6 +19,8 @@
 - `build_runtime_index.py`：重建运行批次索引；`--retention-report` 只读报告 R1/R2/R3、容量与 provenance 状态。R2 必须由 manifest 精确声明且输出哈希匹配。
 - `hierarchy_stress_test.py`：默认只读输出五级层级缺口；显式 `--queue-output` 才生成语义待审队列。
 - `plan_relation_candidates.py`：默认只读召回关系候选；显式 `--write` 才刷新候选投影。
+- `audit_taxonomy_debt.py`：读取 `01-domain/taxonomy-registry.yml`，只读盘点契约缺项（axis / decision_question / sub_type_questions 覆盖）、`designed_sub_types` 债务、已登记卡片的枚举外 `type` / `sub_type`，以及**外部只读语料**（`知识元分析/PNP-KU`、`INFO-KU`）的既成登记差异。语料路径不存在时输出「未扫描」而非 0；不阻断、不改写。
+- `audit_other_pool.py`：只读盘点类型层待定池 `04-knowledge/structure/taxonomy/other-pool.yml`：条目完整性、四种裁决与理由、按 `proposed_kind` 分组的涌现阈值（≥5 个同类项或 ≥3 个独立来源）、以及池是否被误放进 `04-knowledge/units/`。不建卡、不改写。
 
 ## 权限边界
 
@@ -39,6 +41,17 @@
 - 把候选、health、backlog 或测试通过等同于语义验收；
 - 创建分支、worktree、commit 或 push；
 - 删除历史 runtime 工件。
+
+## 已知红项（批 B）
+
+`tests/test_taxonomy_registry.py` 要求 `taxonomy-registry.yml` 的类型集合等于 `scripts/audit_repo.py` 的 `TYPE_DIR_MAP`（去掉废弃项）。分类契约已扩到 12 类（新增 `family` / `polity` / `architecture` / `archive`），`audit_repo.py` 的 `BASE_UNIT_TYPES` 与 `TYPE_DIR_MAP` 同步补齐后该项转绿。
+
+**禁止为转绿做的两件事**：
+
+1. 不允许把 `taxonomy-registry.yml` 回退到 8 类来迁就脚本常量——契约是唯一机读源，脚本跟随契约，不是反过来。
+2. 不允许删除或注释该断言，也不允许把冲突类型排除出测试范围。类型集合不一致时测试必须失败。
+
+同理，`audit_taxonomy_debt.py` 出现的枚举外 `sub_type`（当前为外部语料 2 条）只登记、不阻断、不自动 `--fix`。把外部语料路径从扫描范围里去掉、或以「示例文件不算数」为由让它显示 0，都算掩盖债务。
 
 ## 收尾约定
 

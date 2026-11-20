@@ -11,6 +11,7 @@ from scripts import audit_repo
 BASE = Path(__file__).resolve().parents[1]
 REGISTRY = BASE / "01-domain" / "taxonomy-registry.yml"
 SEMANTICS = BASE / "01-domain" / "taxonomy-registry.md"
+POOL = BASE / "04-knowledge" / "structure" / "taxonomy" / "other-pool.yml"
 TAXONOMY_DOC = (
     BASE
     / ".agents"
@@ -86,6 +87,62 @@ class TaxonomyRegistryTests(unittest.TestCase):
         data = json.loads(path.read_text(encoding="utf-8"))
         self.assertIn("status", data)
         self.assertIsInstance(data.get("entries"), list)
+
+
+class OtherPoolTests(unittest.TestCase):
+    """类型层待定池不是第 13 类，也不是任何类型的 sub_type。"""
+
+    @classmethod
+    def setUpClass(cls):
+        cls.registry = yaml.safe_load(REGISTRY.read_text(encoding="utf-8"))
+        cls.pool = yaml.safe_load(POOL.read_text(encoding="utf-8"))
+        cls.type_names = set(cls.registry["types"])
+
+    def test_pool_lives_outside_unit_directories(self):
+        self.assertEqual(POOL.parent, BASE / "04-knowledge" / "structure" / "taxonomy")
+        self.assertNotIn(BASE / "04-knowledge" / "units", POOL.parents)
+        for forbidden in ("other", "others", "other_pool", "other-pool", "pool"):
+            self.assertFalse(
+                (BASE / "04-knowledge" / "units" / forbidden).is_dir(),
+                f"04-knowledge/units/{forbidden}/ 会让待定池变成第 13 类",
+            )
+
+    def test_pool_is_not_a_registered_type_or_sub_type(self):
+        self.assertNotIn("other_pool", self.type_names)
+        self.assertNotIn("other-pool", self.type_names)
+        for entry in self.registry["types"].values():
+            self.assertNotIn("other_pool", entry["sub_types"])
+
+    def test_threshold_and_verdicts_are_declared(self):
+        threshold = self.pool["threshold"]
+        self.assertGreaterEqual(int(threshold["same_kind_min"]), 1)
+        self.assertGreaterEqual(int(threshold["independent_sources_min"]), 1)
+        self.assertEqual(
+            set(self.pool["verdicts"]),
+            {"new_type", "new_sub_type", "merge_into_existing", "stay_in_pool"},
+        )
+        self.assertEqual(self.pool["pending_verdict"], "undecided")
+
+    def test_entries_are_complete_and_never_registered_type_names(self):
+        seen_ids = set()
+        for entry in self.pool["entries"]:
+            for field in (
+                "id", "date", "label", "summary", "proposed_kind",
+                "sources", "rejected_types", "verdict", "verdict_reason",
+            ):
+                self.assertIn(field, entry, entry.get("id"))
+            self.assertNotIn(entry["id"], seen_ids, "入池 id 不得复用")
+            seen_ids.add(entry["id"])
+            self.assertNotIn(entry["proposed_kind"], self.type_names)
+            self.assertTrue(entry["sources"], entry["id"])
+            self.assertTrue(entry["rejected_types"], entry["id"])
+            self.assertIn(
+                entry["verdict"],
+                set(self.pool["verdicts"]) | {self.pool["pending_verdict"]},
+                entry["id"],
+            )
+            if entry["verdict"] != self.pool["pending_verdict"]:
+                self.assertTrue(entry["verdict_reason"].strip(), entry["id"])
 
 
 if __name__ == "__main__":

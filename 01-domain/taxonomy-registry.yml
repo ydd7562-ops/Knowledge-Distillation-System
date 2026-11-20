@@ -1,27 +1,67 @@
-version: 1
-updated: 2026-11-17
+version: 2
+updated: 2026-11-20
 authority: knowledge-unit-taxonomy
+
+# 枚举值支撑说明（见 taxonomy-registry.md 六）：
+#   - sub_types           正式枚举，全部可由 axis 与 decision_question 判定
+#   - sub_type_questions  每个子类一句话判定问题，供漂移测试机检是否写全
+#   - designed_sub_types  无原语料登记支撑的值（仅课件支撑 / 仅推演 / 两者皆无）
+#                         严格模式单列，不阻断；留待真实卡片裁决
+#
+# 本文件只登记「能归入十二类」的对象所走的枚举。
+# 十二类都归不进去的对象不进本文件，也不新增类型：它们进类型层待定池
+# 04-knowledge/structure/taxonomy/other-pool.yml（见 taxonomy-registry.md 6.2）。
+# 待定池不是第 13 类，不是任何类型的 sub_type，不建卡、不计入类型统计。
 
 types:
   person:
     directory: persons
     role: 自然人行动者
+    axis: 这个人以什么身份留下材料？
+    decision_question: 这能被指认为一个人吗？
     sub_types:
       - designer
       - scholar
       - artist
       - engineer
       - architect
-      - philosopher
       - explorer
       - other
+    sub_type_questions:
+      designer: 他以设计实践而非研究、创作或建造为主要身份吗？
+      scholar: 他以研究、教学或写作产生知识为主要身份吗？
+      artist: 他以绘画、雕塑等艺术创作为主要身份吗？
+      engineer: 他以工程技术实施为主要身份吗？
+      architect: 他以建筑设计为主要身份吗？
+      explorer: 他以考察、探险或发现为主要身份吗？
+      other: 确是一个人，但以上身份都不成立吗？
+    designed_sub_types:
+      - designer
+      - engineer
+      - architect
+      - explorer
+
+  family:
+    directory: families
+    role: 以血缘或婚姻为纽带、可跨代延续的多人集合
+    axis: 这个家族的世袭地位建立在什么基础上？
+    decision_question: 它的成员是靠血缘或婚姻进来的、可跨代延续吗？
+    sub_types:
+      - noble_family
+      - other
+    sub_type_questions:
+      noble_family: 它有世袭称号、封地或法定贵族身份吗？
+      other: 确有世系或联姻记录，但不属于贵族家族吗？
+    designed_sub_types: []
+
   institution:
     directory: institutions
     role: 有组织结构与制度目标的集体行动者
+    axis: 这个机构的主要职能是什么？
+    decision_question: 它有职位与章程、可依法设立和解散吗？
     sub_types:
       - museum
       - library
-      - archive
       - school
       - university
       - publisher
@@ -29,23 +69,93 @@ types:
       - research_institute
       - government_agency
       - other
+    sub_type_questions:
+      museum: 它的主要职能是收藏、保存并展示实物吗？
+      library: 它的主要职能是收藏并提供文献查阅吗？
+      school: 它的主要职能是初等或中等教育吗？
+      university: 它的主要职能是高等教育与学位授予吗？
+      publisher: 它的主要职能是编辑与发行出版物吗？
+      newspaper: 它的主要职能是周期性采编与发行新闻吗？
+      research_institute: 它的主要职能是组织研究而非教学吗？
+      government_agency: 它的主要职能是行使行政或公共管理职权吗？
+      other: 有组织结构与制度目标，但不属于以上职能吗？
+    designed_sub_types:
+      - museum
+      - school
+      - university
+      - publisher
+      - newspaper
+      - research_institute
+
   place:
     directory: places
     role: 地理坐标点或空间位置
+    axis: 这个地点在研究中被当作什么空间单位？
+    decision_question: 你要回答的是「在哪」吗？
     sub_types:
       - archaeological_site
-      - design_institution
       - city
       - geographical_region
-      - museum
-      - school
+      - other
+    sub_type_questions:
+      archaeological_site: 它是因为考古发现或遗址身份而被指认的地点吗？
+      city: 它是以城市为单位的地点吗？
+      geographical_region: 它是跨城市或跨政区的地区吗？
+      other: 是可指认的地点，但不属于以上空间单位吗？
+    designed_sub_types:
+      - archaeological_site
+
+  polity:
+    directory: polities
+    role: 具有统治结构的实体
+    axis: 这个实体以什么形态行使统治？
+    decision_question: 它是否有可指认的统治结构与领土？
+    sub_types:
+      - state
+      - empire
+      - dynasty
+      - city_state
+      - other
+    sub_type_questions:
+      state: 它是否对固定领土主张最高统治权，且不称帝、不以城邦为单位？
+      empire: 它是否由多个被征服或臣属的政治体构成，并有一个中心统治者？
+      dynasty: 它是否以某一统治家族为核心，且存在可指认的政权机构与领土？
+      city_state: 它是否以单一城市及其腹地为单位行使统治？
+      other: 有可指认的统治结构与领土，但不属于以上形态吗？
+    designed_sub_types:
+      - state
+      - empire
+      - dynasty
+      - city_state
+
   work:
     directory: works
     role: 可被观看、使用、分析的人工造物或构成物
+    axis: 未定（临时状态，定轴条件见 taxonomy-registry.md 七）
+    decision_question: 它是人造的造物、可移动或独立成形，且不是建筑吗？
     sub_types: []
+    sub_type_questions: {}
+    designed_sub_types: []
+
+  architecture:
+    directory: architectures
+    role: 可进入、承载使用空间的构筑物
+    axis: 这座建筑主要用来做什么？
+    decision_question: 它是可进入、承载使用空间的构筑物本身吗？
+    sub_types:
+      - dwelling
+      - other
+    sub_type_questions:
+      dwelling: 它主要用于居住吗？
+      other: 有明确用途，但不属于居住吗？
+    designed_sub_types:
+      - dwelling
+
   publication:
     directory: publications
     role: 具有书目身份的文本出版物
+    axis: 这份出版物的出版形态是什么？
+    decision_question: 它是被写作、编辑并出版出来的文本载体吗？
     sub_types:
       - monograph
       - journal_article
@@ -53,9 +163,51 @@ types:
       - report
       - textbook
       - edited_volume
+      - serial_publication
+      - other
+    sub_type_questions:
+      monograph: 它是单一作者的独立著作吗？
+      journal_article: 它是发表在期刊或连续出版物中的单篇文本吗？
+      manifesto: 它是宣示立场并号召行动的文本吗？
+      report: 它是就特定事项形成的报告文件吗？
+      textbook: 它是为教学使用而编写的系统教材吗？
+      edited_volume: 它是由编者汇辑多篇文本成册的出版物吗？
+      serial_publication: 它是按卷期或分册连续出版的系列吗？
+      other: 有书目身份，但不属于以上出版形态吗？
+    designed_sub_types:
+      - journal_article
+      - manifesto
+      - report
+      - textbook
+      - serial_publication
+
+  archive:
+    directory: archives
+    role: 活动、机构或个人留下的原始记录
+    axis: 这份材料是哪一种原始记录？
+    decision_question: 它是某一活动、机构或个人留下的原始记录吗？
+    sub_types:
+      - manuscript
+      - letter_collection
+      - archival_record
+      - transcript
+      - offprint
+      - other
+    sub_type_questions:
+      manuscript: 它是手写原件，含草稿与信札底稿吗？
+      letter_collection: 它是一批往来书信的汇编吗？
+      archival_record: 它是机构或活动按程序留存的事务记录吗？
+      transcript: 它是原件的抄录本吗？
+      offprint: 它是从已出版文本中单独抽出、并由机构或个人留存的部分吗？
+      other: 是原始记录，但不属于以上形态吗？
+    designed_sub_types:
+      - offprint
+
   term:
     directory: terms
     role: 稳定术语、概念名称、原则或分类名称
+    axis: 这个名称指称的是哪一类概念对象？
+    decision_question: 它能填进「X 是什么」这个句子吗？
     sub_types:
       - concept_name
       - design_principle
@@ -63,9 +215,23 @@ types:
       - methodology
       - classification
       - other
+    sub_type_questions:
+      concept_name: 它指称一个概念、词义或用法的名称吗？
+      design_principle: 它指称一条设计原则或准则吗？
+      theoretical_framework: 它指称一套理论框架吗？
+      methodology: 它指称一种研究方法论吗？
+      classification: 它指称一套分类或分期名称吗？
+      other: 是稳定名称，但不属于以上概念对象吗？
+    designed_sub_types:
+      - design_principle
+      - theoretical_framework
+      - methodology
+
   procedure:
     directory: procedures
     role: 可被执行、复用或传授的操作性知识
+    axis: 这个做法解决的是哪一类操作问题？
+    decision_question: 它能填进「怎么做 X」这个句子吗？
     sub_types:
       - manufacturing
       - design_method
@@ -73,16 +239,47 @@ types:
       - workflow
       - analytical_method
       - other
+    sub_type_questions:
+      manufacturing: 它是材料转化与成型的制作工艺吗？
+      design_method: 它是设计过程中的方法吗？
+      process: 它是一段跨角色的运作过程吗？
+      workflow: 它是多角色、多阶段的工作流程吗？
+      analytical_method: 它是用于分析材料或图像的方法吗？
+      other: 是可复用做法，但不属于以上操作问题吗？
+    designed_sub_types:
+      - design_method
+      - process
+      - workflow
+      - analytical_method
+
   event:
     directory: events
     role: 有特定时间、地点或参与者的历史发生项
+    axis: 这个事件以什么形式发生？
+    decision_question: 它有可指认的时点（或时段）与参与者，且不是持续过程吗？
     sub_types:
-      - historical_occurrence
-      - movement
       - exhibition
+      - conference
+      - publication_event
       - discovery
       - experiment
+      - movement
       - other
+    sub_type_questions:
+      exhibition: 它是公开陈列作品或物品的活动吗？
+      conference: 它是以会议形式集中发生的交流活动吗？
+      publication_event: 它是一次出版行为或出版相关的节点事件吗？
+      discovery: 它是一次发现、出土或首次识别吗？
+      experiment: 它是一次有计划的实验或试验吗？
+      movement: 它是一段有共同主张的集体行动吗？
+      other: 是一次具体发生，但不属于以上形式吗？
+    designed_sub_types:
+      - exhibition
+      - conference
+      - publication_event
+      - discovery
+      - experiment
+      - movement
 
 structure_nodes:
   domain:
