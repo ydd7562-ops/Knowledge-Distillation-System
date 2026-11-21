@@ -93,17 +93,16 @@
 
 九项**均不进入正文骨架**。前六项也不进入 YAML 头模板；后三项的记录见 1.3。
 
-### 1.5 与 `REQUIRED_FIELDS` 的对应
+### 1.5 与机器常量的对应
 
-`scripts/audit_repo.py` 的 `REQUIRED_FIELDS` 共 12 项，本文件全部覆盖，只是分三处落位：
+`scripts/audit_repo.py` 按 `REQUIRED_AT_CREATION_FIELDS` / `REQUIRED_AFTER_WRITEBACK_FIELDS` 两组分别校验，取值以该文件的常量为准，本文件不复制清单、不记项数。本文件只声明每个字段落在哪一组：
 
-| 落位 | 字段 | 项数 |
-|---|---|---|
-| YAML 头模板（1.1） | `title`、`name_en`、`type`、`sources`、`created` | 5 |
-| 回写（1.3） | `confidence`、`consensus` | 2 |
-| 派生（1.4） | `updated`、`source_count`、`last_verified`、`review_due`、`version` | 5 |
+| 落位 | 字段 |
+|---|---|
+| 建卡必填（`REQUIRED_AT_CREATION_FIELDS`，对应 1.1） | `title`、`name_en`、`type`、`sub_type`、`sources`、`created` |
+| 回写必填（`REQUIRED_AFTER_WRITEBACK_FIELDS`，对应 1.3、1.4） | `confidence`、`consensus`、`updated`、`source_count`、`last_verified`、`review_due`、`version` |
 
-**没有一项被丢弃。** 另有 1.1 的 `name_original`、`sub_type`，1.3 的 `evidence_status`，1.4 的 `verification_level` 属 `REQUIRED_FIELDS` 之外。
+**没有一项被丢弃。** 另有 1.1 的 `name_original`，1.3 的 `evidence_status`，1.4 的 `verification_level` 不属于上述两组中的任何一组。
 
 **两处例外说明**：
 
