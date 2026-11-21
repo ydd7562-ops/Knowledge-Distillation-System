@@ -283,7 +283,10 @@ def main() -> int:
     print(f"  类型冲突：{len(units['type_conflicts'])} 条")
     for item in units["type_conflicts"]:
         print(f"    - {item['file']}：目录={item['expected']}，frontmatter={item['actual']}")
-    print(f"  缺少 sub_type：{len(units['sub_type_missing'])} 条（推荐字段债务）")
+    print(
+        f"  缺少 sub_type：{len(units['sub_type_missing'])} 条"
+        "（建卡必需字段缺失；与 audit_repo 的 REQUIRED_AT_CREATION_FIELDS 同口径）"
+    )
 
     print("[外部只读语料]（不阻断；既成登记，只用于暴露冲突）")
     for item in corpora:
@@ -293,7 +296,8 @@ def main() -> int:
             continue
         print(
             f"  {item['label']}：已扫描 {item['files']} 条"
-            f"｜sub_type 未登记 {item['sub_type_absent']} 条（原语料无子类型制度，不计为债务）"
+            f"｜sub_type 未登记 {item['sub_type_absent']} 条"
+            "（外部只读语料：登记不阻断，不计入受控库结构错误）"
             f"｜枚举外 type {len(item['invalid_type'])} 条"
             f"｜枚举外 sub_type {len(item['invalid_sub_type'])} 条"
         )

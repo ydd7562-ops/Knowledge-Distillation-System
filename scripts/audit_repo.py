@@ -72,22 +72,33 @@ TYPE_DIR_MAP = {
 
 STRUCTURE_DIRS = ["domains", "dimensions", "themes", "topics"]
 
-REQUIRED_FIELDS = [
+# 建卡阶段必须出现在 YAML 头部的字段（见 01-domain/fields.md 1.1）。
+# 缺失属于结构缺口，计入 frontmatter 分。
+REQUIRED_AT_CREATION_FIELDS = [
     "title",
     "name_en",
     "type",
+    "sub_type",
     "sources",
     "created",
-    "updated",
+]
+
+# 证据登记与语义判读完成后，由台账回写产生的字段（见 01-domain/fields.md 1.3、1.4）。
+# 建卡阶段不出现、不留空位；缺失只报告，不计入 frontmatter 结构分。
+REQUIRED_AFTER_WRITEBACK_FIELDS = [
     "confidence",
     "consensus",
+    "updated",
     "source_count",
     "last_verified",
     "review_due",
     "version",
 ]
 
-RECOMMENDED_FIELDS = ["sub_type", "tags", "evidence_status"]
+# 并集：一张成熟卡片最终应具备的全部字段。保留旧名以兼容既有调用。
+REQUIRED_FIELDS = REQUIRED_AT_CREATION_FIELDS + REQUIRED_AFTER_WRITEBACK_FIELDS
+
+RECOMMENDED_FIELDS = ["tags", "evidence_status"]
 
 VALID_CONSENSUS = ["confirmed", "disputed", "tentative"]
 VALID_CONFIDENCE = ["low", "medium", "high"]
@@ -131,6 +142,29 @@ def scalar_frontmatter_field(text: str, field: str) -> str:
     if not match:
         return ""
     return match.group(1).strip().strip('"').strip("'")
+
+
+@lru_cache(maxsize=None)
+def derived_source_count(text: str) -> int | None:
+    """只读推导 frontmatter `sources` 的条目数。
+
+    仅用于评分与告警判定，**不写回卡片**——脚本不是派生值的写入方。
+    推导不出（无 frontmatter、解析失败、sources 不是列表）时返回 None，
+    由调用方决定退回策略。
+    """
+    fm = extract_frontmatter(text)
+    if not fm:
+        return None
+    try:
+        import yaml
+
+        data = yaml.safe_load(fm)
+    except Exception:
+        return None
+    if not isinstance(data, dict):
+        return None
+    sources = data.get("sources")
+    return len(sources) if isinstance(sources, list) else None
 
 
 @lru_cache(maxsize=None)
@@ -410,7 +444,12 @@ def verification_semantic_issues(files: list[Path], base: Path) -> dict:
         confidence = scalar_frontmatter_field(text, "confidence")
         consensus = scalar_frontmatter_field(text, "consensus")
         source_count_str = scalar_frontmatter_field(text, "source_count")
-        source_count = int(source_count_str) if source_count_str.isdigit() else 0
+        if source_count_str.isdigit():
+            source_count = int(source_count_str)
+        else:
+            # source_count 是回写字段：缺失时只读推导，不当作 0，也不写回。
+            derived = derived_source_count(text)
+            source_count = derived if derived is not None else 0
         verification_methods = list_frontmatter_field(text, "verification_methods")
         evidence_status = scalar_frontmatter_field(text, "evidence_status")
         verification_level = scalar_frontmatter_field(text, "verification_level")
@@ -1704,7 +1743,8 @@ def build_results(base: Path) -> dict:
         type_name: sum(snapshot.type_name == type_name for snapshot in snapshots)
         for type_name in discover_unit_types(base)
     }
-    required_missing = missing_fields(files, base, REQUIRED_FIELDS)
+    required_missing = missing_fields(files, base, REQUIRED_AT_CREATION_FIELDS)
+    written_back_missing = missing_fields(files, base, REQUIRED_AFTER_WRITEBACK_FIELDS)
     recommended_missing = missing_fields(files, base, RECOMMENDED_FIELDS)
     link_issues = markdown_link_issues(base)
     state_conflicts = verification_conflicts(files, base)
@@ -1758,6 +1798,7 @@ def build_results(base: Path) -> dict:
         "hierarchy_assignment": hierarchy_assignment,
         "counts_by_type": counts,
         "required_field_missing": required_missing,
+        "written_back_field_missing": written_back_missing,
         "recommended_field_missing": recommended_missing,
         "recommended_field_missing_by_type": missing_fields_by_type(files, RECOMMENDED_FIELDS),
         "frontmatter_missing": fm_issues["frontmatter_missing"],
@@ -1849,7 +1890,11 @@ def print_report(results: dict) -> None:
     fm_missing = len(results["frontmatter_missing"])
     fm_malformed = len(results["frontmatter_malformed"])
     print(f"Frontmatter 缺失: {fm_missing} | Frontmatter 格式错误: {fm_malformed}")
-    print(f"Frontmatter 必需字段缺失: {sum(len(v) for v in results['required_field_missing'].values())}")
+    print(f"Frontmatter 建卡必需字段缺失: {sum(len(v) for v in results['required_field_missing'].values())}")
+    print(
+        "回写后字段缺失（不计分，仅报告）: "
+        f"{sum(len(v) for v in results.get('written_back_field_missing', {}).values())}"
+    )
     print(f"正文冒充字段: {len(results['body_only_field_issues'])} ({'✗ 有冒充' if results['body_only_field_issues'] else '✓ 无冒充'})")
 
     for issue in results.get("body_only_field_issues", []):
@@ -1912,6 +1957,7 @@ def main() -> None:
             "summary": results["summary"],
             "rule_authority": results["rule_authority"],
             "verification_semantic_issues": results["verification_semantic_issues"],
+            "written_back_field_missing": results["written_back_field_missing"],
         }
         print(json.dumps(summary_out, ensure_ascii=False, indent=2))
     elif args.json:
