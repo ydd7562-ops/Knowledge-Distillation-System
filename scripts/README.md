@@ -7,7 +7,7 @@
 - `run_sync_closure.py`：默认读取 Git 变化集，只运行最近邻只读门禁；`--full` 强制全量审计与测试；发布门禁使用 `--refresh-generated --full --check-generated`。
 - `apply_topic_memberships.py`：只消费已审、带 Topic 哈希和 Git 基线的精确计划；整批预检后 dry-run 或原子写回 KU 五级层级字段。默认拒绝已有层级；显式 `existing_hierarchy_policy: merge` 时按 Topic 键安全增量合并、保留既有关系并跳过无变化对象。脚本不负责语义分类。
 - `evidence_batch_runner.py --batch-manifest <manifest>`：证据批次路由器。只做 evidence 分类、非空队列输出、可选 L1 dry-run/apply 和一次 change-aware closure，不承担通用 Pipeline、语义裁决、快照或 Git 操作。
-- `audit_repo.py`：一次解析 KU 快照，分别报告结构契约健康、知识结构质量、证据质量、runtime 保留状态与未计分的知识成熟度。
+- `audit_repo.py`：一次解析 KU 快照，分别报告结构契约健康、知识结构质量、证据质量、runtime 保留状态与未计分的知识成熟度。**恒 exit 0**：所有检查只计分与报告，不阻断写入、不产生失败退出。建卡必填字段（`REQUIRED_AT_CREATION_FIELDS`）计入 `frontmatter` 分；回写必填字段（`REQUIRED_AFTER_WRITEBACK_FIELDS`）只报告为 `written_back_field_missing`，不计分。
 - `audit_unverified_queue.py`：只读评估全库或指定结果集中的置信度、单来源、到期与状态冲突；必须显式指定 JSONL 输出，可附中文摘要，不修改 KU 状态。
 - `plan_verification_batch.py`：从置信度队列中机械筛选 120–180 个同时为单来源与 tentative 的高价值 KU，可用重复的 `--unit-type` 限定批次对象类型，按 40–50 个划分 checkpoint，并报告 Topic 覆盖；不收集证据或改变知识状态。
 - `verify_collect_wikidata.py`：Wikidata L2 evidence collector；单 KU 的候选实体一次批量拉取，429/5xx/超时采用有界重试并输出结构化 `collection_error`，`--retry-from` 只重跑历史 `api_error` 且不覆盖原 evidence。

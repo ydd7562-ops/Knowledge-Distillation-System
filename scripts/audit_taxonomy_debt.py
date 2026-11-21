@@ -276,15 +276,19 @@ def main() -> int:
     designed_total = sum(len(v) for v in designed.values())
     print(f"designed_sub_types（严格模式债务，不阻断）：{designed_total} 个值")
 
-    print(f"[受控知识库] 已登记卡片：{units['registered_units']} 条")
-    print(f"  枚举外 sub_type：{len(units['invalid_sub_type'])} 条")
+    empty_scan = units["registered_units"] == 0
+    scan_note = "（0 卡，不代表校验通过）" if empty_scan else ""
+    print(f"[受控知识库] 已登记卡片：{units['registered_units']} 条{scan_note}")
+    if empty_scan:
+        print("  ⚠ 本节各计数均为空扫结果，0 不代表校验通过；受控库尚无卡片可比对。")
+    print(f"  枚举外 sub_type：{len(units['invalid_sub_type'])} 条{scan_note}")
     for item in units["invalid_sub_type"]:
         print(f"    - {item['file']}：{item['sub_type']}")
-    print(f"  类型冲突：{len(units['type_conflicts'])} 条")
+    print(f"  类型冲突：{len(units['type_conflicts'])} 条{scan_note}")
     for item in units["type_conflicts"]:
         print(f"    - {item['file']}：目录={item['expected']}，frontmatter={item['actual']}")
     print(
-        f"  缺少 sub_type：{len(units['sub_type_missing'])} 条"
+        f"  缺少 sub_type：{len(units['sub_type_missing'])} 条{scan_note}"
         "（建卡必需字段缺失；与 audit_repo 的 REQUIRED_AT_CREATION_FIELDS 同口径）"
     )
 
