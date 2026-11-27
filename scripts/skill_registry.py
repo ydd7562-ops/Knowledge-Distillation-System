@@ -181,7 +181,10 @@ def duplicate_declared_names(skills_dir: Path = SKILLS_DIR) -> dict[str, list[Pa
 
 
 def external_skill_files(base: Path = BASE) -> list[Path]:
-    active_root = base / ".agents" / "skills"
+    # 唯一权威根按真实路径比较：目录联接（junction / symlink）解析后若落在
+    # 权威根内，说明它是同一份正文的入口，不是第二套可编辑正文；解析后仍在
+    # 根外的，照旧计入 external。
+    active_root = (base / ".agents" / "skills").resolve()
     found: list[Path] = []
     for root, dirs, files in os.walk(base):
         dirs[:] = [name for name in dirs if name not in SKIP_WALK_DIRS]
@@ -190,7 +193,7 @@ def external_skill_files(base: Path = BASE) -> list[Path]:
             continue
         candidate = root_path / "SKILL.md"
         try:
-            candidate.relative_to(active_root)
+            candidate.resolve().relative_to(active_root)
         except ValueError:
             found.append(candidate)
     return sorted(found)

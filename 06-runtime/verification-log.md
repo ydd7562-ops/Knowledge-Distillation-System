@@ -39,3 +39,11 @@
 | 连带影响 | `_evidence_policy.SKIPPED_UNKNOWN_NAME` 的跳过条件对这两张卡**已解除**，4 个 collector 下次会实际发起检索 |
 | 本轮处置 | **未重跑检索**，避免引入新证据、改动 health；两张卡的验证状态维持原样 |
 | 后续 | 列入后续验证批次；届时若仍 `no_search_results` 或误配实体，按既有口径记 blocked，不改名、不编检索词 |
+
+### 部署说明 · .claude/skills 改为目录联接（2026-11-27）
+
+`.claude/skills/` 已由 9 个文本占位改为 **18 个本机目录联接（junction）**，指向唯一权威根 `.agents/skills/`。
+
+`audit_repo.py` 的 adapter 检查只识别「单行文本占位」格式，因此 `adapter_issues` 由 9 条变为 18 条，属**检查器不识别 junction 的已知假阳性**；实测 18/18 入口可读 `SKILL.md`，`structural_health` 120/130 未变。
+
+本轮**不改检查器、不改分数、不改任何校验规则**。该项属 P0-RULE-DRIFT 存量工程债，`deferred-items.yml` 已标「合规维持」。

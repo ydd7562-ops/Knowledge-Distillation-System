@@ -46,3 +46,5 @@ processed/
 # 临时文件
 migration-plan.md
 _catalog.json
+.claude/skills/
+.claude/skills.bak/
