@@ -1,7 +1,7 @@
 # Governance Backlog
 
 > Derived status signal; it is not a semantic decision or proof of publication readiness.
-> Snapshot: 2026-11-27 17:18
+> Snapshot: 2026-11-27 17:40
 > Structural health: 120/130
 > Knowledge units: 6
 > Maturity metrics: unscored_semantic_maturity
@@ -16,13 +16,6 @@
 
 | ID | Issue | Scope | Status |
 |---|---|---|---|
-| P1-TRANSLATION-PERSONS-NAME_ORIGINAL | translation field coverage incomplete: persons.name_original | 3 missing | open |
-| P1-TRANSLATION-PERSONS-LANGUAGE_ORIGINAL | translation field coverage incomplete: persons.language_original | 3 missing | open |
-| P1-TRANSLATION-PERSONS-NAME_ZH | translation field coverage incomplete: persons.name_zh | 3 missing | open |
-| P1-TRANSLATION-PERSONS-TRANSLATION_STATUS | translation field coverage incomplete: persons.translation_status | 3 missing | open |
-| P1-TRANSLATION-TERMS-TERM_ORIGINAL | translation field coverage incomplete: terms.term_original | 2 missing | open |
-| P1-TRANSLATION-TERMS-TERM_ZH | translation field coverage incomplete: terms.term_zh | 2 missing | open |
-| P1-TRANSLATION-TERMS-ACADEMIC_TRANSLATION_STATUS | translation field coverage incomplete: terms.academic_translation_status | 2 missing | open |
 | P1-EVIDENCE-STATUS | evidence_status missing | 5 files | open |
 | P1-SOURCE-HASH | source hash missing | 1 | open |
 

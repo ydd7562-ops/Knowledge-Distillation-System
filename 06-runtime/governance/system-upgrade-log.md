@@ -72,3 +72,89 @@
 ## 2026-11-27 · 验证状态正文节彻底移除
 
 此前只改了 `body-template.md` 与 `audit_content_quality.py`。本轮发现**第三处引用**：`verify_apply_evidence.py` 的 `_render_entry` 会向正文写入 `## 验证状态` 节。已改为不生成该节，并在写回时移除历史遗留的该节。`01-domain/fields.md` 1.3 是唯一状态口径。
+
+## 2026-11-27 · 判定口径收敛（任务 A：译名缺口 / 关系证据）
+
+同一事实的判定口径分散在计分路径与台账路径两处，已经是第三次同类问题，先收敛再进入第 4 步。
+
+### A1 · 译名字段「是否必填 / 是否适用」
+
+**口径**：**条件必填 + 不写冗余**。
+
+- 依据 `01-domain/fields.md` 1.2：`name_original` / `language_original` 是**条件必填**（原文非英文时），不是全局必填。
+- `name_zh` / `translation_status` 之类是**翻译索引层派生物**：中文名与英文名已在 `title` 里，写进卡片属冗余，违反契约「不写冗余」。
+- 因此「译名覆盖率」不能按分母减分子直算：**条件不适用不等于缺失**；索引层字段**永不构成卡片缺口**。
+
+**实现**：新增 `scripts/_field_policy.py`，是「字段是否适用、是否构成缺口」的唯一权威：
+
+- 只在该模块维护 `TRANSLATION_FIELD_GROUPS`；
+- `is_conditional_field()`：以 `_original` 结尾或名字含 `language` 的字段为条件必填；
+- `is_index_only_field()`：其余（`*_zh`、`*_status`、`*_original_language`）永不构成卡片缺口；
+- `type_is_applicable()`：该类型下任一译名字段有登记值即视为「已进入译名登记」，否则整类不适用；
+- `type_gap()` / `type_field_gaps()` / `translation_gap_count()`。
+
+`scripts/audit_repo.py` 与 `scripts/generate_governance_backlog.py` 都从该模块导入，**backlog 侧原有的纯减法 `coverage_gap()` 已删除**。两脚本不互相 import，不存在循环依赖。
+
+**为什么 `language_original` 算条件字段、`name_zh` 不算**：前者在 `fields.md` 1.2 里是 YAML 头的成对条件项；后者根本不在全局元数据清单内，只在 `translation-index.yml` 的派生投影里出现。
+
+**影响面**：`P1-TRANSLATION` 由 7 条归零，且不会随卡数线性增长；`frontmatter` 分数保持 20。没有给任何卡片补占位字段。
+
+**改动文件**：`scripts/_field_policy.py`（新增）、`scripts/audit_repo.py`、`scripts/generate_governance_backlog.py`。
+
+### A2 · 「关系是否有证据」
+
+**口径**：**三选一**——`evidence` 文本、`evidence_ref`、`claim_id` 任一存在即算有证据。
+
+**问题**：`audit_repo.py` 的 `weak_evidence` 只认 `evidence` 文本字段，还叠加了 `confidence ∈ (low, medium)` 的前提；而 `build_relation_index.py` 在卡片未声明置信度时**默认填 `medium`**。两者叠加，8 条带 `evidence_ref: e01` 的关系在一致性审计里合格、在健康口径里被判 weak。
+
+**实现**：
+
+- `scripts/_evidence_policy.py` 新增 `relation_has_evidence(relation)`，作为唯一判定；
+- `audit_relation_consistency.py` 的 `has_direct_relation_evidence` 改为薄封装，不再自带逻辑；
+- `audit_repo.py` 的 `weak_evidence` 改用共享函数，**并删除 confidence 门槛**——没有证据就是没有证据，与置信度标注无关；
+- `build_relation_index.py` 三处默认 `medium` 全部移除，改为 `_maybe_confidence()`：卡片没声明就不写该字段。**不用默认值冒充评估结论。**
+
+**影响面**：`weak_evidence_count` 由 8 归零。这是**口径修正**，不是质量提升——8 条关系本来就有 `evidence_ref: e01`，只是以前被误判。
+
+**单源政策（待决，不混进本次修口径）**：这 8 条关系同出一份讲义，按证据独立性原则是**真实信号**，属于独立性维度，不是「有没有证据」维度。本轮**不因此改分数、不删除关系**。
+
+**待决项**：是否引入独立来源标记（如关系级 `independent_sources` 计数，或复用 `independence_group`）。**触发条件**：出现第二条来源与现有讲义对同一事实给出不同表述，或构建第一个需要跨源交叉验证的 Topic 时。
+
+**改动文件**：`scripts/_evidence_policy.py`、`scripts/audit_relation_consistency.py`、`scripts/audit_repo.py`、`scripts/build_relation_index.py`。
+
+## 2026-11-27 · 第 4 步「类型、边界审查和发现」第一轮
+
+审查对象 6 张真实卡片。完整台账见 `04-knowledge/structure/taxonomy/type-boundary-review.md`。**本轮不改任何枚举值**。
+
+### 类型审查：`designed_sub_types` 35 条
+
+6 张卡只用到 `person.scholar` ×3、`term.classification` ×2、`procedure.manufacturing` ×1——三个都**不在** designed 列表内（有原语料登记支撑）。因此 **35 条全部仍无真卡支撑**，维持严格模式债务。
+
+**不因「无支撑」删除任何值**：手册 §五 明确枚举合法性由 axis / decision_question / 准入四问裁决，不由登记记录裁决；designed 列表是债务单列，不是待删清单。
+
+### 边界审查：R1–R9 实测 1 条 / 待语料 8 条
+
+只有 **R8（term ↔ procedure）** 有卡可测：奥杜韦文化与三时代系统问「是什么」通、「怎么做」不通 → term；勒瓦卢瓦技术反之 → procedure。判定问与卡片 `sub_type` 一致。
+
+R1–R7、R9 均因缺少对应类型的卡片而无法实测，如实标「待语料」，**未编造案例**。
+
+**观察项**：若一个对象既「是什么」又「怎么做」（如以方法命名的学派），R8 会失效。本轮未遇到，登记备查。
+
+### `source_count` / `review_due` 的写入方（结构性缺口收口）
+
+两者此前各 6 条「从未有写入方」的缺口，现裁定为**派生字段，不写回卡片**：
+
+- `source_count` 由 `audit_repo.derived_source_count()` 从 `sources` 条目只读推导；
+- `review_due` 由 `last_verified` 加复核周期推出。
+
+两者已从 `REQUIRED_AFTER_WRITEBACK_FIELDS` 移除。依据是 `01-domain/fields.md` 1.4 本来就把它们列为**机械派生**；把派生值当必填项，等于让每张卡永久背着两条无法偿还的债。
+
+`written_back_field_missing` 因此由 7 项×6 条降为 5 项×5 条（5 张未验证卡缺 `confidence` / `consensus` / `updated` / `last_verified` / `version`）。
+
+### 其余裁定
+
+- mention-register 7 个 pending **全部维持**，无改判；三个生物分类单元明确**不进**类型层待定池——待定池收的是「打算建卡但归不进类型」的对象，不收录背景名词。
+- 待定池 OP-0001：1 个同类项、1 个独立来源，**未达 5 / 3 阈值，维持 `undecided`**，不强裁、不补造。
+- DB-EV-0001：26 张历史卡已定位（PNP-KU 18 + INFO-KU 8），其 `source_file` 仍不在磁盘，**维持 open**，状态说明改为「已定位、证据链仍缺失」。
+- `ADAPTATION.md` §五 5 项已给出结论（1 项采纳、4 项挂起并写明触发条件）；`body-template.md` 的 `## 验证状态` 节已在上一轮同步移除。
+- 发现层：6 KU < 20 门槛，**未触发**，不预造 Topic / Theme / Dimension / Domain 节点，不建 `type-candidates.md`。

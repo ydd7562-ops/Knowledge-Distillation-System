@@ -25,6 +25,24 @@ from functools import lru_cache
 from pathlib import Path
 
 try:
+    from scripts._evidence_policy import relation_has_evidence
+except ModuleNotFoundError:
+    from _evidence_policy import relation_has_evidence
+
+try:
+    from scripts._field_policy import (
+        TRANSLATION_FIELD_GROUPS,
+        TRANSLATION_INDEX_TYPES,
+        translation_gap_count,
+    )
+except ModuleNotFoundError:  # 直接执行脚本时
+    from _field_policy import (
+        TRANSLATION_FIELD_GROUPS,
+        TRANSLATION_INDEX_TYPES,
+        translation_gap_count,
+    )
+
+try:
     from scripts._relation_schema import RELATION_TYPES
 except ModuleNotFoundError:
     from _relation_schema import RELATION_TYPES
@@ -85,13 +103,15 @@ REQUIRED_AT_CREATION_FIELDS = [
 
 # 证据登记与语义判读完成后，由台账回写产生的字段（见 01-domain/fields.md 1.3、1.4）。
 # 建卡阶段不出现、不留空位；缺失只报告，不计入 frontmatter 结构分。
+# 由验证/回写台账实际写入的字段。建卡阶段不出现，缺失只报告不计分。
+# source_count 与 review_due 不在此列：前者由 derived_source_count() 只读推导，
+# 后者由 last_verified + 复核周期派生（见 01-domain/fields.md 1.4），
+# 两者都没有「写入方」，把它们记为「回写缺失」是把派生值当成必填项。
 REQUIRED_AFTER_WRITEBACK_FIELDS = [
     "confidence",
     "consensus",
     "updated",
-    "source_count",
     "last_verified",
-    "review_due",
     "version",
 ]
 
@@ -1500,49 +1520,9 @@ def semantic_artifact_integrity_check(base: Path) -> dict:
         "chapters_without_extraction_coverage_matrix": chapters_without_coverage_matrix,
     }
 
-TRANSLATION_FIELD_GROUPS = {
-    "persons": ["name_original", "language_original", "name_zh", "translation_status"],
-    "institutions": ["name_original", "name_original_language", "name_zh", "translation_status"],
-    "places": [],
-    "works": ["title_original", "title_original_language", "title_zh"],
-    "publications": ["title_original", "title_original_language", "title_zh"],
-    "terms": ["term_original", "term_zh", "academic_translation_status"],
-    "procedures": [],
-    "events": [],
-}
-
-TRANSLATION_INDEX_TYPES = ["persons", "terms", "publications", "works", "institutions"]
-
-
 def translation_coverage_gap_count(translation_health: dict) -> int:
-    """统计译名字段缺口，按「条件不适用 ≠ 缺失」处理。
-
-    译名字段（name_original / language_original / name_zh / translation_status 等）
-    在 01-domain/fields.md 1.2 中是条件呈现项，不是全局必填。因此当某一类型下
-    所有译名字段都没有任何已登记值时，整类判为「不适用」，不计缺口；只要有任意
-    一个字段开始登记，该类型即进入统计，按字段计缺口。
-    """
-    gaps = 0
-    for type_data in translation_health.values():
-        coverage = type_data.get("coverage", {})
-        registered = 0
-        for value in coverage.values():
-            if isinstance(value, str) and "/" in value:
-                numerator = value.split("/", 1)[0]
-                if numerator.isdigit():
-                    registered += int(numerator)
-        if registered == 0:
-            continue
-        for value in coverage.values():
-            if not isinstance(value, str) or "/" not in value:
-                gaps += 1
-                continue
-            numerator, denominator = value.split("/", 1)
-            if not numerator.isdigit() or not denominator.isdigit():
-                gaps += 1
-                continue
-            gaps += max(0, int(denominator) - int(numerator))
-    return gaps
+    """译名缺口数。判定权集中在一处：scripts/_field_policy.py。"""
+    return translation_gap_count(translation_health)
 
 
 def translation_health_check(base: Path) -> dict:
@@ -1650,11 +1630,12 @@ def relation_health_check(base: Path) -> dict:
         weak = sum(1 for r in relations if r.get("review_status") in ("weak_inference",))
         needs_ev = sum(1 for r in relations if r.get("review_status") == "needs_evidence")
         broad_weak_types = {"related_to", "involves_person", "relates_to_term", "relates_to_work"}
+        # 「有没有证据」只在 scripts/_evidence_policy.py 判定（三选一口径）。
+        # 置信度不再参与该判定：默认值曾把带 evidence_ref 的关系误判为 weak。
         weak_evidence = sum(
             1
             for r in relations
-            if r.get("confidence") in ("low", "medium")
-            and not r.get("evidence")
+            if not relation_has_evidence(r)
             and r.get("relation_type") not in broad_weak_types
         )
         return {

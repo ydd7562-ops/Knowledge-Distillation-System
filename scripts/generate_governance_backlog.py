@@ -11,6 +11,11 @@ ROOT = Path(__file__).resolve().parents[1]
 HEALTH = ROOT / "06-runtime" / "state" / "current-health.json"
 BACKLOG = ROOT / "06-runtime" / "governance" / "governance-backlog.md"
 
+try:
+    from scripts._field_policy import type_field_gaps
+except ModuleNotFoundError:  # 直接执行脚本时
+    from _field_policy import type_field_gaps
+
 
 def load_health() -> dict:
     if not HEALTH.is_file():
@@ -20,13 +25,6 @@ def load_health() -> dict:
 
 def item(identifier: str, issue: str, scope: str, status: str = "open") -> dict:
     return {"id": identifier, "issue": issue, "scope": scope, "status": status}
-
-
-def coverage_gap(value: object) -> int:
-    if not isinstance(value, str) or "/" not in value:
-        return 1
-    left, right = value.split("/", 1)
-    return max(0, int(right) - int(left)) if left.isdigit() and right.isdigit() else 1
 
 
 def gen_p0(health: dict) -> list[dict]:
@@ -62,15 +60,14 @@ def gen_p0(health: dict) -> list[dict]:
 
 def gen_p1(health: dict) -> list[dict]:
     items: list[dict] = []
+    # 缺口判定只归 scripts/_field_policy.py：条件不适用不等于缺失。
     for type_name, type_data in health.get("translation_health", {}).items():
-        for field, coverage in type_data.get("coverage", {}).items():
-            gap = coverage_gap(coverage)
-            if gap:
-                items.append(item(
-                    f"P1-TRANSLATION-{type_name.upper()}-{field.upper()}",
-                    f"translation field coverage incomplete: {type_name}.{field}",
-                    f"{gap} missing",
-                ))
+        for field, gap in type_field_gaps(type_data).items():
+            items.append(item(
+                f"P1-TRANSLATION-{type_name.upper()}-{field.upper()}",
+                f"translation field coverage incomplete: {type_name}.{field}",
+                f"{gap} missing",
+            ))
     translation = health.get("translation_index_integrity", {})
     if (
         not translation.get("index_exists", False)

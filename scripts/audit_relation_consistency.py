@@ -13,6 +13,11 @@ try:
 except ModuleNotFoundError:
     from _relation_schema import INVERSE_MAP, LEGACY_GENERIC_RELATION_TYPES, VALID_RELATION_TYPES
 
+try:
+    from scripts._evidence_policy import relation_has_evidence
+except ModuleNotFoundError:
+    from _evidence_policy import relation_has_evidence
+
 BASE = Path(__file__).resolve().parents[1]
 UNITS = BASE / "04-knowledge" / "units"
 IDX = BASE / "04-knowledge" / "quality" / "relation-index.yml"
@@ -72,12 +77,8 @@ def requires_inverse(relation):
 
 
 def has_direct_relation_evidence(relation):
-    """The relation contract accepts evidence text, evidence_ref, or claim_id."""
-    return bool(
-        relation.get("evidence")
-        or relation.get("evidence_ref")
-        or relation.get("claim_id")
-    )
+    """薄封装：判定口径只在 scripts/_evidence_policy.py 一处。"""
+    return relation_has_evidence(relation)
 
 
 def load_jsonl(path):
@@ -164,7 +165,7 @@ for source, target, rel in normalized_relations:
     if rtype not in VALID_TYPES:
         issues["invalid_relation_type"].append({"source":source,"relation_type":rtype})
 
-    if rel.get("confidence") in ("low","medium") and not has_direct_relation_evidence(rel):
+    if not has_direct_relation_evidence(rel):
         if rtype not in ("related_to","involves_person","relates_to_term","relates_to_work"):
             issues["weak_evidence"].append({"source":source,"target":target,"relation_type":rtype})
 

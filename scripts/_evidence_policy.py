@@ -128,3 +128,17 @@ def classify_evidence(
     if entry.get("candidate_type") or entry.get("claim_affordance"):
         return "L2", "plan_only_agent_review", ["candidate_or_collected_evidence"]
     return "L3", "defer", ["unrecognized_or_missing_ku_path"]
+
+
+def relation_has_evidence(relation: Mapping[str, object]) -> bool:
+    """关系是否带证据。三选一：证据文本、evidence_ref 或 claim_id。
+
+    这是「有没有证据」的唯一判定口径，`audit_repo.py` 与
+    `audit_relation_consistency.py` 都必须从这里取，不得各自实现一套。
+    注意：它只回答「有没有」，不回答「够不够」——单源强度属于独立性维度。
+    """
+    return bool(
+        relation.get("evidence")
+        or relation.get("evidence_ref")
+        or relation.get("claim_id")
+    )

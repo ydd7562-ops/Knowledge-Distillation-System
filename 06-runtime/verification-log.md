@@ -18,3 +18,14 @@
 ### 关联说明
 
 本台账的登记时点为第一张真实卡建卡之日。第一张卡 `04-knowledge/units/persons/louis-leakey.md` 的证据来自 `02-sources/2025-design-history-ch01-prehistoric/`，其 `source_file` 可在磁盘打开，证据链闭环，与 DB-EV-0001 所记的 26 张历史卡不属同一批次。
+
+### DB-EV-0001 · 2026-11-27 复核（第 4 步）
+
+| 项 | 结果 |
+|---|---|
+| 26 张历史卡位置 | 已定位：`知识元分析/PNP-KU/知识元/` 18 张 + `知识元分析/INFO-KU/examples/` 8 张 |
+| 其 `source_file` | 仍不存在。抽查 `02-sources/02-Markdown/01_CHP-1.md`、`02-sources/2019-rendgen-information-graphics/ch05/original.md`，磁盘均无此文件 |
+| 能否闭环 | 不能。卡片在、证据链不在 |
+| 状态 | **维持 open**，状态说明由「未定位」改为「已定位、证据链仍缺失」 |
+
+**未做的事**：未修改 26 张历史卡、未补造来源文件、未臆造可复核结论。

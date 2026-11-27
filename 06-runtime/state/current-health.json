@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-27T17:18:46",
+  "timestamp": "2026-11-27T17:40:07",
   "rule_authority": {
     "agents_dir_exists": true,
     "agents_settings_exists": true,
@@ -92,25 +92,9 @@
       "04-knowledge/units/terms/three-age-system.md",
       "04-knowledge/units/procedures/levallois-technique.md"
     ],
-    "source_count": [
-      "04-knowledge/units/persons/daniel-wilson.md",
-      "04-knowledge/units/persons/jurgensen-thomsen.md",
-      "04-knowledge/units/persons/louis-leakey.md",
-      "04-knowledge/units/terms/oldowan-culture.md",
-      "04-knowledge/units/terms/three-age-system.md",
-      "04-knowledge/units/procedures/levallois-technique.md"
-    ],
     "last_verified": [
       "04-knowledge/units/persons/daniel-wilson.md",
       "04-knowledge/units/persons/jurgensen-thomsen.md",
-      "04-knowledge/units/terms/oldowan-culture.md",
-      "04-knowledge/units/terms/three-age-system.md",
-      "04-knowledge/units/procedures/levallois-technique.md"
-    ],
-    "review_due": [
-      "04-knowledge/units/persons/daniel-wilson.md",
-      "04-knowledge/units/persons/jurgensen-thomsen.md",
-      "04-knowledge/units/persons/louis-leakey.md",
       "04-knowledge/units/terms/oldowan-culture.md",
       "04-knowledge/units/terms/three-age-system.md",
       "04-knowledge/units/procedures/levallois-technique.md"
@@ -514,7 +498,7 @@
     "inferred_relation_count": 4,
     "migrated_from_related_count": 0,
     "weak_inference_count": 0,
-    "weak_evidence_count": 8,
+    "weak_evidence_count": 0,
     "needs_evidence_count": 0,
     "relation_type_coverage": "10/75"
   },

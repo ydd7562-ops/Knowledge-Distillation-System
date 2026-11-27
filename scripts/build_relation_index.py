@@ -162,6 +162,16 @@ def _materialized_theme_target(theme_code, structure=None):
             return f"themes/{path.name}"
     return ""
 
+def _maybe_confidence(rel):
+    """只在卡片真的声明了 confidence 时才保留该字段。
+
+    关系索引里的 confidence 必须是来源卡片的评估结论，不能用默认值补——
+    曾经默认填 medium，导致带 evidence_ref 的关系被误判为弱证据。
+    """
+    value = rel.get("confidence")
+    return {"confidence": value} if value else {}
+
+
 def _finalize(source, stype, rel, src):
     target = _normalize_target_path(rel.get("target", ""), source)
     has_evidence = bool(rel.get("evidence") or rel.get("evidence_ref") or rel.get("claim_id"))
@@ -178,7 +188,8 @@ def _finalize(source, stype, rel, src):
         "evidence": rel.get("evidence", ""),
         "evidence_ref": rel.get("evidence_ref"),
         "claim_id": rel.get("claim_id"),
-        "confidence": rel.get("confidence", "medium"),
+        # 置信度不是评估结论时不得用默认值冒充：卡片没声明就不写该字段。
+        **_maybe_confidence(rel),
         "relation_source": rel.get("relation_source", src),
         "bidirectional_required": bidirectional_required,
         "review_status": rel.get("review_status") or ("auto_validated" if has_evidence else "needs_evidence"),
@@ -205,7 +216,7 @@ def _build_inverse_relation(rel):
         "evidence": rel.get("evidence", ""),
         "evidence_ref": rel.get("evidence_ref"),
         "claim_id": rel.get("claim_id"),
-        "confidence": rel.get("confidence", "medium"),
+        **_maybe_confidence(rel),
         "relation_source": "inferred_by_rule",
         "bidirectional_required": True,
         "review_status": _inverse_review_status(rel),
@@ -337,7 +348,6 @@ for f, dname in iter_all_units():
                     "target": link_norm, "target_type": _target_type_from_path(link_norm),
                     "relation_type": rel_type,
                     "note": f"body link: {link_text}",
-                    "confidence": "medium",
                     "relation_source": "inferred_by_rule",
                     "bidirectional_required": False,
                     "review_status": "weak_inference",
