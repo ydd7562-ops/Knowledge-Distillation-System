@@ -1513,9 +1513,25 @@ TRANSLATION_INDEX_TYPES = ["persons", "terms", "publications", "works", "institu
 
 
 def translation_coverage_gap_count(translation_health: dict) -> int:
+    """统计译名字段缺口，按「条件不适用 ≠ 缺失」处理。
+
+    译名字段（name_original / language_original / name_zh / translation_status 等）
+    在 01-domain/fields.md 1.2 中是条件呈现项，不是全局必填。因此当某一类型下
+    所有译名字段都没有任何已登记值时，整类判为「不适用」，不计缺口；只要有任意
+    一个字段开始登记，该类型即进入统计，按字段计缺口。
+    """
     gaps = 0
     for type_data in translation_health.values():
-        for value in type_data.get("coverage", {}).values():
+        coverage = type_data.get("coverage", {})
+        registered = 0
+        for value in coverage.values():
+            if isinstance(value, str) and "/" in value:
+                numerator = value.split("/", 1)[0]
+                if numerator.isdigit():
+                    registered += int(numerator)
+        if registered == 0:
+            continue
+        for value in coverage.values():
             if not isinstance(value, str) or "/" not in value:
                 gaps += 1
                 continue

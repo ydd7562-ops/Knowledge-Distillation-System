@@ -34,8 +34,7 @@
     "scope_lines_reviewed": 145
   },
   "candidate_counts": {
-    "approved": 1,
-    "candidate": 5
+    "applied": 6
   },
   "status": "completed",
   "semantic_acceptance": {
@@ -50,7 +49,7 @@
   "output_hashes": {
     "source-map.jsonl": "sha256:b0413c28cbe498ac1790749b9f58a6146d9e166abbe36a8959b4ec442451f81c",
     "semantic-units.jsonl": "sha256:8ac441b48848c421017e350a5963600485032b83ca6ae07926b9f743327059f4",
-    "candidate-ledger.jsonl": "sha256:e2dbe436691cdbfbdddebc10dea01de2fca52dadfe37f060cc999959e1513be6",
-    "summary.md": "sha256:1d4499e97425557675e8599bbb86b835a62aa554c722cdfcdddd5a07503b6791"
+    "candidate-ledger.jsonl": "sha256:c2da66b085ca7129a95df5397507b51b5b38c7d331c08b972d9100fa5cf64611",
+    "summary.md": "sha256:c7174cace9d84e8f848b29a0d35ffe6be3386c030628290217df126803a4e81e"
   }
 }

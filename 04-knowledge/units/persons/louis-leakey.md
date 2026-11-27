@@ -35,4 +35,4 @@ created: 2026-11-27
 
 ### 关系判读说明
 
-判读结论：暂缓建立关系。理由：e01 显示他与「奥杜韦文化」相关，但该对象尚无卡片，`relations` 的目标会悬空；受控词表中没有「发现」类谓词，最接近的 `associated_person` 语义有偏移。指向：无（`relations` 未出现）。
+判读结论：暂缓建立关系。理由：e01 显示他与「奥杜韦文化」相关；该对象现已有卡（`04-knowledge/units/terms/oldowan-culture.md`），但受控词表 `relation-types.yml` 中没有「发现」或「命名」类谓词，最接近的 `associated_person` 语义偏移明显，不足以承担「他发现第一批此类工具」这一关系。指向：无（`relations` 未出现）。

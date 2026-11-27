@@ -1,6 +1,167 @@
 # Relation Index v2.1
-# generated: 2026-11-11
-# total: 0
-# sources: {}
+# generated: 2026-11-27
+# total: 12
+# sources: {'explicit': 12}
 
-[]
+- source: persons/louis-leakey.md
+  source_type: person
+  target: claim/CLM-0001
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: CLM-0001 -> persons/louis-leakey.md'
+  evidence_ref: &id001
+    doc_id: 2025-design-history-ch01-prehistoric
+    source_span: 印刷页 034 / working-copy.md 第 38 行
+    quote_id: e01
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/CLM-0001
+  source_type: claim
+  target: persons/louis-leakey.md
+  target_type: person
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: CLM-0001 -> persons/louis-leakey.md'
+  evidence_ref: *id001
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/oldowan-culture.md
+  source_type: term
+  target: claim/CLM-0002
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: CLM-0002 -> terms/oldowan-culture.md'
+  evidence_ref: &id002
+    doc_id: 2025-design-history-ch01-prehistoric
+    source_span: 印刷页 034 / working-copy.md 第 38、40 行
+    quote_id: e01, e02
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/CLM-0002
+  source_type: claim
+  target: terms/oldowan-culture.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: CLM-0002 -> terms/oldowan-culture.md'
+  evidence_ref: *id002
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: procedures/levallois-technique.md
+  source_type: procedure
+  target: claim/CLM-0003
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: CLM-0003 -> procedures/levallois-technique.md'
+  evidence_ref: &id003
+    doc_id: 2025-design-history-ch01-prehistoric
+    source_span: PDF p.5 / working-copy.md 第 75 行
+    quote_id: e01
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/CLM-0003
+  source_type: claim
+  target: procedures/levallois-technique.md
+  target_type: procedure
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: CLM-0003 -> procedures/levallois-technique.md'
+  evidence_ref: *id003
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/three-age-system.md
+  source_type: term
+  target: claim/CLM-0004
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: CLM-0004 -> terms/three-age-system.md'
+  evidence_ref: &id004
+    doc_id: 2025-design-history-ch01-prehistoric
+    source_span: PDF p.2 / working-copy.md 第 16 行；PDF p.6 / 第 81 行
+    quote_id: e01, e02
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/CLM-0004
+  source_type: claim
+  target: terms/three-age-system.md
+  target_type: term
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: CLM-0004 -> terms/three-age-system.md'
+  evidence_ref: *id004
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: persons/jurgensen-thomsen.md
+  source_type: person
+  target: claim/CLM-0005
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: CLM-0005 -> persons/jurgensen-thomsen.md'
+  evidence_ref: &id005
+    doc_id: 2025-design-history-ch01-prehistoric
+    source_span: PDF p.6 / working-copy.md 第 81 行
+    quote_id: e01
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/CLM-0005
+  source_type: claim
+  target: persons/jurgensen-thomsen.md
+  target_type: person
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: CLM-0005 -> persons/jurgensen-thomsen.md'
+  evidence_ref: *id005
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: persons/daniel-wilson.md
+  source_type: person
+  target: claim/CLM-0006
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: CLM-0006 -> persons/daniel-wilson.md'
+  evidence_ref: &id006
+    doc_id: 2025-design-history-ch01-prehistoric
+    source_span: PDF p.6 / working-copy.md 第 81 行
+    quote_id: e01
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/CLM-0006
+  source_type: claim
+  target: persons/daniel-wilson.md
+  target_type: person
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: CLM-0006 -> persons/daniel-wilson.md'
+  evidence_ref: *id006
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated

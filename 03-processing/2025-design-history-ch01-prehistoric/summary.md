@@ -29,34 +29,38 @@
 
 覆盖按 block 行跨度并集逐行闭合，不以块数代替全文覆盖。图版、图注、版权行、参考文献均逐块登记，未被跳过。
 
-## 三、候选统计
+## 三、候选与对象级准入
 
-| 候选 | 对象 | 拟议类型 | 状态 | knowledge_match |
+六个候选全部通过对象级四问（断言 / 端点 / 区分 / 角色），结论记在 `candidate-ledger.jsonl` 的 `payload.admission`。
+
+| 候选 | 对象 | 角色 | 类型裁决 | 状态 |
 |---|---|---|---|---|
-| c001 | 路易斯·利基（Louis Leakey） | person / scholar | **approved** | novel |
-| c002 | 奥杜韦文化 | term（待与 procedure 复核） | candidate | novel |
-| c003 | 勒瓦卢瓦技术 | procedure | candidate | novel |
-| c004 | 三时代系统 | term | candidate | novel |
-| c005 | 克里斯蒂安斯泰恩森·托姆森 | person | candidate | novel |
-| c006 | 丹尼尔·威尔逊 | person | candidate | novel |
+| c001 | 路易斯·利基 | actor | person / scholar | applied |
+| c002 | 奥杜韦文化 | subject | **term / classification（R8）** | applied |
+| c003 | 勒瓦卢瓦技术 | subject | **procedure / manufacturing（R8）** | applied |
+| c004 | 三时代系统 | subject | **term / classification（R8，合并第 16、81 行）** | applied |
+| c005 | 克里斯蒂安斯泰恩森·托姆森 | actor | person / scholar | applied（name 标 needs_evidence） |
+| c006 | 丹尼尔·威尔逊 | actor | person / scholar | applied |
 
-现有知识筛查口径：受控库 `04-knowledge/units/` 为 0 张卡，`claim-registry.yml` 与 `relation-index.yml` 均为空数组，因此六个候选全部记为 `novel`，`target_refs` 为空。**这是空库下的筛查结果，不等于这些对象在外部世界没有既有研究。**
+**R8 裁决**（`term ↔ procedure`：「它进「X 是什么」，还是进「怎么做 X」？」）：
+
+- 奥杜韦文化、三时代系统回答「是什么」，不能填进「怎么做 X」→ `term.classification`
+- 勒瓦卢瓦技术回答「怎么做」→ `procedure.manufacturing`
+
+**c004 的两处叙述已合并**：第 16 行给出划分依据（石头、青铜、铁），第 81 行给出建立者（托姆森）、目的（古器物分类体系）与传播（威尔逊）。两处互不矛盾，第 81 行是补充而非替代。
+
+**未被立为候选的对象**见 `mention-register.md`：9 个 `apparatus`（版权方、书目作者、被引作者）判 `reject`；7 个判 `pending`（理论提出者、观点作者、生物分类单元）。
 
 ## 四、写回情况
 
 | 结果 | 数量 | 说明 |
 |---|---:|---|
-| applied | 1 | c001 → `04-knowledge/units/persons/louis-leakey.md` |
+| applied | 6 | 见上表，卡片路径见 `candidate-ledger.jsonl` 的 `decision.reason` |
 | no_delta | 0 | — |
 | deferred | 0 | — |
-| 仍为 candidate | 5 | 未写回，理由见下 |
+| rejected | 0 | — |
 
-**其余五个候选本轮不写回**：
-
-- c002 奥杜韦文化：`term` 与 `procedure` 的边界未定，贸然建卡会把「一个制造传统」压成「一个概念」。
-- c003 勒瓦卢瓦技术：材料只给了一句工序描述，不足以支撑 `procedure` 的步骤字段组。
-- c004 三时代系统：材料内两处叙述（第 16 行、第 81 行）需合并判断，尚未合并。
-- c005 / c006 两位人物：与 c001 同段（第 81 行）且信息量相近，按一次只建一张试建卡的原则暂缓。
+六张卡片的正文均按证据量如实书写：只有一句证据的，论证节写「本节不成立」；关系一律暂缓，理由写在各自卡片的「关系判读说明」——受控词表中没有「发现」「总结」「模仿」类谓词。
 
 ## 五、异常与遗漏
 
@@ -65,11 +69,11 @@
 | 编号 | 位置 | 现象 |
 |---|---|---|
 | 1 | 第 12 行 | 段落中断于「就像我」，后续文字缺失 |
-| 2 | 第 26 行 | 段首缺字，承接上一页的句子不完整（proto-writing 段前半句缺失） |
+| 2 | 第 26 行 | 段首缺字，承接上一页的句子不完整 |
 | 3 | 第 120 行 | 断于「它们是根」，与第 126 行拼接 |
 | 4 | 第 126 行 | 段内混入他处文字，语义不连续 |
 
-这 4 处是**工作副本的缺陷**，不是原文的缺陷。凡涉及这 4 处的引用，必须回 `original.pdf` 复核后方可使用；本包没有任何候选引用到这些位置。
+处置裁决见 `02-sources/2025-design-history-ch01-prehistoric/source.md` 的「文字损失处置」节。本包没有任何候选引用到这些位置。
 
 ## 六、语义验收（Agent 复读结论）
 
@@ -82,12 +86,12 @@
 | 来源版本 | 见 `manifest.json` 的 `input_fingerprint` |
 | 遗漏数 | 4 |
 
-**验收边界**：本次复读覆盖全部正文段落、章节标题、图注、版权行与参考文献条目，并逐块与 `original.pdf` 的文本层比对过关键处；**不覆盖**图片内容本身的视觉判读（仅确认图像为图像资产、无文本）、不覆盖候选的事实外部验证、不覆盖其余五个候选的类型边界裁决。上述 4 处文本损失已知且已登记，因此为 `accepted_with_findings` 而非 `accepted`。
+**验收边界**：覆盖全部正文段落、章节标题、图注、版权行与参考文献条目，并逐块与 `original.pdf` 文本层比对过关键处；**不覆盖**图片内容本身的视觉判读、候选的事实外部验证、类型边界的最终裁决。已知 4 处文本损失，故为 `accepted_with_findings`。
 
 ## 七、未解决项
 
-1. working-copy 的 4 处文本损失是否回填——属来源侧问题，`02-sources/` 只追加，不在处理层修。
-2. c002 的 `term` / `procedure` 边界未定。
-3. c004 的两处叙述未合并。
-4. 来源书目信息未载，任何卡片的 `citation` 都只能写「信息未载」，不能补齐。
-5. `person` 的 `sub_type` 并列裁决规则于本轮同期补入契约（`taxonomy-registry.yml` + `fields.md` 1.5），c001 是该规则的首个适用对象。
+1. working-copy 的 4 处文本损失未回填——`02-sources/` 只追加，处置见 `source.md`。
+2. c005 的 `name_en` 标 `needs_evidence`：材料中译名含三个成分，括号内英文名只有两个，两者不对应，未补全。
+3. 六个候选的 Wikidata 证据全部 `blocked`（两人 `conflicting_fields`、一人 `no_search_results`），`evidence_status` 未回写，卡片仍为未验证状态。
+4. 关系全部暂缓：受控词表缺「发现」「总结」「模仿」类谓词。
+5. 来源书目信息未载，所有卡片的 `citation` 只能写「信息未载」。

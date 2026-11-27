@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-27T16:06:30",
+  "timestamp": "2026-11-27T16:45:30",
   "rule_authority": {
     "agents_dir_exists": true,
     "agents_settings_exists": true,
@@ -22,9 +22,9 @@
     "legacy_references": 0
   },
   "summary": {
-    "total_units": 1,
-    "type_coverage": "1/12",
-    "base_type_coverage": "1/12",
+    "total_units": 6,
+    "type_coverage": "3/12",
+    "base_type_coverage": "3/12",
     "structure_node_coverage": "0/4",
     "deprecated_type_drift": 0,
     "hierarchy_version": "missing"
@@ -38,18 +38,18 @@
   "structure_node_type_issues": [],
   "hierarchy_structure_issues": [],
   "hierarchy_assignment": {
-    "total_units": 1,
+    "total_units": 6,
     "complete_assignments": 0,
-    "units_missing_any_assignment": 1,
+    "units_missing_any_assignment": 6,
     "field_coverage": {
-      "primary_domain": "0/1",
-      "primary_dimension": "0/1",
-      "primary_theme": "0/1",
-      "topic_memberships": "0/1"
+      "primary_domain": "0/6",
+      "primary_dimension": "0/6",
+      "primary_theme": "0/6",
+      "topic_memberships": "0/6"
     }
   },
   "counts_by_type": {
-    "persons": 1,
+    "persons": 3,
     "families": 0,
     "institutions": 0,
     "places": 0,
@@ -58,8 +58,8 @@
     "architectures": 0,
     "publications": 0,
     "archives": 0,
-    "terms": 0,
-    "procedures": 0,
+    "terms": 2,
+    "procedures": 1,
     "events": 0
   },
   "required_field_missing": {
@@ -72,37 +72,90 @@
   },
   "written_back_field_missing": {
     "confidence": [
-      "04-knowledge/units/persons/louis-leakey.md"
+      "04-knowledge/units/persons/daniel-wilson.md",
+      "04-knowledge/units/persons/jurgensen-thomsen.md",
+      "04-knowledge/units/persons/louis-leakey.md",
+      "04-knowledge/units/terms/oldowan-culture.md",
+      "04-knowledge/units/terms/three-age-system.md",
+      "04-knowledge/units/procedures/levallois-technique.md"
     ],
     "consensus": [
-      "04-knowledge/units/persons/louis-leakey.md"
+      "04-knowledge/units/persons/daniel-wilson.md",
+      "04-knowledge/units/persons/jurgensen-thomsen.md",
+      "04-knowledge/units/persons/louis-leakey.md",
+      "04-knowledge/units/terms/oldowan-culture.md",
+      "04-knowledge/units/terms/three-age-system.md",
+      "04-knowledge/units/procedures/levallois-technique.md"
     ],
     "updated": [
-      "04-knowledge/units/persons/louis-leakey.md"
+      "04-knowledge/units/persons/daniel-wilson.md",
+      "04-knowledge/units/persons/jurgensen-thomsen.md",
+      "04-knowledge/units/persons/louis-leakey.md",
+      "04-knowledge/units/terms/oldowan-culture.md",
+      "04-knowledge/units/terms/three-age-system.md",
+      "04-knowledge/units/procedures/levallois-technique.md"
     ],
     "source_count": [
-      "04-knowledge/units/persons/louis-leakey.md"
+      "04-knowledge/units/persons/daniel-wilson.md",
+      "04-knowledge/units/persons/jurgensen-thomsen.md",
+      "04-knowledge/units/persons/louis-leakey.md",
+      "04-knowledge/units/terms/oldowan-culture.md",
+      "04-knowledge/units/terms/three-age-system.md",
+      "04-knowledge/units/procedures/levallois-technique.md"
     ],
     "last_verified": [
-      "04-knowledge/units/persons/louis-leakey.md"
+      "04-knowledge/units/persons/daniel-wilson.md",
+      "04-knowledge/units/persons/jurgensen-thomsen.md",
+      "04-knowledge/units/persons/louis-leakey.md",
+      "04-knowledge/units/terms/oldowan-culture.md",
+      "04-knowledge/units/terms/three-age-system.md",
+      "04-knowledge/units/procedures/levallois-technique.md"
     ],
     "review_due": [
-      "04-knowledge/units/persons/louis-leakey.md"
+      "04-knowledge/units/persons/daniel-wilson.md",
+      "04-knowledge/units/persons/jurgensen-thomsen.md",
+      "04-knowledge/units/persons/louis-leakey.md",
+      "04-knowledge/units/terms/oldowan-culture.md",
+      "04-knowledge/units/terms/three-age-system.md",
+      "04-knowledge/units/procedures/levallois-technique.md"
     ],
     "version": [
-      "04-knowledge/units/persons/louis-leakey.md"
+      "04-knowledge/units/persons/daniel-wilson.md",
+      "04-knowledge/units/persons/jurgensen-thomsen.md",
+      "04-knowledge/units/persons/louis-leakey.md",
+      "04-knowledge/units/terms/oldowan-culture.md",
+      "04-knowledge/units/terms/three-age-system.md",
+      "04-knowledge/units/procedures/levallois-technique.md"
     ]
   },
   "recommended_field_missing": {
     "tags": [
-      "04-knowledge/units/persons/louis-leakey.md"
+      "04-knowledge/units/persons/daniel-wilson.md",
+      "04-knowledge/units/persons/jurgensen-thomsen.md",
+      "04-knowledge/units/persons/louis-leakey.md",
+      "04-knowledge/units/terms/oldowan-culture.md",
+      "04-knowledge/units/terms/three-age-system.md",
+      "04-knowledge/units/procedures/levallois-technique.md"
     ],
     "evidence_status": [
-      "04-knowledge/units/persons/louis-leakey.md"
+      "04-knowledge/units/persons/daniel-wilson.md",
+      "04-knowledge/units/persons/jurgensen-thomsen.md",
+      "04-knowledge/units/persons/louis-leakey.md",
+      "04-knowledge/units/terms/oldowan-culture.md",
+      "04-knowledge/units/terms/three-age-system.md",
+      "04-knowledge/units/procedures/levallois-technique.md"
     ]
   },
   "recommended_field_missing_by_type": {
     "persons": {
+      "tags": 3,
+      "evidence_status": 3
+    },
+    "terms": {
+      "tags": 2,
+      "evidence_status": 2
+    },
+    "procedures": {
       "tags": 1,
       "evidence_status": 1
     }
@@ -149,24 +202,24 @@
     "chunk_meta_missing": 0
   },
   "evidence_ref": {
-    "sources_with_evidence_ref": 1,
+    "sources_with_evidence_ref": 6,
     "sources_without_evidence_ref": 0,
-    "evidence_ref_resolvable": 1,
+    "evidence_ref_resolvable": 6,
     "evidence_ref_broken": 0
   },
   "claim_traceability": {
     "claim_registry_exists": true,
-    "total_claims": 0,
-    "claims_with_source": 0,
-    "claims_with_source_span": 0,
+    "total_claims": 6,
+    "claims_with_source": 6,
+    "claims_with_source_span": 6,
     "claims_with_supports": 0,
-    "claims_with_supported_by": 0,
-    "claims_with_statement_en": 0
+    "claims_with_supported_by": 6,
+    "claims_with_statement_en": 6
   },
   "relation_traceability": {
     "relation_index_exists": true,
-    "explicit_relations": 0,
-    "explicit_relations_with_evidence": 0
+    "explicit_relations": 12,
+    "explicit_relations_with_evidence": 12
   },
   "source_hash": {
     "total_sources": 1,
@@ -180,15 +233,25 @@
   },
   "verification_schema": {
     "missing_evidence_status": {
-      "count": 1,
+      "count": 6,
       "files": [
-        "04-knowledge/units/persons/louis-leakey.md"
+        "04-knowledge/units/persons/daniel-wilson.md",
+        "04-knowledge/units/persons/jurgensen-thomsen.md",
+        "04-knowledge/units/persons/louis-leakey.md",
+        "04-knowledge/units/terms/oldowan-culture.md",
+        "04-knowledge/units/terms/three-age-system.md",
+        "04-knowledge/units/procedures/levallois-technique.md"
       ]
     },
     "missing_verification_level_when_not_tentative": {
-      "count": 1,
+      "count": 6,
       "files": [
-        "04-knowledge/units/persons/louis-leakey.md"
+        "04-knowledge/units/persons/daniel-wilson.md",
+        "04-knowledge/units/persons/jurgensen-thomsen.md",
+        "04-knowledge/units/persons/louis-leakey.md",
+        "04-knowledge/units/terms/oldowan-culture.md",
+        "04-knowledge/units/terms/three-age-system.md",
+        "04-knowledge/units/procedures/levallois-technique.md"
       ]
     }
   },
@@ -231,7 +294,7 @@
     ]
   },
   "rule_drift": {
-    "findings": 37,
+    "findings": 33,
     "details": [
       {
         "issue": "missing_referenced_file",
@@ -306,11 +369,6 @@
       },
       {
         "issue": "active_reference_target_missing",
-        "file": ".agents/skills/08-inspection/inspector/references/index-layering-contract.md",
-        "path": "05-outputs/knowledge-graph-data.json"
-      },
-      {
-        "issue": "active_reference_target_missing",
         "file": ".agents/skills/08-inspection/inspector/references/runtime-artifact-retention.md",
         "path": "06-runtime/state/generated-projections-manifest.json"
       },
@@ -327,16 +385,6 @@
       {
         "issue": "active_reference_target_missing",
         "file": ".agents/skills/09-display/knowledge-graph/references/data-schema.md",
-        "path": "05-outputs/knowledge-graph-data.js"
-      },
-      {
-        "issue": "active_reference_target_missing",
-        "file": ".agents/skills/09-display/knowledge-graph/references/data-schema.md",
-        "path": "05-outputs/knowledge-graph-data.json"
-      },
-      {
-        "issue": "active_reference_target_missing",
-        "file": ".agents/skills/09-display/knowledge-graph/references/data-schema.md",
         "path": "05-outputs/knowledge-graph.html"
       },
       {
@@ -345,10 +393,12 @@
         "path": "05-outputs/vendor/d3.v7.9.0.min.js"
       },
       {
-        "issue": "claim_registry_total_mismatch",
-        "file": "04-knowledge/quality/claim-registry.yml",
-        "declared": null,
-        "actual": 0
+        "issue": "output_artifact_unregistered",
+        "path": "05-outputs/knowledge-graph-data.js"
+      },
+      {
+        "issue": "output_artifact_unregistered",
+        "path": "05-outputs/knowledge-graph-data.json"
       },
       {
         "issue": "knowledge_graph_direct_data_script_missing",
@@ -361,14 +411,6 @@
       {
         "issue": "knowledge_graph_version_artifact_missing",
         "path": "05-outputs/knowledge-graph.html"
-      },
-      {
-        "issue": "knowledge_graph_version_artifact_missing",
-        "path": "05-outputs/knowledge-graph-data.json"
-      },
-      {
-        "issue": "knowledge_graph_version_artifact_missing",
-        "path": "05-outputs/knowledge-graph-data.js"
       },
       {
         "issue": "knowledge_graph_version_artifact_missing",
@@ -401,11 +443,11 @@
           "traceability": 0
         },
         "expected": {
-          "知识元总数": 0,
+          "知识元总数": 1,
           "claim 数": 0,
           "relation 数": 0,
-          "structural_health": 105,
-          "traceability": 0
+          "structural_health": 108,
+          "traceability": 7
         }
       },
       {
@@ -427,12 +469,12 @@
   },
   "translation_health": {
     "persons": {
-      "total": 1,
+      "total": 3,
       "coverage": {
-        "name_original": "0/1",
-        "language_original": "0/1",
-        "name_zh": "0/1",
-        "translation_status": "0/1"
+        "name_original": "0/3",
+        "language_original": "0/3",
+        "name_zh": "0/3",
+        "translation_status": "0/3"
       }
     },
     "institutions": {
@@ -461,36 +503,34 @@
       }
     },
     "terms": {
-      "total": 0,
+      "total": 2,
       "coverage": {
-        "term_original": "0/0",
-        "term_zh": "0/0",
-        "academic_translation_status": "0/0"
+        "term_original": "0/2",
+        "term_zh": "0/2",
+        "academic_translation_status": "0/2"
       }
     }
   },
   "translation_index_integrity": {
     "index_exists": true,
-    "expected": 1,
-    "indexed": 0,
-    "declared_total": 0,
-    "missing": [
-      "persons/louis-leakey"
-    ],
+    "expected": 5,
+    "indexed": 5,
+    "declared_total": 5,
+    "missing": [],
     "stale": [],
     "duplicate": [],
     "declared_total_mismatch": false
   },
   "relation_health": {
     "relation_index_exists": true,
-    "relation_index_total": 0,
-    "explicit_relation_count": 0,
+    "relation_index_total": 12,
+    "explicit_relation_count": 12,
     "inferred_relation_count": 0,
     "migrated_from_related_count": 0,
     "weak_inference_count": 0,
     "weak_evidence_count": 0,
     "needs_evidence_count": 0,
-    "relation_type_coverage": "0/67"
+    "relation_type_coverage": "2/67"
   },
   "output_file_back": {
     "total_outputs": 0,
@@ -509,13 +549,13 @@
   "structural_health": {
     "score_kind": "structural_contract_health",
     "max_score": 130,
-    "total": 108,
+    "total": 119,
     "rule_authority": 15,
-    "frontmatter": 16,
+    "frontmatter": 20,
     "verification_semantics": 20,
-    "traceability": 7,
+    "traceability": 15,
     "dataflow": 10,
-    "report_freshness": 10,
+    "report_freshness": 9,
     "engineering_safety": 0,
     "recall_quality": 15,
     "semantic_artifact_integrity": 15
@@ -542,24 +582,22 @@
   },
   "knowledge_maturity": {
     "metric_kind": "unscored_semantic_maturity",
-    "total_units": 1,
+    "total_units": 6,
     "source_count_distribution": {
-      "missing_or_invalid": 1
+      "missing_or_invalid": 6
     },
     "confidence_distribution": {
-      "missing": 1
+      "missing": 6
     },
     "consensus_distribution": {
-      "missing": 1
+      "missing": 6
     },
     "evidence_status_distribution": {
-      "missing": 1
+      "missing": 6
     },
     "isolated_units": {
-      "count": 1,
-      "sample": [
-        "persons/louis-leakey.md"
-      ]
+      "count": 0,
+      "sample": []
     },
     "candidate_debt": {
       "total": 0,
@@ -579,15 +617,15 @@
       "tentative_units": 0,
       "low_confidence_units": 0,
       "candidates_needing_evidence": 0,
-      "units_missing_hierarchy_assignment": 1
+      "units_missing_hierarchy_assignment": 6
     }
   },
   "content_quality": {
     "metric_kind": "deterministic_content_integrity",
     "metric_boundary": "仅检查可机械判定的结构、编码、占位、链接和状态一致性；不评估语义细节密度、事实充分性或知识价值。",
     "empty_body": 0,
-    "empty_frontmatter_values": 1,
-    "missing_sections": 1,
+    "empty_frontmatter_values": 6,
+    "missing_sections": 6,
     "text_corruption": 0,
     "title_format_issues": 0,
     "duplicate_titles": 0,
@@ -599,7 +637,7 @@
     "english_headings": 0,
     "placeholder_content": 0,
     "fm_body_verify_conflict": 0,
-    "total_files": 1,
-    "total_findings": 2
+    "total_files": 6,
+    "total_findings": 12
   }
 }
