@@ -35,6 +35,10 @@ types:
       architect: 他以建筑设计为主要身份吗？
       explorer: 他以考察、探险或发现为主要身份吗？
       other: 确是一个人，但以上身份都不成立吗？
+    sub_type_tiebreak: >-
+      同一 type 下多个 sub_type_questions 同时成立时，先取对象在本材料中被明确命名的身份；
+      材料未给命名身份时，取其在本材料中唯一被叙述的行为；两者仍并列，则该对象进类型层待定池
+      （04-knowledge/structure/taxonomy/other-pool.yml）并记录原因，不建卡。
     designed_sub_types:
       - designer
       - engineer

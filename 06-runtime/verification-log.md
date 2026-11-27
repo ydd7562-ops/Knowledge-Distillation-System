@@ -1,0 +1,20 @@
+# 验证与证据台账
+
+> 只追加。每条记编号、事实、范围、处置与登记日期。本台账不是验证通过证明，只记录未闭环事项。
+
+## DB-EV-0001 · 历史卡片证据链未闭环
+
+| 项 | 内容 |
+|---|---|
+| 登记日期 | 2026-11-27 |
+| 范围 | `PNP-KU/知识元/*.md`（18 张）与 `INFO-KU/examples/*.md`（8 张），共 26 张历史卡片 |
+| 事实 | 这批卡片的 `sources[].evidence_ref.source_file` 指向的路径在当前磁盘上均不存在，例如 `02-sources/02-Markdown/01_CHP-1.md`、`02-sources/2019-rendgen-information-graphics/ch05/original.md`、`.../ch08/original.md` |
+| 定性 | 历史登记；证据链未闭环；**非已核实知识** |
+| 约束 | 不得以这批卡片的 `sub_type` 作为子类合法性依据；其 `closed-quote` 内容为转引，不可当直接引文使用 |
+| 保持原样 | 2 条枚举外 `sub_type`（`event.historical_occurrence`、`work.design_work`）、18 条 `sub_type` 未登记、35 个 `designed_sub_types` 均不改动 |
+| 处置 | 只登台账，不改原文件、不阻断；留第 4 步用真实卡片复核 |
+| 状态 | open |
+
+### 关联说明
+
+本台账的登记时点为第一张真实卡建卡之日。第一张卡 `04-knowledge/units/persons/louis-leakey.md` 的证据来自 `02-sources/2025-design-history-ch01-prehistoric/`，其 `source_file` 可在磁盘打开，证据链闭环，与 DB-EV-0001 所记的 26 张历史卡不属同一批次。

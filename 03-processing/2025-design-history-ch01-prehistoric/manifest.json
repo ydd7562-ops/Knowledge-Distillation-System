@@ -1,0 +1,56 @@
+{
+  "processing_profile": "compact-v4",
+  "doc_id": "2025-design-history-ch01-prehistoric",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "source_assets": [
+    {
+      "path": "02-sources/2025-design-history-ch01-prehistoric/original.pdf",
+      "sha256": "sha256:8fde5164af8ddfb681948278dea959d0d8cd474f18e866f736328871bcf0b276",
+      "role": "primary_scan",
+      "language": "zh-Hans"
+    },
+    {
+      "path": "02-sources/2025-design-history-ch01-prehistoric/working-copy.md",
+      "sha256": "sha256:b3044e8f5ee828bd94be95fc3a01db76b6e8c11b23de12be4dcd44c3fb7b6438",
+      "role": "working_copy",
+      "language": "zh-Hans"
+    }
+  ],
+  "input_fingerprint": "sha256:f307cc25b0d8eb5aefec7494555b3d1f12efba1806667e29c6b47eb18a706699",
+  "processing_scope": {
+    "mode": "full_asset",
+    "assets": [
+      "02-sources/2025-design-history-ch01-prehistoric/working-copy.md"
+    ]
+  },
+  "coverage": {
+    "source_blocks_total": 58,
+    "source_blocks_reviewed": 58,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 1,
+    "scope_assets_reviewed": 1,
+    "scope_lines_total": 145,
+    "scope_lines_reviewed": 145
+  },
+  "candidate_counts": {
+    "approved": 1,
+    "candidate": 5
+  },
+  "status": "completed",
+  "semantic_acceptance": {
+    "reread_status": "accepted_with_findings",
+    "reviewer_kind": "agent",
+    "reviewer_id": "agent:claude-code",
+    "reviewed_at": "2026-11-27",
+    "source_version": "sha256:f307cc25b0d8eb5aefec7494555b3d1f12efba1806667e29c6b47eb18a706699",
+    "omission_count": 4,
+    "acceptance_boundary": "覆盖全部正文段落、章节标题、图注、版权行与参考文献条目，并逐块与 original.pdf 文本层比对关键处；不覆盖图片内容的视觉判读、不覆盖候选的事实外部验证、不覆盖其余五个候选的类型边界裁决。已知 4 处工作副本文本损失，故为 accepted_with_findings。"
+  },
+  "output_hashes": {
+    "source-map.jsonl": "sha256:b0413c28cbe498ac1790749b9f58a6146d9e166abbe36a8959b4ec442451f81c",
+    "semantic-units.jsonl": "sha256:8ac441b48848c421017e350a5963600485032b83ca6ae07926b9f743327059f4",
+    "candidate-ledger.jsonl": "sha256:e2dbe436691cdbfbdddebc10dea01de2fca52dadfe37f060cc999959e1513be6",
+    "summary.md": "sha256:1d4499e97425557675e8599bbb86b835a62aa554c722cdfcdddd5a07503b6791"
+  }
+}

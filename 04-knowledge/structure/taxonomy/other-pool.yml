@@ -1,8 +1,13 @@
 # 类型层待定池（type-level other pool）
 #
 # 这不是第 13 类知识元，也不是任何类型的 sub_type。
-# 它是「十二类都归不进去」的对象的登记处：入池对象不建卡、不进类型统计、不参与
+# 它是「安不进既有结构」的对象的登记处：入池对象不建卡、不进类型统计、不参与
 # 04-knowledge/units/ 的任何扫描，但保留完整记录。
+#
+# 两类入口：
+#   1. 十二类都归不进去的对象（类型层）。
+#   2. 同 type 下多个 sub_type_questions 同时成立、且按 taxonomy-registry.yml 的
+#      sub_type_tiebreak 仍无法收敛的对象（子类并列）。
 #
 # 本文件放在 04-knowledge/structure/ 而不是 04-knowledge/units/，是刻意的：
 # scripts/audit_repo.py 的 discover_unit_types() 只扫描 units/ 下的目录，
