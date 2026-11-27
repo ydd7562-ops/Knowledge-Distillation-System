@@ -30,9 +30,9 @@ import time
 from pathlib import Path
 
 try:
-    from scripts._field_policy import effective_name_en
+    from scripts._field_policy import effective_name_en, is_unknown_name
 except ModuleNotFoundError:
-    from _field_policy import effective_name_en
+    from _field_policy import effective_name_en, is_unknown_name
 from datetime import datetime
 
 try:
@@ -662,10 +662,38 @@ def collect_one(ku_path: Path, verbose: bool = False) -> dict | None:
     if not fm:
         return None
 
-    name_en = effective_name_en(scalar_fm(fm, "name_en")) or scalar_fm(fm, "title")
+    raw_name_en = scalar_fm(fm, "name_en")
+    name_en = effective_name_en(raw_name_en) or scalar_fm(fm, "title")
     ku_type = scalar_fm(fm, "type")
 
     rel = ku_path.relative_to(BASE).as_posix()
+
+    if is_unknown_name(raw_name_en):
+        # 哨兵值语义＝跳过并可观测，不是换词重试，也不是验证失败。
+        # 回落到中文标题去查，正是 daniel-wilson 匹配到错实体的那类风险。
+        scope = infer_claim_scope(ku_type, "none")
+        return {
+            "ku_path": rel,
+            "platform": "Wikidata",
+            "source_type": "structured_database_api",
+            "source_authority": "structured_reference",
+            "source_independence_group": "wikimedia",
+            "url": "",
+            "claim_scope": scope,
+            "claim_target": infer_claim_target(ku_type, scope),
+            "match_quality": "none",
+            "match_score": 0.0,
+            "verified_fields": [],
+            "conflicting_fields": [],
+            "candidate_rank": 0,
+            "candidate_count": 0,
+            "match_detail": [],
+            "candidates": [],
+            "recommended_changes": {},
+            "blocking_reason": "skipped_unknown_name_en",
+            "collection_error": None,
+            "notes": "name_en 为「不适用」：材料无英文名，按契约跳过检索；未发起任何 API 请求。",
+        }
 
     if verbose:
         print(f"\n  [{ku_type}] {name_en}", file=sys.stderr)

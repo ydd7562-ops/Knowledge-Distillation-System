@@ -215,6 +215,32 @@ def gen_completed(health: dict, *, as_of: datetime | None = None) -> list[dict]:
     return items
 
 
+# 人工裁决的遗留项：不进 item 结构、不参与计数，只作为静态段追加，
+# 保证 backlog 被全量重生成后仍能指向真正的定性落点。
+DEFERRED_SECTION_TITLE = "Deferred items (semantic decisions, not derived)"
+DEFERRED_ROWS = (
+    ("P0-RULE-DRIFT", "33 条存量工程债", "合规维持", "不属第 4 步"),
+    ("DB-EV-0001", "26 张历史卡证据链未闭环", "合规维持（open）", "第 4 步"),
+    ("单源政策", "8 条关系同出一份讲义", "等触发", "第 4 步"),
+    ("20 KU 门槛", "当前 16 KU，差 4 张", "等触发", "第 4 步"),
+    ("10 个候选", "边界审查素材未写回", "归属第 4 步", "第 4 步"),
+    ("两个 needs_evidence 项", "daniel-wilson / jurgensen-thomsen", "等触发", "第 4 步"),
+)
+
+
+def render_deferred_section() -> list[str]:
+    """静态段：不随健康数据变化，只保留编号、状态与落点指针。"""
+    lines = [f"## {DEFERRED_SECTION_TITLE}", "",
+             "> 详细裁决（理由、触发条件、归属阶段）见 "
+             "`06-runtime/governance/system-upgrade-log.md` 的「### 5 · 六条遗留正式定性」。",
+             "",
+             "| ID | Subject | Status | Owner |", "|---|---|---|---|"]
+    for identifier, subject, status, owner in DEFERRED_ROWS:
+        lines.append(f"| {identifier} | {subject} | {status} | {owner} |")
+    lines.append("")
+    return lines
+
+
 def render_section(title: str, items: list[dict]) -> list[str]:
     lines = [f"## {title}", ""]
     if not items:
@@ -247,6 +273,7 @@ def generate_md(health: dict) -> str:
     lines.extend(render_section("Candidate opportunities (not accepted knowledge)", gen_candidate_opportunities(health)))
     completed = [item(entry["id"], entry["issue"], entry["date"], "completed") for entry in gen_completed(health, as_of=generated_at)]
     lines.extend(render_section("Completed mechanical signals", completed))
+    lines.extend(render_deferred_section())
     return "\n".join(lines)
 
 

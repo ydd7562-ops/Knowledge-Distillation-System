@@ -11,9 +11,9 @@ import unicodedata
 from pathlib import Path
 
 try:
-    from scripts._field_policy import effective_name_en
+    from scripts._field_policy import effective_name_en, is_unknown_name
 except ModuleNotFoundError:
-    from _field_policy import effective_name_en
+    from _field_policy import effective_name_en, is_unknown_name
 
 try:
     import requests
@@ -202,10 +202,17 @@ def collect_one(path: Path, verbose: bool = False) -> dict | None:
     ku_type = scalar_fm(fm, "type").lower() or TYPE_ALIASES.get(path.parent.name, "")
     if ku_type not in {"term", "procedure"}:
         raise ValueError(f"OpenAlex collector 只接受 term/procedure：{path}")
-    label = effective_name_en(scalar_fm(fm, "name_en")) or scalar_fm(fm, "title_original") or scalar_fm(fm, "title")
-    payload, collection_error = request_search(label)
+    raw_name_en = scalar_fm(fm, "name_en")
+    skip = is_unknown_name(raw_name_en)
+    label = "" if skip else (
+        effective_name_en(raw_name_en) or scalar_fm(fm, "title_original") or scalar_fm(fm, "title")
+    )
+    payload, collection_error = ({}, None) if skip else request_search(label)
     docs = payload.get("results") if isinstance(payload, dict) and isinstance(payload.get("results"), list) else []
-    best, candidates, blocking_reason = evaluate_candidates(label, docs)
+    if skip:
+        best, candidates, blocking_reason = None, [], "skipped_unknown_name_en"
+    else:
+        best, candidates, blocking_reason = evaluate_candidates(label, docs)
     if collection_error:
         blocking_reason = "api_error"
     recommended = {}

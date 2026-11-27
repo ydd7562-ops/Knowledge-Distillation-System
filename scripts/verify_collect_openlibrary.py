@@ -11,9 +11,9 @@ import unicodedata
 from pathlib import Path
 
 try:
-    from scripts._field_policy import effective_name_en
+    from scripts._field_policy import effective_name_en, is_unknown_name
 except ModuleNotFoundError:
-    from _field_policy import effective_name_en
+    from _field_policy import effective_name_en, is_unknown_name
 
 try:
     import requests
@@ -247,12 +247,18 @@ def collect_one(path: Path, verbose: bool = False) -> dict | None:
         raise ValueError(f"Open Library collector 只接受 work/publication：{path}")
     display_title = scalar_fm(fm, "title")
     original_title = scalar_fm(fm, "title_original")
-    title = effective_name_en(scalar_fm(fm, "name_en")) or original_title or display_title
-    year = expected_year(fm, title, display_title, original_title, path.stem)
-    query = search_title(title)
-    payload, collection_error = request_search(query)
+    raw_name_en = scalar_fm(fm, "name_en")
+    skip = is_unknown_name(raw_name_en)
+    title = "" if skip else (
+        effective_name_en(raw_name_en) or original_title or display_title
+    )
+    year = None if skip else expected_year(fm, title, display_title, original_title, path.stem)
+    payload, collection_error = ({}, None) if skip else request_search(search_title(title))
     docs = payload.get("docs") if isinstance(payload, dict) and isinstance(payload.get("docs"), list) else []
-    best, candidates, blocking_reason = evaluate_candidates(title, year, docs)
+    if skip:
+        best, candidates, blocking_reason = None, [], "skipped_unknown_name_en"
+    else:
+        best, candidates, blocking_reason = evaluate_candidates(title, year, docs)
     if collection_error:
         blocking_reason = "api_error"
     scope = "bibliographic_fact" if bibliographic_fact(best, year) and not blocking_reason else "bibliographic_hint"

@@ -274,4 +274,51 @@ R1–R7、R9 均因缺少对应类型的卡片而无法实测，如实标「待�
 
 ### 5 · 六条遗留正式定性
 
-见 `06-runtime/governance/governance-backlog.md`「遗留项定性（第 4 步续作前）」一节。每条都写了状态、理由、触发条件与归属阶段。
+| # | 条目 | 状态 | 理由 | 触发条件 | 归属阶段 |
+|---|---|---|---|---|---|
+| 1 | P0-RULE-DRIFT 33 条 | 合规维持 | 存量工程债，均为 `reference_target_missing`、`knowledge_graph_*`、`origin_*` 等与新领域适配无关的系统性项；本轮无变化 | 出现与领域直接相关的漂移项，或系统升级时统一清理 | 不属第 4 步 |
+| 2 | DB-EV-0001 | 合规维持（open） | 26 张历史卡（PNP-KU 18 + INFO-KU 8）已定位，其 `source_file` 仍不在磁盘；证据链无法闭环，**禁止**补造卡片或编造证据链 | 原始 PDF / Markdown 重新取得并登记进 `02-sources/` | 第 4 步（证据链复核） |
+| 3 | 单源政策（8 条关系） | 等触发 | 8 条关系同出《世界设计史》一份讲义；第 1、2 章属同一 `ref`，不构成独立旁证 | 出现**不同 `ref`** 的独立来源（同书另一章不算） | 第 4 步 |
+| 4 | 距 20 KU 差 4 张 | 等触发 | 发现层门槛 20 KU 未达，合规未触发；**禁止**为凑数写回候选或建卡 | KU 数自然达到 20 | 第 4 步 |
+| 5 | 10 个候选未写回 | 归属第 4 步 | 范铸法、泥条盘筑、考工记、死亡之书、卡迭石之战、儒道法、莎拉·艾兰、图坦卡蒙、赫特弗瑞丝、克利萨斯；状态值为 `pending`（不是 `candidate`），全部是边界审查素材 | 对应边界条款裁决完成 | 第 4 步 |
+| 6 | `daniel-wilson` / `jurgensen-thomsen` | 等触发 | 前者 Wikidata 匹配到错误实体 Q1650915；后者中译名三成分 vs 括号英文名两成分。维持 `needs_evidence`，**禁止**改名、编检索词、补英文名 | 取得含可靠英文名的权威来源 | 第 4 步（需新来源） |
+
+**状态词口径**：只使用 `合规维持` / `等触发` / `wontfix` / `归属第 4 步` 四个值，不自造。
+**本表是人工裁决日志，不随状态刷新重生成**；`governance-backlog.md` 由脚本全量覆盖，其末尾的静态段只保留编号与落点指针，详细内容以本表为准。
+
+## 2026-11-27 · 遗留清理补丁（任务 1–3）
+
+### 1 · 六条遗留定性真正落盘
+
+**根因**：`governance-backlog.md` 是派生文件——`write_current_health.py` 调用 `generate_governance_backlog.main()`，后者用 `BACKLOG.write_text(generate_md(health))` **全量覆盖**。上一轮「在 backlog.md 新增一节」的写法在收尾刷新时必然被抹掉，`system-upgrade-log.md` 的 §5 因此成了指向不存在章节的悬空引用。
+
+**修法**：
+
+1. **主表放 `system-upgrade-log.md` §5**（人工裁决日志，非派生），6 条逐行给出状态 / 理由 / 触发条件 / 归属阶段，删掉指向不存在章节的那句。
+2. **生成器同步渲染静态段**：`generate_governance_backlog.py` 新增 `DEFERRED_ROWS` 常量与 `render_deferred_section()`，在 `generate_md()` 末尾追加 `## Deferred items (semantic decisions, not derived)`。该段不进 `item` 结构、不参与计数，只保留编号、状态与落点指针。
+3. **修正自相矛盾**：两个 `needs_evidence` 项原标 `wontfix` 却又写了触发条件。改为 **`等触发`**——有明确触发条件就不是 wontfix。
+
+**验证**：跑完 `write_current_health.py` 后 `grep "Deferred items" governance-backlog.md` 仍命中，静态段存活。
+
+### 2 · 4 个 collector 显式跳过哨兵值
+
+**问题**：上一轮只做了 `effective_name_en(...) or <回落>`，哨兵被替换成空字符串后**继续回落**到 `title` / `name_original` / `title_original` / `display_title`，仍会拿整串中文标题去检索。
+
+**修法**：4 个 collector 在 `collect_one` 开头读**原始** `name_en`，`is_unknown_name(raw)` 为真时：
+
+- **不发起任何网络/API 请求**；
+- 返回一条**结构完整**的记录，`blocking_reason` 取新登记值 **`skipped_unknown_name_en`**；
+- `notes` 写明「name_en 为不适用、材料无英文名、跳过检索」；
+- **返回记录而不是 `None`**——`None` 会让该卡在批次统计里消失，变成「没跑」而不是「跳过」。
+
+**新登记的 blocking_reason 值**：`skipped_unknown_name_en`。语义＝**跳过并可观测**，不是换词重试，也不是验证失败。既有取值（`api_error` / `no_search_results` / `weak_match` / `no_suitable_entity` / `conflicting_fields`）不变。
+
+**未影响既有路径**：`name_en` 有有效值时，原回落逻辑逐字保留。实测 `louis-leakey` 仍以 `Louis Leakey` 发起检索。
+
+**改动文件**：`scripts/verify_collect_wikidata.py`、`verify_collect_lcnaf.py`、`verify_collect_openalex.py`、`verify_collect_openlibrary.py`。
+
+### 3 · `fields.md` 1.1 的 `title` 行同步
+
+原表格行写「格式『中文名（English Name）』」「不允许未知」，与 1.1 下方新增的共存规则（允许「中文名（显示用英文名）」、括号内非来源原文）互相否定。
+
+**修法**：改写表格行的**值域 / 证据要求**两列，指向共存规则；`未知写法` 保持「不允许未知」（title 必须有值，这点没变）。**1.1 下方的共存规则原文未动。**
