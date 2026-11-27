@@ -21,6 +21,11 @@ from datetime import date
 from pathlib import Path
 from collections import defaultdict
 
+try:
+    from scripts._field_policy import effective_name_en
+except ModuleNotFoundError:
+    from _field_policy import effective_name_en
+
 BASE = Path(__file__).resolve().parents[1]
 UNITS = BASE / "04-knowledge" / "units"
 QUALITY = BASE / "04-knowledge" / "quality"
@@ -89,7 +94,8 @@ for dname in ["persons","institutions","places","works","publications","terms","
         fm = get_fm(c)
         body = get_body(c)
         title = get_field(fm, "title")
-        name_en = get_field(fm, "name_en")
+        # 「不适用」是未知哨兵，不是英文名；不参与 name_en 重叠信号。
+        name_en = effective_name_en(get_field(fm, "name_en"))
         tags = get_list(fm, "tags")
         related = get_list(fm, "related")
         try:

@@ -11,6 +11,11 @@ import unicodedata
 from pathlib import Path
 
 try:
+    from scripts._field_policy import effective_name_en
+except ModuleNotFoundError:
+    from _field_policy import effective_name_en
+
+try:
     import requests
 except ImportError:
     requests = None
@@ -242,7 +247,7 @@ def collect_one(path: Path, verbose: bool = False) -> dict | None:
         raise ValueError(f"Open Library collector 只接受 work/publication：{path}")
     display_title = scalar_fm(fm, "title")
     original_title = scalar_fm(fm, "title_original")
-    title = scalar_fm(fm, "name_en") or original_title or display_title
+    title = effective_name_en(scalar_fm(fm, "name_en")) or original_title or display_title
     year = expected_year(fm, title, display_title, original_title, path.stem)
     query = search_title(title)
     payload, collection_error = request_search(query)

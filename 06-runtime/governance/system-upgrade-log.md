@@ -217,3 +217,61 @@ R1–R7、R9 均因缺少对应类型的卡片而无法实测，如实标「待�
 ### F · 发现层
 
 16 KU < 20，**未触发**，差 4 张。不预造 Topic / Theme / Dimension / Domain，不建 `type-candidates.md`。
+
+## 2026-11-27 · 遗留清理包（不碰第 4 步审查对象）
+
+范围：只清遗留，未写回任何 candidate、未建卡、未动 27 条 designed、未触发发现层。KU 仍 16。
+
+### 1 · `name_en` 契约合规与 `title` 裁决
+
+**问题**：第 2 章 10 张卡的 `name_en` 是 Agent 依中文自译的英文名，材料未给英文名；`mohenjo-daro.md` 连 `translation_note` 都没有。
+
+**裁决**：
+
+1. 10 张卡统一 `name_en: "不适用"`，`translation_note` 写明「材料仅给中文、未给英文名、不转写，依据见 sources」。这是仓库首次走 `fields.md` 1.1 的「不适用」分支。
+2. **`title` 保留括号**，但括号内明确定性为**目录显示名，非来源原文**。契约依据写入 `fields.md` 1.1：当 `name_en` 为「不适用」时，`title` 可只写中文名，或写「中文名（显示用英文名）」，后者须在 `translation_note` 声明。
+   - 理由：`title` 的职责是「在目录与检索里显示成什么」，`name_en` 的职责是「英文世界怎么称呼它」。前者是界面标签，后者是事实字段；两者可以不同，但必须各自说清来源。若强行让 title 也去掉英文，目录里 10 张卡会变成一串纯中文短名，可读性下降，且没有契约依据支持这样做。
+   - **不构成矛盾**：字段层面已明确「无可靠英文名」，显示层面已明确「括号是显示名」，`translation_note` 逐卡声明。
+3. **哨兵值的统一判定**：`scripts/_field_policy.py` 新增 `UNKNOWN_NAME_EN` / `is_unknown_name()` / `effective_name_en()`，与既定「字段适用性唯一权威」同处。**未新增第二份判定逻辑。**
+
+**改动的下游消费者（8 个脚本，统一 import 该函数）**：
+
+| 脚本 | 处理 |
+|---|---|
+| `plan_relation_candidates.py` | Signal 7 的 `name_en` 先经 `effective_name_en`；哨兵值不进入重叠索引 |
+| `build_knowledge_graph_data.py` | 节点 `name_en` 取有效值，无则回落 title |
+| `build_translation_index.py` | 索引不写入哨兵值 |
+| `build_enrich_inventory.py` | 同上 |
+| `hierarchy_stress_test.py` | 分词不把哨兵当标签 |
+| `audit_content_quality.py` | 双语标题检查与空值检查都把哨兵视为「无」 |
+| `verify_collect_wikidata.py` / `lcnaf` / `openalex` / `openlibrary` | 检索词先经 `effective_name_en`，无有效英文名则不参与以英文名为主的检索 |
+
+**验证**：`plan_relation_candidates` 的候选关系总数由 6 → **0**（此前 10 张卡共享「不适用」会互配成 6 对假候选）。
+
+### 2 · `missing_es` 判据补全
+
+**问题**：`verification_schema_check` 里 `evidence_status` 是裸判缺失，而 `verification_level` 上一轮已加 `consensus` 前提。同一原则漏了分支。
+
+**裁决**：`evidence_status` 缺失只有在**卡片已出现验证痕迹**时才算缺口——以 `verification_level` / `last_verified` / `confidence` / `consensus` 任一存在为标志。全部不存在 = 尚未进入验证阶段，不计缺口。
+
+**为什么不会放过真漏填**：真漏填一定伴随 `last_verified` 或 `verification_level`（验证流程写回的），此时判据仍会命中。
+
+**影响面**：`report_freshness` 9 → 10，`total` 119 → **120**。**这是口径修正，不是质量提升**——没有任何卡片被补字段，也没有任何验证被执行。
+
+### 3 · 来源哈希读取口径
+
+**根因**：`source_hash_check` 的 `declared_paths` 只从 `03-processing/*/source-metadata.json` 收集，而 compact-v4 包把逐资产指纹写在 `manifest.json` 的 `source_assets` 里。结果两个已完整声明并校验过的来源，在随后的 legacy 循环里被当成「未声明哈希」再数了一遍。
+
+**裁决**：审计同时读取 compact 包的 `manifest.json`，纳入 `declared_paths` 并做同样的存在性与哈希一致性校验。**没有补造 `intake-metadata.json`，没有放宽计分。**
+
+**影响面**：`source_hash_missing` 2 → **0**，`declared_source_assets` 0 → 5。
+
+### 4 · R8 第 4 款收紧
+
+原第 4 款同时写了「跨层对象不另立卡」与「同一现实对象在不同研究问题下各建一张卡」，方向相反。
+
+**裁决**：多卡原则加条件——只有不同研究问题指向**不同证据跨度**时才另立卡；全部问题落在同一段文本时**本体卡唯一**，其余属性写正文。判据是「证据是否可分离」，不是「问题是否不同」。已写入 `taxonomy-registry.md` 第四节 R8。**《考工记》仍为 `candidate`，本轮未据此建卡。**
+
+### 5 · 六条遗留正式定性
+
+见 `06-runtime/governance/governance-backlog.md`「遗留项定性（第 4 步续作前）」一节。每条都写了状态、理由、触发条件与归属阶段。

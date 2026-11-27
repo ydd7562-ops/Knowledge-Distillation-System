@@ -3,7 +3,7 @@
     {
       "id": "architectures:neolithic-dwelling",
       "title": "新石器时期的民居（Neolithic dwelling）",
-      "name_en": "Neolithic dwelling",
+      "name_en": "新石器时期的民居（Neolithic dwelling）",
       "type": "architecture",
       "type_zh": "architecture",
       "color": "#9CA3AF",
@@ -27,7 +27,7 @@
     {
       "id": "archives:cuneiform-tablet",
       "title": "楔形文字泥板文书（Cuneiform tablets）",
-      "name_en": "Cuneiform tablets",
+      "name_en": "楔形文字泥板文书（Cuneiform tablets）",
       "type": "archive",
       "type_zh": "archive",
       "color": "#9CA3AF",
@@ -51,7 +51,7 @@
     {
       "id": "archives:oracle-bone-inscriptions",
       "title": "甲骨卜辞（Oracle bone inscriptions）",
-      "name_en": "Oracle bone inscriptions",
+      "name_en": "甲骨卜辞（Oracle bone inscriptions）",
       "type": "archive",
       "type_zh": "archive",
       "color": "#9CA3AF",
@@ -75,7 +75,7 @@
     {
       "id": "events:discovery-of-tutankhamen-tomb",
       "title": "图坦卡蒙陵墓的发现（Discovery of Tutankhamen's tomb）",
-      "name_en": "Discovery of Tutankhamen's tomb",
+      "name_en": "图坦卡蒙陵墓的发现（Discovery of Tutankhamen's tomb）",
       "type": "event",
       "type_zh": "事件",
       "color": "#EF4444",
@@ -171,7 +171,7 @@
     {
       "id": "places:mohenjo-daro",
       "title": "摩亨佐达罗（Mohenjo-Daro）",
-      "name_en": "Mohenjo-Daro",
+      "name_en": "摩亨佐达罗（Mohenjo-Daro）",
       "type": "place",
       "type_zh": "地点",
       "color": "#06B6D4",
@@ -195,7 +195,7 @@
     {
       "id": "polities:egyptian-dynasties",
       "title": "埃及王朝（Egyptian dynasties）",
-      "name_en": "Egyptian dynasties",
+      "name_en": "埃及王朝（Egyptian dynasties）",
       "type": "polity",
       "type_zh": "polity",
       "color": "#9CA3AF",
@@ -219,7 +219,7 @@
     {
       "id": "polities:persian-empire",
       "title": "波斯帝国（Persian Empire）",
-      "name_en": "Persian Empire",
+      "name_en": "波斯帝国（Persian Empire）",
       "type": "polity",
       "type_zh": "polity",
       "color": "#9CA3AF",
@@ -243,7 +243,7 @@
     {
       "id": "polities:sumerian-city-states",
       "title": "苏美尔城邦（Sumerian city-states）",
-      "name_en": "Sumerian city-states",
+      "name_en": "苏美尔城邦（Sumerian city-states）",
       "type": "polity",
       "type_zh": "polity",
       "color": "#9CA3AF",
@@ -267,7 +267,7 @@
     {
       "id": "procedures:faience-glazing-process",
       "title": "彩陶的制陶与上釉两道工序（Two-stage painted pottery process）",
-      "name_en": "Two-stage painted pottery process",
+      "name_en": "彩陶的制陶与上釉两道工序（Two-stage painted pottery process）",
       "type": "procedure",
       "type_zh": "程序",
       "color": "#EC4899",
@@ -315,7 +315,7 @@
     {
       "id": "procedures:phoenician-shipbuilding-method",
       "title": "腓尼基造船的设计方式（Phoenician shipbuilding method）",
-      "name_en": "Phoenician shipbuilding method",
+      "name_en": "腓尼基造船的设计方式（Phoenician shipbuilding method）",
       "type": "procedure",
       "type_zh": "程序",
       "color": "#EC4899",

@@ -14,6 +14,11 @@ import re
 from collections import Counter, defaultdict
 from pathlib import Path
 
+try:
+    from scripts._field_policy import effective_name_en
+except ModuleNotFoundError:
+    from _field_policy import effective_name_en
+
 import yaml
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -147,7 +152,7 @@ def _membership_topics(data: dict) -> set[str]:
 
 
 def _tokens(data: dict, text: str) -> set[str]:
-    values = [str(data.get("title") or ""), str(data.get("name_en") or "")]
+    values = [str(data.get("title") or ""), effective_name_en(data.get("name_en"))]
     values.extend(str(tag) for tag in data.get("tags") or [])
     values.append(text)
     return {token.casefold() for token in TOKEN_RE.findall(" ".join(values))}

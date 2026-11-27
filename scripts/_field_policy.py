@@ -107,3 +107,25 @@ def translation_gap_count(translation_health: Mapping[str, object]) -> int:
         if isinstance(type_data, Mapping):
             total += type_gap(type_data)
     return total
+
+
+# ── name_en 未知哨兵 ──────────────────────────────────────────────
+# `01-domain/fields.md` 1.1 规定：来源确无英文名且不转写时，`name_en` 写「不适用」。
+# 它是**未知标记**，不是英文名。任何把 name_en 当检索词、当实体标识、当双语标题
+# 依据的消费者，都必须先经过这里判定，否则 10 张卡会共享同一个「名字」。
+UNKNOWN_NAME_EN = "不适用"
+
+
+def _clean(value: object) -> str:
+    """去掉 YAML/scalar 读取残留的引号与空白。"""
+    return str(value or "").strip().strip('"').strip("'").strip()
+
+
+def is_unknown_name(value: object) -> bool:
+    return _clean(value) == UNKNOWN_NAME_EN
+
+
+def effective_name_en(value: object) -> str:
+    """返回可用的英文名；哨兵值一律视为「无」。"""
+    raw = _clean(value)
+    return "" if raw == UNKNOWN_NAME_EN else raw

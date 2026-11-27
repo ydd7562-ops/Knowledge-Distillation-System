@@ -9,6 +9,11 @@ from pathlib import Path
 
 import yaml
 
+try:
+    from scripts._field_policy import effective_name_en
+except ModuleNotFoundError:
+    from _field_policy import effective_name_en
+
 
 BASE = Path(__file__).resolve().parents[1]
 OUT = BASE / "05-outputs" / "knowledge-graph-data.json"
@@ -126,7 +131,7 @@ def build_structure(base: Path) -> dict[str, list[dict]]:
                     "id": path.stem,
                     "code": code,
                     "title": safe_str(frontmatter.get("title")),
-                    "name_en": safe_str(frontmatter.get("name_en")),
+                    "name_en": effective_name_en(frontmatter.get("name_en")),
                     "core_question": safe_str(frontmatter.get("core_question"), max_length=320),
                     "primary_domain": safe_str(frontmatter.get("primary_domain") or frontmatter.get("parent_domain")),
                     "primary_dimension": safe_str(frontmatter.get("primary_dimension") or frontmatter.get("dimension_code")),
@@ -159,7 +164,7 @@ def build_graph(base: Path = BASE) -> dict:
             {
                 "id": node_id,
                 "title": safe_str(frontmatter.get("title")),
-                "name_en": safe_str(frontmatter.get("name_en")) or safe_str(frontmatter.get("title")),
+                "name_en": effective_name_en(frontmatter.get("name_en")) or safe_str(frontmatter.get("title")),
                 "type": unit_type,
                 "type_zh": TYPE_ZH.get(unit_type, unit_type),
                 "color": TYPE_COLORS.get(unit_type, "#9CA3AF"),

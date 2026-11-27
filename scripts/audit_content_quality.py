@@ -24,6 +24,11 @@ import json
 import re
 import sys
 from pathlib import Path
+
+try:
+    from scripts._field_policy import effective_name_en
+except ModuleNotFoundError:
+    from _field_policy import effective_name_en
 from collections import defaultdict
 import yaml
 
@@ -173,7 +178,7 @@ def check_cross_type_same_name(files: list[Path]) -> list[dict]:
     for path in files:
         text = read_text(path)
         fm = extract_fm(text)
-        name = scalar_fm(fm, "name_en") or scalar_fm(fm, "title") or path.stem.replace("-", " ")
+        name = effective_name_en(scalar_fm(fm, "name_en")) or scalar_fm(fm, "title") or path.stem.replace("-", " ")
         ku_type = path.parent.name
         name_key = name.lower().strip()
         name_map[name_key][ku_type].append(path.relative_to(BASE).as_posix())
@@ -200,7 +205,8 @@ def check_title_format(files: list[Path]) -> list[dict]:
         text = read_text(path)
         fm = extract_fm(text)
         title = scalar_fm(fm, "title")
-        name_en = scalar_fm(fm, "name_en")
+        # 「不适用」是未知哨兵，不触发双语标题要求
+        name_en = effective_name_en(scalar_fm(fm, "name_en"))
         if not title:
             findings.append({
                 "file": path.relative_to(BASE).as_posix(),
@@ -295,6 +301,7 @@ def check_empty_frontmatter_values(files: list[Path]) -> list[dict]:
         except Exception:
             fm_data = {}
         for field in ["title", "name_en", "sub_type", "tags"]:
+            # name_en 的「不适用」是显式未知标记，不算空值缺陷
             value = fm_data.get(field)
             if value in (None, "", [], {}):
                 findings.append({

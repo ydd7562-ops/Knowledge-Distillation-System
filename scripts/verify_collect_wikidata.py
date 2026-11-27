@@ -28,6 +28,11 @@ import re
 import sys
 import time
 from pathlib import Path
+
+try:
+    from scripts._field_policy import effective_name_en
+except ModuleNotFoundError:
+    from _field_policy import effective_name_en
 from datetime import datetime
 
 try:
@@ -657,7 +662,7 @@ def collect_one(ku_path: Path, verbose: bool = False) -> dict | None:
     if not fm:
         return None
 
-    name_en = scalar_fm(fm, "name_en") or scalar_fm(fm, "title")
+    name_en = effective_name_en(scalar_fm(fm, "name_en")) or scalar_fm(fm, "title")
     ku_type = scalar_fm(fm, "type")
 
     rel = ku_path.relative_to(BASE).as_posix()

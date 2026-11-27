@@ -7,6 +7,11 @@ import re
 from datetime import date
 from pathlib import Path
 
+try:
+    from scripts._field_policy import effective_name_en
+except ModuleNotFoundError:
+    from _field_policy import effective_name_en
+
 import yaml
 
 BASE = Path(__file__).resolve().parents[1]
@@ -30,7 +35,7 @@ def build_index(base: Path = BASE) -> list[dict[str, str]]:
             index.append({
                 "slug": f"{dir_name}/{path.stem}",
                 "type": dir_name,
-                "name_en": name_en.group(1).strip() if name_en else "",
+                "name_en": effective_name_en(name_en.group(1).strip() if name_en else ""),
                 "title": title.group(1).strip()[:100] if title else "",
                 "name_original": name_original.group(1).strip() if name_original else "",
                 "language_original": language_original.group(1).strip() if language_original else "",

@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-27T18:11:05",
+  "timestamp": "2026-11-27T18:28:12",
   "rule_authority": {
     "agents_dir_exists": true,
     "agents_settings_exists": true,
@@ -290,10 +290,10 @@
     "explicit_relations_with_evidence": 24
   },
   "source_hash": {
-    "total_sources": 2,
-    "source_hash_missing": 2,
+    "total_sources": 5,
+    "source_hash_missing": 0,
     "source_hash_drift": 0,
-    "declared_source_assets": 0,
+    "declared_source_assets": 5,
     "metadata_files": 0,
     "reopened_packages": [],
     "missing_sample": [],
@@ -301,24 +301,8 @@
   },
   "verification_schema": {
     "missing_evidence_status": {
-      "count": 15,
-      "files": [
-        "04-knowledge/units/persons/daniel-wilson.md",
-        "04-knowledge/units/persons/jurgensen-thomsen.md",
-        "04-knowledge/units/places/mohenjo-daro.md",
-        "04-knowledge/units/polities/egyptian-dynasties.md",
-        "04-knowledge/units/polities/persian-empire.md",
-        "04-knowledge/units/polities/sumerian-city-states.md",
-        "04-knowledge/units/architectures/neolithic-dwelling.md",
-        "04-knowledge/units/archives/cuneiform-tablet.md",
-        "04-knowledge/units/archives/oracle-bone-inscriptions.md",
-        "04-knowledge/units/terms/oldowan-culture.md",
-        "04-knowledge/units/terms/three-age-system.md",
-        "04-knowledge/units/procedures/faience-glazing-process.md",
-        "04-knowledge/units/procedures/levallois-technique.md",
-        "04-knowledge/units/procedures/phoenician-shipbuilding-method.md",
-        "04-knowledge/units/events/discovery-of-tutankhamen-tomb.md"
-      ]
+      "count": 0,
+      "files": []
     },
     "missing_verification_level_when_not_tentative": {
       "count": 0,
@@ -521,10 +505,10 @@
           "traceability": 0
         },
         "expected": {
-          "知识元总数": 6,
-          "claim 数": 6,
-          "relation 数": 20,
-          "structural_health": 120,
+          "知识元总数": 16,
+          "claim 数": 16,
+          "relation 数": 28,
+          "structural_health": 119,
           "traceability": 15
         }
       },
@@ -627,13 +611,13 @@
   "structural_health": {
     "score_kind": "structural_contract_health",
     "max_score": 130,
-    "total": 119,
+    "total": 120,
     "rule_authority": 15,
     "frontmatter": 20,
     "verification_semantics": 20,
     "traceability": 15,
     "dataflow": 10,
-    "report_freshness": 9,
+    "report_freshness": 10,
     "engineering_safety": 0,
     "recall_quality": 15,
     "semantic_artifact_integrity": 15
@@ -652,11 +636,11 @@
   "evidence_quality": {
     "score_kind": "evidence_chain_integrity",
     "max_score": 55,
-    "total": 35,
+    "total": 55,
     "evidence_ref_coverage": 20,
     "chunk_meta_completeness": 15,
-    "source_hash_completeness": 0,
-    "verification_schema_coverage": 0
+    "source_hash_completeness": 10,
+    "verification_schema_coverage": 10
   },
   "knowledge_maturity": {
     "metric_kind": "unscored_semantic_maturity",

@@ -535,8 +535,15 @@ def verification_schema_check(files: list[Path], base: Path) -> dict:
         evidence_status = scalar_frontmatter_field(text, "evidence_status")
         verification_level = scalar_frontmatter_field(text, "verification_level")
         consensus = scalar_frontmatter_field(text, "consensus")
+        last_verified = scalar_frontmatter_field(text, "last_verified")
+        confidence = scalar_frontmatter_field(text, "confidence")
 
-        if not evidence_status:
+        # evidence_status 是回写字段（01-domain/fields.md 1.3），与 verification_level
+        # 同属「验证后才产生」。只有卡片已经出现任何验证痕迹（verification_level /
+        # last_verified / confidence / consensus 任一存在）却仍缺 evidence_status，
+        # 才是「已验证却漏填」；全无痕迹的是「尚未到验证阶段」，不计缺口。
+        verification_started = bool(verification_level or last_verified or confidence or consensus)
+        if not evidence_status and verification_started:
             missing_es.append(path.relative_to(base).as_posix())
         # consensus 是回写字段（01-domain/fields.md 1.3）：尚未回写时该条件不成立，
         # 不应把「还没到验证阶段」记为「缺 verification_level」。
@@ -1054,6 +1061,32 @@ def source_hash_check(base: Path) -> dict:
         for asset in metadata.get("source_assets") or []:
             if not isinstance(asset, dict) or not asset.get("path"):
                 missing_paths.append(f"{metadata_path.relative_to(base).as_posix()}:invalid_asset")
+                continue
+            rel = str(asset["path"])
+            declared_paths.add(rel)
+            path = base / rel
+            expected = str(asset.get("sha256") or "")
+            if not path.is_file() or not expected.startswith("sha256:"):
+                missing_paths.append(rel)
+            elif source_sha256(path) != expected:
+                mismatched.append(rel)
+
+    # compact-v4 包把逐资产指纹写在 manifest.json 的 source_assets 里，而不是
+    # source-metadata.json。若只认后者，已声明且已校验的资产会在下面的 legacy
+    # 循环里被当成「未声明哈希」再算一遍。这里把 manifest 声明的资产一并纳入
+    # declared_paths，并做同样的文件存在性与哈希一致性校验。
+    for package in compact_processing_packages(processing):
+        manifest_path = package / "manifest.json"
+        if not manifest_path.is_file():
+            continue
+        try:
+            manifest = json.loads(read_text(manifest_path))
+        except json.JSONDecodeError:
+            missing_paths.append(f"{manifest_path.relative_to(base).as_posix()}:invalid_manifest")
+            continue
+        for asset in manifest.get("source_assets") or []:
+            if not isinstance(asset, dict) or not asset.get("path"):
+                missing_paths.append(f"{manifest_path.relative_to(base).as_posix()}:invalid_asset")
                 continue
             rel = str(asset["path"])
             declared_paths.add(rel)

@@ -1,7 +1,7 @@
 ---
 title: "波斯帝国（Persian Empire）"
-name_en: "Persian Empire"
-translation_note: "材料给出「波斯人」「居鲁士大帝（Cyrus the Great）」，未给「波斯帝国」的英文名；name_en 为 Agent 依材料表述的译名。"
+name_en: "不适用"
+translation_note: "材料仅给中文名称、未给英文名，按 01-domain/fields.md 1.1 记为「不适用」，不转写；title 括号内为目录显示名，非来源原文。依据见 sources。"
 type: polity
 sub_type: empire
 sources:

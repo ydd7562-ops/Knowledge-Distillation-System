@@ -7,6 +7,11 @@ import json
 import re
 from collections import Counter
 from pathlib import Path
+
+try:
+    from scripts._field_policy import effective_name_en
+except ModuleNotFoundError:
+    from _field_policy import effective_name_en
 from typing import Any
 
 import yaml
@@ -48,7 +53,7 @@ def read_unit(path: Path, units_dir: Path) -> dict[str, Any]:
         "unit": path.relative_to(units_dir).as_posix(),
         "unit_type": unit_type,
         "title": frontmatter.get("title"),
-        "name_en": frontmatter.get("name_en"),
+        "name_en": effective_name_en(frontmatter.get("name_en")),
         "source_count": source_count,
         "evidence_status": evidence_status,
         "confidence": frontmatter.get("confidence"),

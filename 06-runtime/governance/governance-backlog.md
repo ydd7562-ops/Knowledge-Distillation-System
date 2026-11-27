@@ -1,8 +1,8 @@
 # Governance Backlog
 
 > Derived status signal; it is not a semantic decision or proof of publication readiness.
-> Snapshot: 2026-11-27 18:11
-> Structural health: 119/130
+> Snapshot: 2026-11-27 18:28
+> Structural health: 120/130
 > Knowledge units: 16
 > Maturity metrics: unscored_semantic_maturity
 
@@ -14,10 +14,7 @@
 
 ## System defects - P1
 
-| ID | Issue | Scope | Status |
-|---|---|---|---|
-| P1-EVIDENCE-STATUS | evidence_status missing | 15 files | open |
-| P1-SOURCE-HASH | source hash missing | 2 | open |
+No active items.
 
 ## System defects - P2
 

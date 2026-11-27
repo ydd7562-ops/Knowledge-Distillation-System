@@ -1,7 +1,7 @@
 ---
 title: "苏美尔城邦（Sumerian city-states）"
-name_en: "Sumerian city-states"
-translation_note: "材料只给中文「苏美尔」「城邦」，未给英文名；name_en 为 Agent 依材料表述的译名，非来源原文。"
+name_en: "不适用"
+translation_note: "材料仅给中文名称、未给英文名，按 01-domain/fields.md 1.1 记为「不适用」，不转写；title 括号内为目录显示名，非来源原文。依据见 sources。"
 type: polity
 sub_type: city_state
 sources:

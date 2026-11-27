@@ -3,31 +3,31 @@ total: 5
 index:
 - slug: persons/daniel-wilson
   type: persons
-  name_en: '"Daniel Wilson"'
+  name_en: Daniel Wilson
   title: '"丹尼尔·威尔逊（Daniel Wilson）"'
   name_original: ''
   language_original: ''
 - slug: persons/jurgensen-thomsen
   type: persons
-  name_en: '"Jurgensen Thomsen"'
+  name_en: Jurgensen Thomsen
   title: '"克里斯蒂安斯泰恩森·托姆森（Jurgensen Thomsen）"'
   name_original: ''
   language_original: ''
 - slug: persons/louis-leakey
   type: persons
-  name_en: '"Louis Leakey"'
+  name_en: Louis Leakey
   title: '"路易斯·利基（Louis Leakey）"'
   name_original: ''
   language_original: ''
 - slug: terms/oldowan-culture
   type: terms
-  name_en: '"Oldowan"'
+  name_en: Oldowan
   title: '"奥杜韦文化（Oldowan）"'
   name_original: ''
   language_original: ''
 - slug: terms/three-age-system
   type: terms
-  name_en: '"Three-Age System"'
+  name_en: Three-Age System
   title: '"三时代系统（Three-Age System）"'
   name_original: ''
   language_original: ''

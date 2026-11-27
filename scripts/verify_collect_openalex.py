@@ -11,6 +11,11 @@ import unicodedata
 from pathlib import Path
 
 try:
+    from scripts._field_policy import effective_name_en
+except ModuleNotFoundError:
+    from _field_policy import effective_name_en
+
+try:
     import requests
 except ImportError:
     requests = None
@@ -197,7 +202,7 @@ def collect_one(path: Path, verbose: bool = False) -> dict | None:
     ku_type = scalar_fm(fm, "type").lower() or TYPE_ALIASES.get(path.parent.name, "")
     if ku_type not in {"term", "procedure"}:
         raise ValueError(f"OpenAlex collector 只接受 term/procedure：{path}")
-    label = scalar_fm(fm, "name_en") or scalar_fm(fm, "title_original") or scalar_fm(fm, "title")
+    label = effective_name_en(scalar_fm(fm, "name_en")) or scalar_fm(fm, "title_original") or scalar_fm(fm, "title")
     payload, collection_error = request_search(label)
     docs = payload.get("results") if isinstance(payload, dict) and isinstance(payload.get("results"), list) else []
     best, candidates, blocking_reason = evaluate_candidates(label, docs)

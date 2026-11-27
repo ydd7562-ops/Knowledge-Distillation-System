@@ -16,6 +16,11 @@ import unicodedata
 from pathlib import Path
 
 try:
+    from scripts._field_policy import effective_name_en
+except ModuleNotFoundError:
+    from _field_policy import effective_name_en
+
+try:
     import requests
 except ImportError:
     requests = None
@@ -231,7 +236,7 @@ def collect_one(ku_path: Path, verbose: bool = False) -> dict | None:
     ku_type = scalar_fm(fm, "type").lower() or TYPE_ALIASES.get(ku_path.parent.name, "")
     if ku_type not in EXPECTED_RDF_TYPES:
         raise ValueError(f"LCNAF collector 只接受 person/institution：{ku_path}")
-    query = scalar_fm(fm, "name_en") or scalar_fm(fm, "name_original") or scalar_fm(fm, "title")
+    query = effective_name_en(scalar_fm(fm, "name_en")) or scalar_fm(fm, "name_original") or scalar_fm(fm, "title")
     rel = ku_path.relative_to(BASE).as_posix()
     payload, collection_error = request_suggestions(query, ku_type)
     hits = payload.get("hits") if isinstance(payload, dict) and isinstance(payload.get("hits"), list) else []

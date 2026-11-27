@@ -54,6 +54,8 @@
 | `sources` | 对象数组（引用路径） | 子字段与取值**一律以 `knowledge-unit-field-contract.md` §三 为准**，本表不重声明；`evidence_ref.doc_id` 不可空 | 必填，至少 1 条 | 每条含 `citation` + `location`；`source_count` 为其派生 | 这张卡的断言从哪几处来 | 来源编号**不可空、不可未知**；仅 `location` 允许 `null`，且须与 `source_file_status: needs_precise_source_file` 成对 | `taxonomy.md` 的 `evidence_ref.source_file` | 正文只引用，不展开 |
 | `created` | 标量 | `YYYY-MM-DD` | 必填 | 不需来源证据：建档动作的时间戳，非内容断言 | 这张卡何时建立 | **不允许未知** | 无 | 见 1.5 例外说明 |
 
+> **`title` 与 `name_en: 不适用` 共存规则**（2026-11-27）：当来源确无英文名、按上文记为「不适用」时，`title` 有两种合法写法——① 只写中文名；② 写「中文名（显示用英文名）」，但括号内是**目录显示名，非来源原文**，必须在 `translation_note` 声明。`title` 管显示，`name_en` 管事实，两者可以不一致，但来源归属必须各自说清。
+
 ### 1.2 条件身份项
 
 以下两项**不在** 1.1 的七项内，按条件出现。字段结构引用 `knowledge-unit-field-contract.md` §二，本文件不重声明。
