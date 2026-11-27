@@ -166,3 +166,23 @@
 | `body-template.md` 的 `## 验证状态` 节 | **已同步**：该节已移除，改为一句说明状态由 frontmatter 承担 |
 
 > 上两项之所以不再记「回写缺失」：`01-domain/fields.md` 1.4 本来就把它们列为**机械派生**，而它们从来没有写入方。把派生值当成必填项，等于让每张卡永久背着两条无法偿还的债。
+
+---
+
+## 六、第 4 步收官轮登记（2026-11-27）
+
+### 6.1 模板描述与实例状态的偏差（D0-2）
+
+`04-knowledge/structure/{themes,dimensions,domains}/README.md` 里写着「A.1–E.3 的 33 个稳定代码 / A–E 五个维度在本目录 materialize」，那是框架模板对**测试领域**的描述。磁盘上这些目录只有 `.gitkeep` 与 README，`01-domain/index.md` 与 `dimension-registry.md` 均标「未实例化」。
+
+**本系统的事实来源是 `01-domain/`，不是 README 里的模板描述。** 本轮**未**据此给任何 Topic 填 `parent_theme`，**未**批量建 A–E 节点。README 原文未改。
+
+### 6.2 `parent_theme` 死锁裁决（D0-4）
+
+`topics/README.md` 要求 Topic 声明 `parent_theme`，而 Theme 的首次实例化必须经 `evolve-hierarchy` 审批；审批前 `parent_theme` 无合法取值。
+
+**裁决**：不伪造 Theme、不放宽 `apply_topic_memberships.py` 的校验、不声明「小规模降级」绕开格式检查。本轮**不 materialize 任何正式 Topic 节点**，只产出 3 个 `pending` / `apply_permitted: false` 的 Topic 候选（`04-knowledge/structure/hierarchy/topic-candidates.md`）。该阻塞已登记为结构演化债务 `STRUCTURAL-EVOLVE-HIERARCHY`。
+
+### 6.3 本轮不 materialize 正式结构节点
+
+发现层审查已启动，语义证据只支持到「Topic 候选」这一层。Theme / Dimension / Domain 三层结论均为「已审查，未归纳」，理由与所缺条件写在 `type-boundary-review.md` 第三轮段落。空 registry 是合规结果，不是缺陷。

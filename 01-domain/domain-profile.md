@@ -8,8 +8,8 @@
 ## 一、基本信息
 
 ```yaml
-domain_name: ""                 # 例如：设计史 / 科学史 / 城市研究
-domain_slug: ""                 # 英文 kebab-case
+domain_name: "设计史"
+domain_slug: "design-history"
 language_policy: 中文优先        # 正文语言
 citation_style: Chicago 17th    # 引用格式
 ```
@@ -18,11 +18,15 @@ citation_style: Chicago 17th    # 引用格式
 
 ```yaml
 scope_in:
-  - ""                          # 纳入的研究对象
+  - "人造物的设计、制作与使用，及其在文明史中的演变"
+  - "支撑设计的工艺传统、书写记录与制度环境"
 scope_out:
-  - ""                          # 明确排除的对象
+  - "纯艺术史的美学评价（除非与造物实践直接相关）"
+  - "当代工业设计的工程实现细节"
 core_questions:
-  - ""                          # 2–5 个核心问题
+  - "一种工艺或器物，在什么条件下被命名为一个可比较的分类单位？"
+  - "统治实体、书写系统与造物实践之间如何相互支撑？"
+  - "设计的知识以什么载体（口传、文本、实物）留存并跨代传递？"
 ```
 
 ## 三、默认结构

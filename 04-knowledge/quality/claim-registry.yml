@@ -1,4 +1,4 @@
-# total: 16
+# total: 20
 # 断言表。total 必须与下方 `- claim_id:` 条目数一致，由 scripts/audit_rule_drift.py 校验。
 # 每条 claim 只绑定一个来源跨度；不支持逐字证据的断言不写在这里。
 # statement_en 为 statement_zh 的 Agent 直译，标 translation_status，不冒充来源原语。
@@ -273,6 +273,74 @@
   supports: []
   supported_by:
     - 04-knowledge/units/archives/oracle-bone-inscriptions.md
+  evidence_status: source_backed
+  needs_evidence: false
+  created: 2026-11-27
+
+- claim_id: CLM-0017
+  ku_path: 04-knowledge/units/procedures/piece-mold-casting.md
+  claim_type: factual_claim
+  statement_zh: "范铸法是一套有先后顺序的青铜铸造操作序列，从制模、翻范、剥离到浇铸与冷却结合。"
+  statement_en: "Piece-mold casting is an ordered sequence of bronze-casting operations from model making through mold pressing and stripping to pouring and cooling."
+  translation_status: agent_translated_from_zh
+  source:
+    doc_id: 2026-design-history-ch02-early-civilizations
+    source_span: "working-copy.md 相关行；见卡片 3.1 证据行"
+    quote_id: e01
+  supports: []
+  supported_by:
+    - 04-knowledge/units/procedures/piece-mold-casting.md
+  evidence_status: source_backed
+  needs_evidence: false
+  created: 2026-11-27
+
+- claim_id: CLM-0018
+  ku_path: 04-knowledge/units/publications/artificers-record.md
+  claim_type: factual_claim
+  statement_zh: "《考工记》是中国手工业史上最早的书籍，也是检验和评估工匠的指南，描述了六大类的三十种工作。"
+  statement_en: "The Artificers' Record is the earliest book in Chinese craft history and a guide for examining and evaluating artisans, describing thirty kinds of work in six categories."
+  translation_status: agent_translated_from_zh
+  source:
+    doc_id: 2026-design-history-ch02-early-civilizations
+    source_span: "working-copy.md 相关行；见卡片 3.1 证据行"
+    quote_id: e01
+  supports: []
+  supported_by:
+    - 04-knowledge/units/publications/artificers-record.md
+  evidence_status: source_backed
+  needs_evidence: false
+  created: 2026-11-27
+
+- claim_id: CLM-0019
+  ku_path: 04-knowledge/units/archives/book-of-the-dead.md
+  claim_type: factual_claim
+  statement_zh: "《死亡之书》是被放置于死者陵墓中、用来帮助死者在来世渡过难关的咒语，由抄写员与艺术家共同制作。"
+  statement_en: "The Book of the Dead is a spell placed in the tomb to help the deceased in the afterlife, produced jointly by scribes and artists."
+  translation_status: agent_translated_from_zh
+  source:
+    doc_id: 2026-design-history-ch02-early-civilizations
+    source_span: "working-copy.md 相关行；见卡片 3.1 证据行"
+    quote_id: e01
+  supports: []
+  supported_by:
+    - 04-knowledge/units/archives/book-of-the-dead.md
+  evidence_status: source_backed
+  needs_evidence: false
+  created: 2026-11-27
+
+- claim_id: CLM-0020
+  ku_path: 04-knowledge/units/persons/tutankhamen.md
+  claim_type: factual_claim
+  statement_zh: "图坦卡蒙是统治新王朝（公元前 1333—公元前 1323 年）的法老，其陵墓于 1922 年被发现。"
+  statement_en: "Tutankhamen was a pharaoh of the New Kingdom (1333-1323 BCE) whose tomb was discovered in 1922."
+  translation_status: agent_translated_from_zh
+  source:
+    doc_id: 2026-design-history-ch02-early-civilizations
+    source_span: "working-copy.md 相关行；见卡片 3.1 证据行"
+    quote_id: e01
+  supports: []
+  supported_by:
+    - 04-knowledge/units/persons/tutankhamen.md
   evidence_status: source_backed
   needs_evidence: false
   created: 2026-11-27

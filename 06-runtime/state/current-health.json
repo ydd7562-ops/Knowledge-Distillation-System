@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-27T18:41:33",
+  "timestamp": "2026-11-27T19:16:12",
   "rule_authority": {
     "agents_dir_exists": true,
     "agents_settings_exists": true,
@@ -22,9 +22,9 @@
     "legacy_references": 0
   },
   "summary": {
-    "total_units": 16,
-    "type_coverage": "8/12",
-    "base_type_coverage": "8/12",
+    "total_units": 20,
+    "type_coverage": "9/12",
+    "base_type_coverage": "9/12",
     "structure_node_coverage": "0/4",
     "deprecated_type_drift": 0,
     "hierarchy_version": "missing"
@@ -38,28 +38,28 @@
   "structure_node_type_issues": [],
   "hierarchy_structure_issues": [],
   "hierarchy_assignment": {
-    "total_units": 16,
+    "total_units": 20,
     "complete_assignments": 0,
-    "units_missing_any_assignment": 16,
+    "units_missing_any_assignment": 20,
     "field_coverage": {
-      "primary_domain": "0/16",
-      "primary_dimension": "0/16",
-      "primary_theme": "0/16",
-      "topic_memberships": "0/16"
+      "primary_domain": "0/20",
+      "primary_dimension": "0/20",
+      "primary_theme": "0/20",
+      "topic_memberships": "0/20"
     }
   },
   "counts_by_type": {
-    "persons": 3,
+    "persons": 4,
     "families": 0,
     "institutions": 0,
     "places": 1,
     "polities": 3,
     "works": 0,
     "architectures": 1,
-    "publications": 0,
-    "archives": 2,
+    "publications": 1,
+    "archives": 3,
     "terms": 2,
-    "procedures": 3,
+    "procedures": 4,
     "events": 1
   },
   "required_field_missing": {
@@ -74,11 +74,14 @@
     "confidence": [
       "04-knowledge/units/persons/daniel-wilson.md",
       "04-knowledge/units/persons/jurgensen-thomsen.md",
+      "04-knowledge/units/persons/tutankhamen.md",
       "04-knowledge/units/places/mohenjo-daro.md",
       "04-knowledge/units/polities/egyptian-dynasties.md",
       "04-knowledge/units/polities/persian-empire.md",
       "04-knowledge/units/polities/sumerian-city-states.md",
       "04-knowledge/units/architectures/neolithic-dwelling.md",
+      "04-knowledge/units/publications/artificers-record.md",
+      "04-knowledge/units/archives/book-of-the-dead.md",
       "04-knowledge/units/archives/cuneiform-tablet.md",
       "04-knowledge/units/archives/oracle-bone-inscriptions.md",
       "04-knowledge/units/terms/oldowan-culture.md",
@@ -86,16 +89,20 @@
       "04-knowledge/units/procedures/faience-glazing-process.md",
       "04-knowledge/units/procedures/levallois-technique.md",
       "04-knowledge/units/procedures/phoenician-shipbuilding-method.md",
+      "04-knowledge/units/procedures/piece-mold-casting.md",
       "04-knowledge/units/events/discovery-of-tutankhamen-tomb.md"
     ],
     "consensus": [
       "04-knowledge/units/persons/daniel-wilson.md",
       "04-knowledge/units/persons/jurgensen-thomsen.md",
+      "04-knowledge/units/persons/tutankhamen.md",
       "04-knowledge/units/places/mohenjo-daro.md",
       "04-knowledge/units/polities/egyptian-dynasties.md",
       "04-knowledge/units/polities/persian-empire.md",
       "04-knowledge/units/polities/sumerian-city-states.md",
       "04-knowledge/units/architectures/neolithic-dwelling.md",
+      "04-knowledge/units/publications/artificers-record.md",
+      "04-knowledge/units/archives/book-of-the-dead.md",
       "04-knowledge/units/archives/cuneiform-tablet.md",
       "04-knowledge/units/archives/oracle-bone-inscriptions.md",
       "04-knowledge/units/terms/oldowan-culture.md",
@@ -103,16 +110,20 @@
       "04-knowledge/units/procedures/faience-glazing-process.md",
       "04-knowledge/units/procedures/levallois-technique.md",
       "04-knowledge/units/procedures/phoenician-shipbuilding-method.md",
+      "04-knowledge/units/procedures/piece-mold-casting.md",
       "04-knowledge/units/events/discovery-of-tutankhamen-tomb.md"
     ],
     "updated": [
       "04-knowledge/units/persons/daniel-wilson.md",
       "04-knowledge/units/persons/jurgensen-thomsen.md",
+      "04-knowledge/units/persons/tutankhamen.md",
       "04-knowledge/units/places/mohenjo-daro.md",
       "04-knowledge/units/polities/egyptian-dynasties.md",
       "04-knowledge/units/polities/persian-empire.md",
       "04-knowledge/units/polities/sumerian-city-states.md",
       "04-knowledge/units/architectures/neolithic-dwelling.md",
+      "04-knowledge/units/publications/artificers-record.md",
+      "04-knowledge/units/archives/book-of-the-dead.md",
       "04-knowledge/units/archives/cuneiform-tablet.md",
       "04-knowledge/units/archives/oracle-bone-inscriptions.md",
       "04-knowledge/units/terms/oldowan-culture.md",
@@ -120,16 +131,20 @@
       "04-knowledge/units/procedures/faience-glazing-process.md",
       "04-knowledge/units/procedures/levallois-technique.md",
       "04-knowledge/units/procedures/phoenician-shipbuilding-method.md",
+      "04-knowledge/units/procedures/piece-mold-casting.md",
       "04-knowledge/units/events/discovery-of-tutankhamen-tomb.md"
     ],
     "last_verified": [
       "04-knowledge/units/persons/daniel-wilson.md",
       "04-knowledge/units/persons/jurgensen-thomsen.md",
+      "04-knowledge/units/persons/tutankhamen.md",
       "04-knowledge/units/places/mohenjo-daro.md",
       "04-knowledge/units/polities/egyptian-dynasties.md",
       "04-knowledge/units/polities/persian-empire.md",
       "04-knowledge/units/polities/sumerian-city-states.md",
       "04-knowledge/units/architectures/neolithic-dwelling.md",
+      "04-knowledge/units/publications/artificers-record.md",
+      "04-knowledge/units/archives/book-of-the-dead.md",
       "04-knowledge/units/archives/cuneiform-tablet.md",
       "04-knowledge/units/archives/oracle-bone-inscriptions.md",
       "04-knowledge/units/terms/oldowan-culture.md",
@@ -137,16 +152,20 @@
       "04-knowledge/units/procedures/faience-glazing-process.md",
       "04-knowledge/units/procedures/levallois-technique.md",
       "04-knowledge/units/procedures/phoenician-shipbuilding-method.md",
+      "04-knowledge/units/procedures/piece-mold-casting.md",
       "04-knowledge/units/events/discovery-of-tutankhamen-tomb.md"
     ],
     "version": [
       "04-knowledge/units/persons/daniel-wilson.md",
       "04-knowledge/units/persons/jurgensen-thomsen.md",
+      "04-knowledge/units/persons/tutankhamen.md",
       "04-knowledge/units/places/mohenjo-daro.md",
       "04-knowledge/units/polities/egyptian-dynasties.md",
       "04-knowledge/units/polities/persian-empire.md",
       "04-knowledge/units/polities/sumerian-city-states.md",
       "04-knowledge/units/architectures/neolithic-dwelling.md",
+      "04-knowledge/units/publications/artificers-record.md",
+      "04-knowledge/units/archives/book-of-the-dead.md",
       "04-knowledge/units/archives/cuneiform-tablet.md",
       "04-knowledge/units/archives/oracle-bone-inscriptions.md",
       "04-knowledge/units/terms/oldowan-culture.md",
@@ -154,6 +173,7 @@
       "04-knowledge/units/procedures/faience-glazing-process.md",
       "04-knowledge/units/procedures/levallois-technique.md",
       "04-knowledge/units/procedures/phoenician-shipbuilding-method.md",
+      "04-knowledge/units/procedures/piece-mold-casting.md",
       "04-knowledge/units/events/discovery-of-tutankhamen-tomb.md"
     ]
   },
@@ -162,11 +182,14 @@
       "04-knowledge/units/persons/daniel-wilson.md",
       "04-knowledge/units/persons/jurgensen-thomsen.md",
       "04-knowledge/units/persons/louis-leakey.md",
+      "04-knowledge/units/persons/tutankhamen.md",
       "04-knowledge/units/places/mohenjo-daro.md",
       "04-knowledge/units/polities/egyptian-dynasties.md",
       "04-knowledge/units/polities/persian-empire.md",
       "04-knowledge/units/polities/sumerian-city-states.md",
       "04-knowledge/units/architectures/neolithic-dwelling.md",
+      "04-knowledge/units/publications/artificers-record.md",
+      "04-knowledge/units/archives/book-of-the-dead.md",
       "04-knowledge/units/archives/cuneiform-tablet.md",
       "04-knowledge/units/archives/oracle-bone-inscriptions.md",
       "04-knowledge/units/terms/oldowan-culture.md",
@@ -174,16 +197,20 @@
       "04-knowledge/units/procedures/faience-glazing-process.md",
       "04-knowledge/units/procedures/levallois-technique.md",
       "04-knowledge/units/procedures/phoenician-shipbuilding-method.md",
+      "04-knowledge/units/procedures/piece-mold-casting.md",
       "04-knowledge/units/events/discovery-of-tutankhamen-tomb.md"
     ],
     "evidence_status": [
       "04-knowledge/units/persons/daniel-wilson.md",
       "04-knowledge/units/persons/jurgensen-thomsen.md",
+      "04-knowledge/units/persons/tutankhamen.md",
       "04-knowledge/units/places/mohenjo-daro.md",
       "04-knowledge/units/polities/egyptian-dynasties.md",
       "04-knowledge/units/polities/persian-empire.md",
       "04-knowledge/units/polities/sumerian-city-states.md",
       "04-knowledge/units/architectures/neolithic-dwelling.md",
+      "04-knowledge/units/publications/artificers-record.md",
+      "04-knowledge/units/archives/book-of-the-dead.md",
       "04-knowledge/units/archives/cuneiform-tablet.md",
       "04-knowledge/units/archives/oracle-bone-inscriptions.md",
       "04-knowledge/units/terms/oldowan-culture.md",
@@ -191,13 +218,14 @@
       "04-knowledge/units/procedures/faience-glazing-process.md",
       "04-knowledge/units/procedures/levallois-technique.md",
       "04-knowledge/units/procedures/phoenician-shipbuilding-method.md",
+      "04-knowledge/units/procedures/piece-mold-casting.md",
       "04-knowledge/units/events/discovery-of-tutankhamen-tomb.md"
     ]
   },
   "recommended_field_missing_by_type": {
     "persons": {
-      "tags": 3,
-      "evidence_status": 2
+      "tags": 4,
+      "evidence_status": 3
     },
     "places": {
       "tags": 1,
@@ -211,17 +239,21 @@
       "tags": 1,
       "evidence_status": 1
     },
+    "publications": {
+      "tags": 1,
+      "evidence_status": 1
+    },
     "archives": {
-      "tags": 2,
-      "evidence_status": 2
+      "tags": 3,
+      "evidence_status": 3
     },
     "terms": {
       "tags": 2,
       "evidence_status": 2
     },
     "procedures": {
-      "tags": 3,
-      "evidence_status": 3
+      "tags": 4,
+      "evidence_status": 4
     },
     "events": {
       "tags": 1,
@@ -270,19 +302,19 @@
     "chunk_meta_missing": 0
   },
   "evidence_ref": {
-    "sources_with_evidence_ref": 16,
+    "sources_with_evidence_ref": 20,
     "sources_without_evidence_ref": 0,
-    "evidence_ref_resolvable": 16,
+    "evidence_ref_resolvable": 20,
     "evidence_ref_broken": 0
   },
   "claim_traceability": {
     "claim_registry_exists": true,
-    "total_claims": 16,
-    "claims_with_source": 16,
-    "claims_with_source_span": 16,
+    "total_claims": 20,
+    "claims_with_source": 20,
+    "claims_with_source_span": 20,
     "claims_with_supports": 0,
-    "claims_with_supported_by": 16,
-    "claims_with_statement_en": 16
+    "claims_with_supported_by": 20,
+    "claims_with_statement_en": 20
   },
   "relation_traceability": {
     "relation_index_exists": true,
@@ -505,10 +537,10 @@
           "traceability": 0
         },
         "expected": {
-          "知识元总数": 16,
-          "claim 数": 16,
+          "知识元总数": 20,
+          "claim 数": 20,
           "relation 数": 28,
-          "structural_health": 120,
+          "structural_health": 118,
           "traceability": 15
         }
       },
@@ -531,12 +563,12 @@
   },
   "translation_health": {
     "persons": {
-      "total": 3,
+      "total": 4,
       "coverage": {
-        "name_original": "0/3",
-        "language_original": "0/3",
-        "name_zh": "0/3",
-        "translation_status": "0/3"
+        "name_original": "0/4",
+        "language_original": "0/4",
+        "name_zh": "0/4",
+        "translation_status": "0/4"
       }
     },
     "institutions": {
@@ -557,11 +589,11 @@
       }
     },
     "publications": {
-      "total": 0,
+      "total": 1,
       "coverage": {
-        "title_original": "0/0",
-        "title_original_language": "0/0",
-        "title_zh": "0/0"
+        "title_original": "0/1",
+        "title_original_language": "0/1",
+        "title_zh": "0/1"
       }
     },
     "terms": {
@@ -575,10 +607,13 @@
   },
   "translation_index_integrity": {
     "index_exists": true,
-    "expected": 5,
+    "expected": 7,
     "indexed": 5,
     "declared_total": 5,
-    "missing": [],
+    "missing": [
+      "persons/tutankhamen",
+      "publications/artificers-record"
+    ],
     "stale": [],
     "duplicate": [],
     "declared_total_mismatch": false
@@ -644,31 +679,35 @@
   },
   "knowledge_maturity": {
     "metric_kind": "unscored_semantic_maturity",
-    "total_units": 16,
+    "total_units": 20,
     "source_count_distribution": {
-      "missing_or_invalid": 16
+      "missing_or_invalid": 20
     },
     "confidence_distribution": {
       "medium": 1,
-      "missing": 15
+      "missing": 19
     },
     "consensus_distribution": {
-      "missing": 15,
+      "missing": 19,
       "tentative": 1
     },
     "evidence_status_distribution": {
       "externally_verified": 1,
-      "missing": 15
+      "missing": 19
     },
     "isolated_units": {
-      "count": 6,
+      "count": 10,
       "sample": [
         "architectures/neolithic-dwelling.md",
+        "archives/book-of-the-dead.md",
         "archives/cuneiform-tablet.md",
         "archives/oracle-bone-inscriptions.md",
+        "persons/tutankhamen.md",
         "polities/egyptian-dynasties.md",
         "polities/persian-empire.md",
-        "polities/sumerian-city-states.md"
+        "polities/sumerian-city-states.md",
+        "procedures/piece-mold-casting.md",
+        "publications/artificers-record.md"
       ]
     },
     "candidate_debt": {
@@ -689,14 +728,14 @@
       "tentative_units": 1,
       "low_confidence_units": 0,
       "candidates_needing_evidence": 0,
-      "units_missing_hierarchy_assignment": 16
+      "units_missing_hierarchy_assignment": 20
     }
   },
   "content_quality": {
     "metric_kind": "deterministic_content_integrity",
     "metric_boundary": "仅检查可机械判定的结构、编码、占位、链接和状态一致性；不评估语义细节密度、事实充分性或知识价值。",
     "empty_body": 0,
-    "empty_frontmatter_values": 16,
+    "empty_frontmatter_values": 20,
     "missing_sections": 0,
     "text_corruption": 0,
     "title_format_issues": 0,
@@ -709,7 +748,7 @@
     "english_headings": 0,
     "placeholder_content": 0,
     "fm_body_verify_conflict": 0,
-    "total_files": 16,
-    "total_findings": 16
+    "total_files": 20,
+    "total_findings": 20
   }
 }

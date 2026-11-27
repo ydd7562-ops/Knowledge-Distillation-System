@@ -26,6 +26,15 @@
 | `workflow-overrides.md` | 当前领域的对象、候选、层级演化与状态诚实覆盖规则 |
 | `naming-conventions.md` | 目录、文件、Skill、脚本与知识文件命名规范 |
 
+## 二之一、实例化状态
+
+| 项 | 值 |
+|---|---|
+| 领域名称 | 设计史（`design-history`） |
+| 领域声明 | 已填写 `domain-profile.md`（范围与核心问题），`default_dimensions` 仍为 `[]` |
+| 层级实例化 | **未实例化**：Dimension / Theme / Domain 均无正式节点；Topic 仅 3 个候选，`apply_permitted: false` |
+| `04-knowledge/structure/` 五层 | 只有 `.gitkeep` 与 README，属合规状态 |
+
 ## 三、候选观察队列
 
 | 文件 | 职责 |

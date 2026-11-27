@@ -142,3 +142,18 @@ def relation_has_evidence(relation: Mapping[str, object]) -> bool:
         or relation.get("evidence_ref")
         or relation.get("claim_id")
     )
+
+
+# 验证收集器的 blocking_reason 受控值域。
+# skipped_unknown_name_en 的语义：name_en 为「不适用」哨兵 → **跳过检索并可观测**。
+# 它不是「换词重试」，不是「验证失败」，也不等于 no_search_results——后者表示
+# 「查了，但没有结果」，两者在批次统计里必须能区分。
+SKIPPED_UNKNOWN_NAME = "skipped_unknown_name_en"
+BLOCKING_REASONS = {
+    "api_error",
+    "no_search_results",
+    "weak_match",
+    "no_suitable_entity",
+    "conflicting_fields",
+    SKIPPED_UNKNOWN_NAME,
+}

@@ -12,8 +12,10 @@ from pathlib import Path
 
 try:
     from scripts._field_policy import effective_name_en, is_unknown_name
+    from scripts._evidence_policy import SKIPPED_UNKNOWN_NAME
 except ModuleNotFoundError:
     from _field_policy import effective_name_en, is_unknown_name
+    from _evidence_policy import SKIPPED_UNKNOWN_NAME
 
 try:
     import requests
@@ -256,7 +258,7 @@ def collect_one(path: Path, verbose: bool = False) -> dict | None:
     payload, collection_error = ({}, None) if skip else request_search(search_title(title))
     docs = payload.get("docs") if isinstance(payload, dict) and isinstance(payload.get("docs"), list) else []
     if skip:
-        best, candidates, blocking_reason = None, [], "skipped_unknown_name_en"
+        best, candidates, blocking_reason = None, [], SKIPPED_UNKNOWN_NAME
     else:
         best, candidates, blocking_reason = evaluate_candidates(title, year, docs)
     if collection_error:

@@ -218,25 +218,46 @@ def gen_completed(health: dict, *, as_of: datetime | None = None) -> list[dict]:
 # 人工裁决的遗留项：不进 item 结构、不参与计数，只作为静态段追加，
 # 保证 backlog 被全量重生成后仍能指向真正的定性落点。
 DEFERRED_SECTION_TITLE = "Deferred items (semantic decisions, not derived)"
-DEFERRED_ROWS = (
-    ("P0-RULE-DRIFT", "33 条存量工程债", "合规维持", "不属第 4 步"),
-    ("DB-EV-0001", "26 张历史卡证据链未闭环", "合规维持（open）", "第 4 步"),
-    ("单源政策", "8 条关系同出一份讲义", "等触发", "第 4 步"),
-    ("20 KU 门槛", "当前 16 KU，差 4 张", "等触发", "第 4 步"),
-    ("10 个候选", "边界审查素材未写回", "归属第 4 步", "第 4 步"),
-    ("两个 needs_evidence 项", "daniel-wilson / jurgensen-thomsen", "等触发", "第 4 步"),
-)
+DEFERRED_SOURCE = ROOT / "06-runtime" / "governance" / "deferred-items.yml"
+
+
+def load_deferred_items() -> list[dict]:
+    """遗留项唯一机读来源：06-runtime/governance/deferred-items.yml。
+
+    缺文件时返回空列表并在输出里显式标注，不静默降级到硬编码副本——
+    两份手工维护的定性表正是上一轮 divergence 的来源。
+    """
+    if not DEFERRED_SOURCE.is_file():
+        return []
+    import yaml
+
+    data = yaml.safe_load(DEFERRED_SOURCE.read_text(encoding="utf-8")) or {}
+    items = data.get("items") or []
+    return [item for item in items if isinstance(item, dict)]
 
 
 def render_deferred_section() -> list[str]:
     """静态段：不随健康数据变化，只保留编号、状态与落点指针。"""
-    lines = [f"## {DEFERRED_SECTION_TITLE}", "",
-             "> 详细裁决（理由、触发条件、归属阶段）见 "
-             "`06-runtime/governance/system-upgrade-log.md` 的「### 5 · 六条遗留正式定性」。",
-             "",
-             "| ID | Subject | Status | Owner |", "|---|---|---|---|"]
-    for identifier, subject, status, owner in DEFERRED_ROWS:
-        lines.append(f"| {identifier} | {subject} | {status} | {owner} |")
+    lines = [f"## {DEFERRED_SECTION_TITLE}", ""]
+    items = load_deferred_items()
+    if not items:
+        return [*lines, f"> 未找到唯一来源 `{DEFERRED_SOURCE.relative_to(ROOT).as_posix()}`。", ""]
+    lines.extend([
+        "> 详细裁决（理由、触发条件、归属阶段）见 "
+        "`06-runtime/governance/system-upgrade-log.md` 的「### 5 · 六条遗留正式定性」。",
+        "> 本段与主表同源于 `06-runtime/governance/deferred-items.yml`。",
+        "",
+        "| ID | Subject | Status | Owner |",
+        "|---|---|---|---|",
+    ])
+    for entry in items:
+        status = str(entry.get("status") or "")
+        note = str(entry.get("status_note") or "")
+        if note:
+            status = f"{status}（{note}）"
+        lines.append(
+            f"| {entry.get('id', '')} | {entry.get('subject', '')} | {status} | {entry.get('owner', '')} |"
+        )
     lines.append("")
     return lines
 

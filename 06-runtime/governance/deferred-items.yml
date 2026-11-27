@@ -1,0 +1,88 @@
+# 遗留项定性 · 唯一机读来源
+#
+# 这张表是「悬着但没说清等什么」的条目的单源事实。两份渲染从它取数：
+#   1. human 版：06-runtime/governance/system-upgrade-log.md 的「### 5 · 六条遗留正式定性」
+#   2. derived 版：governance-backlog.md 的静态段（由 generate_governance_backlog.py 渲染）
+# tests/test_deferred_items_single_source.py 断言两份渲染与本文不 diverge。
+#
+# 状态词只允许下列四个，不自造枚举。
+
+version: 1
+updated: 2026-11-27
+
+statuses:
+  - 合规维持
+  - 等触发
+  - wontfix
+  - 归属第 4 步
+
+owners:
+  - 不属第 4 步
+  - 第 4 步
+
+items:
+  - id: P0-RULE-DRIFT
+    label: P0-RULE-DRIFT 33 条
+    log_label: P0-RULE-DRIFT 33 条
+    subject: 33 条存量工程债
+    status: 合规维持
+    reason: 均为 reference_target_missing、knowledge_graph_*、origin_* 等与新领域适配无关的系统性项；本轮无变化
+    trigger: 出现与领域直接相关的漂移项，或系统升级时统一清理
+    owner: 不属第 4 步
+
+  - id: DB-EV-0001
+    label: DB-EV-0001
+    log_label: DB-EV-0001
+    subject: 26 张历史卡证据链未闭环
+    status: 合规维持
+    status_note: open
+    reason: 26 张历史卡（PNP-KU 18 + INFO-KU 8）已定位，source_file 仍不在磁盘；证据链无法闭环，禁止补造卡片或编造证据链
+    trigger: 原始 PDF / Markdown 重新取得并登记进 02-sources/
+    owner: 第 4 步
+    owner_note: 证据链复核
+
+  - id: SINGLE-SOURCE
+    label: 单源政策
+    log_label: 单源政策（8 条关系）
+    subject: 8 条关系同出一份讲义
+    status: 等触发
+    reason: 8 条关系同出《世界设计史》一份讲义；第 1、2 章属同一 ref，不构成独立旁证
+    trigger: 出现不同 ref 的独立来源（同书另一章不算）
+    owner: 第 4 步
+
+  - id: KU-THRESHOLD
+    label: KU 门槛
+    log_label: 20 KU 扳机已达成
+    subject: 去重后 20 KU，已触发首次增量发现
+    status: 归属第 4 步
+    reason: 20 是扳机不是依据；发现层审查已启动，产出 3 个 Topic 候选（pending），Theme/Dimension/Domain 三层「已审查，未归纳」
+    trigger: 新增/修改 KU 再累计 20 个时触发下一次增量发现
+    owner: 第 4 步
+
+  - id: PENDING-CANDIDATES
+    label: 10 个候选
+    log_label: 10 个候选已裁决
+    subject: 4 applied / 5 pending / 1 reject
+    status: 归属第 4 步
+    reason: 范铸法、考工记、死亡之书、图坦卡蒙已写回；泥条盘筑、卡迭石之战、莎拉·艾兰、赫特弗瑞丝、克利萨斯维持 pending；儒道法判 reject（思想整体属 claim 层）
+    trigger: 5 个 pending 项各自所需的证据补齐
+    owner: 第 4 步
+
+  - id: NEEDS-EVIDENCE-PERSONS
+    label: 两个 needs_evidence 项
+    log_label: "`daniel-wilson` / `jurgensen-thomsen`"
+    subject: daniel-wilson / jurgensen-thomsen
+    status: 等触发
+    reason: 前者 Wikidata 匹配到错误实体 Q1650915；后者中译名三成分 vs 括号英文名两成分。维持 needs_evidence，禁止改名、编检索词、补英文名
+    trigger: 取得含可靠英文名的权威来源
+    owner: 第 4 步
+    owner_note: 需新来源
+
+  - id: STRUCTURAL-EVOLVE-HIERARCHY
+    label: 结构演化债务
+    log_label: Level 3 Theme 首次实例化
+    subject: parent_theme 无合法取值，正式 Topic 写回被阻塞
+    status: 等触发
+    reason: topics/README 要求 Topic 声明 parent_theme，而 Theme 首次实例化须经 evolve-hierarchy 审批；审批前无合法 theme_code。本轮只产出 3 个 pending Topic 候选，未 materialize 任何正式节点
+    trigger: evolve-hierarchy 审批并实例化第一个 Level 3 Theme
+    owner: 第 4 步

@@ -31,8 +31,10 @@ from pathlib import Path
 
 try:
     from scripts._field_policy import effective_name_en, is_unknown_name
+    from scripts._evidence_policy import SKIPPED_UNKNOWN_NAME
 except ModuleNotFoundError:
     from _field_policy import effective_name_en, is_unknown_name
+    from _evidence_policy import SKIPPED_UNKNOWN_NAME
 from datetime import datetime
 
 try:
@@ -690,7 +692,7 @@ def collect_one(ku_path: Path, verbose: bool = False) -> dict | None:
             "match_detail": [],
             "candidates": [],
             "recommended_changes": {},
-            "blocking_reason": "skipped_unknown_name_en",
+            "blocking_reason": SKIPPED_UNKNOWN_NAME,
             "collection_error": None,
             "notes": "name_en 为「不适用」：材料无英文名，按契约跳过检索；未发起任何 API 请求。",
         }
