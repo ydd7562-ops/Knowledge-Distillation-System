@@ -1,8 +1,64 @@
 # Relation Index v2.1
 # generated: 2026-11-27
-# total: 12
-# sources: {'explicit': 12}
+# total: 20
+# sources: {'explicit': 16, 'inferred_by_rule': 4}
 
+- source: persons/daniel-wilson.md
+  source_type: person
+  target: persons/jurgensen-thomsen.md
+  target_type: person
+  relation_type: emulator_of
+  inverse_relation_type: null
+  note: 他在丹麦国家博物馆模仿了托姆森的古器排列方式
+  evidence: ''
+  evidence_ref: e01
+  claim_id: null
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
+- source: persons/daniel-wilson.md
+  source_type: person
+  target: terms/three-age-system.md
+  target_type: term
+  relation_type: based_on
+  inverse_relation_type: null
+  note: 他以三时代系统为依据
+  evidence: ''
+  evidence_ref: e01
+  claim_id: null
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
+- source: persons/jurgensen-thomsen.md
+  source_type: person
+  target: terms/three-age-system.md
+  target_type: term
+  relation_type: systematizer_of
+  inverse_relation_type: null
+  note: 他于 19 世纪初系统总结了三时代系统
+  evidence: ''
+  evidence_ref: e01
+  claim_id: null
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
+- source: persons/louis-leakey.md
+  source_type: person
+  target: terms/oldowan-culture.md
+  target_type: term
+  relation_type: discoverer_of
+  inverse_relation_type: null
+  note: 他于 20 世纪 30 年代在奥杜韦峡谷发现第一批奥杜韦文化类型的石器工具
+  evidence: ''
+  evidence_ref: e01
+  claim_id: null
+  confidence: medium
+  relation_source: explicit
+  bidirectional_required: true
+  review_status: evidence_backed_relation
 - source: persons/louis-leakey.md
   source_type: person
   target: claim/CLM-0001
@@ -164,4 +220,60 @@
   confidence: high
   relation_source: explicit
   bidirectional_required: false
+  review_status: auto_validated
+- source: persons/jurgensen-thomsen.md
+  source_type: person
+  target: persons/daniel-wilson.md
+  target_type: person
+  relation_type: emulated_by
+  inverse_relation_type: emulator_of
+  note: auto-inverse of emulator_of
+  evidence: ''
+  evidence_ref: e01
+  claim_id: null
+  confidence: medium
+  relation_source: inferred_by_rule
+  bidirectional_required: true
+  review_status: auto_validated
+- source: terms/three-age-system.md
+  source_type: term
+  target: persons/daniel-wilson.md
+  target_type: person
+  relation_type: basis_for
+  inverse_relation_type: based_on
+  note: auto-inverse of based_on
+  evidence: ''
+  evidence_ref: e01
+  claim_id: null
+  confidence: medium
+  relation_source: inferred_by_rule
+  bidirectional_required: true
+  review_status: auto_validated
+- source: terms/three-age-system.md
+  source_type: term
+  target: persons/jurgensen-thomsen.md
+  target_type: person
+  relation_type: systematized_by
+  inverse_relation_type: systematizer_of
+  note: auto-inverse of systematizer_of
+  evidence: ''
+  evidence_ref: e01
+  claim_id: null
+  confidence: medium
+  relation_source: inferred_by_rule
+  bidirectional_required: true
+  review_status: auto_validated
+- source: terms/oldowan-culture.md
+  source_type: term
+  target: persons/louis-leakey.md
+  target_type: person
+  relation_type: discovered_by
+  inverse_relation_type: discoverer_of
+  note: auto-inverse of discoverer_of
+  evidence: ''
+  evidence_ref: e01
+  claim_id: null
+  confidence: medium
+  relation_source: inferred_by_rule
+  bidirectional_required: true
   review_status: auto_validated

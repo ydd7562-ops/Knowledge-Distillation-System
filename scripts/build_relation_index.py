@@ -214,6 +214,9 @@ def _build_inverse_relation(rel):
 def _should_build_inverse(rel):
     if rel.get("review_status") in {"weak_association", "defer_source_review"}:
         return False
+    # 不为「自动补全出来的反向边」再造一次反向，否则会得到重复的成对边。
+    if rel.get("relation_source") == "inferred_by_rule":
+        return False
     return rel.get("bidirectional_required") is not False and rel.get("relation_type") in INVERSE_MAP
 
 ALLOWED_HIERARCHY_ROLES = {

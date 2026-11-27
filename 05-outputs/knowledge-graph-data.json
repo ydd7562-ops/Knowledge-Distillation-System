@@ -56,11 +56,11 @@
       "type_zh": "人物",
       "color": "#3B82F6",
       "tags": [],
-      "confidence": "",
-      "consensus": "",
+      "confidence": "medium",
+      "consensus": "tentative",
       "sub_type": "scholar",
       "source_count": "",
-      "evidence_status": "",
+      "evidence_status": "externally_verified",
       "description": "路易斯·利基是一名考古学家，于 20 世纪 30 年代在坦桑尼亚的奥杜韦峡谷发现第一批奥杜韦文化类型的石器工具。（e01）",
       "path": "persons/louis-leakey.md",
       "primary_domain": "",
@@ -145,7 +145,80 @@
       "hierarchy_scope_note": ""
     }
   ],
-  "links": [],
+  "links": [
+    {
+      "source": "persons:daniel-wilson",
+      "target": "persons:jurgensen-thomsen",
+      "relation_type": "emulator_of",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": "e01"
+    },
+    {
+      "source": "persons:daniel-wilson",
+      "target": "terms:three-age-system",
+      "relation_type": "based_on",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": "e01"
+    },
+    {
+      "source": "persons:jurgensen-thomsen",
+      "target": "terms:three-age-system",
+      "relation_type": "systematizer_of",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": "e01"
+    },
+    {
+      "source": "persons:louis-leakey",
+      "target": "terms:oldowan-culture",
+      "relation_type": "discoverer_of",
+      "relation_source": "explicit",
+      "review_status": "evidence_backed_relation",
+      "confidence": "medium",
+      "evidence_ref": "e01"
+    },
+    {
+      "source": "persons:jurgensen-thomsen",
+      "target": "persons:daniel-wilson",
+      "relation_type": "emulated_by",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": "e01"
+    },
+    {
+      "source": "terms:three-age-system",
+      "target": "persons:daniel-wilson",
+      "relation_type": "basis_for",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": "e01"
+    },
+    {
+      "source": "terms:three-age-system",
+      "target": "persons:jurgensen-thomsen",
+      "relation_type": "systematized_by",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": "e01"
+    },
+    {
+      "source": "terms:oldowan-culture",
+      "target": "persons:louis-leakey",
+      "relation_type": "discovered_by",
+      "relation_source": "inferred_by_rule",
+      "review_status": "auto_validated",
+      "confidence": "medium",
+      "evidence_ref": "e01"
+    }
+  ],
   "structure": {
     "domains": [],
     "dimensions": [],
@@ -154,8 +227,8 @@
   },
   "stats": {
     "total_nodes": 6,
-    "total_links": 0,
-    "relation_index_total": 12,
+    "total_links": 8,
+    "relation_index_total": 20,
     "skipped_non_unit_relations": 12,
     "by_type": {
       "person": 3,

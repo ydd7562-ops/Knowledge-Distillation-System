@@ -33,7 +33,7 @@ created: 2026-11-27
 
 ### 证据
 
-（e01）「“Mode 3”，亦即莫斯特（Mousterian）类型，由阿舍利石器演变而来，其特点是由一种被称为勒瓦卢瓦技术（Levallois technique）的复杂工序制作而成。该技术是一种系统的方法，它能将鳞片石石芯像龟甲一样通体磨光。这种技术与穴居人有关。」　[2025-design-history-ch01-prehistoric, PDF p.5 / working-copy.md 第 75 行]　无 claim 条目（claim-registry.yml 当前为空）　状态：直接引文，未做外部验证
+（e01）「“Mode 3”，亦即莫斯特（Mousterian）类型，由阿舍利石器演变而来，其特点是由一种被称为勒瓦卢瓦技术（Levallois technique）的复杂工序制作而成。该技术是一种系统的方法，它能将鳞片石石芯像龟甲一样通体磨光。这种技术与穴居人有关。」　[2025-design-history-ch01-prehistoric, PDF p.5 / working-copy.md 第 75 行]　CLM-0003　状态：source_backed
 
 ### 关系判读说明
 

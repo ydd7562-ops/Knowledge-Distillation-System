@@ -10,10 +10,11 @@
 2. `## 核心内容`
 3. `## 在层级体系中的位置`
 4. `## 相关知识元`
-5. `## 验证状态`
-6. `## 参考文献`
+5. `## 参考文献`
 
 `## 相关知识元` 是兼容展示章节；正式关系以 `relation-index.yml` 与 frontmatter `relations` 镜像为准。
+
+> **2026-11-27 起不再要求 `## 验证状态` 节。** 验证状态由 frontmatter 的回写字段承担（`01-domain/fields.md` 1.3），建卡阶段不出现、正文不手填。裁决见 `06-runtime/governance/system-upgrade-log.md`。
 
 ## 二、通用模板
 
@@ -38,14 +39,6 @@
 ## 相关知识元
 
 - [中文名（关系说明）](../<type>/<slug>.md)
-
-## 验证状态
-
-- evidence_status:
-- verification_level:
-- last_verified:
-- no-data / external_lookup:
-- limits:
 
 ## 参考文献
 

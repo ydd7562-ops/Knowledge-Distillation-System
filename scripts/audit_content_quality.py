@@ -51,15 +51,9 @@ TYPE_DIR_MAP = {
 TITLE_BILINGUAL_RE = re.compile(r'[\u4e00-\u9fff].*[（(][^（）)]*[A-Za-zÀ-ÿ][^（）)]*[）)]')
 TITLE_REVERSE_BILINGUAL_RE = re.compile(r'^[^（(]*[A-Za-zÀ-ÿ][^（(]*[（(][^）)]*[\u4e00-\u9fff][^）)]*[）)]$')
 
-CHECKLIST_BLOCKS = [
-    "## 验证状态",
-    "- **证据状态**:",
-    "- **验证层级**:",
-    "- **验证平台**:",
-    "- **匹配质量**:",
-    "- **验证日期**:",
-    "- **证据范围**:",
-]
+# 2026-11-27：正文「## 验证状态」节已按 system-upgrade-log 的裁决取消——
+# 验证状态由 frontmatter 的回写字段承担（01-domain/fields.md 1.3），
+# 正文不再要求该节，也不再要求其下的 6 个固定行。
 
 CORRUPTION_PATTERNS = [
     (re.compile(r"�"), "replacement character U+FFFD（疑似编码损坏）"),
@@ -129,16 +123,10 @@ def check_missing_sections(files: list[Path]) -> list[dict]:
         text = read_text(path)
         body = extract_body(text)
         has_description = "## 描述" in body or "## Description" in body
-        has_verify = any(block in body for block in CHECKLIST_BLOCKS)
         if not has_description and len(body.strip()) > 50:
             findings.append({
                 "file": path.relative_to(BASE).as_posix(),
                 "issue": "缺少 '## 描述' 区块",
-            })
-        if not has_verify and len(body.strip()) > 80:
-            findings.append({
-                "file": path.relative_to(BASE).as_posix(),
-                "issue": "缺少 '## 验证状态' 区块",
             })
     return findings
 
@@ -257,21 +245,21 @@ def check_body_verify_vs_fm(files: list[Path]) -> list[dict]:
         fm_es = scalar_fm(fm, "evidence_status")
         fm_vl = scalar_fm(fm, "verification_level")
 
+        # 2026-11-27：契约已不要求正文「## 验证状态」节，验证状态以 frontmatter 为准
+        # （01-domain/fields.md 1.3）。缺该节不再报缺失；只有正文写了该节时才核对一致性。
+        if "## 验证状态" not in body:
+            continue
+
         body_has_verified = "externally_verified" in body or "partially_verified" in body
-        fm_has_verified = fm_es in {"externally_verified", "partially_verified"}
-
         if fm_es in {"externally_verified", "partially_verified"} and not body_has_verified:
-            has_verify_section = "## 验证状态" in body
-            if not has_verify_section:
-                findings.append({
-                    "file": path.relative_to(BASE).as_posix(),
-                    "issue": f"frontmatter evidence_status={fm_es} 但正文缺少'## 验证状态'区块",
-                })
-
-        if fm_vl and "## 验证状态" not in body:
             findings.append({
                 "file": path.relative_to(BASE).as_posix(),
-                "issue": f"frontmatter verification_level={fm_vl} 但正文缺少'## 验证状态'区块",
+                "issue": f"frontmatter evidence_status={fm_es} 但正文该节未同步",
+            })
+        if fm_vl and fm_vl not in body:
+            findings.append({
+                "file": path.relative_to(BASE).as_posix(),
+                "issue": f"frontmatter verification_level={fm_vl} 但正文该节未同步",
             })
 
     return findings

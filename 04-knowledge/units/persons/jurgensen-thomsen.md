@@ -10,6 +10,15 @@ sources:
       doc_id: "2025-design-history-ch01-prehistoric"
       source_file: "02-sources/2025-design-history-ch01-prehistoric/working-copy.md"
       chapter_id: "ch01-最早的工具"
+relations:
+  - relation_type: systematizer_of
+    target: ../terms/three-age-system.md
+    target_type: term
+    note: "他于 19 世纪初系统总结了三时代系统"
+    evidence_ref: e01
+    confidence: medium
+    relation_source: explicit
+    review_status: evidence_backed_relation
 created: 2026-11-27
 ---
 
@@ -35,8 +44,8 @@ created: 2026-11-27
 
 ### 证据
 
-（e01）「石器时代是丹麦考古学家、克里斯蒂安斯泰恩森·托姆森（Jurgensen Thomsen, 1788—1865年）于19世纪初系统总结的三个时代之一，另 两个时代是青铜时代和铁器时代。托姆森的目的是找到一个为不同地区、不同时代制造的史前古器物进行分类的体系。」　[2025-design-history-ch01-prehistoric, PDF p.6 / working-copy.md 第 81 行]　无 claim 条目（claim-registry.yml 当前为空）　状态：直接引文，未做外部验证
+（e01）「石器时代是丹麦考古学家、克里斯蒂安斯泰恩森·托姆森（Jurgensen Thomsen, 1788—1865年）于19世纪初系统总结的三个时代之一，另 两个时代是青铜时代和铁器时代。托姆森的目的是找到一个为不同地区、不同时代制造的史前古器物进行分类的体系。」　[2025-design-history-ch01-prehistoric, PDF p.6 / working-copy.md 第 81 行]　CLM-0005　状态：source_backed
 
 ### 关系判读说明
 
-判读结论：暂缓建立关系。理由：e01 把他与三时代系统相联系，该系统已有卡；但 `relation-types.yml` 中无「总结」或「建立」类谓词，`introduced_by` 语义指向「提出者」，与材料的「系统总结」不完全等同。指向：无（`relations` 未出现）。
+判读结论：建立 `systematizer_of` → `../terms/three-age-system.md`。理由：e01 写出他「于 19 世纪初系统总结」了三个时代，符合新增谓词 `systematizer_of` 的判定标准；`introduced_by` 只表示提出，不承担「系统总结」。指向：头部 `relations` 第 1 条，证据 （e01）。

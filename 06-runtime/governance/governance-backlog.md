@@ -1,8 +1,8 @@
 # Governance Backlog
 
 > Derived status signal; it is not a semantic decision or proof of publication readiness.
-> Snapshot: 2026-11-27 16:45
-> Structural health: 119/130
+> Snapshot: 2026-11-27 17:18
+> Structural health: 120/130
 > Knowledge units: 6
 > Maturity metrics: unscored_semantic_maturity
 
@@ -23,10 +23,8 @@
 | P1-TRANSLATION-TERMS-TERM_ORIGINAL | translation field coverage incomplete: terms.term_original | 2 missing | open |
 | P1-TRANSLATION-TERMS-TERM_ZH | translation field coverage incomplete: terms.term_zh | 2 missing | open |
 | P1-TRANSLATION-TERMS-ACADEMIC_TRANSLATION_STATUS | translation field coverage incomplete: terms.academic_translation_status | 2 missing | open |
-| P1-EVIDENCE-STATUS | evidence_status missing | 6 files | open |
-| P1-VERIFY-LEVEL | verification_level missing | 6 files | open |
+| P1-EVIDENCE-STATUS | evidence_status missing | 5 files | open |
 | P1-SOURCE-HASH | source hash missing | 1 | open |
-| P1-CONTENT-SECTIONS | required content sections missing | 6 files | open |
 
 ## System defects - P2
 
@@ -36,6 +34,7 @@ No active items.
 
 | ID | Issue | Scope | Status |
 |---|---|---|---|
+| RD-TENTATIVE_UNITS | knowledge units with tentative consensus | 1 | research_debt |
 | RD-UNITS_MISSING_HIERARCHY_ASSIGNMENT | knowledge units missing complete hierarchy assignment | 6 | research_debt |
 
 ## Candidate opportunities (not accepted knowledge)

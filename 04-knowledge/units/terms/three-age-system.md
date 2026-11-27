@@ -39,10 +39,10 @@ created: 2026-11-27
 
 ### 证据
 
-（e01）「史前史划分的争论中心是一个将“能人”和人类工具制造分离成三个时期的系统，这个系统以石头、青铜、铁三种原材料的使用进行划分。」　[2025-design-history-ch01-prehistoric, PDF p.2 / working-copy.md 第 16 行]　无 claim 条目（claim-registry.yml 当前为空）　状态：直接引文，未做外部验证
+（e01）「史前史划分的争论中心是一个将“能人”和人类工具制造分离成三个时期的系统，这个系统以石头、青铜、铁三种原材料的使用进行划分。」　[2025-design-history-ch01-prehistoric, PDF p.2 / working-copy.md 第 16 行]　CLM-0004　状态：source_backed
 
-（e02）「石器时代是丹麦考古学家、克里斯蒂安斯泰恩森·托姆森（Jurgensen Thomsen, 1788—1865年）于19世纪初系统总结的三个时代之一，另 两个时代是青铜时代和铁器时代。托姆森的目的是找到一个为不同地区、不同时代制造的史前古器物进行分类的体系。」　[2025-design-history-ch01-prehistoric, PDF p.6 / working-copy.md 第 81 行]　无 claim 条目　状态：直接引文，未做外部验证
+（e02）「石器时代是丹麦考古学家、克里斯蒂安斯泰恩森·托姆森（Jurgensen Thomsen, 1788—1865年）于19世纪初系统总结的三个时代之一，另 两个时代是青铜时代和铁器时代。托姆森的目的是找到一个为不同地区、不同时代制造的史前古器物进行分类的体系。」　[2025-design-history-ch01-prehistoric, PDF p.6 / working-copy.md 第 81 行]　CLM-0004　状态：source_backed
 
 ### 关系判读说明
 
-判读结论：暂缓建立关系。理由：e02 把托姆森写为它的总结者、把威尔逊写为它的采纳者，两人均已有卡；但 `relation-types.yml` 中无「总结」或「采纳」类谓词，现有 `introduced_by` 语义指向「提出者」，与材料的「系统总结」不完全等同。指向：无（`relations` 未出现）。
+判读结论：本卡不声明正向关系。两条反向由 `build_relation_index.py` 按 inverse 自动补全：`systematized_by` ← `../persons/jurgensen-thomsen.md`（源自 `systematizer_of`）、`basis_for` ← `../persons/daniel-wilson.md`（源自 `based_on`）。不在两张卡里各写一遍。依据均为 （e02）／威尔逊条所在 （e01）。

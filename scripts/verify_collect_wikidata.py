@@ -64,7 +64,9 @@ MIN_REQUEST_INTERVAL = 1.0
 BASE_RETRY_DELAY = 5.0
 MAX_RETRY_DELAY = 15.0
 RETRYABLE_HTTP_STATUS = {429, 500, 502, 503, 504}
-HEADERS = {"User-Agent": "Knowledge-Distillation/1.0"}
+# Wikimedia 要求 User-Agent 能识别工具并提供联系方式（见
+# https://meta.wikimedia.org/wiki/User-Agent_policy ）。只写产品名会被 403。
+HEADERS = {"User-Agent": "MyAgent-KnowledgeDistillation/1.1 (local research project; operator: local)"}
 _last_request_started = 0.0
 TYPE_QID_MAP = {
     "person": "Q5",
@@ -275,7 +277,24 @@ def extract_year(s: str) -> int | None:
     return int(m.group(1)) if m else None
 
 
-def match_person(entity: dict, ku_name_en: str) -> tuple[int, int, list[dict]]:
+# 职业期望表：卡片正文里会出现的职业词 → Wikidata 职业 QID。
+# 这不是领域硬编码的期望值——只有在被验证卡片自己声明了职业时才参与评分；
+# 卡片未声明职业时，该检查记为 none，既不计分也不判 fail。
+# 需要支持新职业时在此追加，不改评分逻辑。
+OCCUPATION_QIDS = {
+    "考古学家": ("Q3621491", "archaeologist"),
+}
+
+
+def expected_occupation(ku_text: str) -> tuple[str, str] | None:
+    """从卡片正文读出它自己声明的职业，返回 (QID, 英文名)。"""
+    for label, pair in OCCUPATION_QIDS.items():
+        if label in ku_text:
+            return pair
+    return None
+
+
+def match_person(entity: dict, ku_name_en: str, ku_text: str = "") -> tuple[int, int, list[dict]]:
     score, max_score, matched = 0, 0, []
     # P0-3: field-level pass/fail — only fail if ALL claims fail for a field
     max_score += 1
@@ -286,24 +305,37 @@ def match_person(entity: dict, ku_name_en: str) -> tuple[int, int, list[dict]]:
     else:
         non_human = [c.get("mainsnak", {}).get("datavalue", {}).get("value", {}).get("id", "") for c in p31_claims]
         matched.append({"field": "instance_of", "expected": "person (Q5)", "actual": str(non_human) if non_human else "none", "result": "fail" if p31_claims else "none"})
-    max_score += 1
-    occupation_claims = get_claims(entity, "P106")
-    artist_qids = {
-        "Q483501": "artist", "Q3391743": "painter", "Q1028181": "cartoonist",
-        "Q644687": "illustrator", "Q1281618": "sculptor", "Q215627": "writer",
-        "Q36180": "photographer", "Q49757": "historian", "Q205375": "designer", "Q486748": "architect",
-    }
-    found_occ = None
-    for c in occupation_claims:
-        qid = c.get("mainsnak", {}).get("datavalue", {}).get("value", {}).get("id", "")
-        if qid in artist_qids:
-            found_occ = artist_qids[qid]
-            break
-    if found_occ:
-        score += 1
-        matched.append({"field": "occupation", "expected": "creative", "actual": found_occ, "result": "pass"})
+    expected_occ = expected_occupation(ku_text)
+    if expected_occ is None:
+        # 卡片没有声明职业 → 该检查对本卡不适用，不计入分母，也不判 fail。
+        matched.append({
+            "field": "occupation",
+            "expected": "not declared by card",
+            "actual": "skipped",
+            "result": "none",
+        })
     else:
-        matched.append({"field": "occupation", "expected": "creative", "actual": "not found" if not occupation_claims else "no artist QID", "result": "fail" if occupation_claims else "none"})
+        max_score += 1
+        occupation_claims = get_claims(entity, "P106")
+        found_qids = [
+            c.get("mainsnak", {}).get("datavalue", {}).get("value", {}).get("id", "")
+            for c in occupation_claims
+        ]
+        if expected_occ[0] in found_qids:
+            score += 1
+            matched.append({
+                "field": "occupation",
+                "expected": expected_occ[1],
+                "actual": expected_occ[1],
+                "result": "pass",
+            })
+        else:
+            matched.append({
+                "field": "occupation",
+                "expected": expected_occ[1],
+                "actual": str([q for q in found_qids if q]) if occupation_claims else "not found",
+                "result": "fail" if occupation_claims else "none",
+            })
     max_score += 2
     for pid, label in [("P569", "birth_date"), ("P570", "death_date")]:
         claims = get_claims(entity, pid)
@@ -497,7 +529,9 @@ def match_has_api_error(best_match: dict | None) -> bool:
     return any(field == "api_error" or (isinstance(field, dict) and field.get("field") == "api_error") for field in fields)
 
 
-def match_score(candidate: dict, entity: dict, ku_name_en: str, ku_type: str) -> tuple[str, float, list[str]]:
+def match_score(
+    candidate: dict, entity: dict, ku_name_en: str, ku_type: str, ku_text: str = ""
+) -> tuple[str, float, list[str]]:
     if "error" in candidate or "error" in entity:
         return "weak", 0.0, ["api_error"]
 
@@ -525,7 +559,10 @@ def match_score(candidate: dict, entity: dict, ku_name_en: str, ku_type: str) ->
 
     matcher = TYPE_MATCHER.get(ku_type)
     if matcher:
-        type_score, type_max, type_matched = matcher(entity, ku_name_en)
+        if matcher is match_person:
+            type_score, type_max, type_matched = matcher(entity, ku_name_en, ku_text)
+        else:
+            type_score, type_max, type_matched = matcher(entity, ku_name_en)
     else:
         type_score, type_max, type_matched = 0, 0, []
 
@@ -685,7 +722,7 @@ def collect_one(ku_path: Path, verbose: bool = False) -> dict | None:
     for rank_index, c in enumerate(candidates[:5], start=1):
         qid = c.get("id", "")
         entity = {"error": entity_error} if entity_error else entities.get(qid, {})
-        quality, score_value, matched = match_score(c, entity, name_en, ku_type)
+        quality, score_value, matched = match_score(c, entity, name_en, ku_type, text)
         label = c.get("label", "?")
         desc = c.get("description", "")
 

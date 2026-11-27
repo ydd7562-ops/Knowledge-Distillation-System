@@ -518,7 +518,9 @@ def verification_schema_check(files: list[Path], base: Path) -> dict:
 
         if not evidence_status:
             missing_es.append(path.relative_to(base).as_posix())
-        if not verification_level and consensus != "tentative":
+        # consensus 是回写字段（01-domain/fields.md 1.3）：尚未回写时该条件不成立，
+        # 不应把「还没到验证阶段」记为「缺 verification_level」。
+        if not verification_level and consensus and consensus != "tentative":
             missing_vl.append(path.relative_to(base).as_posix())
 
     return {

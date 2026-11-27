@@ -10,7 +10,23 @@ sources:
       doc_id: "2025-design-history-ch01-prehistoric"
       source_file: "02-sources/2025-design-history-ch01-prehistoric/working-copy.md"
       chapter_id: "ch01-最早的工具"
+relations:
+  - relation_type: discoverer_of
+    target: ../terms/oldowan-culture.md
+    target_type: term
+    note: "他于 20 世纪 30 年代在奥杜韦峡谷发现第一批奥杜韦文化类型的石器工具"
+    evidence_ref: e01
+    confidence: medium
+    relation_source: explicit
+    review_status: evidence_backed_relation
 created: 2026-11-27
+evidence_status: externally_verified
+verification_level: L2
+confidence: medium
+consensus: tentative
+last_verified: 2026-11-27
+updated: 2026-11-27
+version: 2
 ---
 
 ## 描述
@@ -31,8 +47,10 @@ created: 2026-11-27
 
 ### 证据
 
-（e01）「与“能人”以及亚种东非直立人、直立猿人相关的石器工具制造被考古学家称为奥杜韦文化（Oldowan），该文化得名于坦桑尼亚的奥杜韦峡谷，在那里，考古学家路易斯·利基（Louis Leakey）于20世纪30年代发现第一批这种类型的工具。」　[2025-design-history-ch01-prehistoric, 印刷页 034 / working-copy.md 第 38 行]　无 claim 条目（claim-registry.yml 当前为空）　状态：直接引文，未做外部验证
+（e01）「与“能人”以及亚种东非直立人、直立猿人相关的石器工具制造被考古学家称为奥杜韦文化（Oldowan），该文化得名于坦桑尼亚的奥杜韦峡谷，在那里，考古学家路易斯·利基（Louis Leakey）于20世纪30年代发现第一批这种类型的工具。」　[2025-design-history-ch01-prehistoric, 印刷页 034 / working-copy.md 第 38 行]　CLM-0001　状态：source_backed
 
 ### 关系判读说明
 
-判读结论：暂缓建立关系。理由：e01 显示他与「奥杜韦文化」相关；该对象现已有卡（`04-knowledge/units/terms/oldowan-culture.md`），但受控词表 `relation-types.yml` 中没有「发现」或「命名」类谓词，最接近的 `associated_person` 语义偏移明显，不足以承担「他发现第一批此类工具」这一关系。指向：无（`relations` 未出现）。
+判读结论：建立 `discoverer_of` → `../terms/oldowan-culture.md`。理由：e01 明确写出他「发现第一批这种类型的工具」，符合新增谓词 `discoverer_of` 的判定标准——来源写出的「发现」落在实物上，而不只是研究或命名该传统。指向：头部 `relations` 第 1 条，证据 （e01）。
+
+

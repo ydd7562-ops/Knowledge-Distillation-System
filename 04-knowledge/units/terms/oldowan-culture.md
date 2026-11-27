@@ -38,10 +38,10 @@ created: 2026-11-27
 
 ### 证据
 
-（e01）「与“能人”以及亚种东非直立人、直立猿人相关的石器工具制造被考古学家称为奥杜韦文化（Oldowan），该文化得名于坦桑尼亚的奥杜韦峡谷，在那里，考古学家路易斯·利基（Louis Leakey）于20世纪30年代发现第一批这种类型的工具。」　[2025-design-history-ch01-prehistoric, 印刷页 034 / working-copy.md 第 38 行]　无 claim 条目（claim-registry.yml 当前为空）　状态：直接引文，未做外部验证
+（e01）「与“能人”以及亚种东非直立人、直立猿人相关的石器工具制造被考古学家称为奥杜韦文化（Oldowan），该文化得名于坦桑尼亚的奥杜韦峡谷，在那里，考古学家路易斯·利基（Louis Leakey）于20世纪30年代发现第一批这种类型的工具。」　[2025-design-history-ch01-prehistoric, 印刷页 034 / working-copy.md 第 38 行]　CLM-0002　状态：source_backed
 
-（e02）「奥杜韦工具另一个更具时代感的名称是“Mode 1”，从而将其与阿舍利（Acheulean）石器“Mode 2”以及奥杜韦文化后续其他文化“Modes”相区分。」　[2025-design-history-ch01-prehistoric, PDF p.4 / working-copy.md 第 40 行]　无 claim 条目　状态：直接引文，未做外部验证
+（e02）「奥杜韦工具另一个更具时代感的名称是“Mode 1”，从而将其与阿舍利（Acheulean）石器“Mode 2”以及奥杜韦文化后续其他文化“Modes”相区分。」　[2025-design-history-ch01-prehistoric, PDF p.4 / working-copy.md 第 40 行]　CLM-0002　状态：source_backed
 
 ### 关系判读说明
 
-判读结论：暂缓建立关系。理由：e01 把路易斯·利基写为这批工具的发现者，该对象已有卡（`04-knowledge/units/persons/louis-leakey.md`）；但 `relation-types.yml` 中无「发现」类谓词，`associated_person` 语义偏移明显。指向：无（`relations` 未出现）。
+判读结论：本卡不声明正向关系。`discovered_by` ← `../persons/louis-leakey.md` 由 `build_relation_index.py` 按 `discoverer_of` 的 inverse 自动补全，不在两张卡里各写一遍——自动补全只生成派生 backlink，不构成第二次语义裁决。依据仍是 （e01）。（e02）不产生关系。

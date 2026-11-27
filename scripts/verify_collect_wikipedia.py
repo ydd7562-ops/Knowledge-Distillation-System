@@ -34,7 +34,9 @@ REQUEST_DELAY = 0.5
 HTTP_TIMEOUT = 10
 MAX_RATE_LIMIT_RETRIES = 1
 MAX_SEARCH_CANDIDATES = 3
-HEADERS = {"User-Agent": "Knowledge-Distillation/1.0"}
+# Wikimedia 要求 User-Agent 能识别工具并提供联系方式（见
+# https://meta.wikimedia.org/wiki/User-Agent_policy ）。只写产品名会被 403。
+HEADERS = {"User-Agent": "MyAgent-KnowledgeDistillation/1.1 (local research project; operator: local)"}
 
 TYPE_ALIASES = {
     "persons": "person",

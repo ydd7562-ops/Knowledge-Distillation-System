@@ -134,23 +134,11 @@ def _render_entry(entry: dict, current_text: str) -> tuple[str | None, str, str]
     if match is None:
         return None, "blocked", "no frontmatter"
     body = current_text.replace("\r\n", "\n")[match.end():]
-    section = (
-        "## 验证状态\n\n"
-        f"- **证据状态**: {changes.get('evidence_status', scalar_fm(new_frontmatter, 'evidence_status'))}\n"
-        f"- **验证层级**: {changes.get('verification_level', scalar_fm(new_frontmatter, 'verification_level'))}\n"
-        f"- **验证平台**: {entry.get('platform', 'N/A')}\n"
-        f"- **匹配质量**: {entry.get('match_quality', 'N/A')}\n"
-        f"- **验证日期**: {today}\n"
-        f"- **证据范围**: {entry.get('claim_scope', 'N/A')}\n"
-    )
-    if entry.get("url"):
-        section += f"- **来源URL**: {entry['url']}\n"
-    if entry.get("notes"):
-        section += f"- **说明**: {entry['notes']}\n"
+    # 2026-11-27：验证状态由 frontmatter 的回写字段承担（01-domain/fields.md 1.3），
+    # 正文不再生成「## 验证状态」节；历史卡片若留有该节，写回时一并移除，
+    # 避免正文与 frontmatter 两处口径并存。裁决见 system-upgrade-log。
     if VERIFY_SECTION_RE.search(body):
-        body = VERIFY_SECTION_RE.sub(section + "\n", body)
-    else:
-        body = body.rstrip("\n") + "\n\n" + section + "\n"
+        body = VERIFY_SECTION_RE.sub("", body).rstrip("\n") + "\n"
     new_text = f"---\n{new_frontmatter}\n---\n{body}"
     outcome = "no_delta" if new_text == current_text else "applied"
     return new_text, outcome, ", ".join(details) or "metadata refreshed"
