@@ -154,3 +154,107 @@
 - 未把 7 个 pending 对象升级为卡片；
 - 未给待定池补造条目；
 - 未修改 DB-EV-0001 涉及的 26 张历史卡。
+
+---
+
+# 第二轮审查（第 2 章 早期文明，2026-11-27）
+
+> 审查对象：第 1 章 6 张卡 + 第 2 章新增 10 张卡，共 **16 张**。
+> 第 2 章材料按 35 条 `designed_sub_types` 债务反推选型，逐条给出支撑裁决。
+
+## 一、`designed_sub_types` 35 条裁决（第二轮）
+
+**分布：被真卡证实 8 条 / 仍无支撑 27 条 / 需修订 0 条 / 应删除 0 条。**
+
+被证实的 8 条已从 `taxonomy-registry.yml` 的 `designed_sub_types` 移除（债务清偿），`sub_types` 保留。
+
+| # | 类型.值 | 结论 | 证实卡 | 证据 |
+|---|---|---|---|---|
+| 1 | `polity.city_state` | **被证实** | `polities/sumerian-city-states.md` | （e01）「苏美尔文明由大约12个城邦组成」 |
+| 2 | `polity.dynasty` | **被证实** | `polities/egyptian-dynasties.md` | （e01）「凝聚形成单一的埃及王朝」 |
+| 3 | `polity.empire` | **被证实** | `polities/persian-empire.md` | （e01）「波斯人征服了巴比伦」 |
+| 4 | `place.archaeological_site` | **被证实** | `places/mohenjo-daro.md` | （e01）「摩亨佐达罗见证了建设方案的雄心」 |
+| 5 | `architecture.dwelling` | **被证实** | `architectures/neolithic-dwelling.md` | （e01）「早在新石器时期建造的民居中就发现了这种固定的长凳」 |
+| 6 | `event.discovery` | **被证实** | `events/discovery-of-tutankhamen-tomb.md` | （e01）「于1922年发现的图坦卡蒙陵墓」 |
+| 7 | `procedure.process` | **被证实** | `procedures/faience-glazing-process.md` | （e01）（e02）「彩陶需要两道工序」+「制陶和上釉」 |
+| 8 | `procedure.design_method` | **被证实** | `procedures/phoenician-shipbuilding-method.md` | （e02）「造船的发展需要一种…不同的设计方式」 |
+
+### 仍无支撑的 27 条
+
+| 类型 | 值 | 说明 |
+|---|---|---|
+| person | designer / engineer / architect / explorer | 材料中的「造船师」「建筑师和工程师」「工匠」都是**群体角色**，不是具体自然人，不建 person 卡；判据可操作，只缺卡 |
+| institution | museum / school / university / publisher / newspaper / research_institute | 本章有「皇家工坊」「神庙」「大粮仓」「官僚机构」，但材料未给其中任何一个的章程/职位/存续，未达建卡门槛 |
+| polity | state | 与 `city_state` / `dynasty` / `empire` 的边界在材料中未出现可区分的实例 |
+| publication | journal_article / manifesto / report / textbook / serial_publication | 参考文献里有期刊论文与专著，但**材料对它们没有超出书目的独立陈述**，按硬约束不建卡 |
+| archive | offprint | 本章无抽印本 |
+| term | design_principle / theoretical_framework / methodology | 「儒家/道家/法家」倾向 claim 层（c016），未建卡 |
+| procedure | workflow / analytical_method | 「工坊协调」在材料里是背景描述，未给出多角色多阶段流程；「检验方法」只出现在《考工记》名下 |
+| event | exhibition / conference / publication_event / experiment / movement | 本章无对应实例；卡迭石之战因证据不足维持 candidate |
+
+**判据可操作性**：27 条全部能说清 `axis` 与判定问，只是缺真实卡片。**没有一条因「无支撑」被删除。**
+
+## 二、R1–R9 实测（第二轮更新）
+
+| 规则 | 状态 | 依据 |
+|---|---|---|
+| R1 publication ↔ archive | **已实测（单侧）** | 泥板文书、甲骨卜辞都是「未刊原始记录」→ archive；材料未给可对照的已刊文本卡，故只测到 archive 一侧 |
+| R2 family ↔ polity | **已实测（单侧）** | 埃及王朝、波斯帝国是 polity；材料无 family 卡，family 一侧未测 |
+| R3 person ↔ family | **待语料** | 有 person 候选（c017–c020），无 family 卡 |
+| R4 family ↔ institution | **待语料** | 两类均无卡 |
+| R5 place ↔ polity | **已实测** | 摩亨佐达罗（place）vs 苏美尔城邦/埃及王朝（polity）：「在哪」与「谁在统治」确实分开 |
+| R6 architecture ↔ work | **已实测（单侧）** | 新石器民居是 architecture；本章的家具、青铜鼎簋未建 work 卡（work 轴未定，见第七节） |
+| R7 work ↔ publication | **待语料** | 无 work 卡 |
+| R8 term ↔ procedure | **已实测（4 例，含双通）** | 见下节 |
+| R9 procedure ↔ event | **已实测（单侧）** | 彩陶工序、造船方式是 procedure；卡迭石之战候选未成卡，event 一侧未测 |
+
+**分布：已实测 5 条（其中 4 条单侧）/ 待语料 4 条。** 第一轮是 1 / 8。
+
+**未编造案例**：凡一侧无卡者一律标「单侧」或「待语料」，不假装成对。
+
+## 三、R8 主动测试（四个对象）
+
+| 对象 | 「X 是什么」 | 「怎么做 X」 | 结果 | 裁决 |
+|---|---|---|---|---|
+| 范铸法（L182） | 通：一种青铜铸造方法 | 通：材料给出制模→按压制范→剥离→浇铸→安插预铸件→冷却结合的完整步骤 | **双通** | `procedure`（材料给出可执行步骤序列） |
+| 泥条盘筑法 / 模制法（L174） | 通：两种制陶手法 | 弱：只给名称与用途，无步骤 | 单通 | `term`，待证据补足后可改判 |
+| 彩陶两道工序（L15、L21） | 弱：是「两道工序」的合称 | 通：制陶 + 上釉，且需分工协作 | **双通** | `procedure` |
+| 《考工记》（L202） | 通：一部书 | 通：是检验评估工匠的指南（方法性） | **双通且跨三层** | `publication`（本体是书），检验功能入正文论证 |
+
+**R8 因此失效并按新条款收敛**——条款已写入 `01-domain/taxonomy-registry.md` 第四节 R8「双通时的裁决顺序」：
+
+1. 材料给出**可执行步骤序列** → `procedure`
+2. 材料只把它当作**名称或分类**指认 → `term`
+3. 两者兼备且无法收敛 → **类型层待定池 6.2**（不是 6.1：6.1 要求类型已定）
+4. **跨层对象**先判本体（书 → `publication`），其余属性入正文，不另立卡
+
+**没有通过改卡片 `sub_type` 来绕过规则**：范铸法与《考工记》都仍是 `candidate`，未建卡。
+
+## 四、mention-register 复审（第 2 章）
+
+见 `03-processing/2026-design-history-ch02-early-civilizations/mention-register.md`：
+
+- `apparatus` → `reject`：17 项（6 个图版版权方 + 11 个书目/被引作者）
+- `pending`：6 项（图坦卡蒙、赫特弗瑞丝、克利萨斯、弥诺斯、阿希雷姆、基奥普斯）
+- **例外**：莎拉·艾兰未被 reject——材料对她的观点有实质陈述，进入 candidate-ledger。
+
+**没有把参考文献批量建成 `publication` 卡。**
+
+## 五、类型层待定池
+
+OP-0001 仍为 1 个同类项 / 1 个独立来源，**未达阈值，维持 `undecided`**。本章新增 10 个 candidate 均已有拟判类型，无一进入待定池。
+
+## 六、DB-EV-0001
+
+维持 `open`。本轮未动 26 张历史卡。
+
+## 七、发现层
+
+| 项 | 值 |
+|---|---|
+| KU 总数 | **16**（第 1 章 6 + 第 2 章 10） |
+| 门槛 | 20 |
+| 是否触发 | **否**，差 4 张 |
+| 待攒建议 | ① 家具与青铜器类 `work` 卡（本章 R6/R7 缺 work 侧）；② `family` 卡以测 R2–R4；③ 有完整书目的正式出版物，用于非「信息未载」来源 |
+| `04-knowledge/structure/` 五层 | 仍全空，**合规** |
+| `type-candidates.md` | 不存在，**合规** |

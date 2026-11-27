@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-27T17:40:07",
+  "timestamp": "2026-11-27T18:11:05",
   "rule_authority": {
     "agents_dir_exists": true,
     "agents_settings_exists": true,
@@ -22,9 +22,9 @@
     "legacy_references": 0
   },
   "summary": {
-    "total_units": 6,
-    "type_coverage": "3/12",
-    "base_type_coverage": "3/12",
+    "total_units": 16,
+    "type_coverage": "8/12",
+    "base_type_coverage": "8/12",
     "structure_node_coverage": "0/4",
     "deprecated_type_drift": 0,
     "hierarchy_version": "missing"
@@ -38,29 +38,29 @@
   "structure_node_type_issues": [],
   "hierarchy_structure_issues": [],
   "hierarchy_assignment": {
-    "total_units": 6,
+    "total_units": 16,
     "complete_assignments": 0,
-    "units_missing_any_assignment": 6,
+    "units_missing_any_assignment": 16,
     "field_coverage": {
-      "primary_domain": "0/6",
-      "primary_dimension": "0/6",
-      "primary_theme": "0/6",
-      "topic_memberships": "0/6"
+      "primary_domain": "0/16",
+      "primary_dimension": "0/16",
+      "primary_theme": "0/16",
+      "topic_memberships": "0/16"
     }
   },
   "counts_by_type": {
     "persons": 3,
     "families": 0,
     "institutions": 0,
-    "places": 0,
-    "polities": 0,
+    "places": 1,
+    "polities": 3,
     "works": 0,
-    "architectures": 0,
+    "architectures": 1,
     "publications": 0,
-    "archives": 0,
+    "archives": 2,
     "terms": 2,
-    "procedures": 1,
-    "events": 0
+    "procedures": 3,
+    "events": 1
   },
   "required_field_missing": {
     "title": [],
@@ -74,37 +74,87 @@
     "confidence": [
       "04-knowledge/units/persons/daniel-wilson.md",
       "04-knowledge/units/persons/jurgensen-thomsen.md",
+      "04-knowledge/units/places/mohenjo-daro.md",
+      "04-knowledge/units/polities/egyptian-dynasties.md",
+      "04-knowledge/units/polities/persian-empire.md",
+      "04-knowledge/units/polities/sumerian-city-states.md",
+      "04-knowledge/units/architectures/neolithic-dwelling.md",
+      "04-knowledge/units/archives/cuneiform-tablet.md",
+      "04-knowledge/units/archives/oracle-bone-inscriptions.md",
       "04-knowledge/units/terms/oldowan-culture.md",
       "04-knowledge/units/terms/three-age-system.md",
-      "04-knowledge/units/procedures/levallois-technique.md"
+      "04-knowledge/units/procedures/faience-glazing-process.md",
+      "04-knowledge/units/procedures/levallois-technique.md",
+      "04-knowledge/units/procedures/phoenician-shipbuilding-method.md",
+      "04-knowledge/units/events/discovery-of-tutankhamen-tomb.md"
     ],
     "consensus": [
       "04-knowledge/units/persons/daniel-wilson.md",
       "04-knowledge/units/persons/jurgensen-thomsen.md",
+      "04-knowledge/units/places/mohenjo-daro.md",
+      "04-knowledge/units/polities/egyptian-dynasties.md",
+      "04-knowledge/units/polities/persian-empire.md",
+      "04-knowledge/units/polities/sumerian-city-states.md",
+      "04-knowledge/units/architectures/neolithic-dwelling.md",
+      "04-knowledge/units/archives/cuneiform-tablet.md",
+      "04-knowledge/units/archives/oracle-bone-inscriptions.md",
       "04-knowledge/units/terms/oldowan-culture.md",
       "04-knowledge/units/terms/three-age-system.md",
-      "04-knowledge/units/procedures/levallois-technique.md"
+      "04-knowledge/units/procedures/faience-glazing-process.md",
+      "04-knowledge/units/procedures/levallois-technique.md",
+      "04-knowledge/units/procedures/phoenician-shipbuilding-method.md",
+      "04-knowledge/units/events/discovery-of-tutankhamen-tomb.md"
     ],
     "updated": [
       "04-knowledge/units/persons/daniel-wilson.md",
       "04-knowledge/units/persons/jurgensen-thomsen.md",
+      "04-knowledge/units/places/mohenjo-daro.md",
+      "04-knowledge/units/polities/egyptian-dynasties.md",
+      "04-knowledge/units/polities/persian-empire.md",
+      "04-knowledge/units/polities/sumerian-city-states.md",
+      "04-knowledge/units/architectures/neolithic-dwelling.md",
+      "04-knowledge/units/archives/cuneiform-tablet.md",
+      "04-knowledge/units/archives/oracle-bone-inscriptions.md",
       "04-knowledge/units/terms/oldowan-culture.md",
       "04-knowledge/units/terms/three-age-system.md",
-      "04-knowledge/units/procedures/levallois-technique.md"
+      "04-knowledge/units/procedures/faience-glazing-process.md",
+      "04-knowledge/units/procedures/levallois-technique.md",
+      "04-knowledge/units/procedures/phoenician-shipbuilding-method.md",
+      "04-knowledge/units/events/discovery-of-tutankhamen-tomb.md"
     ],
     "last_verified": [
       "04-knowledge/units/persons/daniel-wilson.md",
       "04-knowledge/units/persons/jurgensen-thomsen.md",
+      "04-knowledge/units/places/mohenjo-daro.md",
+      "04-knowledge/units/polities/egyptian-dynasties.md",
+      "04-knowledge/units/polities/persian-empire.md",
+      "04-knowledge/units/polities/sumerian-city-states.md",
+      "04-knowledge/units/architectures/neolithic-dwelling.md",
+      "04-knowledge/units/archives/cuneiform-tablet.md",
+      "04-knowledge/units/archives/oracle-bone-inscriptions.md",
       "04-knowledge/units/terms/oldowan-culture.md",
       "04-knowledge/units/terms/three-age-system.md",
-      "04-knowledge/units/procedures/levallois-technique.md"
+      "04-knowledge/units/procedures/faience-glazing-process.md",
+      "04-knowledge/units/procedures/levallois-technique.md",
+      "04-knowledge/units/procedures/phoenician-shipbuilding-method.md",
+      "04-knowledge/units/events/discovery-of-tutankhamen-tomb.md"
     ],
     "version": [
       "04-knowledge/units/persons/daniel-wilson.md",
       "04-knowledge/units/persons/jurgensen-thomsen.md",
+      "04-knowledge/units/places/mohenjo-daro.md",
+      "04-knowledge/units/polities/egyptian-dynasties.md",
+      "04-knowledge/units/polities/persian-empire.md",
+      "04-knowledge/units/polities/sumerian-city-states.md",
+      "04-knowledge/units/architectures/neolithic-dwelling.md",
+      "04-knowledge/units/archives/cuneiform-tablet.md",
+      "04-knowledge/units/archives/oracle-bone-inscriptions.md",
       "04-knowledge/units/terms/oldowan-culture.md",
       "04-knowledge/units/terms/three-age-system.md",
-      "04-knowledge/units/procedures/levallois-technique.md"
+      "04-knowledge/units/procedures/faience-glazing-process.md",
+      "04-knowledge/units/procedures/levallois-technique.md",
+      "04-knowledge/units/procedures/phoenician-shipbuilding-method.md",
+      "04-knowledge/units/events/discovery-of-tutankhamen-tomb.md"
     ]
   },
   "recommended_field_missing": {
@@ -112,16 +162,36 @@
       "04-knowledge/units/persons/daniel-wilson.md",
       "04-knowledge/units/persons/jurgensen-thomsen.md",
       "04-knowledge/units/persons/louis-leakey.md",
+      "04-knowledge/units/places/mohenjo-daro.md",
+      "04-knowledge/units/polities/egyptian-dynasties.md",
+      "04-knowledge/units/polities/persian-empire.md",
+      "04-knowledge/units/polities/sumerian-city-states.md",
+      "04-knowledge/units/architectures/neolithic-dwelling.md",
+      "04-knowledge/units/archives/cuneiform-tablet.md",
+      "04-knowledge/units/archives/oracle-bone-inscriptions.md",
       "04-knowledge/units/terms/oldowan-culture.md",
       "04-knowledge/units/terms/three-age-system.md",
-      "04-knowledge/units/procedures/levallois-technique.md"
+      "04-knowledge/units/procedures/faience-glazing-process.md",
+      "04-knowledge/units/procedures/levallois-technique.md",
+      "04-knowledge/units/procedures/phoenician-shipbuilding-method.md",
+      "04-knowledge/units/events/discovery-of-tutankhamen-tomb.md"
     ],
     "evidence_status": [
       "04-knowledge/units/persons/daniel-wilson.md",
       "04-knowledge/units/persons/jurgensen-thomsen.md",
+      "04-knowledge/units/places/mohenjo-daro.md",
+      "04-knowledge/units/polities/egyptian-dynasties.md",
+      "04-knowledge/units/polities/persian-empire.md",
+      "04-knowledge/units/polities/sumerian-city-states.md",
+      "04-knowledge/units/architectures/neolithic-dwelling.md",
+      "04-knowledge/units/archives/cuneiform-tablet.md",
+      "04-knowledge/units/archives/oracle-bone-inscriptions.md",
       "04-knowledge/units/terms/oldowan-culture.md",
       "04-knowledge/units/terms/three-age-system.md",
-      "04-knowledge/units/procedures/levallois-technique.md"
+      "04-knowledge/units/procedures/faience-glazing-process.md",
+      "04-knowledge/units/procedures/levallois-technique.md",
+      "04-knowledge/units/procedures/phoenician-shipbuilding-method.md",
+      "04-knowledge/units/events/discovery-of-tutankhamen-tomb.md"
     ]
   },
   "recommended_field_missing_by_type": {
@@ -129,11 +199,31 @@
       "tags": 3,
       "evidence_status": 2
     },
+    "places": {
+      "tags": 1,
+      "evidence_status": 1
+    },
+    "polities": {
+      "tags": 3,
+      "evidence_status": 3
+    },
+    "architectures": {
+      "tags": 1,
+      "evidence_status": 1
+    },
+    "archives": {
+      "tags": 2,
+      "evidence_status": 2
+    },
     "terms": {
       "tags": 2,
       "evidence_status": 2
     },
     "procedures": {
+      "tags": 3,
+      "evidence_status": 3
+    },
+    "events": {
       "tags": 1,
       "evidence_status": 1
     }
@@ -180,28 +270,28 @@
     "chunk_meta_missing": 0
   },
   "evidence_ref": {
-    "sources_with_evidence_ref": 6,
+    "sources_with_evidence_ref": 16,
     "sources_without_evidence_ref": 0,
-    "evidence_ref_resolvable": 6,
+    "evidence_ref_resolvable": 16,
     "evidence_ref_broken": 0
   },
   "claim_traceability": {
     "claim_registry_exists": true,
-    "total_claims": 6,
-    "claims_with_source": 6,
-    "claims_with_source_span": 6,
+    "total_claims": 16,
+    "claims_with_source": 16,
+    "claims_with_source_span": 16,
     "claims_with_supports": 0,
-    "claims_with_supported_by": 6,
-    "claims_with_statement_en": 6
+    "claims_with_supported_by": 16,
+    "claims_with_statement_en": 16
   },
   "relation_traceability": {
     "relation_index_exists": true,
-    "explicit_relations": 16,
-    "explicit_relations_with_evidence": 16
+    "explicit_relations": 24,
+    "explicit_relations_with_evidence": 24
   },
   "source_hash": {
-    "total_sources": 1,
-    "source_hash_missing": 1,
+    "total_sources": 2,
+    "source_hash_missing": 2,
     "source_hash_drift": 0,
     "declared_source_assets": 0,
     "metadata_files": 0,
@@ -211,13 +301,23 @@
   },
   "verification_schema": {
     "missing_evidence_status": {
-      "count": 5,
+      "count": 15,
       "files": [
         "04-knowledge/units/persons/daniel-wilson.md",
         "04-knowledge/units/persons/jurgensen-thomsen.md",
+        "04-knowledge/units/places/mohenjo-daro.md",
+        "04-knowledge/units/polities/egyptian-dynasties.md",
+        "04-knowledge/units/polities/persian-empire.md",
+        "04-knowledge/units/polities/sumerian-city-states.md",
+        "04-knowledge/units/architectures/neolithic-dwelling.md",
+        "04-knowledge/units/archives/cuneiform-tablet.md",
+        "04-knowledge/units/archives/oracle-bone-inscriptions.md",
         "04-knowledge/units/terms/oldowan-culture.md",
         "04-knowledge/units/terms/three-age-system.md",
-        "04-knowledge/units/procedures/levallois-technique.md"
+        "04-knowledge/units/procedures/faience-glazing-process.md",
+        "04-knowledge/units/procedures/levallois-technique.md",
+        "04-knowledge/units/procedures/phoenician-shipbuilding-method.md",
+        "04-knowledge/units/events/discovery-of-tutankhamen-tomb.md"
       ]
     },
     "missing_verification_level_when_not_tentative": {
@@ -226,7 +326,7 @@
     }
   },
   "recall_quality": {
-    "total_chapters": 1,
+    "total_chapters": 2,
     "chapters_without_candidate": [],
     "chapters_without_decision": [],
     "chapters_without_recall": [],
@@ -236,7 +336,7 @@
   "semantic_artifact_integrity": {
     "metric_label": "语义工件完整性",
     "metric_boundary": "只检查覆盖工件与引用闭合，不代表语义验收",
-    "total_chapters": 1,
+    "total_chapters": 2,
     "chapters_without_reading_ledger": [],
     "chapters_without_continuity_map": [],
     "chapters_without_semantic_stitch_log": [],
@@ -245,11 +345,11 @@
   },
   "semantic_acceptance": {
     "metric_kind": "unscored_agent_semantic_acceptance",
-    "total_packages": 1,
+    "total_packages": 2,
     "legacy_packages_without_acceptance": 0,
     "legacy_sample": [],
     "accepted": 0,
-    "accepted_with_findings": 1,
+    "accepted_with_findings": 2,
     "pending_or_invalid": 0,
     "reopened_source_drift": 0,
     "packages": [
@@ -260,6 +360,14 @@
         "source_version": "sha256:f307cc25b0d8eb5aefec7494555b3d1f12efba1806667e29c6b47eb18a706699",
         "omission_count": 4,
         "acceptance_boundary": "覆盖全部正文段落、章节标题、图注、版权行与参考文献条目，并逐块与 original.pdf 文本层比对关键处；不覆盖图片内容的视觉判读、不覆盖候选的事实外部验证、不覆盖其余五个候选的类型边界裁决。已知 4 处工作副本文本损失，故为 accepted_with_findings。"
+      },
+      {
+        "package": "03-processing/2026-design-history-ch02-early-civilizations",
+        "reread_status": "accepted_with_findings",
+        "effective_status": "accepted_with_findings",
+        "source_version": "sha256:2a6b34a010839478310135504e035563a5058b0c99df8b98c23ee71ccde8a5d5",
+        "omission_count": 0,
+        "acceptance_boundary": "覆盖全部正文段落、章节标题、图注、版权行与参考文献四小节，并与 original.pdf 文本层抽查核对；不覆盖图片视觉判读、候选的事实外部验证、R8/R1 边界条款的最终裁决。断词与译名问题见 summary 第五节，不计为遗漏。"
       }
     ]
   },
@@ -493,8 +601,8 @@
   },
   "relation_health": {
     "relation_index_exists": true,
-    "relation_index_total": 20,
-    "explicit_relation_count": 16,
+    "relation_index_total": 28,
+    "explicit_relation_count": 24,
     "inferred_relation_count": 4,
     "migrated_from_related_count": 0,
     "weak_inference_count": 0,
@@ -519,13 +627,13 @@
   "structural_health": {
     "score_kind": "structural_contract_health",
     "max_score": 130,
-    "total": 120,
+    "total": 119,
     "rule_authority": 15,
     "frontmatter": 20,
     "verification_semantics": 20,
     "traceability": 15,
     "dataflow": 10,
-    "report_freshness": 10,
+    "report_freshness": 9,
     "engineering_safety": 0,
     "recall_quality": 15,
     "semantic_artifact_integrity": 15
@@ -533,12 +641,12 @@
   "knowledge_structure_quality": {
     "score_kind": "knowledge_schema_and_state_integrity",
     "max_score": 65,
-    "total": 55,
+    "total": 54,
     "disambiguation": 15,
     "type_correctness": 10,
     "enum_validity": 10,
     "verification_coverage": 10,
-    "recommended_fields": 10,
+    "recommended_fields": 9,
     "hierarchy_assignment": 0
   },
   "evidence_quality": {
@@ -552,25 +660,32 @@
   },
   "knowledge_maturity": {
     "metric_kind": "unscored_semantic_maturity",
-    "total_units": 6,
+    "total_units": 16,
     "source_count_distribution": {
-      "missing_or_invalid": 6
+      "missing_or_invalid": 16
     },
     "confidence_distribution": {
       "medium": 1,
-      "missing": 5
+      "missing": 15
     },
     "consensus_distribution": {
-      "missing": 5,
+      "missing": 15,
       "tentative": 1
     },
     "evidence_status_distribution": {
       "externally_verified": 1,
-      "missing": 5
+      "missing": 15
     },
     "isolated_units": {
-      "count": 0,
-      "sample": []
+      "count": 6,
+      "sample": [
+        "architectures/neolithic-dwelling.md",
+        "archives/cuneiform-tablet.md",
+        "archives/oracle-bone-inscriptions.md",
+        "polities/egyptian-dynasties.md",
+        "polities/persian-empire.md",
+        "polities/sumerian-city-states.md"
+      ]
     },
     "candidate_debt": {
       "total": 0,
@@ -590,14 +705,14 @@
       "tentative_units": 1,
       "low_confidence_units": 0,
       "candidates_needing_evidence": 0,
-      "units_missing_hierarchy_assignment": 6
+      "units_missing_hierarchy_assignment": 16
     }
   },
   "content_quality": {
     "metric_kind": "deterministic_content_integrity",
     "metric_boundary": "仅检查可机械判定的结构、编码、占位、链接和状态一致性；不评估语义细节密度、事实充分性或知识价值。",
     "empty_body": 0,
-    "empty_frontmatter_values": 6,
+    "empty_frontmatter_values": 16,
     "missing_sections": 0,
     "text_corruption": 0,
     "title_format_issues": 0,
@@ -610,7 +725,7 @@
     "english_headings": 0,
     "placeholder_content": 0,
     "fm_body_verify_conflict": 0,
-    "total_files": 6,
-    "total_findings": 6
+    "total_files": 16,
+    "total_findings": 16
   }
 }

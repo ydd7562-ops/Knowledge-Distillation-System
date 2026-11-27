@@ -1,7 +1,7 @@
 # Relation Index v2.1
 # generated: 2026-11-27
-# total: 20
-# sources: {'explicit': 16, 'inferred_by_rule': 4}
+# total: 28
+# sources: {'explicit': 24, 'inferred_by_rule': 4}
 
 - source: persons/daniel-wilson.md
   source_type: person
@@ -217,6 +217,114 @@
   note: from claim-registry.supported_by
   evidence: 'claim-registry.supported_by: CLM-0006 -> persons/daniel-wilson.md'
   evidence_ref: *id006
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: places/mohenjo-daro.md
+  source_type: place
+  target: claim/CLM-0010
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: CLM-0010 -> places/mohenjo-daro.md'
+  evidence_ref: &id007
+    doc_id: 2026-design-history-ch02-early-civilizations
+    source_span: working-copy.md 相关行；见卡片 3.1 证据行
+    quote_id: e01
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/CLM-0010
+  source_type: claim
+  target: places/mohenjo-daro.md
+  target_type: place
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: CLM-0010 -> places/mohenjo-daro.md'
+  evidence_ref: *id007
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: events/discovery-of-tutankhamen-tomb.md
+  source_type: event
+  target: claim/CLM-0012
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: CLM-0012 -> events/discovery-of-tutankhamen-tomb.md'
+  evidence_ref: &id008
+    doc_id: 2026-design-history-ch02-early-civilizations
+    source_span: working-copy.md 相关行；见卡片 3.1 证据行
+    quote_id: e01
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/CLM-0012
+  source_type: claim
+  target: events/discovery-of-tutankhamen-tomb.md
+  target_type: event
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: CLM-0012 -> events/discovery-of-tutankhamen-tomb.md'
+  evidence_ref: *id008
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: procedures/faience-glazing-process.md
+  source_type: procedure
+  target: claim/CLM-0013
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: CLM-0013 -> procedures/faience-glazing-process.md'
+  evidence_ref: &id009
+    doc_id: 2026-design-history-ch02-early-civilizations
+    source_span: working-copy.md 相关行；见卡片 3.1 证据行
+    quote_id: e01
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/CLM-0013
+  source_type: claim
+  target: procedures/faience-glazing-process.md
+  target_type: procedure
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: CLM-0013 -> procedures/faience-glazing-process.md'
+  evidence_ref: *id009
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: procedures/phoenician-shipbuilding-method.md
+  source_type: procedure
+  target: claim/CLM-0014
+  target_type: claim
+  relation_type: supports_claim
+  note: from claim-registry
+  evidence: 'claim-registry.supported_by: CLM-0014 -> procedures/phoenician-shipbuilding-method.md'
+  evidence_ref: &id010
+    doc_id: 2026-design-history-ch02-early-civilizations
+    source_span: working-copy.md 相关行；见卡片 3.1 证据行
+    quote_id: e01
+  confidence: high
+  relation_source: explicit
+  bidirectional_required: false
+  review_status: auto_validated
+- source: claim/CLM-0014
+  source_type: claim
+  target: procedures/phoenician-shipbuilding-method.md
+  target_type: procedure
+  relation_type: supported_by
+  note: from claim-registry.supported_by
+  evidence: 'claim-registry.supported_by: CLM-0014 -> procedures/phoenician-shipbuilding-method.md'
+  evidence_ref: *id010
   confidence: high
   relation_source: explicit
   bidirectional_required: false

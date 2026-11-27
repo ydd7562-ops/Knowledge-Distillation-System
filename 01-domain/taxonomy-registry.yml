@@ -97,17 +97,16 @@ types:
     axis: 这个地点在研究中被当作什么空间单位？
     decision_question: 你要回答的是「在哪」吗？
     sub_types:
-      - archaeological_site
       - city
       - geographical_region
       - other
+      - archaeological_site
     sub_type_questions:
       archaeological_site: 它是因为考古发现或遗址身份而被指认的地点吗？
       city: 它是以城市为单位的地点吗？
       geographical_region: 它是跨城市或跨政区的地区吗？
       other: 是可指认的地点，但不属于以上空间单位吗？
-    designed_sub_types:
-      - archaeological_site
+    designed_sub_types: []
 
   polity:
     directory: polities
@@ -116,10 +115,10 @@ types:
     decision_question: 它是否有可指认的统治结构与领土？
     sub_types:
       - state
+      - other
       - empire
       - dynasty
       - city_state
-      - other
     sub_type_questions:
       state: 它是否对固定领土主张最高统治权，且不称帝、不以城邦为单位？
       empire: 它是否由多个被征服或臣属的政治体构成，并有一个中心统治者？
@@ -128,9 +127,6 @@ types:
       other: 有可指认的统治结构与领土，但不属于以上形态吗？
     designed_sub_types:
       - state
-      - empire
-      - dynasty
-      - city_state
 
   work:
     directory: works
@@ -147,13 +143,12 @@ types:
     axis: 这座建筑主要用来做什么？
     decision_question: 它是可进入、承载使用空间的构筑物本身吗？
     sub_types:
-      - dwelling
       - other
+      - dwelling
     sub_type_questions:
       dwelling: 它主要用于居住吗？
       other: 有明确用途，但不属于居住吗？
-    designed_sub_types:
-      - dwelling
+    designed_sub_types: []
 
   publication:
     directory: publications
@@ -238,11 +233,11 @@ types:
     decision_question: 它能填进「怎么做 X」这个句子吗？
     sub_types:
       - manufacturing
-      - design_method
-      - process
       - workflow
       - analytical_method
       - other
+      - design_method
+      - process
     sub_type_questions:
       manufacturing: 它是材料转化与成型的制作工艺吗？
       design_method: 它是设计过程中的方法吗？
@@ -251,8 +246,6 @@ types:
       analytical_method: 它是用于分析材料或图像的方法吗？
       other: 是可复用做法，但不属于以上操作问题吗？
     designed_sub_types:
-      - design_method
-      - process
       - workflow
       - analytical_method
 
@@ -265,10 +258,10 @@ types:
       - exhibition
       - conference
       - publication_event
-      - discovery
       - experiment
       - movement
       - other
+      - discovery
     sub_type_questions:
       exhibition: 它是公开陈列作品或物品的活动吗？
       conference: 它是以会议形式集中发生的交流活动吗？
@@ -281,7 +274,6 @@ types:
       - exhibition
       - conference
       - publication_event
-      - discovery
       - experiment
       - movement
 

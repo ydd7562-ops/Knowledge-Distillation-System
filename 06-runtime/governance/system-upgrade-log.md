@@ -158,3 +158,62 @@ R1–R7、R9 均因缺少对应类型的卡片而无法实测，如实标「待�
 - DB-EV-0001：26 张历史卡已定位（PNP-KU 18 + INFO-KU 8），其 `source_file` 仍不在磁盘，**维持 open**，状态说明改为「已定位、证据链仍缺失」。
 - `ADAPTATION.md` §五 5 项已给出结论（1 项采纳、4 项挂起并写明触发条件）；`body-template.md` 的 `## 验证状态` 节已在上一轮同步移除。
 - 发现层：6 KU < 20 门槛，**未触发**，不预造 Topic / Theme / Dimension / Domain 节点，不建 `type-candidates.md`。
+
+## 2026-11-27 · 第 2 章摄入 + 第 4 步第二轮
+
+### B · 独立性分组裁决（第二份材料触发）
+
+**事实**：第 2 章是《世界设计史》第 2 章，第 1 章是同书第 1 章；`working-copy.md` L220「正如第一章所提到的那样」是显式跨章互文；第 1 章 6 张卡的对象在本章全部未复现。
+
+**判据**：`04-knowledge/structure/taxonomy/other-pool.yml` 的 `independent_source_def`——「不同的 `sources[].ref` 计为不同独立来源；同一 `ref` 的不同 `locator` 只算一个」。
+
+**裁决**：**两个 `doc_id` ≠ 两个独立来源**。本章属同一 `ref`（同书）的不同 `locator`，`independence_group` 与第 1 章同组。
+
+**落地**：
+
+1. `independence_group` 的赋值口径：同一部著作（同书名、同作者、同版次）的任一章节，无论 `doc_id` 是否相同，一律同一组；`doc_id` 只解决「哪份文件」，不解决「独不独立」。
+2. **第 1 章的 8 条单源关系不因本章升级为多源。** 单源政策待决项维持，**触发条件改为**：出现与《世界设计史》不同 `ref` 的独立来源。
+3. L220 的绳文陶器装饰法与第 1 章 L110 是对**同一事实**的第二次表述，登记为跨章互文，**不计为独立旁证**。
+
+### C · 35 条 `designed_sub_types` 裁决：8 条被证实并清偿
+
+16 张真卡复核后：**被证实 8 条 / 仍无支撑 27 条 / 需修订 0 / 应删除 0**。
+
+被证实的 8 条已从 `taxonomy-registry.yml` 的 `designed_sub_types` 移除，`sub_types` 与 `sub_type_questions` 保留（它们是合法枚举值，只是不再欠债）：
+
+| 值 | 证实卡 | 证据 |
+|---|---|---|
+| `polity.city_state` | sumerian-city-states | （e01） |
+| `polity.dynasty` | egyptian-dynasties | （e01） |
+| `polity.empire` | persian-empire | （e01） |
+| `place.archaeological_site` | mohenjo-daro | （e01） |
+| `architecture.dwelling` | neolithic-dwelling | （e01） |
+| `event.discovery` | discovery-of-tutankhamen-tomb | （e01） |
+| `procedure.process` | faience-glazing-process | （e01）（e02） |
+| `procedure.design_method` | phoenician-shipbuilding-method | （e02） |
+
+`designed_sub_types` 总数 35 → **27**。`audit_taxonomy_debt.py` 契约缺项 0。
+
+**没有因「无支撑」删除任何值**；27 条的判据仍可操作，只是缺卡。
+
+### D2 · R8 双通裁决
+
+第 2 章四例实测：范铸法（双通→procedure）、泥条盘筑法（单通→term）、彩陶两道工序（双通→procedure）、《考工记》（双通且跨三层→publication）。
+
+**条款已写入 `01-domain/taxonomy-registry.md` 第四节 R8**「双通时的裁决顺序」：① 材料给步骤序列 → procedure；② 只作名称/分类指认 → term；③ 仍无法收敛 → 类型层待定池 6.2；④ 跨层对象先判本体。
+
+**没有通过改卡片 `sub_type` 绕过规则**：范铸法与《考工记》维持 `candidate`，未建卡。
+
+### E · ADAPTATION §五 五项复裁决
+
+| # | 结论 | 要点 |
+|---|---|---|
+| 1 `claim_scope` | **不采纳** | 解释性断言由 `claim_type`（interpretive/contested）承担，证据行只回答「哪句话」 |
+| 2 独立性分组 | **采纳口径，不加字段** | 见本节 B；`source_count` 仍是条目数 |
+| 3 `accessed_date` | **采纳并已写入 `fields.md` 1.2** | `sources[]` 含 URL 时必填；非网页来源不适用 |
+| 4 对象级四问入 Skill | **仍挂起** | 本章 20 候选全走四问，无漏判；新触发条件＝一次因未走四问的撤卡返工 |
+| 5 组合合证 | **不采纳独立文件** | 本章争议属单段内 contested_claim；重建条件＝需 3 条以上异源证据合并 |
+
+### F · 发现层
+
+16 KU < 20，**未触发**，差 4 张。不预造 Topic / Theme / Dimension / Domain，不建 `type-candidates.md`。

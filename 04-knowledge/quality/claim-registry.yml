@@ -1,4 +1,4 @@
-# total: 6
+# total: 16
 # 断言表。total 必须与下方 `- claim_id:` 条目数一致，由 scripts/audit_rule_drift.py 校验。
 # 每条 claim 只绑定一个来源跨度；不支持逐字证据的断言不写在这里。
 # statement_en 为 statement_zh 的 Agent 直译，标 translation_status，不冒充来源原语。
@@ -103,6 +103,176 @@
   supports: []
   supported_by:
     - 04-knowledge/units/persons/daniel-wilson.md
+  evidence_status: source_backed
+  needs_evidence: false
+  created: 2026-11-27
+
+- claim_id: CLM-0007
+  ku_path: 04-knowledge/units/polities/sumerian-city-states.md
+  claim_type: factual_claim
+  statement_zh: "苏美尔文明由大约 12 个城邦组成，每个城邦各有神庙，供奉其保护神、祭司和国王。"
+  statement_en: "The Sumerian civilization consisted of about twelve city-states, each with its own temple to its patron deity, priests and king."
+  translation_status: agent_translated_from_zh
+  source:
+    doc_id: 2026-design-history-ch02-early-civilizations
+    source_span: "working-copy.md 相关行；见卡片 3.1 证据行"
+    quote_id: e01
+  supports: []
+  supported_by:
+    - 04-knowledge/units/polities/sumerian-city-states.md
+  evidence_status: source_backed
+  needs_evidence: false
+  created: 2026-11-27
+
+- claim_id: CLM-0008
+  ku_path: 04-knowledge/units/polities/egyptian-dynasties.md
+  claim_type: factual_claim
+  statement_zh: "埃及没有类似苏美尔的城邦体制，其农村公社经过几个阶段的演变，凝聚形成单一的埃及王朝。"
+  statement_en: "Egypt had no city-state system like Sumer's; its rural communities coalesced over several stages into a single Egyptian dynastic state."
+  translation_status: agent_translated_from_zh
+  source:
+    doc_id: 2026-design-history-ch02-early-civilizations
+    source_span: "working-copy.md 相关行；见卡片 3.1 证据行"
+    quote_id: e01
+  supports: []
+  supported_by:
+    - 04-knowledge/units/polities/egyptian-dynasties.md
+  evidence_status: source_backed
+  needs_evidence: false
+  created: 2026-11-27
+
+- claim_id: CLM-0009
+  ku_path: 04-knowledge/units/polities/persian-empire.md
+  claim_type: factual_claim
+  statement_zh: "公元前 539 年，居鲁士大帝发动战争，波斯人征服了巴比伦。"
+  statement_en: "In 539 BCE Cyrus the Great launched war and the Persians conquered Babylon."
+  translation_status: agent_translated_from_zh
+  source:
+    doc_id: 2026-design-history-ch02-early-civilizations
+    source_span: "working-copy.md 相关行；见卡片 3.1 证据行"
+    quote_id: e01
+  supports: []
+  supported_by:
+    - 04-knowledge/units/polities/persian-empire.md
+  evidence_status: source_backed
+  needs_evidence: false
+  created: 2026-11-27
+
+- claim_id: CLM-0010
+  ku_path: 04-knowledge/units/places/mohenjo-daro.md
+  claim_type: factual_claim
+  statement_zh: "摩亨佐达罗的布局基于街道路网，确定了大量公共建筑、设施、住宅建筑以及一个大型市场的位置。"
+  statement_en: "Mohenjo-Daro's layout was based on a street grid that fixed the positions of numerous public buildings, facilities, houses and a large market."
+  translation_status: agent_translated_from_zh
+  source:
+    doc_id: 2026-design-history-ch02-early-civilizations
+    source_span: "working-copy.md 相关行；见卡片 3.1 证据行"
+    quote_id: e01
+  supports: []
+  supported_by:
+    - 04-knowledge/units/places/mohenjo-daro.md
+  evidence_status: source_backed
+  needs_evidence: false
+  created: 2026-11-27
+
+- claim_id: CLM-0011
+  ku_path: 04-knowledge/units/architectures/neolithic-dwelling.md
+  claim_type: factual_claim
+  statement_zh: "早在新石器时期建造的民居中就发现了这种固定的长凳。"
+  statement_en: "Fixed benches of this kind have been found in dwellings built as early as the Neolithic."
+  translation_status: agent_translated_from_zh
+  source:
+    doc_id: 2026-design-history-ch02-early-civilizations
+    source_span: "working-copy.md 相关行；见卡片 3.1 证据行"
+    quote_id: e01
+  supports: []
+  supported_by:
+    - 04-knowledge/units/architectures/neolithic-dwelling.md
+  evidence_status: source_backed
+  needs_evidence: false
+  created: 2026-11-27
+
+- claim_id: CLM-0012
+  ku_path: 04-knowledge/units/events/discovery-of-tutankhamen-tomb.md
+  claim_type: factual_claim
+  statement_zh: "1922 年发现的图坦卡蒙陵墓中满是家具和其他物品。"
+  statement_en: "Tutankhamen's tomb, discovered in 1922, was full of furniture and other objects."
+  translation_status: agent_translated_from_zh
+  source:
+    doc_id: 2026-design-history-ch02-early-civilizations
+    source_span: "working-copy.md 相关行；见卡片 3.1 证据行"
+    quote_id: e01
+  supports: []
+  supported_by:
+    - 04-knowledge/units/events/discovery-of-tutankhamen-tomb.md
+  evidence_status: source_backed
+  needs_evidence: false
+  created: 2026-11-27
+
+- claim_id: CLM-0013
+  ku_path: 04-knowledge/units/procedures/faience-glazing-process.md
+  claim_type: factual_claim
+  statement_zh: "彩陶需要制陶和上釉两道工序，由精于不同工序的工匠合作完成。"
+  statement_en: "Painted pottery required two processes, potting and glazing, carried out cooperatively by craftsmen skilled in different stages."
+  translation_status: agent_translated_from_zh
+  source:
+    doc_id: 2026-design-history-ch02-early-civilizations
+    source_span: "working-copy.md 相关行；见卡片 3.1 证据行"
+    quote_id: e01
+  supports: []
+  supported_by:
+    - 04-knowledge/units/procedures/faience-glazing-process.md
+  evidence_status: source_backed
+  needs_evidence: false
+  created: 2026-11-27
+
+- claim_id: CLM-0014
+  ku_path: 04-knowledge/units/procedures/phoenician-shipbuilding-method.md
+  claim_type: factual_claim
+  statement_zh: "造船的发展需要一种与制作陶壶或手工工具工匠不同的设计方式，还需要机械知识。"
+  statement_en: "Shipbuilding required a design approach different from that of potters or toolmakers, and it also required mechanical knowledge."
+  translation_status: agent_translated_from_zh
+  source:
+    doc_id: 2026-design-history-ch02-early-civilizations
+    source_span: "working-copy.md 相关行；见卡片 3.1 证据行"
+    quote_id: e01
+  supports: []
+  supported_by:
+    - 04-knowledge/units/procedures/phoenician-shipbuilding-method.md
+  evidence_status: source_backed
+  needs_evidence: false
+  created: 2026-11-27
+
+- claim_id: CLM-0015
+  ku_path: 04-knowledge/units/archives/cuneiform-tablet.md
+  claim_type: factual_claim
+  statement_zh: "这些泥板文书的主要内容是关于商业或行政事务，也有学校用它来进行简单书写符号和单词练习。"
+  statement_en: "The tablets deal mainly with commercial or administrative matters, and some schools used them for exercises in simple signs and words."
+  translation_status: agent_translated_from_zh
+  source:
+    doc_id: 2026-design-history-ch02-early-civilizations
+    source_span: "working-copy.md 相关行；见卡片 3.1 证据行"
+    quote_id: e01
+  supports: []
+  supported_by:
+    - 04-knowledge/units/archives/cuneiform-tablet.md
+  evidence_status: source_backed
+  needs_evidence: false
+  created: 2026-11-27
+
+- claim_id: CLM-0016
+  ku_path: 04-knowledge/units/archives/oracle-bone-inscriptions.md
+  claim_type: factual_claim
+  statement_zh: "甲骨卜辞是刻在兽骨和龟甲上用来占卜的文辞，起源于大约公元前 1200 年。"
+  statement_en: "Oracle bone inscriptions are divinatory texts carved on animal bones and turtle plastrons, dating from about 1200 BCE."
+  translation_status: agent_translated_from_zh
+  source:
+    doc_id: 2026-design-history-ch02-early-civilizations
+    source_span: "working-copy.md 相关行；见卡片 3.1 证据行"
+    quote_id: e01
+  supports: []
+  supported_by:
+    - 04-knowledge/units/archives/oracle-bone-inscriptions.md
   evidence_status: source_backed
   needs_evidence: false
   created: 2026-11-27

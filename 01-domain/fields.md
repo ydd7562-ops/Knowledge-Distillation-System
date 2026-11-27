@@ -62,6 +62,7 @@
 |---|---|---|---|
 | `language_original` | field-contract §二 | YAML 头 | 与 `name_original` **成对出现**；`name_original` 不出现时它也不出现 |
 | `translation_note` | field-contract §二 | YAML 头 | 仅在**发生转写或译名裁决**时出现；未发生则整段不出现 |
+| `accessed_date` | 本文件；条目级附加于 `sources[]` | `sources[]` 条目内 | **仅当该来源是网页时必填**，写法为 `YYYY-MM-DD` 或来源原文的访问日期写法；非网页来源（书籍、扫描件、转换件）不适用，整段不出现 |
 
 `name_original` 本身已列入 1.1（条件必填）。这两项与它互相绑定，但各自独立判断出现与否。
 
