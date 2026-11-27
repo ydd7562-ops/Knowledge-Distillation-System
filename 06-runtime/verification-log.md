@@ -29,3 +29,13 @@
 | 状态 | **维持 open**，状态说明由「未定位」改为「已定位、证据链仍缺失」 |
 
 **未做的事**：未修改 26 张历史卡、未补造来源文件、未臆造可复核结论。
+
+### name_en 修正 · 跳过条件解除（2026-11-27）
+
+| 项 | 内容 |
+|---|---|
+| 对象 | `04-knowledge/units/archives/book-of-the-dead.md`、`04-knowledge/units/persons/tutankhamen.md` |
+| 变更 | `name_en` 由「不适用」改为材料括号内的 `Book of the Dead` / `Tutankhamen` |
+| 连带影响 | `_evidence_policy.SKIPPED_UNKNOWN_NAME` 的跳过条件对这两张卡**已解除**，4 个 collector 下次会实际发起检索 |
+| 本轮处置 | **未重跑检索**，避免引入新证据、改动 health；两张卡的验证状态维持原样 |
+| 后续 | 列入后续验证批次；届时若仍 `no_search_results` 或误配实体，按既有口径记 blocked，不改名、不编检索词 |

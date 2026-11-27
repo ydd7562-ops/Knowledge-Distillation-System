@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-27T19:16:12",
+  "timestamp": "2026-11-27T19:28:11",
   "rule_authority": {
     "agents_dir_exists": true,
     "agents_settings_exists": true,
@@ -540,7 +540,7 @@
           "知识元总数": 20,
           "claim 数": 20,
           "relation 数": 28,
-          "structural_health": 118,
+          "structural_health": 120,
           "traceability": 15
         }
       },

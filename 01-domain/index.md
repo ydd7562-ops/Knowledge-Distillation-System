@@ -4,16 +4,16 @@
 
 ## 一、当前领域状态
 
-**未实例化（uninstantiated）**。本框架不预设学科；在填写 `domain-profile.md` 之前，不要建立正式 Dimension 或 Theme。
+**已填写领域范围声明，但层级仍未实例化**。本框架不预设学科；`domain-profile.md` 只声明研究范围与核心问题，不等于建立了层级。正式 Dimension / Theme / Domain 仍须经发现层语义审查与 `build-hierarchy` / `evolve-hierarchy` 建立。
 
 | 项 | 当前值 |
 |---|---|
-| 领域名称 | 未填写 |
-| `domain_slug` | 未填写 |
-| 核心研究对象 | 未填写 |
-| 当前 hierarchy | 未建立 |
+| 领域名称 | 设计史 |
+| `domain_slug` | `design-history` |
+| 核心研究对象 | 人造物的设计、制作与使用，及其在文明史中的演变 |
+| 当前 hierarchy | **未建立正式节点**（仅 3 个 pending Topic 候选，`apply_permitted: false`） |
 | 基础类型覆盖 | 8/8（类型已定义，尚无数据） |
-| Level 2 维度 | 未定义（由知识积累后涌现） |
+| Level 2 维度 | 未定义（本轮已审查，未归纳） |
 
 ## 二、配置文件
 

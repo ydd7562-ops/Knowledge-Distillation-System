@@ -1,7 +1,7 @@
 # 遗留项定性 · 唯一机读来源
 #
 # 这张表是「悬着但没说清等什么」的条目的单源事实。两份渲染从它取数：
-#   1. human 版：06-runtime/governance/system-upgrade-log.md 的「### 5 · 六条遗留正式定性」
+#   1. human 版：06-runtime/governance/system-upgrade-log.md 的「### 5 · 七条遗留正式定性」
 #   2. derived 版：governance-backlog.md 的静态段（由 generate_governance_backlog.py 渲染）
 # tests/test_deferred_items_single_source.py 断言两份渲染与本文不 diverge。
 #

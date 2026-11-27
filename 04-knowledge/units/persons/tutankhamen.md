@@ -1,7 +1,7 @@
 ---
 title: "图坦卡蒙（Tutankhamen）"
-name_en: "不适用"
-translation_note: "材料仅给中文名称、未给英文名，按 01-domain/fields.md 1.1 记为「不适用」，不转写；title 括号内为目录显示名，非来源原文。依据见 sources。"
+name_en: "Tutankhamen"
+translation_note: "材料 working-copy.md 第 121 行括号内给出英文名，按 01-domain/fields.md 1.1 登记，不转写；title 括号内即来源原文，不是目录显示名。依据见 sources。"
 type: person
 sub_type: other
 sources:
@@ -38,3 +38,10 @@ created: 2026-11-27
 ### 关系判读说明
 
 判读结论：暂缓建立关系。理由：其陵墓的发现有独立卡（events/discovery-of-tutankhamen-tomb.md），但受控词表缺少「陵墓属于某人」类谓词。指向：无。
+
+### 文本层复核注记
+
+PDF 文本层此处为「法老图坦卡蒙 
+（Tutankhamen ）」（括号内外有空格）与「公元前1333一」（OCR 把 `—` 识别成 `一`）；工作副本做了断行合并与字形归一。内容已核对命中，字符不完全逐字。
+
+依据 `02-sources/2026-design-history-ch02-early-civilizations/source.md` §四「引用时若两者不一致，以 PDF 为准」。结论：e01 按工作副本逐字引用，`source_backed` 维持；但本卡相对本批另 3 张存在**已知归一化差异**，回 PDF 复核时按归一化口径比对。

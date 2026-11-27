@@ -1,7 +1,7 @@
 ---
 title: "《死亡之书》卷轴（Book of the Dead）"
-name_en: "不适用"
-translation_note: "材料仅给中文名称、未给英文名，按 01-domain/fields.md 1.1 记为「不适用」，不转写；title 括号内为目录显示名，非来源原文。依据见 sources。"
+name_en: "Book of the Dead"
+translation_note: "材料 working-copy.md 第 111 行括号内给出英文名，按 01-domain/fields.md 1.1 登记，不转写；title 括号内即来源原文，不是目录显示名。依据见 sources。"
 type: archive
 sub_type: manuscript
 sources:
