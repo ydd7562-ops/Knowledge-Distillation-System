@@ -1,0 +1,754 @@
+{
+  "timestamp": "2026-11-27T19:28:11",
+  "rule_authority": {
+    "agents_dir_exists": true,
+    "agents_settings_exists": true,
+    "codex_hooks_exists": true,
+    "claude_entry_exists": true,
+    "claude_settings_exists": true,
+    "claude_skill_adapters_exist": true,
+    "agent_guard_exists": true,
+    "adapter_issues": [
+      "missing Claude Skill adapter: system-upgrade",
+      "missing Claude Skill adapter: audit-confidence",
+      "missing Claude Skill adapter: lint",
+      "missing Claude Skill adapter: evolve-hierarchy",
+      "missing Claude Skill adapter: retrospect",
+      "missing Claude Skill adapter: encoding-check",
+      "missing Claude Skill adapter: read-full",
+      "missing Claude Skill adapter: system-review",
+      "missing Claude Skill adapter: knowledge-graph"
+    ],
+    "legacy_references": 0
+  },
+  "summary": {
+    "total_units": 20,
+    "type_coverage": "9/12",
+    "base_type_coverage": "9/12",
+    "structure_node_coverage": "0/4",
+    "deprecated_type_drift": 0,
+    "hierarchy_version": "missing"
+  },
+  "structure_node_counts": {
+    "domains": 0,
+    "dimensions": 0,
+    "themes": 0,
+    "topics": 0
+  },
+  "structure_node_type_issues": [],
+  "hierarchy_structure_issues": [],
+  "hierarchy_assignment": {
+    "total_units": 20,
+    "complete_assignments": 0,
+    "units_missing_any_assignment": 20,
+    "field_coverage": {
+      "primary_domain": "0/20",
+      "primary_dimension": "0/20",
+      "primary_theme": "0/20",
+      "topic_memberships": "0/20"
+    }
+  },
+  "counts_by_type": {
+    "persons": 4,
+    "families": 0,
+    "institutions": 0,
+    "places": 1,
+    "polities": 3,
+    "works": 0,
+    "architectures": 1,
+    "publications": 1,
+    "archives": 3,
+    "terms": 2,
+    "procedures": 4,
+    "events": 1
+  },
+  "required_field_missing": {
+    "title": [],
+    "name_en": [],
+    "type": [],
+    "sub_type": [],
+    "sources": [],
+    "created": []
+  },
+  "written_back_field_missing": {
+    "confidence": [
+      "04-knowledge/units/persons/daniel-wilson.md",
+      "04-knowledge/units/persons/jurgensen-thomsen.md",
+      "04-knowledge/units/persons/tutankhamen.md",
+      "04-knowledge/units/places/mohenjo-daro.md",
+      "04-knowledge/units/polities/egyptian-dynasties.md",
+      "04-knowledge/units/polities/persian-empire.md",
+      "04-knowledge/units/polities/sumerian-city-states.md",
+      "04-knowledge/units/architectures/neolithic-dwelling.md",
+      "04-knowledge/units/publications/artificers-record.md",
+      "04-knowledge/units/archives/book-of-the-dead.md",
+      "04-knowledge/units/archives/cuneiform-tablet.md",
+      "04-knowledge/units/archives/oracle-bone-inscriptions.md",
+      "04-knowledge/units/terms/oldowan-culture.md",
+      "04-knowledge/units/terms/three-age-system.md",
+      "04-knowledge/units/procedures/faience-glazing-process.md",
+      "04-knowledge/units/procedures/levallois-technique.md",
+      "04-knowledge/units/procedures/phoenician-shipbuilding-method.md",
+      "04-knowledge/units/procedures/piece-mold-casting.md",
+      "04-knowledge/units/events/discovery-of-tutankhamen-tomb.md"
+    ],
+    "consensus": [
+      "04-knowledge/units/persons/daniel-wilson.md",
+      "04-knowledge/units/persons/jurgensen-thomsen.md",
+      "04-knowledge/units/persons/tutankhamen.md",
+      "04-knowledge/units/places/mohenjo-daro.md",
+      "04-knowledge/units/polities/egyptian-dynasties.md",
+      "04-knowledge/units/polities/persian-empire.md",
+      "04-knowledge/units/polities/sumerian-city-states.md",
+      "04-knowledge/units/architectures/neolithic-dwelling.md",
+      "04-knowledge/units/publications/artificers-record.md",
+      "04-knowledge/units/archives/book-of-the-dead.md",
+      "04-knowledge/units/archives/cuneiform-tablet.md",
+      "04-knowledge/units/archives/oracle-bone-inscriptions.md",
+      "04-knowledge/units/terms/oldowan-culture.md",
+      "04-knowledge/units/terms/three-age-system.md",
+      "04-knowledge/units/procedures/faience-glazing-process.md",
+      "04-knowledge/units/procedures/levallois-technique.md",
+      "04-knowledge/units/procedures/phoenician-shipbuilding-method.md",
+      "04-knowledge/units/procedures/piece-mold-casting.md",
+      "04-knowledge/units/events/discovery-of-tutankhamen-tomb.md"
+    ],
+    "updated": [
+      "04-knowledge/units/persons/daniel-wilson.md",
+      "04-knowledge/units/persons/jurgensen-thomsen.md",
+      "04-knowledge/units/persons/tutankhamen.md",
+      "04-knowledge/units/places/mohenjo-daro.md",
+      "04-knowledge/units/polities/egyptian-dynasties.md",
+      "04-knowledge/units/polities/persian-empire.md",
+      "04-knowledge/units/polities/sumerian-city-states.md",
+      "04-knowledge/units/architectures/neolithic-dwelling.md",
+      "04-knowledge/units/publications/artificers-record.md",
+      "04-knowledge/units/archives/book-of-the-dead.md",
+      "04-knowledge/units/archives/cuneiform-tablet.md",
+      "04-knowledge/units/archives/oracle-bone-inscriptions.md",
+      "04-knowledge/units/terms/oldowan-culture.md",
+      "04-knowledge/units/terms/three-age-system.md",
+      "04-knowledge/units/procedures/faience-glazing-process.md",
+      "04-knowledge/units/procedures/levallois-technique.md",
+      "04-knowledge/units/procedures/phoenician-shipbuilding-method.md",
+      "04-knowledge/units/procedures/piece-mold-casting.md",
+      "04-knowledge/units/events/discovery-of-tutankhamen-tomb.md"
+    ],
+    "last_verified": [
+      "04-knowledge/units/persons/daniel-wilson.md",
+      "04-knowledge/units/persons/jurgensen-thomsen.md",
+      "04-knowledge/units/persons/tutankhamen.md",
+      "04-knowledge/units/places/mohenjo-daro.md",
+      "04-knowledge/units/polities/egyptian-dynasties.md",
+      "04-knowledge/units/polities/persian-empire.md",
+      "04-knowledge/units/polities/sumerian-city-states.md",
+      "04-knowledge/units/architectures/neolithic-dwelling.md",
+      "04-knowledge/units/publications/artificers-record.md",
+      "04-knowledge/units/archives/book-of-the-dead.md",
+      "04-knowledge/units/archives/cuneiform-tablet.md",
+      "04-knowledge/units/archives/oracle-bone-inscriptions.md",
+      "04-knowledge/units/terms/oldowan-culture.md",
+      "04-knowledge/units/terms/three-age-system.md",
+      "04-knowledge/units/procedures/faience-glazing-process.md",
+      "04-knowledge/units/procedures/levallois-technique.md",
+      "04-knowledge/units/procedures/phoenician-shipbuilding-method.md",
+      "04-knowledge/units/procedures/piece-mold-casting.md",
+      "04-knowledge/units/events/discovery-of-tutankhamen-tomb.md"
+    ],
+    "version": [
+      "04-knowledge/units/persons/daniel-wilson.md",
+      "04-knowledge/units/persons/jurgensen-thomsen.md",
+      "04-knowledge/units/persons/tutankhamen.md",
+      "04-knowledge/units/places/mohenjo-daro.md",
+      "04-knowledge/units/polities/egyptian-dynasties.md",
+      "04-knowledge/units/polities/persian-empire.md",
+      "04-knowledge/units/polities/sumerian-city-states.md",
+      "04-knowledge/units/architectures/neolithic-dwelling.md",
+      "04-knowledge/units/publications/artificers-record.md",
+      "04-knowledge/units/archives/book-of-the-dead.md",
+      "04-knowledge/units/archives/cuneiform-tablet.md",
+      "04-knowledge/units/archives/oracle-bone-inscriptions.md",
+      "04-knowledge/units/terms/oldowan-culture.md",
+      "04-knowledge/units/terms/three-age-system.md",
+      "04-knowledge/units/procedures/faience-glazing-process.md",
+      "04-knowledge/units/procedures/levallois-technique.md",
+      "04-knowledge/units/procedures/phoenician-shipbuilding-method.md",
+      "04-knowledge/units/procedures/piece-mold-casting.md",
+      "04-knowledge/units/events/discovery-of-tutankhamen-tomb.md"
+    ]
+  },
+  "recommended_field_missing": {
+    "tags": [
+      "04-knowledge/units/persons/daniel-wilson.md",
+      "04-knowledge/units/persons/jurgensen-thomsen.md",
+      "04-knowledge/units/persons/louis-leakey.md",
+      "04-knowledge/units/persons/tutankhamen.md",
+      "04-knowledge/units/places/mohenjo-daro.md",
+      "04-knowledge/units/polities/egyptian-dynasties.md",
+      "04-knowledge/units/polities/persian-empire.md",
+      "04-knowledge/units/polities/sumerian-city-states.md",
+      "04-knowledge/units/architectures/neolithic-dwelling.md",
+      "04-knowledge/units/publications/artificers-record.md",
+      "04-knowledge/units/archives/book-of-the-dead.md",
+      "04-knowledge/units/archives/cuneiform-tablet.md",
+      "04-knowledge/units/archives/oracle-bone-inscriptions.md",
+      "04-knowledge/units/terms/oldowan-culture.md",
+      "04-knowledge/units/terms/three-age-system.md",
+      "04-knowledge/units/procedures/faience-glazing-process.md",
+      "04-knowledge/units/procedures/levallois-technique.md",
+      "04-knowledge/units/procedures/phoenician-shipbuilding-method.md",
+      "04-knowledge/units/procedures/piece-mold-casting.md",
+      "04-knowledge/units/events/discovery-of-tutankhamen-tomb.md"
+    ],
+    "evidence_status": [
+      "04-knowledge/units/persons/daniel-wilson.md",
+      "04-knowledge/units/persons/jurgensen-thomsen.md",
+      "04-knowledge/units/persons/tutankhamen.md",
+      "04-knowledge/units/places/mohenjo-daro.md",
+      "04-knowledge/units/polities/egyptian-dynasties.md",
+      "04-knowledge/units/polities/persian-empire.md",
+      "04-knowledge/units/polities/sumerian-city-states.md",
+      "04-knowledge/units/architectures/neolithic-dwelling.md",
+      "04-knowledge/units/publications/artificers-record.md",
+      "04-knowledge/units/archives/book-of-the-dead.md",
+      "04-knowledge/units/archives/cuneiform-tablet.md",
+      "04-knowledge/units/archives/oracle-bone-inscriptions.md",
+      "04-knowledge/units/terms/oldowan-culture.md",
+      "04-knowledge/units/terms/three-age-system.md",
+      "04-knowledge/units/procedures/faience-glazing-process.md",
+      "04-knowledge/units/procedures/levallois-technique.md",
+      "04-knowledge/units/procedures/phoenician-shipbuilding-method.md",
+      "04-knowledge/units/procedures/piece-mold-casting.md",
+      "04-knowledge/units/events/discovery-of-tutankhamen-tomb.md"
+    ]
+  },
+  "recommended_field_missing_by_type": {
+    "persons": {
+      "tags": 4,
+      "evidence_status": 3
+    },
+    "places": {
+      "tags": 1,
+      "evidence_status": 1
+    },
+    "polities": {
+      "tags": 3,
+      "evidence_status": 3
+    },
+    "architectures": {
+      "tags": 1,
+      "evidence_status": 1
+    },
+    "publications": {
+      "tags": 1,
+      "evidence_status": 1
+    },
+    "archives": {
+      "tags": 3,
+      "evidence_status": 3
+    },
+    "terms": {
+      "tags": 2,
+      "evidence_status": 2
+    },
+    "procedures": {
+      "tags": 4,
+      "evidence_status": 4
+    },
+    "events": {
+      "tags": 1,
+      "evidence_status": 1
+    }
+  },
+  "frontmatter_missing": [],
+  "frontmatter_malformed": [],
+  "body_only_field_issues": [],
+  "type_mismatches": [],
+  "invalid_enums": {
+    "invalid_confidence": [],
+    "invalid_consensus": []
+  },
+  "verification_semantic_issues": {
+    "l7_high_confidence": [],
+    "source_count_1_high_confidence": [],
+    "confirmed_without_external_or_multisource": [],
+    "body_status_frontmatter_conflict": [],
+    "identity_only_external_overreach": []
+  },
+  "verification_state_conflicts": [],
+  "unverified_by_type": {},
+  "migration_todo_sources": [],
+  "obsidian_syntax": [],
+  "local_file_issues": [],
+  "markdown_link_issues": [],
+  "duplicate_basenames": {},
+  "disambiguation": {
+    "duplicate_basenames": 0,
+    "duplicates_with_disambiguation": 0,
+    "duplicates_without_disambiguation": 0
+  },
+  "growth_candidate_signals": {
+    "unknown_type_dirs": [],
+    "duplicate_basename_groups": 0,
+    "type_candidate_rows": 0,
+    "dimension_candidate_rows": 0
+  },
+  "dataflow_issues": [],
+  "snapshot_disclaimer_missing": [],
+  "current_health_exists": true,
+  "governance_backlog_exists": true,
+  "chunk_meta": {
+    "total_chunks": 0,
+    "chunk_meta_missing": 0
+  },
+  "evidence_ref": {
+    "sources_with_evidence_ref": 20,
+    "sources_without_evidence_ref": 0,
+    "evidence_ref_resolvable": 20,
+    "evidence_ref_broken": 0
+  },
+  "claim_traceability": {
+    "claim_registry_exists": true,
+    "total_claims": 20,
+    "claims_with_source": 20,
+    "claims_with_source_span": 20,
+    "claims_with_supports": 0,
+    "claims_with_supported_by": 20,
+    "claims_with_statement_en": 20
+  },
+  "relation_traceability": {
+    "relation_index_exists": true,
+    "explicit_relations": 24,
+    "explicit_relations_with_evidence": 24
+  },
+  "source_hash": {
+    "total_sources": 5,
+    "source_hash_missing": 0,
+    "source_hash_drift": 0,
+    "declared_source_assets": 5,
+    "metadata_files": 0,
+    "reopened_packages": [],
+    "missing_sample": [],
+    "drift_sample": []
+  },
+  "verification_schema": {
+    "missing_evidence_status": {
+      "count": 0,
+      "files": []
+    },
+    "missing_verification_level_when_not_tentative": {
+      "count": 0,
+      "files": []
+    }
+  },
+  "recall_quality": {
+    "total_chapters": 2,
+    "chapters_without_candidate": [],
+    "chapters_without_decision": [],
+    "chapters_without_recall": [],
+    "semantic_maps_with_unresolved": [],
+    "manifests_scaffolded": 0
+  },
+  "semantic_artifact_integrity": {
+    "metric_label": "语义工件完整性",
+    "metric_boundary": "只检查覆盖工件与引用闭合，不代表语义验收",
+    "total_chapters": 2,
+    "chapters_without_reading_ledger": [],
+    "chapters_without_continuity_map": [],
+    "chapters_without_semantic_stitch_log": [],
+    "chapters_without_source_structure_map": [],
+    "chapters_without_extraction_coverage_matrix": []
+  },
+  "semantic_acceptance": {
+    "metric_kind": "unscored_agent_semantic_acceptance",
+    "total_packages": 2,
+    "legacy_packages_without_acceptance": 0,
+    "legacy_sample": [],
+    "accepted": 0,
+    "accepted_with_findings": 2,
+    "pending_or_invalid": 0,
+    "reopened_source_drift": 0,
+    "packages": [
+      {
+        "package": "03-processing/2025-design-history-ch01-prehistoric",
+        "reread_status": "accepted_with_findings",
+        "effective_status": "accepted_with_findings",
+        "source_version": "sha256:f307cc25b0d8eb5aefec7494555b3d1f12efba1806667e29c6b47eb18a706699",
+        "omission_count": 4,
+        "acceptance_boundary": "覆盖全部正文段落、章节标题、图注、版权行与参考文献条目，并逐块与 original.pdf 文本层比对关键处；不覆盖图片内容的视觉判读、不覆盖候选的事实外部验证、不覆盖其余五个候选的类型边界裁决。已知 4 处工作副本文本损失，故为 accepted_with_findings。"
+      },
+      {
+        "package": "03-processing/2026-design-history-ch02-early-civilizations",
+        "reread_status": "accepted_with_findings",
+        "effective_status": "accepted_with_findings",
+        "source_version": "sha256:2a6b34a010839478310135504e035563a5058b0c99df8b98c23ee71ccde8a5d5",
+        "omission_count": 0,
+        "acceptance_boundary": "覆盖全部正文段落、章节标题、图注、版权行与参考文献四小节，并与 original.pdf 文本层抽查核对；不覆盖图片视觉判读、候选的事实外部验证、R8/R1 边界条款的最终裁决。断词与译名问题见 summary 第五节，不计为遗漏。"
+      }
+    ]
+  },
+  "rule_drift": {
+    "findings": 33,
+    "details": [
+      {
+        "issue": "missing_referenced_file",
+        "declared_in": "AGENTS.md key entries",
+        "path": ".agents/skills/<category>/<name>/SKILL.md"
+      },
+      {
+        "issue": "script_not_in_settings",
+        "script": "scripts/audit_other_pool.py"
+      },
+      {
+        "issue": "script_not_in_settings",
+        "script": "scripts/audit_system_upgrade_chain.py"
+      },
+      {
+        "issue": "script_not_in_settings",
+        "script": "scripts/audit_taxonomy_debt.py"
+      },
+      {
+        "issue": "verification_log_scope_unclear",
+        "file": "04-knowledge/quality/verification-log.md"
+      },
+      {
+        "issue": "active_reference_target_missing",
+        "file": "01-domain/index.md",
+        "path": "04-knowledge/structure/dimension-candidates.md"
+      },
+      {
+        "issue": "active_reference_target_missing",
+        "file": "01-domain/index.md",
+        "path": "04-knowledge/structure/taxonomy/type-candidates.md"
+      },
+      {
+        "issue": "active_reference_target_missing",
+        "file": "01-domain/taxonomy-registry.md",
+        "path": "04-knowledge/structure/taxonomy/type-candidates.md"
+      },
+      {
+        "issue": "active_reference_target_missing",
+        "file": ".agents/skills/09-display/knowledge-graph/SKILL.md",
+        "path": "05-outputs/knowledge-graph.html"
+      },
+      {
+        "issue": "active_reference_target_missing",
+        "file": ".agents/skills/08-inspection/inspector/references/index-layering-contract.md",
+        "path": "04-knowledge/structure/dimension-candidates.md"
+      },
+      {
+        "issue": "active_reference_target_missing",
+        "file": ".agents/skills/08-inspection/inspector/references/index-layering-contract.md",
+        "path": "04-knowledge/structure/hierarchy/index.md"
+      },
+      {
+        "issue": "active_reference_target_missing",
+        "file": ".agents/skills/08-inspection/inspector/references/index-layering-contract.md",
+        "path": "05-outputs/index/persons.md"
+      },
+      {
+        "issue": "active_reference_target_missing",
+        "file": ".agents/skills/08-inspection/inspector/references/index-layering-contract.md",
+        "path": "05-outputs/index/places.md"
+      },
+      {
+        "issue": "active_reference_target_missing",
+        "file": ".agents/skills/08-inspection/inspector/references/index-layering-contract.md",
+        "path": "05-outputs/index/publications.md"
+      },
+      {
+        "issue": "active_reference_target_missing",
+        "file": ".agents/skills/08-inspection/inspector/references/index-layering-contract.md",
+        "path": "05-outputs/index/works.md"
+      },
+      {
+        "issue": "active_reference_target_missing",
+        "file": ".agents/skills/08-inspection/inspector/references/runtime-artifact-retention.md",
+        "path": "06-runtime/state/generated-projections-manifest.json"
+      },
+      {
+        "issue": "active_reference_target_missing",
+        "file": ".agents/skills/09-display/knowledge-graph/references/data-schema.md",
+        "path": "05-outputs/knowledge-graph-2d-manifest.json"
+      },
+      {
+        "issue": "active_reference_target_missing",
+        "file": ".agents/skills/09-display/knowledge-graph/references/data-schema.md",
+        "path": "05-outputs/knowledge-graph-2d.html"
+      },
+      {
+        "issue": "active_reference_target_missing",
+        "file": ".agents/skills/09-display/knowledge-graph/references/data-schema.md",
+        "path": "05-outputs/knowledge-graph.html"
+      },
+      {
+        "issue": "active_reference_target_missing",
+        "file": ".agents/skills/09-display/knowledge-graph/references/data-schema.md",
+        "path": "05-outputs/vendor/d3.v7.9.0.min.js"
+      },
+      {
+        "issue": "output_artifact_unregistered",
+        "path": "05-outputs/knowledge-graph-data.js"
+      },
+      {
+        "issue": "output_artifact_unregistered",
+        "path": "05-outputs/knowledge-graph-data.json"
+      },
+      {
+        "issue": "knowledge_graph_direct_data_script_missing",
+        "file": "05-outputs/knowledge-graph.html"
+      },
+      {
+        "issue": "knowledge_graph_local_runtime_missing",
+        "file": "05-outputs/knowledge-graph.html"
+      },
+      {
+        "issue": "knowledge_graph_version_artifact_missing",
+        "path": "05-outputs/knowledge-graph.html"
+      },
+      {
+        "issue": "knowledge_graph_version_artifact_missing",
+        "path": "05-outputs/knowledge-graph-2d.html"
+      },
+      {
+        "issue": "knowledge_graph_version_artifact_missing",
+        "path": "05-outputs/knowledge-graph-2d-data.json"
+      },
+      {
+        "issue": "knowledge_graph_version_artifact_missing",
+        "path": "05-outputs/knowledge-graph-2d-data.js"
+      },
+      {
+        "issue": "knowledge_graph_version_artifact_missing",
+        "path": "05-outputs/knowledge-graph-2d-manifest.json"
+      },
+      {
+        "issue": "knowledge_graph_version_artifact_missing",
+        "path": "05-outputs/vendor/d3.v7.9.0.min.js"
+      },
+      {
+        "issue": "output_navigation_snapshot_stale",
+        "file": "05-outputs/index/index.md",
+        "declared": {
+          "知识元总数": 0,
+          "claim 数": 0,
+          "relation 数": 0,
+          "structural_health": 108,
+          "traceability": 0
+        },
+        "expected": {
+          "知识元总数": 20,
+          "claim 数": 20,
+          "relation 数": 28,
+          "structural_health": 120,
+          "traceability": 15
+        }
+      },
+      {
+        "issue": "origin_fetch_not_main_only",
+        "refspecs": []
+      },
+      {
+        "issue": "origin_url_mismatch",
+        "url": "missing"
+      }
+    ]
+  },
+  "architecture_drift": {
+    "deprecated_type_drift": 0,
+    "deprecated_details": {},
+    "hierarchy_version": "missing",
+    "hierarchy_has_old_type_refs": false,
+    "hierarchy_has_old_statistics": false
+  },
+  "translation_health": {
+    "persons": {
+      "total": 4,
+      "coverage": {
+        "name_original": "0/4",
+        "language_original": "0/4",
+        "name_zh": "0/4",
+        "translation_status": "0/4"
+      }
+    },
+    "institutions": {
+      "total": 0,
+      "coverage": {
+        "name_original": "0/0",
+        "name_original_language": "0/0",
+        "name_zh": "0/0",
+        "translation_status": "0/0"
+      }
+    },
+    "works": {
+      "total": 0,
+      "coverage": {
+        "title_original": "0/0",
+        "title_original_language": "0/0",
+        "title_zh": "0/0"
+      }
+    },
+    "publications": {
+      "total": 1,
+      "coverage": {
+        "title_original": "0/1",
+        "title_original_language": "0/1",
+        "title_zh": "0/1"
+      }
+    },
+    "terms": {
+      "total": 2,
+      "coverage": {
+        "term_original": "0/2",
+        "term_zh": "0/2",
+        "academic_translation_status": "0/2"
+      }
+    }
+  },
+  "translation_index_integrity": {
+    "index_exists": true,
+    "expected": 7,
+    "indexed": 5,
+    "declared_total": 5,
+    "missing": [
+      "persons/tutankhamen",
+      "publications/artificers-record"
+    ],
+    "stale": [],
+    "duplicate": [],
+    "declared_total_mismatch": false
+  },
+  "relation_health": {
+    "relation_index_exists": true,
+    "relation_index_total": 28,
+    "explicit_relation_count": 24,
+    "inferred_relation_count": 4,
+    "migrated_from_related_count": 0,
+    "weak_inference_count": 0,
+    "weak_evidence_count": 0,
+    "needs_evidence_count": 0,
+    "relation_type_coverage": "10/75"
+  },
+  "output_file_back": {
+    "total_outputs": 0,
+    "status_counts": {},
+    "deferred": 0
+  },
+  "runtime_artifact_retention": {
+    "files": 1,
+    "r1_provenance": 1,
+    "r2_validated": 0,
+    "review_required": 0,
+    "ephemeral_residue": 0,
+    "duplicate_capacity_signal": 0,
+    "metric_boundary": "容量和重复仅是信号；review_required 与 R3 残留是治理问题，不自动授权删除。"
+  },
+  "structural_health": {
+    "score_kind": "structural_contract_health",
+    "max_score": 130,
+    "total": 120,
+    "rule_authority": 15,
+    "frontmatter": 20,
+    "verification_semantics": 20,
+    "traceability": 15,
+    "dataflow": 10,
+    "report_freshness": 10,
+    "engineering_safety": 0,
+    "recall_quality": 15,
+    "semantic_artifact_integrity": 15
+  },
+  "knowledge_structure_quality": {
+    "score_kind": "knowledge_schema_and_state_integrity",
+    "max_score": 65,
+    "total": 54,
+    "disambiguation": 15,
+    "type_correctness": 10,
+    "enum_validity": 10,
+    "verification_coverage": 10,
+    "recommended_fields": 9,
+    "hierarchy_assignment": 0
+  },
+  "evidence_quality": {
+    "score_kind": "evidence_chain_integrity",
+    "max_score": 55,
+    "total": 55,
+    "evidence_ref_coverage": 20,
+    "chunk_meta_completeness": 15,
+    "source_hash_completeness": 10,
+    "verification_schema_coverage": 10
+  },
+  "knowledge_maturity": {
+    "metric_kind": "unscored_semantic_maturity",
+    "total_units": 20,
+    "source_count_distribution": {
+      "missing_or_invalid": 20
+    },
+    "confidence_distribution": {
+      "medium": 1,
+      "missing": 19
+    },
+    "consensus_distribution": {
+      "missing": 19,
+      "tentative": 1
+    },
+    "evidence_status_distribution": {
+      "externally_verified": 1,
+      "missing": 19
+    },
+    "isolated_units": {
+      "count": 10,
+      "sample": [
+        "architectures/neolithic-dwelling.md",
+        "archives/book-of-the-dead.md",
+        "archives/cuneiform-tablet.md",
+        "archives/oracle-bone-inscriptions.md",
+        "persons/tutankhamen.md",
+        "polities/egyptian-dynasties.md",
+        "polities/persian-empire.md",
+        "polities/sumerian-city-states.md",
+        "procedures/piece-mold-casting.md",
+        "publications/artificers-record.md"
+      ]
+    },
+    "candidate_debt": {
+      "total": 0,
+      "by_origin_type": {},
+      "by_candidate_type": {},
+      "by_state": {}
+    },
+    "candidate_inventory": {
+      "total": 0,
+      "by_origin_type": {},
+      "by_candidate_type": {},
+      "by_state": {},
+      "by_lifecycle_class": {}
+    },
+    "research_debt": {
+      "single_source_units": 0,
+      "tentative_units": 1,
+      "low_confidence_units": 0,
+      "candidates_needing_evidence": 0,
+      "units_missing_hierarchy_assignment": 20
+    }
+  },
+  "content_quality": {
+    "metric_kind": "deterministic_content_integrity",
+    "metric_boundary": "仅检查可机械判定的结构、编码、占位、链接和状态一致性；不评估语义细节密度、事实充分性或知识价值。",
+    "empty_body": 0,
+    "empty_frontmatter_values": 20,
+    "missing_sections": 0,
+    "text_corruption": 0,
+    "title_format_issues": 0,
+    "duplicate_titles": 0,
+    "cross_type_same_name": 0,
+    "body_verify_vs_fm": 0,
+    "local_file_broken": 0,
+    "body_type_residue": 0,
+    "h1_in_body": 0,
+    "english_headings": 0,
+    "placeholder_content": 0,
+    "fm_body_verify_conflict": 0,
+    "total_files": 20,
+    "total_findings": 20
+  }
+}

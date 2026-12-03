@@ -1,0 +1,77 @@
+# 类型层待定池（type-level other pool）
+#
+# 这不是第 13 类知识元，也不是任何类型的 sub_type。
+# 它是「安不进既有结构」的对象的登记处：入池对象不建卡、不进类型统计、不参与
+# 04-knowledge/units/ 的任何扫描，但保留完整记录。
+#
+# 两类入口：
+#   1. 十二类都归不进去的对象（类型层）。
+#   2. 同 type 下多个 sub_type_questions 同时成立、且按 taxonomy-registry.yml 的
+#      sub_type_tiebreak 仍无法收敛的对象（子类并列）。
+#
+# 本文件放在 04-knowledge/structure/ 而不是 04-knowledge/units/，是刻意的：
+# scripts/audit_repo.py 的 discover_unit_types() 只扫描 units/ 下的目录，
+# 因此本池在结构上无法被统计成第 13 类。
+#
+# 规则（阈值、四种裁决、出池路径）见 01-domain/taxonomy-registry.md 第六节 6.2。
+# 机械盘点见 scripts/audit_other_pool.py。
+#
+# 与子类层 Other 池的区别：
+#   - 子类层：已确定是某类型，只是没有现成的 sub_type 值 → sub_type 写 other。
+#   - 类型层（本文件）：连属于哪一类都判不出来 → 不进任何目录，只在此登记。
+
+version: 1
+updated: 2026-11-20
+status: active
+
+# 涌现阈值。由用户于 2026-11-20 指定，不是会话推演。
+threshold:
+  same_kind_min: 5          # 同一 proposed_kind 累计 >= 5 个同类项
+  independent_sources_min: 3  # 或同一 proposed_kind 覆盖 >= 3 个独立来源
+  independent_source_def: "不同的 sources[].ref 计为不同独立来源；同一 ref 的不同 locator 只算一个"
+
+# 触发阈值后只允许四种裁决，必须写明理由。
+verdicts:
+  - new_type             # 晋升为第 N 类知识元
+  - new_sub_type         # 并入某一既有类型，成为其新子类
+  - merge_into_existing  # 并入某一既有类型既有子类，不新增枚举值
+  - stay_in_pool         # 继续留池，必须写 verdict_reason
+
+# 未触发阈值时的默认状态，不需要理由。
+pending_verdict: undecided
+
+# ---------------------------------------------------------------- entries
+# 字段说明：
+#   id               OP-0001 起递增，永不复用
+#   date             入池日期 YYYY-MM-DD
+#   label            对象名（原文或转写）
+#   summary          一句话：这是什么对象
+#   proposed_kind    同类项归并标签，用于计数；不得等于已登记类型名
+#   sources[]        来源。ref 为独立来源标识，locator 为定位
+#   rejected_types[] 已排除的类型及理由（十二类逐一排除，至少写下最接近的那几类）
+#   verdict          undecided / new_type / new_sub_type / merge_into_existing / stay_in_pool
+#   verdict_reason   非 undecided 时必填
+entries:
+  - id: OP-0001
+    date: 2026-11-20
+    label: 克里米亚战争卫生改革（Crimean War sanitary reform）
+    summary: 跨越数十年、由多批行动者与机构接续推进的制度与实践变革过程。
+    proposed_kind: 跨时期过程
+    sources:
+      - ref: INFO-KU/examples/event--crimean-war-sanitary-reform.md
+        locator: "frontmatter（原登记 type: event / sub_type: historical_occurrence）"
+    rejected_types:
+      - type: event
+        reason: 不是可指认的单次发生时点，而是跨时期接续过程。
+      - type: procedure
+        reason: 不是可重复执行的做法，不能填进「怎么做 X」。
+      - type: institution
+        reason: 不是一个有职位与章程、可依法设立和解散的实体。
+      - type: term
+        reason: 不能被当作「X 是什么」的定义项。
+    note: >
+      原先在 taxonomy-registry.md 第六节按 event.other 暂放。本轮改判为「类型归属存疑」：
+      强行归入 event 会让 event 的 decision_question（可指认的时点）失效，因此移到类型层待定池。
+      sub_type historical_occurrence 已在契约中删除，原文件不改。
+    verdict: undecided
+    verdict_reason: ""

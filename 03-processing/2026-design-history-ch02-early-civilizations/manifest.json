@@ -1,0 +1,63 @@
+{
+  "processing_profile": "compact-v4",
+  "doc_id": "2026-design-history-ch02-early-civilizations",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "source_assets": [
+    {
+      "path": "02-sources/2026-design-history-ch02-early-civilizations/original.pdf",
+      "sha256": "sha256:2a40740b3a5abeb780226fc733ffe5b115446b241705c90f207c25273efd8602",
+      "role": "primary_scan",
+      "language": "zh-Hans"
+    },
+    {
+      "path": "02-sources/2026-design-history-ch02-early-civilizations/working-copy.md",
+      "sha256": "sha256:09839a844b9f56abd05cccf3b85005604e1398e606ef746385894a238be1046e",
+      "role": "working_copy",
+      "language": "zh-Hans"
+    },
+    {
+      "path": "02-sources/2026-design-history-ch02-early-civilizations/original-extract.md",
+      "sha256": "sha256:1df722ece8564c8da2a2ef1df052f28326db9daf80414cf6ce600ed182147edb",
+      "role": "raw_extract",
+      "language": "zh-Hans"
+    }
+  ],
+  "input_fingerprint": "sha256:2a6b34a010839478310135504e035563a5058b0c99df8b98c23ee71ccde8a5d5",
+  "processing_scope": {
+    "mode": "full_asset",
+    "assets": [
+      "02-sources/2026-design-history-ch02-early-civilizations/working-copy.md"
+    ]
+  },
+  "coverage": {
+    "source_blocks_total": 130,
+    "source_blocks_reviewed": 130,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 1,
+    "scope_assets_reviewed": 1,
+    "scope_lines_total": 278,
+    "scope_lines_reviewed": 278
+  },
+  "candidate_counts": {
+    "applied": 14,
+    "pending": 5,
+    "reject": 1
+  },
+  "status": "completed",
+  "semantic_acceptance": {
+    "reread_status": "accepted_with_findings",
+    "reviewer_kind": "agent",
+    "reviewer_id": "agent:claude-code",
+    "reviewed_at": "2026-11-27",
+    "source_version": "sha256:2a6b34a010839478310135504e035563a5058b0c99df8b98c23ee71ccde8a5d5",
+    "omission_count": 0,
+    "acceptance_boundary": "覆盖全部正文段落、章节标题、图注、版权行与参考文献四小节，并与 original.pdf 文本层抽查核对；不覆盖图片视觉判读、候选的事实外部验证、R8/R1 边界条款的最终裁决。断词与译名问题见 summary 第五节，不计为遗漏。"
+  },
+  "output_hashes": {
+    "source-map.jsonl": "sha256:7b8f61f60b3442c97b42bf3fa3c144193b4ba2603a93226f063468c433dbe862",
+    "semantic-units.jsonl": "sha256:146aa16ed7947b87832505c843d0a2b2e62b5398dc98dca0be716764add14961",
+    "candidate-ledger.jsonl": "sha256:550ac6045f9469db739230c061a2a52c4445885b623afff83fb09e53d9a8690d",
+    "summary.md": "sha256:8bcbbd9567e10cb13e4b76f04f1616129862d14d535908ecfa35f1737d4e02be"
+  }
+}

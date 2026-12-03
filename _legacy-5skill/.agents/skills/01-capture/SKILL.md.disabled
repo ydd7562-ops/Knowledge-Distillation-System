@@ -1,0 +1,124 @@
+---
+name: capture
+kind: leaf
+stage: 01-capture
+triggers:
+  - capture
+  - 采集来源
+  - 登记来源
+  - 新来源
+description: >
+  采集登记 v0.1。把新来源追加到 01-sources/，完成双轴分类（载体 × 证据层级）、
+  辅助字段、标识符与指纹登记；不拆卡、不写知识。
+---
+
+# capture v0.1
+
+## 目标
+
+把来源变成可追溯、可分类、可复核的登记记录。本阶段只回答“这是什么来源、有多强、在哪里”，不回答“它说了什么知识”。
+
+## 输入
+
+- 用户提供的新文件、链接、书目信息或档案记录。
+- 来源版本变化、补审请求或分类调整请求。
+
+## 执行
+
+### 1. 确定 doc-id
+
+按 `00-config/naming-conventions.md`：
+
+```text
+图书/论文/学位论文：YYYY-author-keyword
+网页：web-YYYY-keyword
+档案：archive-institution-id
+数据库：db-name-keyword
+口述/音视频：oral-YYYY-interviewee
+实物/展览：object-institution-id
+```
+
+检查 `01-sources/` 中是否已存在同一来源；存在则更新版本记录，不新建重复目录。
+
+### 2. 建立来源目录
+
+```text
+01-sources/<doc-id>/
+  source.md          # 登记记录
+  assets.json        # 逐文件哈希（可选但推荐）
+  <original files>   # 原件，只追加，不改写
+```
+
+原始文件保持原样；不得为了统一格式而覆盖原件。
+
+### 3. 完成双轴分类
+
+在 `source.md` 中填写：
+
+- 轴 A `source_type`：见 `00-config/source-taxonomy.md` 的受控词表。
+- 轴 B `evidence_tier`：`primary` / `secondary` / `tertiary` / `derived`。
+- 辅助：`authority`、`independence`、`access_status`、`verification`。
+
+不确定时使用最保守的可辩护值，并在 `notes` 记录疑点。
+
+### 4. 记录标识符与指纹
+
+- 至少一个标识符：DOI、ISBN、URL、馆藏号、数据库查询式。
+- `access_status: acquired` 时，记录 `fingerprint.mode: text_crlf_to_lf_v1` 与逐文件 SHA-256。
+- 只把 Git checkout 的 CRLF 规范为 LF；编码、BOM 与其他字节保持敏感。
+- 来源内容变化时，状态转为 `reopened_source_drift`，不覆盖历史记录。
+
+### 5. 更新总表
+
+```bash
+python tools/build_index.py
+```
+
+`01-sources/_catalog.md` 的 AUTO 区会生成 doc-id、标题、载体、证据层级、权威、获取、年份与卡片数。
+
+### 6. 收尾
+
+- 检查 `source.md` 可被 `python tools/audit.py` 解析。
+- 在 `notes` 记录获取方式、版本、分类调整与未解决问题。
+
+## 权限
+
+| 操作 | 允许 |
+|---|---|
+| 写入 `01-sources/<doc-id>/` | 是 |
+| 追加 `source.md` / `assets.json` | 是 |
+| 改写原始文件 | 否 |
+| 写入 `02-cards/` | 否 |
+| 删除来源 | 否（需用户明确授权） |
+
+## 状态
+
+```text
+registered              # 已登记，可进入拆卡
+metadata_only           # 只有书目信息，不可声称已阅读
+partial                 # 部分获取
+unavailable             # 无法获取
+reopened_source_drift   # 来源内容变化，旧处理需重开
+```
+
+## 产物
+
+```text
+01-sources/<doc-id>/source.md
+01-sources/<doc-id>/assets.json       # 可选
+01-sources/_catalog.md                # AUTO 区
+```
+
+## 下一跳
+
+- 内容可读 → `distill`
+- 只有书目信息 → 保持 `metadata_only`，不得进入拆卡
+- 分类有争议 → 在候选载体/证据层级表中登记，暂不晋升
+
+## 验收
+
+- `doc_id` 与目录名一致且全局唯一。
+- 两个轴均在受控词表内。
+- `access_status: acquired` 时存在标识符；建议有指纹。
+- 原件未被改写；分类调整有记录。
+- `python tools/audit.py` 无 error。
