@@ -26,6 +26,87 @@ def candidate(candidate_id: str, origin_type: str = "relation_graph", candidate_
 
 
 class DiscoveryIndexTests(unittest.TestCase):
+    def test_pinned_legacy_map_keeps_both_local_ids_without_changing_ledgers(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            entries = []
+            original_bytes = {}
+            for name in ("one", "two"):
+                path = root / "03-processing" / name / "candidate-ledger.jsonl"
+                path.parent.mkdir(parents=True)
+                item = candidate("c001", "source", "unit")
+                item["state"] = "pending" if name == "one" else "reject"
+                item["decision"]["status"] = "pending" if name == "one" else "reject"
+                path.write_text(json.dumps(item) + "\n", encoding="utf-8")
+                original_bytes[path] = path.read_bytes()
+                entries.append({"path": path.relative_to(root).as_posix(),
+                                "sha256": "sha256:" + build_discovery_index.sha256(path),
+                                "id_map": {"c001": name + "-c001"}})
+            mapping = root / build_discovery_index.LEGACY_MAP
+            mapping.parent.mkdir(parents=True)
+            mapping.write_text(json.dumps({"schema_version": "1", "sources": entries}), encoding="utf-8")
+            items, manifest = build_discovery_index.build(root)
+            self.assertEqual(manifest["issues"], [])
+            self.assertEqual([c["candidate_id"] for c in items], ["one-c001", "two-c001"])
+            self.assertEqual([c["state"] for c in items], ["candidate", "rejected"])
+            self.assertEqual([c["decision"]["status"] for c in items], ["pending", "rejected"])
+            self.assertIn(build_discovery_index.LEGACY_MAP, manifest["input_state"])
+            self.assertEqual(manifest["actionable_candidate_counts"]["total"], 1)
+            for path, data in original_bytes.items():
+                self.assertEqual(path.read_bytes(), data)
+
+    def test_legacy_map_hash_drift_does_not_publish_invalid_projection(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            path = root / "03-processing" / "one" / "candidate-ledger.jsonl"
+            path.parent.mkdir(parents=True)
+            path.write_text(json.dumps(candidate("c001", "source", "unit")) + "\n", encoding="utf-8")
+            mapping = root / build_discovery_index.LEGACY_MAP
+            mapping.parent.mkdir(parents=True)
+            mapping.write_text(json.dumps({"schema_version": "1", "sources": [{
+                "path": path.relative_to(root).as_posix(), "sha256": "sha256:stale",
+                "id_map": {"c001": "one-c001"}}]}), encoding="utf-8")
+            for output in (build_discovery_index.CANDIDATE_OUTPUT, build_discovery_index.MANIFEST_OUTPUT):
+                target = root / output
+                target.parent.mkdir(parents=True, exist_ok=True)
+                target.write_bytes(b"last-good-projection")
+            self.assertEqual(build_discovery_index.main(root), 1)
+            for output in (build_discovery_index.CANDIDATE_OUTPUT, build_discovery_index.MANIFEST_OUTPUT):
+                self.assertEqual((root / output).read_bytes(), b"last-good-projection")
+
+    def test_legacy_map_cannot_merge_two_source_candidates(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            path = root / "03-processing" / "one" / "candidate-ledger.jsonl"
+            path.parent.mkdir(parents=True)
+            path.write_text("".join(json.dumps(candidate(cid, "source", "unit")) + "\n"
+                                    for cid in ("c001", "c002")), encoding="utf-8")
+            mapping = root / build_discovery_index.LEGACY_MAP
+            mapping.parent.mkdir(parents=True)
+            mapping.write_text(json.dumps({"schema_version": "1", "sources": [{
+                "path": path.relative_to(root).as_posix(),
+                "sha256": "sha256:" + build_discovery_index.sha256(path),
+                "id_map": {"c001": "same", "c002": "same"}}]}), encoding="utf-8")
+            _, manifest = build_discovery_index.build(root)
+            self.assertTrue(any("unique source IDs exactly" in issue for issue in manifest["issues"]))
+
+    def test_processing_checkpoint_decisions_overlay_original_intake(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            source = root / "03-processing" / "paper" / "candidate-ledger.jsonl"
+            source.parent.mkdir(parents=True)
+            source.write_text(json.dumps(candidate("paper-one", "source", "unit")) + "\n", encoding="utf-8")
+            checkpoint = source.parent / "continuation" / "candidate-decision-ledger.jsonl"
+            checkpoint.parent.mkdir()
+            checkpoint.write_text(json.dumps({
+                "candidate_id": "paper-one", "expected_state": "needs_evidence", "state": "deferred",
+                "decision": {"status": "deferred", "reason": "Still one source", "decided_by": "Agent",
+                             "decided_at": "2026-12-03"}, "updated_at": "2026-12-03"}) + "\n", encoding="utf-8")
+            items, manifest = build_discovery_index.build(root)
+            self.assertEqual(manifest["issues"], [])
+            self.assertEqual(items[0]["state"], "deferred")
+            self.assertIn(checkpoint.relative_to(root).as_posix(), manifest["input_state"])
+
     def test_topic_candidate_type_is_accepted(self):
         item = candidate("topic-a", candidate_type="topic")
         self.assertEqual(build_discovery_index.validate_candidate(item), [])

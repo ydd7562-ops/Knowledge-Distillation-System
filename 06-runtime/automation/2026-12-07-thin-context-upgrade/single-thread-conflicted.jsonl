@@ -1,0 +1,10 @@
+{"candidate_id": "DH20261204-Q-C03-B01", "status": "conflicted", "verdicts": ["approved", "deferred"], "refs": ["batch-quality-001-decisions.jsonl#L1", "batch-quality-010-decisions.jsonl#L1"]}
+{"candidate_id": "DH20261204-Q-C03-B12", "status": "conflicted", "verdicts": ["approved", "deferred"], "refs": ["batch-quality-001-decisions.jsonl#L9", "batch-quality-009-decisions.jsonl#L1"]}
+{"candidate_id": "DH20261204-Q-C03-B13", "status": "conflicted", "verdicts": ["approved", "deferred"], "refs": ["batch-quality-001-decisions.jsonl#L10", "batch-quality-007-decisions.jsonl#L1"]}
+{"candidate_id": "DH20261204-Q-C06-B09", "status": "conflicted", "verdicts": ["approved", "deferred"], "refs": ["batch-quality-004-decisions.jsonl#L6", "batch-quality-008-decisions.jsonl#L1", "batch-quality-012-decisions.jsonl#L1"]}
+{"candidate_id": "DH20261204-Q-C07-B06", "status": "conflicted", "verdicts": ["approved", "deferred"], "refs": ["batch-quality-005-decisions.jsonl#L5", "batch-quality-013-decisions.jsonl#L1"]}
+{"candidate_id": "DH20261204-Q-C08-B04", "status": "conflicted", "verdicts": ["approved", "deferred"], "refs": ["batch-quality-005-decisions.jsonl#L10", "batch-quality-011-decisions.jsonl#L1"]}
+{"candidate_id": "DH20261204-Q-C08-B05", "status": "conflicted", "verdicts": ["approved", "deferred"], "refs": ["batch-quality-006-decisions.jsonl#L1", "batch-quality-008-decisions.jsonl#L2"]}
+{"candidate_id": "DH20261204-U-al-jazari", "status": "conflicted", "verdicts": ["approved", "deferred"], "refs": ["batch-root-al-jazari-decisions.jsonl#L1", "batch-001-decisions.jsonl#L28"]}
+{"candidate_id": "DH20261204-U-georg-jensen", "status": "conflicted", "verdicts": ["approved", "deferred"], "refs": ["batch-middle-011-decisions.jsonl#L2", "batch-middle-012-decisions.jsonl#L2"]}
+{"candidate_id": "DH20261204-U-thorvald-bindesboll", "status": "conflicted", "verdicts": ["approved", "deferred"], "refs": ["batch-middle-011-decisions.jsonl#L1", "batch-middle-012-decisions.jsonl#L1"]}

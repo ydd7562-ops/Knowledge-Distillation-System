@@ -1,0 +1,10 @@
+{
+  "actual_source_slice_bytes": 2400,
+  "additional_semantic_metadata_bytes": 0,
+  "actual_semantic_input_bytes": 2400,
+  "stored_card_bytes": 2706,
+  "budget_passed": true,
+  "decisions": 1,
+  "approved": 1,
+  "scope": "仅540完整段支撑本批；TRUNCATED影响542后部不算读完；图片未视觉复核。"
+}

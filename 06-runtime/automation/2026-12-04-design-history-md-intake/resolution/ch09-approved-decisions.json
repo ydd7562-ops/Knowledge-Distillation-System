@@ -1,0 +1,674 @@
+[
+  {
+    "candidate_id": "DH20261204-U-government-school-design",
+    "expected_state": "deferred",
+    "state": "approved",
+    "target_ref": "04-knowledge/units/institutions/government-school-design.md",
+    "payload_patch": {
+      "knowledge_match": {
+        "status": "novel",
+        "target_refs": [],
+        "notes": "已对现有61 KU的实际title/name_en及路径逐一比较；未见对应独立卡。"
+      },
+      "description": "本章以1837年伦敦设计学校及工业城市分校说明面向制造业的设计教育组织。",
+      "content": "课程以历史产品、装饰绘图与设计原则为重，与传统美术学院训练形成区分。",
+      "type": "institution",
+      "sub_type": "school"
+    },
+    "decision": {
+      "status": "approved",
+      "reason": "根Agent已逐项审阅当前32条中本对象具体身份、核心与限制，接受单源建卡；政府设计学校依职业教育职能归school。",
+      "decided_by": "agent:codex",
+      "decided_at": "2026-12-07T18:41:56.727716+08:00"
+    },
+    "updated_at": "2026-12-07T18:41:56.727716+08:00"
+  },
+  {
+    "candidate_id": "DH20261204-U-henry-cole",
+    "expected_state": "deferred",
+    "state": "approved",
+    "target_ref": "04-knowledge/units/persons/henry-cole.md",
+    "payload_patch": {
+      "knowledge_match": {
+        "status": "novel",
+        "target_refs": [],
+        "notes": "已对现有61 KU的实际title/name_en及路径逐一比较；未见对应独立卡。"
+      },
+      "description": "英国公务员及设计改革组织者，联系设计教育、制造商、展览与产品博物馆。",
+      "content": "来源叙述他以Felix Summerly化名组织日用品合作生产，并参与1851博览会及南肯辛顿教育文化机构。",
+      "type": "person",
+      "sub_type": "other"
+    },
+    "decision": {
+      "status": "approved",
+      "reason": "完整对读本候选所引第9章跨度；对象身份、与既有61卡边界及具体贡献可明确，可按单源source_backed建卡，未要求全史实外证后才登记。",
+      "decided_by": "agent:codex",
+      "decided_at": "2026-12-07T18:41:56.727716+08:00"
+    },
+    "updated_at": "2026-12-07T18:41:56.727716+08:00"
+  },
+  {
+    "candidate_id": "DH20261204-U-summerly-art-manufactures",
+    "expected_state": "deferred",
+    "state": "approved",
+    "target_ref": "04-knowledge/units/institutions/summerly-art-manufactures.md",
+    "payload_patch": {
+      "knowledge_match": {
+        "status": "novel",
+        "target_refs": [],
+        "notes": "已对现有61 KU的实际title/name_en及路径逐一比较；未见对应独立卡。"
+      },
+      "description": "由科尔推动，联系艺术家与制造商的日用品设计生产组织。",
+      "content": "以原创图稿、材料工艺和厂商合作生产茶具及其他日用品，展示设计推动与实际制造的分工。",
+      "type": "institution",
+      "sub_type": "other"
+    },
+    "decision": {
+      "status": "approved",
+      "reason": "完整对读本候选所引第9章跨度；对象身份、与既有61卡边界及具体贡献可明确，可按单源source_backed建卡，未要求全史实外证后才登记。",
+      "decided_by": "agent:codex",
+      "decided_at": "2026-12-07T18:41:56.727716+08:00"
+    },
+    "updated_at": "2026-12-07T18:41:56.727716+08:00"
+  },
+  {
+    "candidate_id": "DH20261204-U-aw-n-pugin",
+    "expected_state": "deferred",
+    "state": "approved",
+    "target_ref": "04-knowledge/units/persons/aw-n-pugin.md",
+    "payload_patch": {
+      "knowledge_match": {
+        "status": "novel",
+        "target_refs": [],
+        "notes": "已对现有61 KU的实际title/name_en及路径逐一比较；未见对应独立卡。"
+      },
+      "description": "以哥特复兴建筑及室内整体设计阐述结构、材料和装饰关系的建筑师。",
+      "content": "本章将其宗教建筑理念联系金属器、家具、墙纸及议会内饰协作，不限于图案仿古。",
+      "type": "person",
+      "sub_type": "architect"
+    },
+    "decision": {
+      "status": "approved",
+      "reason": "完整对读本候选所引第9章跨度；对象身份、与既有61卡边界及具体贡献可明确，可按单源source_backed建卡，未要求全史实外证后才登记。",
+      "decided_by": "agent:codex",
+      "decided_at": "2026-12-07T18:41:56.727716+08:00"
+    },
+    "updated_at": "2026-12-07T18:41:56.727716+08:00"
+  },
+  {
+    "candidate_id": "DH20261204-U-contrasts-pugin",
+    "expected_state": "deferred",
+    "state": "approved",
+    "target_ref": "04-knowledge/units/publications/contrasts-pugin.md",
+    "payload_patch": {
+      "knowledge_match": {
+        "status": "novel",
+        "target_refs": [],
+        "notes": "已对现有61 KU的实际title/name_en及路径逐一比较；未见对应独立卡。"
+      },
+      "description": "普金以蚀刻图像对比中世纪与当代城市和建筑的出版物。",
+      "content": "来源记1836年出版，并说明图组通过建筑与公共设施的比较表达其社会价值立场。",
+      "type": "publication",
+      "sub_type": "monograph"
+    },
+    "decision": {
+      "status": "approved",
+      "reason": "完整对读本候选所引第9章跨度；对象身份、与既有61卡边界及具体贡献可明确，可按单源source_backed建卡，未要求全史实外证后才登记。",
+      "decided_by": "agent:codex",
+      "decided_at": "2026-12-07T18:41:56.727716+08:00"
+    },
+    "updated_at": "2026-12-07T18:41:56.727716+08:00"
+  },
+  {
+    "candidate_id": "DH20261204-U-true-principles-pugin",
+    "expected_state": "deferred",
+    "state": "approved",
+    "target_ref": "04-knowledge/units/publications/true-principles-pugin.md",
+    "payload_patch": {
+      "knowledge_match": {
+        "status": "novel",
+        "target_refs": [],
+        "notes": "已对现有61 KU的实际title/name_en及路径逐一比较；未见对应独立卡。"
+      },
+      "description": "普金讨论材料、结构、用途与装饰完整性的建筑理论著作。",
+      "content": "本章记1841年出版，借其原则说明室内外形态与使用目的的一致性。",
+      "type": "publication",
+      "sub_type": "monograph"
+    },
+    "decision": {
+      "status": "approved",
+      "reason": "完整对读本候选所引第9章跨度；对象身份、与既有61卡边界及具体贡献可明确，可按单源source_backed建卡，未要求全史实外证后才登记。",
+      "decided_by": "agent:codex",
+      "decided_at": "2026-12-07T18:41:56.727716+08:00"
+    },
+    "updated_at": "2026-12-07T18:41:56.727716+08:00"
+  },
+  {
+    "candidate_id": "DH20261204-U-palace-of-westminster",
+    "expected_state": "deferred",
+    "state": "approved",
+    "target_ref": "04-knowledge/units/architectures/palace-of-westminster.md",
+    "payload_patch": {
+      "knowledge_match": {
+        "status": "novel",
+        "target_refs": [],
+        "notes": "已对现有61 KU的实际title/name_en及路径逐一比较；未见对应独立卡。"
+      },
+      "description": "本章以巴里与普金协作的议会建筑说明建筑及内饰的整体组织。",
+      "content": "内饰统一需大量工匠协作，涵盖宝座、彩色玻璃和现代实用品等细部。",
+      "type": "architecture",
+      "sub_type": "other"
+    },
+    "decision": {
+      "status": "approved",
+      "reason": "完整对读本候选所引第9章跨度；对象身份、与既有61卡边界及具体贡献可明确，可按单源source_backed建卡，未要求全史实外证后才登记。",
+      "decided_by": "agent:codex",
+      "decided_at": "2026-12-07T18:41:56.727716+08:00"
+    },
+    "updated_at": "2026-12-07T18:41:56.727716+08:00"
+  },
+  {
+    "candidate_id": "DH20261204-U-journal-design-manufactures",
+    "expected_state": "deferred",
+    "state": "approved",
+    "target_ref": "04-knowledge/units/publications/journal-design-manufactures.md",
+    "payload_patch": {
+      "knowledge_match": {
+        "status": "novel",
+        "target_refs": [],
+        "notes": "已对现有61 KU的实际title/name_en及路径逐一比较；未见对应独立卡。"
+      },
+      "description": "以日用品设计批评、装饰与对象关系为议题的连续出版物。",
+      "content": "本章记科尔1849年创办、Redgrave编辑，倡导平面图案与视觉整体性并批评历史折中主义。",
+      "type": "publication",
+      "sub_type": "serial_publication"
+    },
+    "decision": {
+      "status": "approved",
+      "reason": "完整对读本候选所引第9章跨度；对象身份、与既有61卡边界及具体贡献可明确，可按单源source_backed建卡，未要求全史实外证后才登记。",
+      "decided_by": "agent:codex",
+      "decided_at": "2026-12-07T18:41:56.727716+08:00"
+    },
+    "updated_at": "2026-12-07T18:41:56.727716+08:00"
+  },
+  {
+    "candidate_id": "DH20261204-U-joseph-paxton",
+    "expected_state": "deferred",
+    "state": "approved",
+    "target_ref": "04-knowledge/units/persons/joseph-paxton.md",
+    "payload_patch": {
+      "knowledge_match": {
+        "status": "novel",
+        "target_refs": [],
+        "notes": "已对现有61 KU的实际title/name_en及路径逐一比较；未见对应独立卡。"
+      },
+      "description": "将温室经验运用于1851年水晶宫建筑方案的人物。",
+      "content": "来源描述其铁与玻璃方案及预制构件组织，连接园艺建筑经验与工业化建造。",
+      "type": "person",
+      "sub_type": "architect"
+    },
+    "decision": {
+      "status": "approved",
+      "reason": "完整对读本候选所引第9章跨度；对象身份、与既有61卡边界及具体贡献可明确，可按单源source_backed建卡，未要求全史实外证后才登记。",
+      "decided_by": "agent:codex",
+      "decided_at": "2026-12-07T18:41:56.727716+08:00"
+    },
+    "updated_at": "2026-12-07T18:41:56.727716+08:00"
+  },
+  {
+    "candidate_id": "DH20261204-U-crystal-palace",
+    "expected_state": "deferred",
+    "state": "approved",
+    "target_ref": "04-knowledge/units/architectures/crystal-palace.md",
+    "payload_patch": {
+      "knowledge_match": {
+        "status": "novel",
+        "target_refs": [],
+        "notes": "已对现有61 KU的实际title/name_en及路径逐一比较；未见对应独立卡。"
+      },
+      "description": "为1851伦敦博览会设计的铁与玻璃展览建筑。",
+      "content": "温室经验、预制铁件和大幅玻璃的工地装配构成来源所述建造组织。",
+      "type": "architecture",
+      "sub_type": "other"
+    },
+    "decision": {
+      "status": "approved",
+      "reason": "完整对读本候选所引第9章跨度；对象身份、与既有61卡边界及具体贡献可明确，可按单源source_backed建卡，未要求全史实外证后才登记。",
+      "decided_by": "agent:codex",
+      "decided_at": "2026-12-07T18:41:56.727716+08:00"
+    },
+    "updated_at": "2026-12-07T18:41:56.727716+08:00"
+  },
+  {
+    "candidate_id": "DH20261204-U-south-kensington-museum",
+    "expected_state": "deferred",
+    "state": "approved",
+    "target_ref": "04-knowledge/units/institutions/south-kensington-museum.md",
+    "payload_patch": {
+      "knowledge_match": {
+        "status": "novel",
+        "target_refs": [],
+        "notes": "已对现有61 KU的实际title/name_en及路径逐一比较；未见对应独立卡。"
+      },
+      "description": "以历史与当代产品展示促进设计教育和公众品位的博物馆机构。",
+      "content": "来源将其联系1851展会后的土地及教育计划，并记1857改称南肯辛顿博物馆、后为V&A。",
+      "type": "institution",
+      "sub_type": "museum"
+    },
+    "decision": {
+      "status": "approved",
+      "reason": "完整对读本候选所引第9章跨度；对象身份、与既有61卡边界及具体贡献可明确，可按单源source_backed建卡，未要求全史实外证后才登记。",
+      "decided_by": "agent:codex",
+      "decided_at": "2026-12-07T18:41:56.727716+08:00"
+    },
+    "updated_at": "2026-12-07T18:41:56.727716+08:00"
+  },
+  {
+    "candidate_id": "DH20261204-U-daydreamer-chair",
+    "expected_state": "deferred",
+    "state": "approved",
+    "target_ref": "04-knowledge/units/works/daydreamer-chair.md",
+    "payload_patch": {
+      "knowledge_match": {
+        "status": "novel",
+        "target_refs": [],
+        "notes": "已对现有61 KU的实际title/name_en及路径逐一比较；未见对应独立卡。"
+      },
+      "description": "本章列举的H. Fitz Cook为Jennens & Bettridge设计的纸浆模压扶手椅。",
+      "content": "它将通常用于小件的纸浆模压材料用于较大家具，作为1851展品设计与材料实验的案例。",
+      "type": "work",
+      "sub_type": null
+    },
+    "decision": {
+      "status": "approved",
+      "reason": "完整对读本候选所引第9章跨度；对象身份、与既有61卡边界及具体贡献可明确，可按单源source_backed建卡，未要求全史实外证后才登记。",
+      "decided_by": "agent:codex",
+      "decided_at": "2026-12-07T18:41:56.727716+08:00"
+    },
+    "updated_at": "2026-12-07T18:41:56.727716+08:00"
+  },
+  {
+    "candidate_id": "DH20261204-U-gottfried-semper",
+    "expected_state": "deferred",
+    "state": "approved",
+    "target_ref": "04-knowledge/units/persons/gottfried-semper.md",
+    "payload_patch": {
+      "knowledge_match": {
+        "status": "novel",
+        "target_refs": [],
+        "notes": "已对现有61 KU的实际title/name_en及路径逐一比较；未见对应独立卡。"
+      },
+      "description": "参与伦敦设计教育改革并讨论产品形式、材料与训练方式的建筑师和理论家。",
+      "content": "本章联系其1852著作、车间教学主张及功能、时间、产地、风俗等形式要素。",
+      "type": "person",
+      "sub_type": "architect"
+    },
+    "decision": {
+      "status": "approved",
+      "reason": "完整对读本候选所引第9章跨度；对象身份、与既有61卡边界及具体贡献可明确，可按单源source_backed建卡，未要求全史实外证后才登记。",
+      "decided_by": "agent:codex",
+      "decided_at": "2026-12-07T18:41:56.727716+08:00"
+    },
+    "updated_at": "2026-12-07T18:41:56.727716+08:00"
+  },
+  {
+    "candidate_id": "DH20261204-U-science-industry-art-semper",
+    "expected_state": "deferred",
+    "state": "approved",
+    "target_ref": "04-knowledge/units/publications/science-industry-art-semper.md",
+    "payload_patch": {
+      "knowledge_match": {
+        "status": "novel",
+        "target_refs": [],
+        "notes": "已对现有61 KU的实际title/name_en及路径逐一比较；未见对应独立卡。"
+      },
+      "description": "森佩尔以1851博览会和技师训练为背景讨论设计质量的理论小书。",
+      "content": "来源记1852年德文出版，将产品形式联系功能、地域文化及当代生产，并反对直接抄袭历史外观。",
+      "type": "publication",
+      "sub_type": "monograph"
+    },
+    "decision": {
+      "status": "approved",
+      "reason": "完整对读本候选所引第9章跨度；对象身份、与既有61卡边界及具体贡献可明确，可按单源source_backed建卡，未要求全史实外证后才登记。",
+      "decided_by": "agent:codex",
+      "decided_at": "2026-12-07T18:41:56.727716+08:00"
+    },
+    "updated_at": "2026-12-07T18:41:56.727716+08:00"
+  },
+  {
+    "candidate_id": "DH20261204-U-owen-jones",
+    "expected_state": "deferred",
+    "state": "approved",
+    "target_ref": "04-knowledge/units/persons/owen-jones.md",
+    "payload_patch": {
+      "knowledge_match": {
+        "status": "novel",
+        "target_refs": [],
+        "notes": "已对现有61 KU的实际title/name_en及路径逐一比较；未见对应独立卡。"
+      },
+      "description": "以建筑、装饰研究、设计教学与出版建立装饰原则的实践者。",
+      "content": "本章联系其阿尔汉布拉研究、《装饰法则》及几何、色彩、自然观察和整体设计思想。",
+      "type": "person",
+      "sub_type": "designer"
+    },
+    "decision": {
+      "status": "approved",
+      "reason": "完整对读本候选所引第9章跨度；对象身份、与既有61卡边界及具体贡献可明确，可按单源source_backed建卡，未要求全史实外证后才登记。",
+      "decided_by": "agent:codex",
+      "decided_at": "2026-12-07T18:41:56.727716+08:00"
+    },
+    "updated_at": "2026-12-07T18:41:56.727716+08:00"
+  },
+  {
+    "candidate_id": "DH20261204-U-christopher-dresser",
+    "expected_state": "deferred",
+    "state": "approved",
+    "target_ref": "04-knowledge/units/persons/christopher-dresser.md",
+    "payload_patch": {
+      "knowledge_match": {
+        "status": "novel",
+        "target_refs": [],
+        "notes": "已对现有61 KU的实际title/name_en及路径逐一比较；未见对应独立卡。"
+      },
+      "description": "将植物图绘、材料工艺、功能思考和企业客户联系起来的产品设计实践者。",
+      "content": "本章以陶器、玻璃金属器与电镀茶具说明形式设计及与多家制造商合作。",
+      "type": "person",
+      "sub_type": "designer"
+    },
+    "decision": {
+      "status": "approved",
+      "reason": "完整对读本候选所引第9章跨度；对象身份、与既有61卡边界及具体贡献可明确，可按单源source_backed建卡，未要求全史实外证后才登记。",
+      "decided_by": "agent:codex",
+      "decided_at": "2026-12-07T18:41:56.727716+08:00"
+    },
+    "updated_at": "2026-12-07T18:41:56.727716+08:00"
+  },
+  {
+    "candidate_id": "DH20261204-U-dresser-electroplated-tea-service",
+    "expected_state": "deferred",
+    "state": "approved",
+    "target_ref": "04-knowledge/units/works/dresser-electroplated-tea-service.md",
+    "payload_patch": {
+      "knowledge_match": {
+        "status": "novel",
+        "target_refs": [],
+        "notes": "已对现有61 KU的实际title/name_en及路径逐一比较；未见对应独立卡。"
+      },
+      "description": "本章以1880年前后的茶壶、奶壶和糖碗组合讨论德雷瑟的产品设计。",
+      "content": "圆润主体、不同壶嘴壶盖把手选择及电镀材料体现使用功能与系列变化。",
+      "type": "work",
+      "sub_type": null
+    },
+    "decision": {
+      "status": "approved",
+      "reason": "完整对读本候选所引第9章跨度；对象身份、与既有61卡边界及具体贡献可明确，可按单源source_backed建卡，未要求全史实外证后才登记。",
+      "decided_by": "agent:codex",
+      "decided_at": "2026-12-07T18:41:56.727716+08:00"
+    },
+    "updated_at": "2026-12-07T18:41:56.727716+08:00"
+  },
+  {
+    "candidate_id": "DH20261204-U-john-kemp-starley",
+    "expected_state": "deferred",
+    "state": "approved",
+    "target_ref": "04-knowledge/units/persons/john-kemp-starley.md",
+    "payload_patch": {
+      "knowledge_match": {
+        "status": "novel",
+        "target_refs": [],
+        "notes": "已对现有61 KU的实际title/name_en及路径逐一比较；未见对应独立卡。"
+      },
+      "description": "本章以Rover Safety自行车开发联系小工坊创新的人物。",
+      "content": "来源将其与Starley & Sutton及1885产品联系，讨论车轮趋近和链传动的发展。",
+      "type": "person",
+      "sub_type": "designer"
+    },
+    "decision": {
+      "status": "approved",
+      "reason": "完整对读本候选所引第9章跨度；对象身份、与既有61卡边界及具体贡献可明确，可按单源source_backed建卡，未要求全史实外证后才登记。",
+      "decided_by": "agent:codex",
+      "decided_at": "2026-12-07T18:41:56.727716+08:00"
+    },
+    "updated_at": "2026-12-07T18:41:56.727716+08:00"
+  },
+  {
+    "candidate_id": "DH20261204-U-rover-safety-bicycle",
+    "expected_state": "deferred",
+    "state": "approved",
+    "target_ref": "04-knowledge/units/works/rover-safety-bicycle.md",
+    "payload_patch": {
+      "knowledge_match": {
+        "status": "novel",
+        "target_refs": [],
+        "notes": "已对现有61 KU的实际title/name_en及路径逐一比较；未见对应独立卡。"
+      },
+      "description": "Starley & Sutton推出的安全自行车产品，本章配1885广告。",
+      "content": "来源用其较接近的轮径及前后轮联动说明骑行安全与工坊技术创新。",
+      "type": "work",
+      "sub_type": null
+    },
+    "decision": {
+      "status": "approved",
+      "reason": "完整对读本候选所引第9章跨度；对象身份、与既有61卡边界及具体贡献可明确，可按单源source_backed建卡，未要求全史实外证后才登记。",
+      "decided_by": "agent:codex",
+      "decided_at": "2026-12-07T18:41:56.727716+08:00"
+    },
+    "updated_at": "2026-12-07T18:41:56.727716+08:00"
+  },
+  {
+    "candidate_id": "DH20261204-U-thames-ironworks",
+    "expected_state": "deferred",
+    "state": "approved",
+    "target_ref": "04-knowledge/units/institutions/thames-ironworks.md",
+    "payload_patch": {
+      "knowledge_match": {
+        "status": "novel",
+        "target_refs": [],
+        "notes": "已对现有61 KU的实际title/name_en及路径逐一比较；未见对应独立卡。"
+      },
+      "description": "以造船为主要职能、含设计办公室与多个生产部门的工业组织。",
+      "content": "来源描述木工、铁工、接合、装配等分工及商船、海军订单的生产协作。",
+      "type": "institution",
+      "sub_type": "other"
+    },
+    "decision": {
+      "status": "approved",
+      "reason": "完整对读本候选所引第9章跨度；对象身份、与既有61卡边界及具体贡献可明确，可按单源source_backed建卡，未要求全史实外证后才登记。",
+      "decided_by": "agent:codex",
+      "decided_at": "2026-12-07T18:41:56.727716+08:00"
+    },
+    "updated_at": "2026-12-07T18:41:56.727716+08:00"
+  },
+  {
+    "candidate_id": "DH20261204-U-illustrated-london-news",
+    "expected_state": "deferred",
+    "state": "approved",
+    "target_ref": "04-knowledge/units/publications/illustrated-london-news.md",
+    "payload_patch": {
+      "knowledge_match": {
+        "status": "novel",
+        "target_refs": [],
+        "notes": "已对现有61 KU的实际title/name_en及路径逐一比较；未见对应独立卡。"
+      },
+      "description": "以新闻图片与文字并置实现大规模传播的英国画报。",
+      "content": "本章记1842起每周发行，涉及艺术家、木刻工和排版出版协作；样页图9.07亦提供具体刊物实例。",
+      "type": "publication",
+      "sub_type": "serial_publication"
+    },
+    "decision": {
+      "status": "approved",
+      "reason": "完整对读本候选所引第9章跨度；对象身份、与既有61卡边界及具体贡献可明确，可按单源source_backed建卡，未要求全史实外证后才登记。",
+      "decided_by": "agent:codex",
+      "decided_at": "2026-12-07T18:41:56.727716+08:00"
+    },
+    "updated_at": "2026-12-07T18:41:56.727716+08:00"
+  },
+  {
+    "candidate_id": "DH20261204-U-art-direction",
+    "expected_state": "deferred",
+    "state": "approved",
+    "target_ref": "04-knowledge/units/terms/art-direction.md",
+    "payload_patch": {
+      "knowledge_match": {
+        "status": "novel",
+        "target_refs": [],
+        "notes": "已对现有61 KU的实际title/name_en及路径逐一比较；未见对应独立卡。"
+      },
+      "description": "出版制作中协调图片、印刷、排版与工种的职业职能概念。",
+      "content": "来源将这一职能与大规模画报及怀亚特插图作品集的复杂制作联系，提出流程统筹而非单一绘图。",
+      "type": "term",
+      "sub_type": "concept_name"
+    },
+    "decision": {
+      "status": "approved",
+      "reason": "完整对读本候选所引第9章跨度；对象身份、与既有61卡边界及具体贡献可明确，可按单源source_backed建卡，未要求全史实外证后才登记。",
+      "decided_by": "agent:codex",
+      "decided_at": "2026-12-07T18:41:56.727716+08:00"
+    },
+    "updated_at": "2026-12-07T18:41:56.727716+08:00"
+  },
+  {
+    "candidate_id": "DH20261204-U-industrial-arts-nineteenth-century",
+    "expected_state": "deferred",
+    "state": "approved",
+    "target_ref": "04-knowledge/units/publications/industrial-arts-nineteenth-century.md",
+    "payload_patch": {
+      "knowledge_match": {
+        "status": "novel",
+        "target_refs": [],
+        "notes": "已对现有61 KU的实际title/name_en及路径逐一比较；未见对应独立卡。"
+      },
+      "description": "由Matthew Digby Wyatt统筹、描绘1851博览会产品的两卷图像作品集。",
+      "content": "来源叙述1851—1853分部出版、多人绘图及平版印刷协调，以产品图像传播与艺术指导为核心。",
+      "type": "publication",
+      "sub_type": "edited_volume"
+    },
+    "decision": {
+      "status": "approved",
+      "reason": "完整对读本候选所引第9章跨度；对象身份、与既有61卡边界及具体贡献可明确，可按单源source_backed建卡，未要求全史实外证后才登记。",
+      "decided_by": "agent:codex",
+      "decided_at": "2026-12-07T18:41:56.727716+08:00"
+    },
+    "updated_at": "2026-12-07T18:41:56.727716+08:00"
+  },
+  {
+    "candidate_id": "DH20261204-U-large-format-poster-assembly",
+    "expected_state": "deferred",
+    "state": "approved",
+    "target_ref": "04-knowledge/units/procedures/large-format-poster-assembly.md",
+    "payload_patch": {
+      "knowledge_match": {
+        "status": "novel",
+        "target_refs": [],
+        "notes": "已对现有61 KU的实际title/name_en及路径逐一比较；未见对应独立卡。"
+      },
+      "description": "为墙面大型广告分块印刷并现场拼接的历史印刷组织方法。",
+      "content": "本章以可达36单开纸幅面的海报说明印制尺度、字型制作与公共展示条件。",
+      "type": "procedure",
+      "sub_type": "manufacturing"
+    },
+    "decision": {
+      "status": "approved",
+      "reason": "完整对读本候选所引第9章跨度；对象身份、与既有61卡边界及具体贡献可明确，可按单源source_backed建卡，未要求全史实外证后才登记。",
+      "decided_by": "agent:codex",
+      "decided_at": "2026-12-07T18:41:56.727716+08:00"
+    },
+    "updated_at": "2026-12-07T18:41:56.727716+08:00"
+  },
+  {
+    "candidate_id": "DH20261204-U-woman-in-white-poster",
+    "expected_state": "deferred",
+    "state": "approved",
+    "target_ref": "04-knowledge/units/works/woman-in-white-poster.md",
+    "payload_patch": {
+      "knowledge_match": {
+        "status": "novel",
+        "target_refs": [],
+        "notes": "已对现有61 KU的实际title/name_en及路径逐一比较；未见对应独立卡。"
+      },
+      "description": "Frederick Walker为改编戏剧绘图并由他人木刻制作的1871海报。",
+      "content": "人物由建筑步入暗夜，图画与剧名共同营造戏剧悬念，体现绘画者与木刻制作者分工。",
+      "type": "work",
+      "sub_type": null
+    },
+    "decision": {
+      "status": "approved",
+      "reason": "完整对读本候选所引第9章跨度；对象身份、与既有61卡边界及具体贡献可明确，可按单源source_backed建卡，未要求全史实外证后才登记。",
+      "decided_by": "agent:codex",
+      "decided_at": "2026-12-07T18:41:56.727716+08:00"
+    },
+    "updated_at": "2026-12-07T18:41:56.727716+08:00"
+  },
+  {
+    "candidate_id": "DH20261204-U-pears-bubbles-advertisement",
+    "expected_state": "deferred",
+    "state": "approved",
+    "target_ref": "04-knowledge/units/works/pears-bubbles-advertisement.md",
+    "payload_patch": {
+      "knowledge_match": {
+        "status": "novel",
+        "target_refs": [],
+        "notes": "已对现有61 KU的实际title/name_en及路径逐一比较；未见对应独立卡。"
+      },
+      "description": "将Millais绘画《泡泡》结合公司名称用于肥皂宣传的广告对象。",
+      "content": "来源以图9.10及在画报刊登的叙述讨论已有学院派绘画商业再利用。",
+      "type": "work",
+      "sub_type": null
+    },
+    "decision": {
+      "status": "approved",
+      "reason": "完整对读本候选所引第9章跨度；对象身份、与既有61卡边界及具体贡献可明确，可按单源source_backed建卡，未要求全史实外证后才登记。",
+      "decided_by": "agent:codex",
+      "decided_at": "2026-12-07T18:41:56.727716+08:00"
+    },
+    "updated_at": "2026-12-07T18:41:56.727716+08:00"
+  },
+  {
+    "candidate_id": "DH20261204-U-rowntree-cocoa-poster",
+    "expected_state": "deferred",
+    "state": "approved",
+    "target_ref": "04-knowledge/units/works/rowntree-cocoa-poster.md",
+    "payload_patch": {
+      "knowledge_match": {
+        "status": "novel",
+        "target_refs": [],
+        "notes": "已对现有61 KU的实际title/name_en及路径逐一比较；未见对应独立卡。"
+      },
+      "description": "本章以Beggarstaff合作的1895广告说明简化图形与商品意义。",
+      "content": "文字叙述一杯热可可及三个人形，服饰时间差与商品质量传统相联系。",
+      "type": "work",
+      "sub_type": null
+    },
+    "decision": {
+      "status": "approved",
+      "reason": "完整对读本候选所引第9章跨度；对象身份、与既有61卡边界及具体贡献可明确，可按单源source_backed建卡，未要求全史实外证后才登记。",
+      "decided_by": "agent:codex",
+      "decided_at": "2026-12-07T18:41:56.727716+08:00"
+    },
+    "updated_at": "2026-12-07T18:41:56.727716+08:00"
+  },
+  {
+    "candidate_id": "DH20261204-U-dudley-hardy",
+    "expected_state": "deferred",
+    "state": "approved",
+    "target_ref": "04-knowledge/units/persons/dudley-hardy.md",
+    "payload_patch": {
+      "knowledge_match": {
+        "status": "novel",
+        "target_refs": [],
+        "notes": "已对现有61 KU的实际title/name_en及路径逐一比较；未见对应独立卡。"
+      },
+      "description": "为戏剧广告制作单人物图像的画家及海报实践者。",
+      "content": "跨页续文256行以A Gaiety Girl与The Chieftan说明其图形化人物姿态，衔接245行。",
+      "type": "person",
+      "sub_type": "artist"
+    },
+    "decision": {
+      "status": "approved",
+      "reason": "完整对读本候选所引第9章跨度；对象身份、与既有61卡边界及具体贡献可明确，可按单源source_backed建卡，未要求全史实外证后才登记。",
+      "decided_by": "agent:codex",
+      "decided_at": "2026-12-07T18:41:56.727716+08:00"
+    },
+    "updated_at": "2026-12-07T18:41:56.727716+08:00"
+  }
+]

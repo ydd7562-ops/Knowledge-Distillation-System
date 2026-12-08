@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=0">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="format-detection" content="telephone=no">
+    <meta name="format-detection" content="telephone=no">
+    <meta name="format-detection" content="email=no">
+    <meta name="msapplication-tap-highlight" content="no"/>
+    <title></title>
+    <link rel="shortcut icon" href="https://piccache.cnki.net/nxgp/kcms/20261201r/images/gb/kcms8/favicon.ico" type="image/x-icon"/>
+    <link rel="stylesheet" type="text/css" href="https://piccache.cnki.net/nxgp/kcms/20261201r/css/gb/kcms8/layout3.css">
+    <link rel="stylesheet" type="text/css" href="https://piccache.cnki.net/nxgp/kcms/20261201r/css/gb/kcms8/global.css">
+    <script type="text/javascript" src="https://piccache.cnki.net/nxgp/kcms/20261201r/js/jquery-3.7.1.min.js"></script>
+    <script type="text/javascript" src="https://piccache.cnki.net/nxgp/kcms/20261201r/js/apidata/nxgpdata-stucture-analysis-1.0.js"></script>
+    <script type="text/javascript" src="https://piccache.cnki.net/nxgp/kcms/20261201r/js/common.js"></script>
+    <script type="text/javascript" src="https://piccache.cnki.net/nxgp/kcms/20261201r/js/detail.js"></script>
+    <script type="text/javascript" src="https://piccache.cnki.net/nxgp/kcms/20261201r/js/kajax.js"></script>
+    <script type="text/javascript" src="https://piccache.cnki.net/nxgp/kcms/20261201r/js/layer.js"></script>
+    <script type="text/javascript" src="https://piccache.cnki.net/nxgp/kcms/20261201r/js/pagination/jquery.pagination.js"></script>
+    <script type="text/javascript" src="https://piccache.cnki.net/nxgp/kcms/20261201r/js/apidata/nxgpdata-request.js"></script>
+    <script type="text/javascript" src="https://piccache.cnki.net/nxgp/kcms/20261201r/js/apidata/nxgp-literature-data-request.js"></script>
+    <script type="text/javascript" src="https://piccache.cnki.net/nxgp/kcms/20261201r/js/apidata/nxgp-knowledgel-data-request.js"></script>
+    <!--<script type="text/javascript" th:src="${resourceurl}+'js/vue@2.js'"></script>
+    <script type="text/javascript" th:src="${resourceurl}+'js/index.umd.min.js'"></script>-->
+    <script type="text/javascript" src="https://piccache.cnki.net/nxgp/clientverify/20250612v1/scripts/vue@2.js"></script>
+    <script type="text/javascript" src="https://piccache.cnki.net/nxgp/clientverify/20250612v1/scripts/index.umd.min.js"></script>
+    <script type="text/javascript"
+            src="https://piccache.cnki.net/nxgp/kcms/20261201r/plugins/rbook/index.rbook.min.js"></script>
+</head>
+<body>
+<div>
+    <div id="ModuleHeader" >
+        <script type="text/javascript" src="https://piccache.cnki.net/nxgp/kcms/20261201r/js/collectlog.js"></script>
+        <script type="text/javascript" src="https://piccache.cnki.net/2022/nxgp/head/20260915v1/loginhead/loginhead.js"></script>
+        <header>
+            <script type="text/javascript">
+                //objselect: 加载到的头部html页面要放的标签的选择器，默认放到header标签里
+                //callback：回调函数，目前只有AI检索需要回调，因为AI检索无法区分是那个检索
+                FUNCTION_LOGINHEAD.load();
+                $(".headsch").removeClass("active")
+
+            </script>
+        </header>
+        <input class="resource-url" type="hidden"  value="https://piccache.cnki.net/nxgp/kcms/20261201r/"/>
+        <input class="turnpage-switch" type="hidden"  value="1"/>
+        <input class="video-recommend-switch" type="hidden"  value="1"/>
+    </div>
+    <div class="author-banner"></div>
+    <p class="page-title">文献知网节</p>
+
+</div>
+<div id="slider-container"></div>
+<div class="wrapper">
+    <div class="main">
+        <div class="sidebar-a is-off" id="left_part" style="height: 982px;width: 0">
+            <i class="icon icon-arrow" title=""></i>
+            <div class="sidebar-a-con">
+                <script>$("#left_part").show()</script>
+                <h5>文章目录</h5>
+                <div class="catalog-listDiv" style="max-height: 575px;overflow: auto;border-bottom: 1px solid #e2e2e2;">
+                    <span><ul class='catalog-list'> <li class='title-1' title='摘要'>摘要</li> <li class='title-1' title='Abstract'>Abstract</li> <li class='title-1' title='第1章 绪论'>第1章 绪论</li> <li class='title-2' title='&nbsp;&nbsp;&nbsp;&nbsp;1.1 研究背景'>&nbsp;&nbsp;&nbsp;&nbsp;1.1 研究背景</li> <li class='title-2' title='&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.1.1 城市化进程加剧,为口袋公园的诞生带来契机'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.1.1 城市化进程加剧,为口袋公园的诞生带来契机</li> <li class='title-2' title='&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.1.2 人与场所的情感联系问题日渐重视'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.1.2 人与场所的情感联系问题日渐重视</li> <li class='title-2' title='&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.1.3 环境偏好与场所依恋应用于口袋公园的研究不足'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.1.3 环境偏好与场所依恋应用于口袋公园的研究不足</li> <li class='title-2' title='&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.1.4 问题的提出'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.1.4 问题的提出</li> <li class='title-2' title='&nbsp;&nbsp;&nbsp;&nbsp;1.2 研究目的与研究意义'>&nbsp;&nbsp;&nbsp;&nbsp;1.2 研究目的与研究意义</li> <li class='title-2' title='&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.2.1 研究目的'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.2.1 研究目的</li> <li class='title-2' title='&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.2.2 研究意义'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.2.2 研究意义</li> <li class='title-2' title='&nbsp;&nbsp;&nbsp;&nbsp;1.3 相关概念界定'>&nbsp;&nbsp;&nbsp;&nbsp;1.3 相关概念界定</li> <li class='title-2' title='&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.3.1 环境心理学'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.3.1 环境心理学</li> <li class='title-2' title='&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.3.2 环境偏好理论'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.3.2 环境偏好理论</li> <li class='title-2' title='&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.3.3 场所依恋理论'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.3.3 场所依恋理论</li> <li class='title-2' title='&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.3.4 城市开放空间'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.3.4 城市开放空间</li> <li class='title-2' title='&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.3.5 城市公园'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.3.5 城市公园</li> <li class='title-2' title='&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.3.6 活力与公园活力'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.3.6 活力与公园活力</li> <li class='title-2' title='&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.3.7 口袋公园'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.3.7 口袋公园</li> <li class='title-2' title='&nbsp;&nbsp;&nbsp;&nbsp;1.4 研究思路与研究内容'>&nbsp;&nbsp;&nbsp;&nbsp;1.4 研究思路与研究内容</li> <li class='title-2' title='&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.4.1 研究思路'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.4.1 研究思路</li> <li class='title-2' title='&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.4.2 研究内容'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.4.2 研究内容</li> <li class='title-2' title='&nbsp;&nbsp;&nbsp;&nbsp;1.5 研究方法与研究框架'>&nbsp;&nbsp;&nbsp;&nbsp;1.5 研究方法与研究框架</li> <li class='title-2' title='&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.5.1 研究方法'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.5.1 研究方法</li> <li class='title-2' title='&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.5.2 研究框架'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.5.2 研究框架</li> <li class='title-1' title='第2章 研究基础与案例分析'>第2章 研究基础与案例分析</li> <li class='title-2' title='&nbsp;&nbsp;&nbsp;&nbsp;2.1 环境偏好相关研究'>&nbsp;&nbsp;&nbsp;&nbsp;2.1 环境偏好相关研究</li> <li class='title-2' title='&nbsp;&nbsp;&nbsp;&nbsp;2.2 场所依恋相关研究'>&nbsp;&nbsp;&nbsp;&nbsp;2.2 场所依恋相关研究</li> <li class='title-2' title='&nbsp;&nbsp;&nbsp;&nbsp;2.3 口袋公园相关研究'>&nbsp;&nbsp;&nbsp;&nbsp;2.3 口袋公园相关研究</li> <li class='title-2' title='&nbsp;&nbsp;&nbsp;&nbsp;2.4 活力相关研究'>&nbsp;&nbsp;&nbsp;&nbsp;2.4 活力相关研究</li> <li class='title-2' title='&nbsp;&nbsp;&nbsp;&nbsp;2.5 案例借鉴'>&nbsp;&nbsp;&nbsp;&nbsp;2.5 案例借鉴</li> <li class='title-2' title='&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.5.1 佩雷公园'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.5.1 佩雷公园</li> <li class='title-2' title='&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.5.2 绿色英亩公园'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.5.2 绿色英亩公园</li> <li class='title-2' title='&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.5.3 福尔摩沙口袋公园'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.5.3 福尔摩沙口袋公园</li> <li class='title-2' title='&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.5.4 格伦代尔象棋公园'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.5.4 格伦代尔象棋公园</li> <li class='title-2' title='&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.5.5 伦敦社区中的小巷公园'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.5.5 伦敦社区中的小巷公园</li> <li class='title-2' title='&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.5.6 百子里公园'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.5.6 百子里公园</li> <li class='title-2' title='&nbsp;&nbsp;&nbsp;&nbsp;2.6 本章小结'>&nbsp;&nbsp;&nbsp;&nbsp;2.6 本章小结</li> <li class='title-1' title='第3章 影响关系模型构建'>第3章 影响关系模型构建</li> <li class='title-2' title='&nbsp;&nbsp;&nbsp;&nbsp;3.1 环境偏好、场所依恋与口袋公园活力性关系分析'>&nbsp;&nbsp;&nbsp;&nbsp;3.1 环境偏好、场所依恋与口袋公园活力性关系分析</li> <li class='title-2' title='&nbsp;&nbsp;&nbsp;&nbsp;3.2 口袋公园活力性要素分析及活力性评价体系构建'>&nbsp;&nbsp;&nbsp;&nbsp;3.2 口袋公园活力性要素分析及活力性评价体系构建</li> <li class='title-2' title='&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.2.1 口袋公园活力性要素分析'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.2.1 口袋公园活力性要素分析</li> <li class='title-2' title='&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.2.2 口袋公园活力性评价体系构建'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.2.2 口袋公园活力性评价体系构建</li> <li class='title-2' title='&nbsp;&nbsp;&nbsp;&nbsp;3.3 环境偏好及场所依恋量表分析'>&nbsp;&nbsp;&nbsp;&nbsp;3.3 环境偏好及场所依恋量表分析</li> <li class='title-2' title='&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.3.1 环境偏好量表分析'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.3.1 环境偏好量表分析</li> <li class='title-2' title='&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.3.2 场所依恋量表分析'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.3.2 场所依恋量表分析</li> <li class='title-2' title='&nbsp;&nbsp;&nbsp;&nbsp;3.4 影响关系模型构建'>&nbsp;&nbsp;&nbsp;&nbsp;3.4 影响关系模型构建</li> <li class='title-2' title='&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.4.1 测量模型构建'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.4.1 测量模型构建</li> <li class='title-2' title='&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.4.2 结构模型构建'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.4.2 结构模型构建</li> <li class='title-2' title='&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.4.3 参数估计方法'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.4.3 参数估计方法</li> <li class='title-2' title='&nbsp;&nbsp;&nbsp;&nbsp;3.5 本章小结'>&nbsp;&nbsp;&nbsp;&nbsp;3.5 本章小结</li> <li class='title-1' title='第4章 影响关系实证调查'>第4章 影响关系实证调查</li> <li class='title-2' title='&nbsp;&nbsp;&nbsp;&nbsp;4.1 调查对象概况'>&nbsp;&nbsp;&nbsp;&nbsp;4.1 调查对象概况</li> <li class='title-2' title='&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4.1.1 区域与对象选择'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4.1.1 区域与对象选择</li> <li class='title-2' title='&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4.1.2 建设背景'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4.1.2 建设背景</li> <li class='title-2' title='&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4.1.3 总体概况'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4.1.3 总体概况</li> <li class='title-2' title='&nbsp;&nbsp;&nbsp;&nbsp;4.2 调研方案与调研过程'>&nbsp;&nbsp;&nbsp;&nbsp;4.2 调研方案与调研过程</li> <li class='title-2' title='&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4.2.1 调研方案'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4.2.1 调研方案</li> <li class='title-2' title='&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4.2.2 调研过程'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4.2.2 调研过程</li> <li class='title-2' title='&nbsp;&nbsp;&nbsp;&nbsp;4.3 信效度检验'>&nbsp;&nbsp;&nbsp;&nbsp;4.3 信效度检验</li> <li class='title-2' title='&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4.3.1 信度检验'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4.3.1 信度检验</li> <li class='title-2' title='&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4.3.2 效度检验'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4.3.2 效度检验</li> <li class='title-2' title='&nbsp;&nbsp;&nbsp;&nbsp;4.4 数据统计分析'>&nbsp;&nbsp;&nbsp;&nbsp;4.4 数据统计分析</li> <li class='title-2' title='&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4.4.1 受访者数据统计'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4.4.1 受访者数据统计</li> <li class='title-2' title='&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4.4.2 案例口袋公园基本特征统计'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4.4.2 案例口袋公园基本特征统计</li> <li class='title-2' title='&nbsp;&nbsp;&nbsp;&nbsp;4.5 本章小结'>&nbsp;&nbsp;&nbsp;&nbsp;4.5 本章小结</li> <li class='title-1' title='第5章 影响关系实证分析'>第5章 影响关系实证分析</li> <li class='title-2' title='&nbsp;&nbsp;&nbsp;&nbsp;5.1 口袋公园活力性评价结果分析'>&nbsp;&nbsp;&nbsp;&nbsp;5.1 口袋公园活力性评价结果分析</li> <li class='title-2' title='&nbsp;&nbsp;&nbsp;&nbsp;5.2 影响模型修正与适配度分析'>&nbsp;&nbsp;&nbsp;&nbsp;5.2 影响模型修正与适配度分析</li> <li class='title-2' title='&nbsp;&nbsp;&nbsp;&nbsp;5.3 影响关系假设检验与结果分析'>&nbsp;&nbsp;&nbsp;&nbsp;5.3 影响关系假设检验与结果分析</li> <li class='title-2' title='&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5.3.1 H1:环境偏好对场所依恋有影响关系'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5.3.1 H1:环境偏好对场所依恋有影响关系</li> <li class='title-2' title='&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5.3.2 H2:场所依恋对口袋公园活力性有影响关系,且场所依赖能够通过场所认同的中介作用对口袋公园活力产生影响'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5.3.2 H2:场所依恋对口袋公园活力性有影响关系,且场所依赖能够通过场所认同的中介作用对口袋公园活力产生影响</li> <li class='title-2' title='&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5.3.3 H3:环境偏好对口袋公园活力性有影响关系'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5.3.3 H3:环境偏好对口袋公园活力性有影响关系</li> <li class='title-2' title='&nbsp;&nbsp;&nbsp;&nbsp;5.4 口袋公园活力性影响路径分析'>&nbsp;&nbsp;&nbsp;&nbsp;5.4 口袋公园活力性影响路径分析</li> <li class='title-2' title='&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5.4.1 “环境偏好→口袋公园活力性”的简单影响路径'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5.4.1 “环境偏好→口袋公园活力性”的简单影响路径</li> <li class='title-2' title='&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5.4.2 “环境偏好→场所依赖→场所认同→口袋公园活力性”的复杂影响路径'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5.4.2 “环境偏好→场所依赖→场所认同→口袋公园活力性”的复杂影响路径</li> <li class='title-2' title='&nbsp;&nbsp;&nbsp;&nbsp;5.5 本章小结'>&nbsp;&nbsp;&nbsp;&nbsp;5.5 本章小结</li> <li class='title-1' title='结论'>结论</li> <li class='title-2' title='&nbsp;&nbsp;&nbsp;&nbsp;研究结论'>&nbsp;&nbsp;&nbsp;&nbsp;研究结论</li> <li class='title-2' title='&nbsp;&nbsp;&nbsp;&nbsp;研究创新点'>&nbsp;&nbsp;&nbsp;&nbsp;研究创新点</li> <li class='title-2' title='&nbsp;&nbsp;&nbsp;&nbsp;研究的不足与展望'>&nbsp;&nbsp;&nbsp;&nbsp;研究的不足与展望</li> <li class='title-1' title='参考文献'>参考文献</li> <li class='title-1' title='致谢'>致谢</li> <li class='title-1' title='附录'>附录</li></ul></span>
+                </div>
+                <div id="kcms-data-fileimages"></div>
+            </div>
+
+        </div>
+        <!--<div class="sidebar-out is-off" id="right_part" style="display:none" th:onclick="javascript:refAuthor('refAuthorDiv',1020633206.nh,46);">
+            <a class="icon icon-arrow" title=""></a>
+            <div class="side-content essayBox">
+                <div id="RefAuthorArea">
+                    <div id="refAuthorDiv"></div>
+                </div>
+            </div>
+        </div>-->
+        <div class="sidebar-out" id="right_part_ai">
+            <!--<a class="icon icon-arrow" title=""></a>-->
+            <!DOCTYPE html>
+<html lang="en">
+<body>
+<div class="right-content side-content">
+    <div class="right-item item-question">
+        <!--<div class="title">
+            <p class="text">推荐问题<img th:src="${resourceurl}+'images/gb/kcms8/show/ailogo.png'"></p>
+            &lt;!&ndash;<span class="icon-display">
+                    <img th:src="${resourceurl}+'images/gb/kcms8/show/icon-cate-black.png'">
+                </span>&ndash;&gt;
+        </div>-->
+        <div class="ai-ask-content">
+            <!--<ul class="ai-ask-question">
+                <li>
+                    <span> 1. 企业数字化转型如何影响其股票流动性？ </span>
+                    <img th:src="${resourceurl}+'images/gb/kcms8/show/arrow-right.png'" alt="">
+                </li>
+                <li>
+                <span>
+                  2. 数字化转型对企业股票流动性的提升是否存在结构异质...否存在结构否存在结构否存在结构否存在结构否存在结构否存在结构
+                </span>
+                    <img th:src="${resourceurl}+'images/gb/kcms8/show/arrow-right.png'" alt="">
+                </li>
+                <li>
+                    <span> 3. 企业数字化转型通过哪些渠道机制提升股票流动性？ </span>
+                    <img th:src="${resourceurl}+'images/gb/kcms8/show/arrow-right.png'" alt="">
+                </li>
+            </ul>-->
+        </div>
+
+    </div>
+</div>
+</body>
+</html>
+            <!DOCTYPE html>
+<html lang="en">
+<body>
+    <div id="kcms-data-common-service"  class="tab-wrap tab-wrap-recommend dis-show sidebar-Recommendedrelated">
+            <div class="Recommendedrelated">
+                <div class="title">服务推荐 </div>
+                <div class="service-list">
+                </div>
+            </div>
+        <div class="book-list" id="booklist"> </div>
+        <div class="recommenda" id="recommend"></div>
+    </div>
+    <!--图书图片推荐模块-->
+    <!--<div id="hotBooks"></div>-->
+</body>
+</html>
+        </div>
+        <div class="container">
+            <div class="doc">
+                <div class="doc-top">
+                    <div class="top-first">
+                        <div id="func608" class="source-info"></div>
+                    </div>
+                    <div class="top-second">
+                        <!DOCTYPE html>
+<html lang="en">
+<body>
+    <div class="optsfun">
+        <div class="btn-tool">
+            <ul class="other-btns">
+
+                <li class="btn-quote" title="引用">
+                    <a href="javascript:void(0)"  onclick="getQuotes()">
+                        <i></i>
+                    </a>
+                    
+                </li>
+
+                <li id="addfavtokpc" class="btn-collect" title="收藏">
+                    <a href="javascript:void(0)"  onclick="AddFavToMyCnki(1,0)" >
+                        <i></i>
+                    </a>
+                </li>
+
+                <li class="btn-share"  onmouseover="sharedet(1)" onmouseout="sharedet(0)" title="分享">
+                    <i class="share-all"></i>
+                </li>
+                <li class="btn-print" title="打印">
+                    <a href="javascript:void(0);" onclick="window.print();">
+                        <i></i>
+                        <!--打印-->
+                    </a>
+                </li>
+
+                <li id="RefTrack" class="btn-follow" title="关注">
+                    <a href="javascript:void(0)" onclick="AddConvernToMyCnki(1,0)">
+                        <i></i>
+                    </a>
+                </li>
+
+               
+                <!--<li class="btn-yxyd" style="display:none" th:if="${#strings.equalsIgnoreCase(uniplatform,'CHKD')}">
+                   <a target="_blank" th:href="${metaDataMap.get('YX_READER_CHKD_URL')}">
+                       <i></i>
+                   </a>
+               </li>-->
+                <li class="btn-note" title="记笔记"> <!--非文艺文汇期刊 或者  非 视频文献-->
+                    <a href="https://xtest.cnki.net/web/page/auth-check?redirectsource=yxread&amp;redirectjump=yxread&amp;filesourcetype=1&amp;dbcode=CMFD&amp;tablename=CMFD202002&amp;filename=1020633206.nh" target="_blank">
+                        <i></i>
+                    </a>
+                </li>
+                
+                <li class="btn-ai-reader" id="cnkiAiReader" title="CNKI AI阅读">
+                    <a target="_blank" href="https://ai.cnki.net/trans?path=study&amp;cid=RGa7mrESpptToOMuMXTtLIdDpABOkPy0aETAVZfzihwm4iM4UTsUTJq-th3gskmnSh63c9JBwoghexUGSis7wrTjXJrXmW2QcK0vk7nbuj_PhQCRo5kYiP4eWkONp9c2&amp;mimetype=PDF&amp;srid=kcms">
+                        <i></i>
+                    </a>
+                </li>
+
+            </ul>
+        </div>
+
+
+    </div>
+</body>
+</html>
+                    </div>
+                    <div><div class="brief">    <div class="wx-tit">        <h1>环境偏好及场所依恋与口袋公园活力性影响关系研究            ——以北京市西城区为例                                </h1>        <!--<h1 th:if="${#strings.isEmpty(metaDataMap.get('CNTI')) && !#strings.isEmpty(metaDataMap.get('ENTI'))}"><th:block th:utext="${metaDataMap.get('ENTI')}"></th:block>            <th:block th:if="${!#strings.isEmpty(metaDataMap.get('ENST'))}">——Take Xicheng District of Beijing as An Example</th:block>        </h1>-->        <h3 class="author" id="authorpart">            <span>                <a target="_blank" href="https://kns.cnki.net/kcms2/author/detail?v=UvyXjb1MNoMuOpD0VNIokLweAGO7k7sOtYsMhn8vBqsNSDsoOX7-dZWGsPFvVSM5s-qTlOie2b4tmMd8wysdxVKUiUiZwgh4TXLPb2PirPdwrBE4PYYh_oB-D3bmY23VRUr7PaoutZbHc3B1thon9leQm7_45IRb">朱正英</a>                            </span>        </h3>                <h3 class="author">            <span>                <a target="_blank" href="https://kns.cnki.net/kcms2/organ/detail?v=UvyXjb1MNoMuOpD0VNIokFX0Ds1UasV9qyQrDCGM9-I-QOQEvfwRK8mHe-xFLBk_7qzMmtBPsa9_ZjwdQJnhImgN7x0ePZijUbS7GctkzDdIH9UnVZ9quDYlLrcDQIzFrzzZmmYq9bqlQ7NZ4RmihBvaldqG3Bd5WDKdh_fT5Gb86toIzjn-3oRStvRQzCO8">                    北京建筑大学</a>                            </span>        </h3>            </div>    <input type="hidden" id="abstract_text" value="随着城市化进程的加剧,城市建设用地日益挤占城市绿地空间,城市居民休憩游乐之地日益减少,口袋公园在这样的契机下应运而生。健康中国背景下,人们日益重视健康生活,对户外开敞空间的需求逐年上涨。但是怎样的开敞空间是人们更愿意持续进行游憩活动的地方?人们更倾向于在什么样的空间交往生活?为解答这些问题,人与场所的情感联系日渐受到重视,本文引入环境偏好理论与场所依恋理论探讨人与场所的情感联结关系,即探讨公园游憩者对口袋公园场所依恋及环境偏好程度,并考虑影响口袋公园活力性、环境偏好及场所依恋因素的多元性和各因子的协同影响性,建构一个以依赖感知及其相关影响因素为核心的影响关系理论模型,以期拓展环境偏好及场所依恋在口袋公园的相关研究。本文通过对相关文献的总结,梳理了环境偏好、场所依恋与口袋公园活力性的关系,构建了口袋公园活力性评价体系并将活力评价结果作为唯一观测变量的潜变量,在梳理了环境偏好和场所依恋量表之后,建立三者影响关系的结构方程模型,并以北京市西城区18个案例口袋公园为研究对象开展实证研究。通过影响关系分析与影响路径分析,得到以下结论:(1)环境偏好对场所依恋有显著正向影响;场所依恋对口袋公园活力性有影响关系,且场所依赖能够通过场所认同的中介作用对口袋公园活力产生影响;环境偏好可以直接对口袋公园活力性产生正向影响,也可以通过场所依恋的两个维度——场所依赖、场所认同产生中介效应。(2)口袋公园活力性存在两条影响路径:(1)“环境偏好→口袋公园活力性”的简单影响路径;(2)“环境偏好→场所依赖→场所认同→口袋公园活力性”的复杂影响路径。">    <!--    <input type="checkbox" name="FileNameS" class="infocheckbox" style="display:none" value="CDFD2014!1013210915.nh!1!0" dbcode="${dbcode}">-->    <div class="row">        <span class="rowtit">摘要：</span>        <span id="ChDivSummary" name="ChDivSummary" class="abstract-text">随着城市化进程的加剧,城市建设用地日益挤占城市绿地空间,城市居民休憩游乐之地日益减少,口袋公园在这样的契机下应运而生。健康中国背景下,人们日益重视健康生活,对户外开敞空间的需求逐年上涨。但是怎样的开敞空间是人们更愿意持续进行游憩活动的地方?人们更倾向于在什么样的空间交往生活?为解答这些问题,人与场所的情感联系日渐受到重视,本文引入环境偏好理论与场所依恋理论探讨人与场所的情感联结关系,即探讨公园游憩者对口袋公园场所依恋及环境偏好程度,并考虑影响口袋公园活力性、环境偏好及场所依恋因素的多元性和各因子的协同影响性,建构一个以依赖感知及其相关影响因素为核心的影响关系理论模型,以期拓展环境偏好及场所依恋在口袋公园的相关研究。本文通过对相关文献的总结,梳理了环境偏好、场所依恋与口袋公园活力性的关系,构建了口袋公园活力性评价体系并将活力评价结果作为唯一观测变量的潜变量,在梳理了环境偏好和场所依恋量表之后,建立三者影响关系的结构方程模型,并以北京市西城区18个案例口袋公园为研究对象开展实证研究。通过影响关系分析与影响路径分析,得到以下结论:(1)环境偏好对场所依恋有显著正向影响;场所依恋对口袋公园活力性有影响关系,且场所依赖能够通过场所认同的中介作用对口袋公园活力产生影响;环境偏好可以直接对口袋公园活力性产生正向影响,也可以通过场所依恋的两个维度——场所依赖、场所认同产生中介效应。(2)口袋公园活力性存在两条影响路径:(1)“环境偏好→口袋公园活力性”的简单影响路径;(2)“环境偏好→场所依赖→场所认同→口袋公园活力性”的复杂影响路径。</span>        <span>            <a id="ChDivSummaryMore" onclick="MoreSummary('ChDivSummary','ChDivSummaryMore','ChDivSummaryReset')"               style="">更多</a>            <a id="ChDivSummaryReset" onclick="ResetSummary('ChDivSummary','ChDivSummaryMore','ChDivSummaryReset')"               style="display:none">还原</a>        </span>        <script type="text/javascript">            AbstractFilter('ChDivSummary', 'ChDivSummaryMore', 'ChDivSummaryReset');        </script>    </div>    <div class="row">        <span class="rowtit">关键词：</span>        <p class="keywords">            <a target="_blank" href="https://kns.cnki.net/kcms2/keyword/detail?v=UvyXjb1MNoMuOpD0VNIokCoDAAgPhGRNQA-A75ycY7RYMCTUwW6lKWT4hl3sBBkJ_4xsvermvpvxtTJYzZiQChPeHhRRnDUjxnieWkOWaOy6Hp1UtDdqHTyWUrL6SKUfccOSRmRYtJRfmc5dblKFPA==">环境偏好;</a><a target="_blank" href="https://kns.cnki.net/kcms2/keyword/detail?v=UvyXjb1MNoMuOpD0VNIokCoDAAgPhGRNQA-A75ycY7ToRHksLiE8RzBmau8uombNk3nqTm2N-tDQsqFXFXI9EFEc5qDzYAKwWoIBYrIUIqky0f2hA9_GrPNAnKvirOF_PzwfodvVkNDTH6eOYvRtkQ==">场所依恋;</a><a target="_blank" href="https://kns.cnki.net/kcms2/keyword/detail?v=UvyXjb1MNoMuOpD0VNIokCoDAAgPhGRNQA-A75ycY7QDnxM9fd2gMNvx2jAVjNsPllclzuNr-cxHquwFw87kwTJmHp4Dy4trZu4OiNsyi1Ki6ugTVW3StrOJk_565v0aIqSWH5fEdysy6GU0xOTlal1XluK0XsiU4N5mUaaHjRDaArrJDe9PKg==">口袋公园活力性;</a><a target="_blank" href="https://kns.cnki.net/kcms2/keyword/detail?v=UvyXjb1MNoMuOpD0VNIokCoDAAgPhGRNQA-A75ycY7Qh4I1mA6321XQNSjpUquNRtmzMwkoLIbsp_8atwaFHTB-cgoYMwk3WXIojm9OpD9bUVeAilX83wzI82PNjnpeforXHl4_Ig62-jJzYPvONMHprluorf2AV0BF7GJjl0EY=">结构方程模型;</a><a target="_blank" href="https://kns.cnki.net/kcms2/keyword/detail?v=UvyXjb1MNoMuOpD0VNIokCoDAAgPhGRNQA-A75ycY7QFP6Nt_dFrBpnwE4wce7sgKaqeedsikXwT1Cu84FGuIFYeMWYGrcgYZFec9WiYw4LCZ0BxNLMTZ0lwhDArA4kuQYOpwKVtLOYVOJE8w0Ie7A==">影响关系;</a><a target="_blank" href="https://kns.cnki.net/kcms2/keyword/detail?v=UvyXjb1MNoMuOpD0VNIokCoDAAgPhGRNQA-A75ycY7QFP6Nt_dFrBpnwE4wce7sgesfD00-UbbC_Sx-uYHql4SDbefUx2SUrnVQtfNySdTRMXXJ94K6kuj721Ec0gb1SryO-wpv7Ctu5DWZJigWxHA==">影响路径;</a>        </p>            </div></div><div class="row">    <ul>        <li class="top-space">            <span class="rowtit">专辑：</span>            <p>工程科技Ⅱ辑</p>        </li>        <li class="top-space">            <span class="rowtit">专题：</span>            <p>建筑科学与工程</p>        </li>        <li class="top-space">            <span class="rowtit">DOI：</span>            <p>10.26943/d.cnki.gbjzc.2020.000130</p>        </li>        <li class="top-space">            <span class="rowtit">分类号：</span>            <p class="clc-code">TU986</p>        </li>    </ul></div><div class="row">    <span class="rowtit">导师：</span>    <p class="supervisor">孙立;董艳芳</p></div><div class="row">    <span class="rowtit">学科专业：</span>    <p class="subject">城市规划（专业学位）</p></div><div class="row" id="bsdzqkcbxx">        <span class="rowtit">硕士电子期刊出版信息：</span>    <p class="year-qi">        <span>            年期：2020年第08期</span>        <span style="padding:20px" id="ndate"></span>    </p></div></div>
+                    
+                    <div id="zqfilelist" class="dissertation-zqfile"></div>
+                    <!DOCTYPE html>
+<html lang="en">
+<body>
+<div class="stats-moudle">
+    <p class="stats-item quote">
+        <span class="stats-sprites cf-num"></span><span class="num" >46</span>
+    </p>
+    <p class="stats-item download">
+        <span class="stats-sprites dfr-num"></span><span class="num" >2604</span>
+    </p>
+    <!--<p class="stats-item quote">
+        <span class="stats-sprites cf-num"></span><span class="num" th:if="${!#strings.isEmpty(metaDataMap.get('CF')) && metaDataMap.get('CF')!='0'}">46</span>
+    </p>
+    <p class="stats-item download">
+        <span class="stats-sprites dfr-num"></span><span class="num" th:if="${!#strings.isEmpty(metaDataMap.get('DFR')) && metaDataMap.get('DFR')!='0'}">2604</span>
+    </p>-->
+    <p class="stats-item share">
+       <!-- <span class="text">分享：<span class="num share-num"></span></span>-->
+        <span class="stats-sprites"></span><span class="num share-num"></span>
+    </p>
+   <!-- <p class="stats-item share">
+        <span class="stats-sprites"></span><span class="num share-num"></span>
+    </p>-->
+    <p class="stats-item applaud">
+        <span class="stats-sprites"></span><span class="num like-num"></span>
+    </p>
+    <p class="stats-item collect">
+        <span class="stats-sprites"></span><span class="num collect-num"></span>
+    </p>
+
+    
+</div>
+</body>
+</html>
+                    <div><div class="operate" id="DownLoadParts">    <div class="operate-left">        <ul class="operate-btn">            <div class="extend-btns">                <li class="btn-cnki-ai">                    <a target="_blank" href="https://ai.cnki.net/trans?path=study&amp;cid=RGa7mrESpptToOMuMXTtLIdDpABOkPy0aETAVZfzihwm4iM4UTsUTJq-th3gskmnSh63c9JBwoghexUGSis7wrTjXJrXmW2QcK0vk7nbuj_PhQCRo5kYiP4eWkONp9c2&amp;mimetype=PDF&amp;srid=kcms">                        <i></i>CNKI AI阅读                    </a>                </li>                <li class="btn-yb-reader">                    <a target="_blank" href="https://bar.cnki.net/bar/download/order?id=%2BbbrIbe6iiYA%2BvD8dQ0EDilyGh6M%2Foyu76w0rLQaKyTibj5KnsoKeVJr5vzc686dVkTBStnvQmcAhRPkKHDP3CNOOlYWtTDk7Ml0cINeBircU5DNpzsJBExlSG2DYJiyOKcEuiGBHYRrSZfqbgWXfAqrBqCZ4JEfMxq%2B%2BqHy9SKhalvRyfqhFWmFWyfjAnhN4akS5QdKxdiRZC743njY%2BANshxhmf98UY8qrr%2BR3dBPC%2FNJ9idNMzEyzDUw7RiDao3N8h39l3RGT%2F3qPLlQ0xg%2FV3%2BqfatStGr4A9Tar%2F%2F4%2F1KTs2bcw5TkMpAtG3NWaHW0mmSr8kkUR5Q6g3dnHYw%3D%3D"><i></i>原版阅读</a>                </li>            </div>            <div class="download-btns">                <li class="btn-dlcaj">                    <a onclick="WriteKrsDownLog()" target="_blank" id="cajDown" name="cajDown"                       href="https://bar.cnki.net/bar/download/order?id=%2BbbrIbe6iiYA%2BvD8dQ0EDilyGh6M%2Foyu76w0rLQaKyTibj5KnsoKeVJr5vzc686dVkTBStnvQmcAhRPkKHDP3CNOOlYWtTDk7Ml0cINeBioil80vbNomKFjMOhCCNkgbBlem7EOQsXoZXjDGsrijOEYqVQU7m4DA0dixYqmPrAYDsvWZFlixFVNgzAuGDi60tfbwlTH4OUN0%2FhzF1u1On8%2BMmw%2F8%2F8lA6eKsIAJ0wPhpLgWHejxAzCU3TLQmWNkEbVvgBLWtHjZOnbj6My%2Fh3Q5M%2BMWSQNkBgopi7GzS7saGfngYfo4BvMFzO1HciiMU"><i></i>CAJ下载</a>                </li>                <li class="btn-dlpdf">                    <a onclick="WriteKrsDownLog()" target="_blank" id="cajDown" name="cajDown"                       href="https://bar.cnki.net/bar/download/order?id=%2BbbrIbe6iiYA%2BvD8dQ0EDilyGh6M%2Foyu76w0rLQaKyTibj5KnsoKeVJr5vzc686dVkTBStnvQmcAhRPkKHDP3CNOOlYWtTDk7Ml0cINeBioil80vbNomKFjMOhCCNkgbRL5TrvbD%2FzoXbHrAua2D%2FEYqVQU7m4DA0dixYqmPrAYDsvWZFlixFVNgzAuGDi60tfbwlTH4OUN0%2FhzF1u1On8%2BMmw%2F8%2F8lA6eKsIAJ0wPhpLgWHejxAzCU3TLQmWNkEbVvgBLWtHjZOnbj6My%2Fh3Q5M%2BMWSQNkBgopi7GzS7saGfngYfo4BvMFzO1HciiMU"><i></i>PDF下载</a>                </li>                <li class="btn-dlcaj">                    <a target="_blank" id="cajDown" name="cajDown" class="chapterDown" href="../downloaddetail/chapter?v=UvyXjb1MNoMtLKjTFEtBUSTau3Ww_PsNsYvIWQLxqB2EAOJn9Byxfvq75eGTNmlZb5sT1DStDU4IOtv0w5iqdj6SVm5MeKyiO4uyAot97c9QAgSloNzhKA==&amp;uniplatform=NZKPT"><i></i>章节下载</a>                </li>                <li class="btn-zxcaj" style="display: none">                    <a onclick="WriteKrsDownLog()" target="_blank" id="cajZX"><i></i>致谢下载</a>                </li>                <li class="btn-grcg">                    <a target="_blank" href="https://au.cnki.net/author/workbench/myAchievement?platform=kns">                        <i></i>我是作者，免费下载                    </a>                </li>            </div>        </ul>        <!--<div class="opts-down">            <div class="fl info">                <p class="total-inform">                    <span th:if="${!#strings.isEmpty(metaDataMap.get('DFR')) && metaDataMap.get('DFR')!='0'}">下载：2604</span>                    <span th:if="${!#strings.isEmpty(metaDataMap.get('PAGEC'))}">页数：80</span>                    <span th:if="${!#strings.isEmpty(metaDataMap.get('FS'))}">大小：2596K</span>                    <span class="caj-tip">提示：阅读CAJ格式原文，请使用 <a class="caj-download-url" target="_blank" th:href="${metaDataMap.get('CAJ_DOWNLOAD_PATH')}">CAJViewer</a> 打开</span>                </p>            </div>        </div>-->    </div>    <div class="operate-right">        <div class="img-box"><img alt="" class="newqrflag" src="https://piccache.cnki.net/nxgp/kcms/20261201r/images/gb/kcms8/icon-qrcode-download.jpg"></div>        <p class="text">手机扫码阅读</p>    </div></div></div>
+                    <!-- 核心文献推荐 -->
+                    <div id="kcms-data-quoted-corefirerecomend" style="display:none" class="tab-wrap tab-wrap-recommend dis-show"></div>
+
+                    <div id="refpartdiv" class="dis-show">
+                        <h5 class="module-title">
+                            <span><b>引文网络</b></span>
+                        </h5>
+                        <ul class="module-tab tpl_lieteratures" id="1020633206.nh">
+                            <li data-id="references" class="cur references" onclick="changeRefTypeTag(this)">参考文献</li>
+                            <li data-id="citations" class="citations" onclick="changeRefTypeTag(this)">引证文献</li>
+                            <li data-id="coreferences" class="coreferences" onclick="changeRefTypeTag(this)">共引文献</li>
+                            <li data-id="cocitations" class="cocitations" onclick="changeRefTypeTag(this)">同被引文献</li>
+                            <li data-id="secondreferences" class="secondreferences" onclick="changeRefTypeTag(this)">二级参考文献</li>
+                            <li data-id="secondcitations" class="secondcitations" onclick="changeRefTypeTag(this)">二级引证文献</li>
+<!--                            <li style="float: right!important;font-size: 12px;" onclick="exportestudy(2)">批量下载</li>-->
+                        </ul>
+                        <div id="MapArea">
+                            <div id="quoted-refcountpart" class="MapAreaLeft"></div>
+                            <div id="div-literatureRef">
+                                <div id="quoted-references" data-id="references"></div>
+                                <div id="quoted-citations" data-id="citations"></div>
+                                <div id="quoted-coreferences" data-id="co-references"></div>
+                                <div id="quoted-cocitations" data-id="co-citations"></div>
+                                <div id="quoted-secondreferences" data-id="second-references"></div>
+                                <div id="quoted-secondcitations" data-id="second-citations"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div id="literature-recommend" class="dis-none">
+                        <h5 class="module-title">
+                            <span><b>相关文献推荐</b></span>
+                            <input type="hidden" id="param-filename" value="1020633206.nh">
+                        </h5>
+                        <ul class="module-tab" id="Literature-tab">
+                            <li data-id="kcms-data-similar" class="cur" onclick="turnAndWriteEncryptionhz(this,'doc-list-similar')">相似文献</li>
+                            <li data-id="kcms-data-reader-recommend" onclick="turnAndWriteEncryptionhz(this,'doc-list-araDownload')">读者推荐</li>
+                            <li data-id="kcms-related-fund-literature" onclick="turnAndWriteEncryptionhz(this,'doc-list-fundFile')">相关基金文献</li>
+                            <li data-id="kcms-associated-author" onclick="turnAndWriteEncryptionhz(this,'doc-list-author')">关联作者</li>
+                            <li data-id="kcms-study-period-results" onclick="turnAndWriteEncryptionhz(this,'doc-list-achievements')">攻读期成果</li>
+                            <li data-id="kcms-recommend-video" onclick="turnAndWriteEncryptionhz(this,'doc-list-recVideo')">相关视频</li>
+                            <li data-id="kcms-recommend-law" onclick="turnAndWriteEncryptionhz(this,'doc-list-law')">相关法规</li>
+                            <!--<li class="bulkdown" onclick="exportestudy(1)" >批量下载</li>-->
+<!--                            <span class="bulkdown" onclick="moreexport()">导出</span>-->
+                        </ul>
+                        <div id="kcms-data-similar" class="mianbaoxian essayBox"></div>
+                        <div id="kcms-data-reader-recommend" class="mianbaoxian essayBox"></div>
+                        <div id="kcms-related-fund-literature" class="mianbaoxian essayBox" style="display:none"></div>
+                        <div id="kcms-associated-author" class="mianbaoxian essayBox" style="display:none"></div>
+                        <div id="kcms-study-period-results" class="mianbaoxian essayBox" style="display:none"></div>
+                        <input id="period-flag" value="0" type="hidden">
+                        <div id="kcms-recommend-video" class="mianbaoxian video-list"></div>
+                        <div id="kcms-recommend-law" class="mianbaoxian " style="display:none"></div>
+                        <div id="kcms-recommend-hk-law" class="mianbaoxian essayBox" style="display:none"></div>
+                    </div>
+                    <!--图书条目推荐模块-->
+                    <div id="relBooks"></div>
+                </div>
+            </div>
+        </div>
+        <div class="clearfix"></div>
+    </div>
+    <div class="operate-fixed" style="display: none;">
+        <div class="fixed-btn">
+            <ul class="operate-btn">
+                <li class="btn-cnki-ai">
+                    <a target="_blank" href="https://ai.cnki.net/trans?path=study&amp;cid=RGa7mrESpptToOMuMXTtLIdDpABOkPy0aETAVZfzihwm4iM4UTsUTJq-th3gskmnSh63c9JBwoghexUGSis7wrTjXJrXmW2QcK0vk7nbuj_PhQCRo5kYiP4eWkONp9c2&amp;mimetype=PDF&amp;srid=kcms">
+                        <i></i>CNKI AI阅读
+                    </a>
+                </li>
+                <li class="btn-yb-reader">
+                    <a target="_blank" href="https://bar.cnki.net/bar/download/order?id=%2BbbrIbe6iiYA%2BvD8dQ0EDilyGh6M%2Foyu76w0rLQaKyTibj5KnsoKeVJr5vzc686dVkTBStnvQmcAhRPkKHDP3CNOOlYWtTDk7Ml0cINeBircU5DNpzsJBExlSG2DYJiyOKcEuiGBHYRrSZfqbgWXfAqrBqCZ4JEfMxq%2B%2BqHy9SKhalvRyfqhFWmFWyfjAnhN4akS5QdKxdiRZC743njY%2BANshxhmf98UY8qrr%2BR3dBPC%2FNJ9idNMzEyzDUw7RiDao3N8h39l3RGT%2F3qPLlQ0xg%2FV3%2BqfatStGr4A9Tar%2F%2F4%2F1KTs2bcw5TkMpAtG3NWaHW0mmSr8kkUR5Q6g3dnHYw%3D%3D"><i></i>原版阅读</a>
+                </li>
+                <li class="btn-dlcaj">
+                    <a onclick="WriteKrsDownLog()" target="_blank" id="cajDown" name="cajDown"
+                       href="https://bar.cnki.net/bar/download/order?id=%2BbbrIbe6iiYA%2BvD8dQ0EDilyGh6M%2Foyu76w0rLQaKyTibj5KnsoKeVJr5vzc686dVkTBStnvQmcAhRPkKHDP3CNOOlYWtTDk7Ml0cINeBioil80vbNomKFjMOhCCNkgbBlem7EOQsXoZXjDGsrijOEYqVQU7m4DA0dixYqmPrAYDsvWZFlixFVNgzAuGDi60tfbwlTH4OUN0%2FhzF1u1On8%2BMmw%2F8%2F8lA6eKsIAJ0wPhpLgWHejxAzCU3TLQmWNkEbVvgBLWtHjZOnbj6My%2Fh3Q5M%2BMWSQNkBgopi7GzS7saGfngYfo4BvMFzO1HciiMU"><i></i>CAJ下载</a>
+                </li>
+                <li class="btn-dlpdf">
+                    <a onclick="WriteKrsDownLog()" target="_blank" id="cajDown" name="cajDown"
+                       href="https://bar.cnki.net/bar/download/order?id=%2BbbrIbe6iiYA%2BvD8dQ0EDilyGh6M%2Foyu76w0rLQaKyTibj5KnsoKeVJr5vzc686dVkTBStnvQmcAhRPkKHDP3CNOOlYWtTDk7Ml0cINeBioil80vbNomKFjMOhCCNkgbRL5TrvbD%2FzoXbHrAua2D%2FEYqVQU7m4DA0dixYqmPrAYDsvWZFlixFVNgzAuGDi60tfbwlTH4OUN0%2FhzF1u1On8%2BMmw%2F8%2F8lA6eKsIAJ0wPhpLgWHejxAzCU3TLQmWNkEbVvgBLWtHjZOnbj6My%2Fh3Q5M%2BMWSQNkBgopi7GzS7saGfngYfo4BvMFzO1HciiMU"><i></i>PDF下载</a>
+                </li>
+                <li class="btn-dlcaj">
+                    <a target="_blank" id="cajDown" name="cajDown" class="chapterDown" href="../downloaddetail/chapter?v=UvyXjb1MNoMtLKjTFEtBUSTau3Ww_PsNsYvIWQLxqB2EAOJn9Byxfvq75eGTNmlZb5sT1DStDU4IOtv0w5iqdj6SVm5MeKyiO4uyAot97c9QAgSloNzhKA==&amp;uniplatform=NZKPT"><i></i>章节下载</a>
+                </li>
+                <li class="btn-zxcaj" style="display: none">
+                    <a onclick="WriteKrsDownLog()" target="_blank" id="cajZX"><i></i>致谢下载</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</div>
+<!--<div class="img-wrap" th:if="${!#strings.isEmpty(metaDataMap.get('CLS'))}">
+    <div class="dz-carousel" style="position: relative;z-index: 0;margin-top:-30px;padding: 0 27px 20px;background-color: #f9f9f9;"  id="dz-carousel">
+        <script type="text/javascript" th:src="'https://search.cnki.net/adfiles/ad/R021.js?sc='+${metaDataMap.get('CLS')}"></script>
+    </div>
+</div>-->
+<div id="ModuleFooter">
+    <script type="text/javascript" src="https://piccache.cnki.net/kdn/20260805/footer/footer.js">
+    </script>
+    <script type="text/javascript">
+        var waSrc = "https://t.cnki.net/ql.js";
+        if(waSrc){
+            window.WA_SITE_ID = "bh7tic7m";
+            window.WA_ENDPOINT = "https://t.cnki.net/ql.gif";
+            window.WA_PAYLOAD_MODE = "compact";
+            window.WA_AUTO_TRACK_PAGEVIEW = true;
+        }
+    </script>
+    <script async src="https://t.cnki.net/ql.js"> </script>
+</div>
+<a id="backtop" class="back-top-kcms" href="javascript:scroll(0,0);" target="_self" title="返回顶部"><i class="icon-backtop"></i></a>
+<input id="paramdbcode" type="hidden" value="CMFD"/>
+<input id="paramresource" type="hidden" value="DISSERTATION"/>
+<input id="apiHost" type="hidden" value="https://kns.cnki.net/restapi"/>
+<input id="citation-api-clientId" type="hidden" value="799d0341-91d6-4f19-a9cc-2c9d5b07f9fa"/>
+<input id="paramkcmslink" type="hidden" value="v=UvyXjb1MNoM2Esx3paFn3P5lV6HGfmnKm3T4hHhGxvYOYQ5vj7PlqX0B_mBM-j7_8JH12REcTF6xN8YetaC3-sU8UhKVSo8OSqoLPPkPpy5DcLcSBeKoBFg7wjisF9wR2HEVju4nr4fmyjpDtkQDT7prPrxpVs_u&amp;uniplatform=NZKPT">
+<input id="citation-api-vv" type="hidden" value="a50b9b5f15af712d0a57c594f8a653a013cf5fe0b397eeb0b7bf3a0deccb4c34057dc0de3d3ce154b2a4e5a52f3957fcf2ff8db950dbe4e84cc5ed938a75c4f1"/>
+<input id="literature-api-clientId" type="hidden" value="21acf44c-2945-4933-b50c-6aa3723df6eb"/>
+<input id="literature-api-vv" type="hidden" value="4c3b0816b52bbd3a6f59ebdd0f68be66eda5e25fbc0cc8f6f4ba8ed05e0cfe790cfcc0da321f066c3159d15e701091156377eb3a50f1dd2b6106c673a7c4b105"/>
+<input id="publication-api-clientId" type="hidden" value="92b0eb1a-0b84-4d55-a9ee-505dda0efa50"/>
+<input id="publication-api-vv" type="hidden" value="700865b710012cbea804d844f7a250fdfa08e865ca74d22c6c170d8332bd8bc5"/>
+<input id="knowledge-api-clientId" type="hidden" value="4ea81f90-1fa0-4c3f-b1b4-61f1fb92a1b1"/>
+<input id="knowledge-api-vv" type="hidden" value="07eb00cb234daeb692a648775f1b63a2c5da1d76e57be40d0a21aa42cf3501cd51c01453e83d937d3201b423a8eec00402f2373130531706df4dc3ad26e91696"/>
+<input id="params-nvsmkeywors" type="hidden" value="口袋公园活力性;环境偏好;场所依恋;影响关系;影响路径;结构方程模型;">
+<input id="piccachelink" type="hidden" value="https://piccache.cnki.net/nxgp/kcms/20261201r/">
+<input id="wntpApiHost" type="hidden" value="https://kns.cnki.net/image-api/v1/openapi/image/list">
+<input id="filetype" type="hidden" value="PDF;EPUB"/>
+<input id="rbook-api" type="hidden" value="https://t.cnki.net/rbook-api/v1/criteria/query?uniplatform=NRBOOK">
+<input id="mycnkiApiHost" type="hidden"  value="https://recsys.cnki.net/RCDService"/>
+<input id="copy" type="hidden"  value="v=UvyXjb1MNoPRmIAQt_mcHYCW1oujhT-1NzQYpwsWl7uC6aD7y42UgvQ_18oho0wp1TnvuBdq7rvX7h159Xkb41kfCgKXK4T-fs5-kv8_fZwFtZ3cmzpSZW9zb2lkqWC953IBJbztKAILjnkQwG4iJSuBNqCChHuVq3ktFR2rFQg=&amp;uniplatform=NZKPT"/>
+<input id="weibo" type="hidden"  value="v=UvyXjb1MNoM2Esx3paFn3P5lV6HGfmnKm3T4hHhGxvYOYQ5vj7PlqX0B_mBM-j7_8JH12REcTF6xN8YetaC3-sU8UhKVSo8OSqoLPPkPpy5DcLcSBeKoBFg7wjisF9wRXg1fW2-GGXI-rDqPUUIkpF9f0pHBqDII0LJ31QZedcI5YPTjyOYMwg==&amp;uniplatform=NZKPT"/>
+<input id="qr" type="hidden"  value="v=UvyXjb1MNoM2Esx3paFn3P5lV6HGfmnKm3T4hHhGxvYOYQ5vj7PlqX0B_mBM-j7_8JH12REcTF6xN8YetaC3-sU8UhKVSo8OSqoLPPkPpy5DcLcSBeKoBFg7wjisF9wRXg1fW2-GGXJZusvWzKkuCwK_fGZSKGTtgupwKNjipG8=&amp;uniplatform=NZKPT"/>
+<input id="export-id" type="hidden"  value="RGa7mrESpptToOMuMXTtLIdDpABOkPy0aETAVZfzihwm4iM4UTsUTJq-th3gskmnSh63c9JBwoghexUGSis7wrTjXJrXmW2QcK0vk7nbuj_PhQCRo5kYiP4eWkONp9c2"/>
+<input id="export-url" type="hidden"  value="https://kns.cnki.net/dm8/API/GetExport"/>
+<input id="captcha-env" type="hidden" value="prod"/>
+<input id="tHost" type="hidden"  value="https://t.cnki.net"/>
+<!DOCTYPE html>
+<html lang="en">
+<body>
+<input id="video-recommend-url" type="hidden" value="https://k.cnki.net/kedu/pub/resource/KNS"/>
+<input id="page-count" type="hidden" value="80"/>
+
+
+
+<input id="video-id" type="hidden" value="7byYJedpE1tHw_X9mCLduWaIFqIguyS-Z_Q76obZIj0qLJQIzBn5MPXz2pYFdyzFtNXZ2gGDqK-9DCMygp2goc1ArIoI6cZ1QTBju1CLq33BH0ItCBQQrPjaxH7e-3YcPitTHGbIrqccgGkKwXrArsQ-aetecEQKPGjo6UZ3uQrxF3dU3-6qtC2Y95WNcNdXDpKUBzyUdxswynoSTAKTRcntqhWfPJXCYsJN8YB83WBQtSr6q2mRVHqu6PkcxA4US38IG4hMrPYX78cJ51FaDv4rFQPwUyQ9VW-xpde6ld8!"/>
+
+<input id="class-code" type="hidden" value="C038_3"/>
+<input id="article-year" type="hidden" value="2020"/>
+<input id="article-qi" type="hidden" value="08"/>
+</body>
+</html>
+</body>
+<script>
+
+    var fbt = "以北京市西城区为例";
+    var title = "环境偏好及场所依恋与口袋公园活力性影响关系研究";
+    if(fbt){
+        $('title').html(title+"——"+fbt+" - 中国知网");
+    }else{
+        $('title').html(title+" - 中国知网");
+    }
+
+    $(document).ready(function(){
+        //因现在收藏、关注必须登录个人账号后才能操作，故页面初始化时只有登录后才能初始化 关注、收藏状态
+        utype = getUInfoFromECP("utype");
+        if(utype){
+            AddFavToMyCnki(0);
+            AddConvernToMyCnki(0,0);
+        }
+    });
+
+    var sourceHref ="https://navi.cnki.net/knavi/detail?p=hjhi6GYOI6OLCD6T-OrN5ARwB6o8JA-AewzNRaBkmUXf7GShoohUsa54Zh3HvkPamA545_zMJUW0PnjOZch7cytSO6ABh7TN";
+
+    var cf = "46";
+    if (parseInt(cf) > 0) {
+        $("#right_part").show();
+    }
+
+    //免费文献功能
+    /*var fas = "";
+    if (fas==1) {
+        RenderFreeLiterature("1020633206.nh","CMFD","2020","CMFD202002");
+    }*/
+
+
+    //动态添加广告脚本
+    var srcCode = "GBJZC";
+    var ztCode = "C038";
+    var src = "北京建筑大学";
+    getAdsScript(srcCode,ztCode,src);
+
+    var keyword = "环境偏好;;场所依恋;;口袋公园活力性;;结构方程模型;;影响关系;;影响路径";
+    getBookAdsScript(keyword, ztCode);
+
+    var cf = "46";
+    if (parseInt(cf) > 0) {
+        $("#right_part").show();
+    }
+
+    //博硕电子期刊信息
+    randerDejournalInfo("CMFD","2020","08","CCCM");
+
+
+    //致谢下载
+    handlerZXBtn()
+
+    //CHKD医药主题词&研学阅读
+    if("NZKPT".toUpperCase() == "CHKD"){
+        var param = {
+            "MFLAG": "",
+            "TOPIC": "",
+            "SUS":"",
+            "AMZTC": "",
+            "MZYC": "",
+            "MCYC": "",
+            "MZYXC": "",
+            "MCYXC": ""
+        }
+        RenderAjaxYYThemeWords(JSON.stringify(param));
+        sourceInfo(sourceHref,"GBJZC","86DW29GH","DPY");
+        var utype = getUInfoFromECP("utype");
+        if(utype){
+            getYxRights();
+        }
+    }else{
+        sourceInfo(sourceHref,"GBJZC","PVBT1ZGM","DPY");
+    }
+/*
+    initCNKIAiToolSiler("NZKPT", "CMFD", "DISSERTATION", "1020633206.nh", "RGa7mrESpptToOMuMXTtLIdDpABOkPy0aETAVZfzihwm4iM4UTsUTJq-th3gskmnSh63c9JBwoghexUGSis7wrTjXJrXmW2QcK0vk7nbuj_PhQCRo5kYiP4eWkONp9c2","环境偏好及场所依恋与口袋公园活力性影响关系研究");
+*/
+
+    //期刊预检服务
+    var yjq = "itd1iKEiAO7OKjqTXCF0Vvru0/jDHpJbExTBdra4bcauPM3dhMWng7R4BegPjv5ZJP2L8cS32PRhPZDu7SiqlqlU6xxj5RT0vZrPK0RW0BISniFF5vztLKaxBdZhnpUZr+lqTa/AckGr8NMPVnI/w2MOp0drcgCKjy1taeToZTRZU3hUVuDhPniTLit6r4+tC6fS6ZIolqVSRmfQmT4cNg==";
+    if (!!yjq && yjq.length > 0) {
+        RenderAjaxYjDownLoad(yjq);
+    }
+
+    //文献附件
+    var npm = "";
+    if (!!npm && npm.length > 0 && npm.indexOf("ZQ") > -1) {
+        attachments();
+    }
+</script>
+</html>

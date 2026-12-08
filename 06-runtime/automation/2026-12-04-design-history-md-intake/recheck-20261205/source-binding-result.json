@@ -1,0 +1,27 @@
+{
+  "status": "completed",
+  "applied": 4,
+  "updated_at": "2026-12-05T12:31:28.766406+08:00",
+  "results": [
+    {
+      "path": "04-knowledge/units/persons/sonia-delaunay.md",
+      "before_sha256": "sha256:ee1364423d2d630be7c50b3126900f00518d4710d2e6ec03ab445fb2ce0693a8",
+      "after_sha256": "sha256:286142f787e46a0d22be91a838b6b9a45ccb53bbd36b54b49e9156251ce5f6f1"
+    },
+    {
+      "path": "04-knowledge/units/works/thonet-chair-14.md",
+      "before_sha256": "sha256:0c0381ce0b92af8cdff912b0b2fcbb457ab8f52337cd1067bccef33be8c6d748",
+      "after_sha256": "sha256:6977f03fbbf7b821b1e62f0ebd87adc4d9c674defbc14172c85840f6e68437c8"
+    },
+    {
+      "path": "04-knowledge/units/procedures/gutenberg-printing-system.md",
+      "before_sha256": "sha256:b4f4863132c31bc1ce9ba5b6cde8b364938f93ca5e80a4f8dcceb5a560579fe0",
+      "after_sha256": "sha256:e764a7055874e113e0edeebcd9af08083c4ad43062aad90531d34592285378e7"
+    },
+    {
+      "path": "04-knowledge/units/persons/clara-driscoll.md",
+      "before_sha256": "sha256:70dacdaf7e725f166882091c1a74a87457abd0160e06babda5c200e9fac5d4b7",
+      "after_sha256": "sha256:4727e48985b267fddfdd0d5882278a864f49bb1306bda411bd87d680743057f1"
+    }
+  ]
+}

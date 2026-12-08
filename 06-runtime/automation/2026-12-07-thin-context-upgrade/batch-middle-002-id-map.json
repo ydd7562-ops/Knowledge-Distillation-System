@@ -1,0 +1,302 @@
+{
+  "1": {
+    "candidate_id": "DH20261204-U-olympia-exhibitions",
+    "expected_state": "deferred",
+    "review_ref": "06-runtime/automation/2026-12-04-design-history-md-intake/resolve-inventory-middle.json",
+    "record_key": "DH20261204-U-olympia-exhibitions"
+  },
+  "2": {
+    "candidate_id": "DH20261204-U-didot-greek-type",
+    "expected_state": "deferred",
+    "review_ref": "06-runtime/automation/2026-12-04-design-history-md-intake/resolve-inventory-middle.json",
+    "record_key": "DH20261204-U-didot-greek-type"
+  },
+  "3": {
+    "candidate_id": "DH20261204-U-ephemeris-1790",
+    "expected_state": "deferred",
+    "review_ref": "06-runtime/automation/2026-12-04-design-history-md-intake/resolve-inventory-middle.json",
+    "record_key": "DH20261204-U-ephemeris-1790"
+  },
+  "4": {
+    "candidate_id": "DH20261204-U-cultural-modernity",
+    "expected_state": "deferred",
+    "review_ref": "06-runtime/automation/2026-12-04-design-history-md-intake/resolve-inventory-middle.json",
+    "record_key": "DH20261204-U-cultural-modernity"
+  },
+  "5": {
+    "candidate_id": "DH20261204-U-whiplash-line",
+    "expected_state": "deferred",
+    "review_ref": "06-runtime/automation/2026-12-04-design-history-md-intake/resolve-inventory-middle.json",
+    "record_key": "DH20261204-U-whiplash-line"
+  },
+  "6": {
+    "candidate_id": "DH20261204-U-les-xx",
+    "expected_state": "deferred",
+    "review_ref": "06-runtime/automation/2026-12-04-design-history-md-intake/resolve-inventory-middle.json",
+    "record_key": "DH20261204-U-les-xx"
+  },
+  "7": {
+    "candidate_id": "DH20261204-U-libre-esthetique",
+    "expected_state": "deferred",
+    "review_ref": "06-runtime/automation/2026-12-04-design-history-md-intake/resolve-inventory-middle.json",
+    "record_key": "DH20261204-U-libre-esthetique"
+  },
+  "8": {
+    "candidate_id": "DH20261204-U-gustave-serrurier-bovy",
+    "expected_state": "deferred",
+    "review_ref": "06-runtime/automation/2026-12-04-design-history-md-intake/resolve-inventory-middle.json",
+    "record_key": "DH20261204-U-gustave-serrurier-bovy"
+  },
+  "9": {
+    "candidate_id": "DH20261204-U-victor-horta",
+    "expected_state": "deferred",
+    "review_ref": "06-runtime/automation/2026-12-04-design-history-md-intake/resolve-inventory-middle.json",
+    "record_key": "DH20261204-U-victor-horta"
+  },
+  "10": {
+    "candidate_id": "DH20261204-U-hotel-tassel",
+    "expected_state": "deferred",
+    "review_ref": "06-runtime/automation/2026-12-04-design-history-md-intake/resolve-inventory-middle.json",
+    "record_key": "DH20261204-U-hotel-tassel"
+  },
+  "11": {
+    "candidate_id": "DH20261204-U-henry-van-de-velde",
+    "expected_state": "deferred",
+    "review_ref": "06-runtime/automation/2026-12-04-design-history-md-intake/resolve-inventory-middle.json",
+    "record_key": "DH20261204-U-henry-van-de-velde"
+  },
+  "12": {
+    "candidate_id": "DH20261204-U-bloemenwerf",
+    "expected_state": "deferred",
+    "review_ref": "06-runtime/automation/2026-12-04-design-history-md-intake/resolve-inventory-middle.json",
+    "record_key": "DH20261204-U-bloemenwerf"
+  },
+  "13": {
+    "candidate_id": "DH20261204-U-congo-exhibition-1897",
+    "expected_state": "deferred",
+    "review_ref": "06-runtime/automation/2026-12-04-design-history-md-intake/resolve-inventory-middle.json",
+    "record_key": "DH20261204-U-congo-exhibition-1897"
+  },
+  "14": {
+    "candidate_id": "DH20261204-U-tropon-poster",
+    "expected_state": "deferred",
+    "review_ref": "06-runtime/automation/2026-12-04-design-history-md-intake/resolve-inventory-middle.json",
+    "record_key": "DH20261204-U-tropon-poster"
+  },
+  "15": {
+    "candidate_id": "DH20261204-U-georges-lemmen",
+    "expected_state": "deferred",
+    "review_ref": "06-runtime/automation/2026-12-04-design-history-md-intake/resolve-inventory-middle.json",
+    "record_key": "DH20261204-U-georges-lemmen"
+  },
+  "16": {
+    "candidate_id": "DH20261204-U-gisbert-combaz",
+    "expected_state": "deferred",
+    "review_ref": "06-runtime/automation/2026-12-04-design-history-md-intake/resolve-inventory-middle.json",
+    "record_key": "DH20261204-U-gisbert-combaz"
+  },
+  "17": {
+    "candidate_id": "DH20261204-U-privat-livemont",
+    "expected_state": "deferred",
+    "review_ref": "06-runtime/automation/2026-12-04-design-history-md-intake/resolve-inventory-middle.json",
+    "record_key": "DH20261204-U-privat-livemont"
+  },
+  "18": {
+    "candidate_id": "DH20261204-U-rajah-poster",
+    "expected_state": "deferred",
+    "review_ref": "06-runtime/automation/2026-12-04-design-history-md-intake/resolve-inventory-middle.json",
+    "record_key": "DH20261204-U-rajah-poster"
+  },
+  "19": {
+    "candidate_id": "DH20261204-U-siegfried-bing",
+    "expected_state": "deferred",
+    "review_ref": "06-runtime/automation/2026-12-04-design-history-md-intake/resolve-inventory-middle.json",
+    "record_key": "DH20261204-U-siegfried-bing"
+  },
+  "20": {
+    "candidate_id": "DH20261204-U-maison-art-nouveau",
+    "expected_state": "deferred",
+    "review_ref": "06-runtime/automation/2026-12-04-design-history-md-intake/resolve-inventory-middle.json",
+    "record_key": "DH20261204-U-maison-art-nouveau"
+  },
+  "21": {
+    "candidate_id": "DH20261204-U-maison-moderne",
+    "expected_state": "deferred",
+    "review_ref": "06-runtime/automation/2026-12-04-design-history-md-intake/resolve-inventory-middle.json",
+    "record_key": "DH20261204-U-maison-moderne"
+  },
+  "22": {
+    "candidate_id": "DH20261204-U-hector-guimard",
+    "expected_state": "deferred",
+    "review_ref": "06-runtime/automation/2026-12-04-design-history-md-intake/resolve-inventory-middle.json",
+    "record_key": "DH20261204-U-hector-guimard"
+  },
+  "23": {
+    "candidate_id": "DH20261204-U-paris-metro-entrances",
+    "expected_state": "deferred",
+    "review_ref": "06-runtime/automation/2026-12-04-design-history-md-intake/resolve-inventory-middle.json",
+    "record_key": "DH20261204-U-paris-metro-entrances"
+  },
+  "24": {
+    "candidate_id": "DH20261204-U-emile-galle",
+    "expected_state": "deferred",
+    "review_ref": "06-runtime/automation/2026-12-04-design-history-md-intake/resolve-inventory-middle.json",
+    "record_key": "DH20261204-U-emile-galle"
+  },
+  "25": {
+    "candidate_id": "DH20261204-U-ecole-de-nancy",
+    "expected_state": "deferred",
+    "review_ref": "06-runtime/automation/2026-12-04-design-history-md-intake/resolve-inventory-middle.json",
+    "record_key": "DH20261204-U-ecole-de-nancy"
+  },
+  "26": {
+    "candidate_id": "DH20261204-U-louis-majorelle",
+    "expected_state": "deferred",
+    "review_ref": "06-runtime/automation/2026-12-04-design-history-md-intake/resolve-inventory-middle.json",
+    "record_key": "DH20261204-U-louis-majorelle"
+  },
+  "27": {
+    "candidate_id": "DH20261204-U-eugene-grasset",
+    "expected_state": "deferred",
+    "review_ref": "06-runtime/automation/2026-12-04-design-history-md-intake/resolve-inventory-middle.json",
+    "record_key": "DH20261204-U-eugene-grasset"
+  },
+  "28": {
+    "candidate_id": "DH20261204-U-quatre-fils-aymon-grasset",
+    "expected_state": "deferred",
+    "review_ref": "06-runtime/automation/2026-12-04-design-history-md-intake/resolve-inventory-middle.json",
+    "record_key": "DH20261204-U-quatre-fils-aymon-grasset"
+  },
+  "29": {
+    "candidate_id": "DH20261204-U-alphonse-mucha",
+    "expected_state": "deferred",
+    "review_ref": "06-runtime/automation/2026-12-04-design-history-md-intake/resolve-inventory-middle.json",
+    "record_key": "DH20261204-U-alphonse-mucha"
+  },
+  "30": {
+    "candidate_id": "DH20261204-U-la-dame-camelias-poster",
+    "expected_state": "deferred",
+    "review_ref": "06-runtime/automation/2026-12-04-design-history-md-intake/resolve-inventory-middle.json",
+    "record_key": "DH20261204-U-la-dame-camelias-poster"
+  },
+  "31": {
+    "candidate_id": "DH20261204-U-documents-decoratifs",
+    "expected_state": "deferred",
+    "review_ref": "06-runtime/automation/2026-12-04-design-history-md-intake/resolve-inventory-middle.json",
+    "record_key": "DH20261204-U-documents-decoratifs"
+  },
+  "32": {
+    "candidate_id": "DH20261204-U-georges-auriol",
+    "expected_state": "deferred",
+    "review_ref": "06-runtime/automation/2026-12-04-design-history-md-intake/resolve-inventory-middle.json",
+    "record_key": "DH20261204-U-georges-auriol"
+  },
+  "33": {
+    "candidate_id": "DH20261204-U-auriol-type",
+    "expected_state": "deferred",
+    "review_ref": "06-runtime/automation/2026-12-04-design-history-md-intake/resolve-inventory-middle.json",
+    "record_key": "DH20261204-U-auriol-type"
+  },
+  "34": {
+    "candidate_id": "DH20261204-U-nieuwe-kunst",
+    "expected_state": "deferred",
+    "review_ref": "06-runtime/automation/2026-12-04-design-history-md-intake/resolve-inventory-middle.json",
+    "record_key": "DH20261204-U-nieuwe-kunst"
+  },
+  "35": {
+    "candidate_id": "DH20261204-U-hendrik-petrus-berlage",
+    "expected_state": "deferred",
+    "review_ref": "06-runtime/automation/2026-12-04-design-history-md-intake/resolve-inventory-middle.json",
+    "record_key": "DH20261204-U-hendrik-petrus-berlage"
+  },
+  "36": {
+    "candidate_id": "DH20261204-U-beurs-van-berlage",
+    "expected_state": "deferred",
+    "review_ref": "06-runtime/automation/2026-12-04-design-history-md-intake/resolve-inventory-middle.json",
+    "record_key": "DH20261204-U-beurs-van-berlage"
+  },
+  "37": {
+    "candidate_id": "DH20261204-U-jan-toorop",
+    "expected_state": "deferred",
+    "review_ref": "06-runtime/automation/2026-12-04-design-history-md-intake/resolve-inventory-middle.json",
+    "record_key": "DH20261204-U-jan-toorop"
+  },
+  "38": {
+    "candidate_id": "DH20261204-U-delftsche-slaolie-poster",
+    "expected_state": "deferred",
+    "review_ref": "06-runtime/automation/2026-12-04-design-history-md-intake/resolve-inventory-middle.json",
+    "record_key": "DH20261204-U-delftsche-slaolie-poster"
+  },
+  "39": {
+    "candidate_id": "DH20261204-U-chris-lebeau",
+    "expected_state": "deferred",
+    "review_ref": "06-runtime/automation/2026-12-04-design-history-md-intake/resolve-inventory-middle.json",
+    "record_key": "DH20261204-U-chris-lebeau"
+  },
+  "40": {
+    "candidate_id": "DH20261204-U-sjoerd-de-roos",
+    "expected_state": "deferred",
+    "review_ref": "06-runtime/automation/2026-12-04-design-history-md-intake/resolve-inventory-middle.json",
+    "record_key": "DH20261204-U-sjoerd-de-roos"
+  },
+  "41": {
+    "candidate_id": "DH20261204-U-glasgow-school-of-art",
+    "expected_state": "deferred",
+    "review_ref": "06-runtime/automation/2026-12-04-design-history-md-intake/resolve-inventory-middle.json",
+    "record_key": "DH20261204-U-glasgow-school-of-art"
+  },
+  "42": {
+    "candidate_id": "DH20261204-U-glasgow-four",
+    "expected_state": "deferred",
+    "review_ref": "06-runtime/automation/2026-12-04-design-history-md-intake/resolve-inventory-middle.json",
+    "record_key": "DH20261204-U-glasgow-four"
+  },
+  "43": {
+    "candidate_id": "DH20261204-U-charles-rennie-mackintosh",
+    "expected_state": "deferred",
+    "review_ref": "06-runtime/automation/2026-12-04-design-history-md-intake/resolve-inventory-middle.json",
+    "record_key": "DH20261204-U-charles-rennie-mackintosh"
+  },
+  "44": {
+    "candidate_id": "DH20261204-U-margaret-macdonald",
+    "expected_state": "deferred",
+    "review_ref": "06-runtime/automation/2026-12-04-design-history-md-intake/resolve-inventory-middle.json",
+    "record_key": "DH20261204-U-margaret-macdonald"
+  },
+  "45": {
+    "candidate_id": "DH20261204-U-frances-macdonald",
+    "expected_state": "deferred",
+    "review_ref": "06-runtime/automation/2026-12-04-design-history-md-intake/resolve-inventory-middle.json",
+    "record_key": "DH20261204-U-frances-macdonald"
+  },
+  "46": {
+    "candidate_id": "DH20261204-U-hill-house",
+    "expected_state": "deferred",
+    "review_ref": "06-runtime/automation/2026-12-04-design-history-md-intake/resolve-inventory-middle.json",
+    "record_key": "DH20261204-U-hill-house"
+  },
+  "47": {
+    "candidate_id": "DH20261204-U-willow-tea-rooms",
+    "expected_state": "deferred",
+    "review_ref": "06-runtime/automation/2026-12-04-design-history-md-intake/resolve-inventory-middle.json",
+    "record_key": "DH20261204-U-willow-tea-rooms"
+  },
+  "48": {
+    "candidate_id": "DH20261204-U-catherine-cranston",
+    "expected_state": "deferred",
+    "review_ref": "06-runtime/automation/2026-12-04-design-history-md-intake/resolve-inventory-middle.json",
+    "record_key": "DH20261204-U-catherine-cranston"
+  },
+  "49": {
+    "candidate_id": "DH20261204-U-jugend",
+    "expected_state": "deferred",
+    "review_ref": "06-runtime/automation/2026-12-04-design-history-md-intake/resolve-inventory-middle.json",
+    "record_key": "DH20261204-U-jugend"
+  },
+  "50": {
+    "candidate_id": "DH20261204-U-pan-magazine",
+    "expected_state": "deferred",
+    "review_ref": "06-runtime/automation/2026-12-04-design-history-md-intake/resolve-inventory-middle.json",
+    "record_key": "DH20261204-U-pan-magazine"
+  }
+}

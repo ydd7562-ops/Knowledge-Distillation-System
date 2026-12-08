@@ -1,0 +1,28 @@
+{
+  "scope": "197 unit candidates from 361 remaining; 164 evidence candidates untouched",
+  "processed": 197,
+  "new_units": 120,
+  "needs_evidence": 77,
+  "merged": 0,
+  "confirmed_duplicates": 0,
+  "closure": {
+    "runs": 1,
+    "command": [
+      "F:\\知识蒸馏系统\\my-agent\\.venv\\Scripts\\python.exe",
+      "F:\\知识蒸馏系统\\my-agent\\scripts\\run_sync_closure.py",
+      "--refresh-generated",
+      "--full",
+      "--check-generated"
+    ],
+    "exit_code": 1,
+    "failure": [
+      "FAILED: check generated snapshots (exit=1)"
+    ],
+    "log": "F:\\知识蒸馏系统\\my-agent\\06-runtime\\automation\\2026-12-08-unit-197\\full-closure.log"
+  },
+  "acceptance": "F:\\知识蒸馏系统\\my-agent\\06-runtime\\automation\\2026-12-08-unit-197\\acceptance.json",
+  "unresolved": "F:\\知识蒸馏系统\\my-agent\\06-runtime\\automation\\2026-12-08-unit-197\\needs-evidence-77.jsonl",
+  "git_behind": 2,
+  "git_ahead": 17,
+  "commit_push": false
+}

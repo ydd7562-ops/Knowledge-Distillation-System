@@ -1,0 +1,195 @@
+{
+  "batch_id": "design-history-continuation-3",
+  "status": "completed",
+  "current_stage": "verify_apply",
+  "updated_at": "2026-12-05T11:51:13+00:00",
+  "events": [
+    {
+      "at": "2026-12-05T11:51:13+00:00",
+      "event": "stage_started",
+      "stage": "verify_apply"
+    },
+    {
+      "at": "2026-12-05T11:51:13+00:00",
+      "event": "item_processed",
+      "item_id": "DH20261205-R3-E-terracotta-army"
+    },
+    {
+      "at": "2026-12-05T11:51:13+00:00",
+      "event": "item_processed",
+      "item_id": "DH20261205-R3-E-woodblock-printing"
+    },
+    {
+      "at": "2026-12-05T11:51:13+00:00",
+      "event": "item_processed",
+      "item_id": "DH20261205-R3-E-disegno"
+    },
+    {
+      "at": "2026-12-05T11:51:13+00:00",
+      "event": "item_processed",
+      "item_id": "DH20261205-R3-E-carolingian-minuscule"
+    },
+    {
+      "at": "2026-12-05T11:51:13+00:00",
+      "event": "item_processed",
+      "item_id": "DH20261205-R3-E-klismos"
+    },
+    {
+      "at": "2026-12-05T11:51:13+00:00",
+      "event": "item_processed",
+      "item_id": "DH20261205-R3-E-birchbark-canoe"
+    },
+    {
+      "at": "2026-12-05T11:51:13+00:00",
+      "event": "item_processed",
+      "item_id": "DH20261205-R3-E-windsor-chair"
+    },
+    {
+      "at": "2026-12-05T11:51:13+00:00",
+      "event": "item_processed",
+      "item_id": "DH20261205-R3-E-coolgardie-safe"
+    },
+    {
+      "at": "2026-12-05T11:51:13+00:00",
+      "event": "item_processed",
+      "item_id": "DH20261205-R3-E-bertha-goudy"
+    },
+    {
+      "at": "2026-12-05T11:51:13+00:00",
+      "event": "item_processed",
+      "item_id": "DH20261205-R3-E-candace-wheeler"
+    },
+    {
+      "at": "2026-12-05T11:51:13+00:00",
+      "event": "item_processed",
+      "item_id": "DH20261205-R3-E-lillian-gilbreth"
+    },
+    {
+      "at": "2026-12-05T11:51:13+00:00",
+      "event": "item_processed",
+      "item_id": "DH20261205-R3-E-josiah-wedgwood"
+    },
+    {
+      "at": "2026-12-05T11:51:13+00:00",
+      "event": "item_processed",
+      "item_id": "DH20261205-R3-E-grammar-of-ornament"
+    },
+    {
+      "at": "2026-12-05T11:51:13+00:00",
+      "event": "item_processed",
+      "item_id": "DH20261205-R3-E-kelmscott-press"
+    },
+    {
+      "at": "2026-12-05T11:51:13+00:00",
+      "event": "item_processed",
+      "item_id": "DH20261205-R3-E-john-baskerville"
+    },
+    {
+      "at": "2026-12-05T11:51:13+00:00",
+      "event": "item_processed",
+      "item_id": "DH20261205-R3-E-william-playfair"
+    },
+    {
+      "at": "2026-12-05T11:51:13+00:00",
+      "event": "item_processed",
+      "item_id": "DH20261205-R3-E-william-morris"
+    },
+    {
+      "at": "2026-12-05T11:51:13+00:00",
+      "event": "item_processed",
+      "item_id": "DH20261205-R3-E-bruce-rogers"
+    },
+    {
+      "at": "2026-12-05T11:51:13+00:00",
+      "event": "item_processed",
+      "item_id": "DH20261205-R3-E-panchanan-karmakar"
+    },
+    {
+      "at": "2026-12-05T11:51:13+00:00",
+      "event": "item_processed",
+      "item_id": "DH20261205-R3-E-craft-guild"
+    },
+    {
+      "at": "2026-12-05T11:51:13+00:00",
+      "event": "item_processed",
+      "item_id": "DH20261205-R3-E-art-nouveau"
+    },
+    {
+      "at": "2026-12-05T11:51:13+00:00",
+      "event": "item_processed",
+      "item_id": "DH20261205-R3-E-arts-and-crafts-movement"
+    },
+    {
+      "at": "2026-12-05T11:51:13+00:00",
+      "event": "item_processed",
+      "item_id": "DH20261205-R3-E-great-exhibition-1851"
+    },
+    {
+      "at": "2026-12-05T11:51:13+00:00",
+      "event": "item_processed",
+      "item_id": "DH20261205-R3-E-deutscher-werkbund"
+    },
+    {
+      "at": "2026-12-05T11:51:13+00:00",
+      "event": "item_processed",
+      "item_id": "DH20261205-R3-E-aeg-electric-kettle"
+    },
+    {
+      "at": "2026-12-05T11:51:13+00:00",
+      "event": "item_processed",
+      "item_id": "DH20261205-R3-E-i-want-you-for-us-army"
+    },
+    {
+      "at": "2026-12-05T11:51:13+00:00",
+      "event": "item_processed",
+      "item_id": "DH20261205-R3-E-zang-tumb-tumb"
+    },
+    {
+      "at": "2026-12-05T11:51:13+00:00",
+      "event": "item_processed",
+      "item_id": "DH20261205-R3-E-dianshizhai-pictorial"
+    },
+    {
+      "at": "2026-12-05T11:51:13+00:00",
+      "event": "checkpoint",
+      "name": "apply_committed"
+    },
+    {
+      "at": "2026-12-05T11:51:13+00:00",
+      "event": "stage_completed",
+      "stage": "verify_apply"
+    }
+  ],
+  "processed_items": [
+    "DH20261205-R3-E-terracotta-army",
+    "DH20261205-R3-E-woodblock-printing",
+    "DH20261205-R3-E-disegno",
+    "DH20261205-R3-E-carolingian-minuscule",
+    "DH20261205-R3-E-klismos",
+    "DH20261205-R3-E-birchbark-canoe",
+    "DH20261205-R3-E-windsor-chair",
+    "DH20261205-R3-E-coolgardie-safe",
+    "DH20261205-R3-E-bertha-goudy",
+    "DH20261205-R3-E-candace-wheeler",
+    "DH20261205-R3-E-lillian-gilbreth",
+    "DH20261205-R3-E-josiah-wedgwood",
+    "DH20261205-R3-E-grammar-of-ornament",
+    "DH20261205-R3-E-kelmscott-press",
+    "DH20261205-R3-E-john-baskerville",
+    "DH20261205-R3-E-william-playfair",
+    "DH20261205-R3-E-william-morris",
+    "DH20261205-R3-E-bruce-rogers",
+    "DH20261205-R3-E-panchanan-karmakar",
+    "DH20261205-R3-E-craft-guild",
+    "DH20261205-R3-E-art-nouveau",
+    "DH20261205-R3-E-arts-and-crafts-movement",
+    "DH20261205-R3-E-great-exhibition-1851",
+    "DH20261205-R3-E-deutscher-werkbund",
+    "DH20261205-R3-E-aeg-electric-kettle",
+    "DH20261205-R3-E-i-want-you-for-us-army",
+    "DH20261205-R3-E-zang-tumb-tumb",
+    "DH20261205-R3-E-dianshizhai-pictorial"
+  ],
+  "failed_items": [],
+  "input_fingerprint": "sha256:16cfb4b06437314fc0617d76643b5ac2bd0e756a3fb8c09f9893a57ddd8d598e"
+}

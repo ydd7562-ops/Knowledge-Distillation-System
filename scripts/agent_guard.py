@@ -7,6 +7,7 @@ need ordinary user approval stay in the clients' native permission systems.
 from __future__ import annotations
 
 import json
+import glob
 from pathlib import Path
 import re
 import shlex
@@ -92,6 +93,74 @@ def _targets_read_only_sources(
     return False
 
 
+def _large_whole_read(tool_name: str, tool_input: dict[str, Any], cwd: object) -> str | None:
+    """Recognize direct reader commands; this is not a sandbox for arbitrary programs."""
+    base = Path(str(tool_input.get('workdir') or cwd or Path.cwd()))
+    paths: list[str] = []
+    bounded_limit: int | None = None
+    if tool_name in {'Read', 'read_file'}:
+        limit = tool_input.get('limit')
+        end = tool_input.get('end_line')
+        start = tool_input.get('start_line', 1)
+        if isinstance(limit, int) and 0 < limit <= 200:
+            bounded_limit = limit
+        elif isinstance(end, int) and isinstance(start, int) and 0 < end - start + 1 <= 200:
+            bounded_limit = end - start + 1
+        if bounded_limit and isinstance(start, int) and start > 1:
+            return None
+        paths = [str(tool_input.get('file_path') or tool_input.get('path') or '')]
+    elif tool_name in {'Bash', 'exec_command', 'shell', 'functions.exec_command'}:
+        command = str(tool_input.get('command') or tool_input.get('cmd') or '')
+        # Shell pipelines that print the full input still count as whole reads.
+        reader = re.search(r'\b(?:Get-Content|gc|cat|type)\s+([^\n;|]+)', command, re.I)
+        if reader:
+            fragment = reader.group(1)
+            bounded = re.search(r'-(?:TotalCount|Head|Tail)\s+(\d+)\b', fragment, re.I)
+            if bounded and int(bounded.group(1)) <= 200:
+                bounded_limit = int(bounded.group(1))
+            tokens = re.findall(r'"([^"]+)"|\x27([^\x27]+)\x27|(\S+)', fragment)
+            skip = False
+            for groups in tokens:
+                token = next(x for x in groups if x)
+                if skip:
+                    skip = False
+                    continue
+                if token.lower() in {'-encoding', '-totalcount', '-head', '-tail'}:
+                    skip = True
+                elif not token.startswith('-'):
+                    paths.append(token)
+        # Common Python/.NET/Node whole-file APIs, including assigned Path variables.
+        if re.search(r'\.(?:read_text|read_bytes|read)\s*\(|ReadAll(?:Text|Lines|Bytes)\s*\(|readFile(?:Sync)?\s*\(', command, re.I):
+            bounded_limit = None
+            paths.extend(re.findall(r'"([^"\n]+)"', command))
+            paths.extend(re.findall(r'\x27([^\x27\n]+)\x27', command))
+    expanded: list[str] = []
+    for raw in paths:
+        pattern = str(Path(raw) if Path(raw).is_absolute() else base / raw)
+        if glob.has_magic(pattern):
+            expanded.extend(glob.iglob(pattern))
+        else:
+            expanded.append(raw)
+    for raw in expanded:
+        path = Path(raw)
+        if not path.is_absolute():
+            path = base / path
+        try:
+            if not path.is_file():
+                continue
+            large = path.stat().st_size > 100_000
+            with path.open('rb') as stream:
+                line_count = sum(1 for _, line in zip(range(201), stream))
+            if bounded_limit and line_count > bounded_limit:
+                continue  # genuinely partial, even when the underlying file is large
+            large = large or line_count > 200
+            if large:
+                return f'whole-file read denied (>200 lines or >100KB): {path}; use scripts/read_slice.py --file ... --lines ... --max-tokens ...'
+        except OSError:
+            continue
+    return None
+
+
 def decision_for(payload: object) -> str | None:
     """Return a blocking reason, or ``None`` when native permissions may decide."""
     if not isinstance(payload, dict):
@@ -104,8 +173,12 @@ def decision_for(payload: object) -> str | None:
     if _targets_read_only_sources(tool_name, tool_input, payload.get("cwd")):
         return "02-sources is append-only: existing source files cannot be overwritten, edited, or deleted"
 
-    if tool_name == "Bash":
-        command = str(tool_input.get("command") or "")
+    context_reason = _large_whole_read(tool_name, tool_input, payload.get('cwd'))
+    if context_reason:
+        return context_reason
+
+    if tool_name in {"Bash", "exec_command", "shell", "functions.exec_command"}:
+        command = str(tool_input.get("command") or tool_input.get('cmd') or "")
         if _is_recursive_forced_rm(command):
             return "recursive forced deletion is prohibited"
         for pattern, reason in SHELL_DENY_RULES:

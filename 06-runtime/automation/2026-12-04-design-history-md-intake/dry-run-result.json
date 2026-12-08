@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "issues": [],
+  "unit_creates": 36,
+  "structure_and_navigation_changes": 15,
+  "existing_unit_modifications": 0,
+  "source_modifications": 0,
+  "plans": {
+    "unit-apply-plan.jsonl": "sha256:39add203f88aae9e6fad5403e64741a818132aa3ee93100b607473e15ecb705d",
+    "hierarchy-apply-plan.jsonl": "sha256:721408f2959df29d6a10c75d43e833caa77ce18236ba1e5f5bd9711ea2325727"
+  },
+  "preflight_at": "2026-12-04T19:18:25.907790+08:00"
+}

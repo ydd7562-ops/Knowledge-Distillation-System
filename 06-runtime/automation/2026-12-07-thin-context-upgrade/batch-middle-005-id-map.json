@@ -1,0 +1,32 @@
+{
+  "1": {
+    "candidate_id": "DH20261204-U-maschinenmobel",
+    "expected_state": "deferred",
+    "review_ref": "06-runtime/automation/2026-12-04-design-history-md-intake/resolve-inventory-middle.json",
+    "record_key": "DH20261204-U-maschinenmobel"
+  },
+  "2": {
+    "candidate_id": "DH20261204-U-debschitz-school",
+    "expected_state": "deferred",
+    "review_ref": "06-runtime/automation/2026-12-04-design-history-md-intake/resolve-inventory-middle.json",
+    "record_key": "DH20261204-U-debschitz-school"
+  },
+  "3": {
+    "candidate_id": "DH20261204-U-darmstadt-artists-colony",
+    "expected_state": "deferred",
+    "review_ref": "06-runtime/automation/2026-12-04-design-history-md-intake/resolve-inventory-middle.json",
+    "record_key": "DH20261204-U-darmstadt-artists-colony"
+  },
+  "4": {
+    "candidate_id": "DH20261204-U-wmf",
+    "expected_state": "deferred",
+    "review_ref": "06-runtime/automation/2026-12-04-design-history-md-intake/resolve-inventory-middle.json",
+    "record_key": "DH20261204-U-wmf"
+  },
+  "5": {
+    "candidate_id": "DH20261204-U-vienna-secession",
+    "expected_state": "deferred",
+    "review_ref": "06-runtime/automation/2026-12-04-design-history-md-intake/resolve-inventory-middle.json",
+    "record_key": "DH20261204-U-vienna-secession"
+  }
+}

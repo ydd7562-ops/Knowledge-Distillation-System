@@ -1,0 +1,199 @@
+{
+  "schema_version": 1,
+  "reviewer": "agent:/root/bibliography_round2",
+  "checked_at": "2026-12-05T12:39:32.907971+08:00",
+  "mode": "collect_only",
+  "status": "chinese_translation_existence_corroborated_user_edition_unconfirmed",
+  "task": "区分中文译本存在及部分书目信息，与用户17章MD实际来源版次。",
+  "local_source_inspection": {
+    "method": "检查17个原始MD文件首部与身份元数据字段检索结果，回查译者注示例；没有将章节参考书目、插图版权署名误当成本书版权页。不是17章新一轮全文复读，也未对323张图片重新视觉检查。",
+    "files_checked": [
+      {
+        "source_file": "02-sources/2026-unknown-world-design-history-ch03-ch19/第10章手工艺理想与艺术运动：英国及其他地区.md",
+        "sha256": "sha256:7e302cfd3a062dff4fc4042c73f5326949a5f76b14fceab8fdee675588b32b41"
+      },
+      {
+        "source_file": "02-sources/2026-unknown-world-design-history-ch03-ch19/第11章 博览会时代：英国之外的欧洲.md",
+        "sha256": "sha256:2916b0cc9d5f0bc7f9e9a62052f97fad8b78e2a4aafbc5e4ed8db38c2e3eb6b3"
+      },
+      {
+        "source_file": "02-sources/2026-unknown-world-design-history-ch03-ch19/第12章 新艺术和装饰的冲动.md",
+        "sha256": "sha256:8d2b7e8adee99cc678c154b9d13100d77c99bf8fd8abbf14bdc3811ac572df9c"
+      },
+      {
+        "source_file": "02-sources/2026-unknown-world-design-history-ch03-ch19/第13章美国.md",
+        "sha256": "sha256:a4368d45357f7dd6e8fd6bf924e7eab1f5f99f07a9762057bc813da54e31cb22"
+      },
+      {
+        "source_file": "02-sources/2026-unknown-world-design-history-ch03-ch19/第14章 加拿大、澳大利亚和新西兰.md",
+        "sha256": "sha256:01377ae2d3af41406330f91b3ddd8e2d8d68623a0f44dc3909b4d9a7f69f2189"
+      },
+      {
+        "source_file": "02-sources/2026-unknown-world-design-history-ch03-ch19/第15章其他各个地区的初步工业化.md",
+        "sha256": "sha256:963519a3d44f7068c1f2f911f0a08bd595d82311f8ec88b4a4fa9a6c44a6c286"
+      },
+      {
+        "source_file": "02-sources/2026-unknown-world-design-history-ch03-ch19/第16章亚非地区及前工业化国家.md",
+        "sha256": "sha256:e2e3718b7de5347d874cb5b87d843c3949994b24b645b167d9212ba51679e89a"
+      },
+      {
+        "source_file": "02-sources/2026-unknown-world-design-history-ch03-ch19/第17章 欧美现代设计.md",
+        "sha256": "sha256:2b877382d88ecc8b298c86a56c4fd602b9502e8e49b9501db45c86871fe402f3"
+      },
+      {
+        "source_file": "02-sources/2026-unknown-world-design-history-ch03-ch19/第18章 先锋派的艺术与文学.md",
+        "sha256": "sha256:904d517cf03b07d9ad3cec402137dcf6186df7aa565d3a03e55c26d217fd9281"
+      },
+      {
+        "source_file": "02-sources/2026-unknown-world-design-history-ch03-ch19/第19章第一次世界大战.md",
+        "sha256": "sha256:b101e8b552cb5c98f1d4b73aa2dd7c087f11321c1d9693197ae4c44374ebf3a0"
+      },
+      {
+        "source_file": "02-sources/2026-unknown-world-design-history-ch03-ch19/第3章 古典时期和早期拜占庭.md",
+        "sha256": "sha256:c33e9eb39122462e6eb718bc2c7650c30abcac88f1fbed7c98eba873c233c954"
+      },
+      {
+        "source_file": "02-sources/2026-unknown-world-design-history-ch03-ch19/第4章 中世纪欧洲和伊斯兰世界.md",
+        "sha256": "sha256:dedc4e1ae3021c9b889defef29663faf480d7cbfb55123fe4fe91056b7b736bb"
+      },
+      {
+        "source_file": "02-sources/2026-unknown-world-design-history-ch03-ch19/第5章亚洲、非洲和美洲.md",
+        "sha256": "sha256:22eb18d257f57467b306035c7ed537cad05bd3336210f2995deffcae61a42d1f"
+      },
+      {
+        "source_file": "02-sources/2026-unknown-world-design-history-ch03-ch19/第6章 欧洲文艺复兴与奥斯曼帝国.md",
+        "sha256": "sha256:02351bddf0b647a57a642c96581c27f0b9b0b763b20cd39e88ad687a550f485d"
+      },
+      {
+        "source_file": "02-sources/2026-unknown-world-design-history-ch03-ch19/第7章文化的交汇.md",
+        "sha256": "sha256:f4d5cbbbd37b7916716b05f2bdc2e16585e944421b52d7d616aebaa178776d02"
+      },
+      {
+        "source_file": "02-sources/2026-unknown-world-design-history-ch03-ch19/第8章 欧洲与美国的工业革命.md",
+        "sha256": "sha256:b29274b6c714726beea1dc80bc75e9d5d36dcbe9c2073a09568dbe47d6315f42"
+      },
+      {
+        "source_file": "02-sources/2026-unknown-world-design-history-ch03-ch19/第9章博览会时代：英国.md",
+        "sha256": "sha256:2e8770e66f0a07f0dcd86288fa867369da4238044b02dc4aebb5d06b07f216d1"
+      }
+    ],
+    "identity_fields_found": [],
+    "identity_fields_searched": [
+      "ISBN",
+      "主译",
+      "译者姓名",
+      "出版说明",
+      "责任编辑",
+      "著作权",
+      "王树良",
+      "安宝江",
+      "张玉花",
+      "江苏凤凰"
+    ],
+    "false_positive_excluded": {
+      "file": "第12章 新艺术和装饰的冲动.md",
+      "line": 190,
+      "reason": "格拉谢特为拉鲁斯创作版权页/印刷者标志，属于历史叙述，非该书版权页。"
+    },
+    "translator_notes_examples": [
+      {
+        "file": "第10章手工艺理想与艺术运动：英国及其他地区.md",
+        "line": 114,
+        "observation": "Fors Clavigera的英文词义译者注，不含译者姓名、书目版次。"
+      },
+      {
+        "file": "第10章手工艺理想与艺术运动：英国及其他地区.md",
+        "line": 214,
+        "observation": "yeoman译者注解释经济转型时期的英国乡村精英群体，不含版权页线索。"
+      }
+    ],
+    "conclusion": "可以识别为中文翻译/转录文本，未找到能唯一绑定特定中文出版版次的书内标识。"
+  },
+  "items": [
+    {
+      "id": "chinese-publication-existence",
+      "status": "supported",
+      "claim_scope": "存在江苏凤凰美术出版社出版的马格林《世界设计史》中文1、2卷；不确定用户MD版次。",
+      "evidence": [
+        {
+          "url": "https://www.xinhuanet.com/book/2021-03/18/c_139769449.htm",
+          "title": "江苏凤凰美术出版社推荐：《世界设计史》（1卷、2卷）",
+          "published_on": "2021-03-18",
+          "opened": true,
+          "usable_body": true,
+          "authority": "出版社荐书内容刊于新华网，出版方推荐的第一方书目宣传，非国家馆藏编目。",
+          "locator": "网页正文标题及第19—23行；社长总编来荐书段",
+          "evidence_summary": "正文将1、2卷与江苏凤凰美术出版社相联，并明确作者维克多·马格林；不列中文卷1译者、ISBN或出版年月。",
+          "direct_quote": "《世界设计史》（1卷、2卷）江苏凤凰美术出版社"
+        },
+        {
+          "url": "https://design.hnu.edu.cn/info/1071/8540.htm",
+          "title": "湖南大学设计艺术学院：张朵朵",
+          "opened": true,
+          "usable_body": true,
+          "authority": "译者所在大学的本人学术成果介绍，参与者第一方履历。",
+          "locator": "部分著作与译著，第138行",
+          "evidence_summary": "列[美]维克多·马格林《世界设计史》（卷二），参与翻译16万字，南京：江苏凤凰美术出版社，2020。证明卷二译本与参与翻译者，不能移植为卷一完整译者表或用户MD来源证明。",
+          "direct_quote": "参与翻译16万字"
+        },
+        {
+          "url": "https://jcr.ruc.edu.cn/jszy/9846433cfc774ff986656540d57cb147.htm",
+          "title": "中国人民大学新闻学院：王树良",
+          "opened": true,
+          "usable_body": true,
+          "authority": "相关学者本人所在大学的成果页。",
+          "locator": "学术成果—著作，第74行",
+          "evidence_summary": "在王树良学术成果列《世界设计史（卷1、卷2）》，江苏凤凰美术出版社；该页未标出版年份，也未明确其逐卷翻译角色，不能凭“著作”标签把他改成原作者。",
+          "direct_quote": "《世界设计史（卷1、卷2）》，江苏凤凰美术出版社"
+        }
+      ],
+      "conclusion": "中文1、2卷及江苏凤凰美术出版社的出版关联已获实际打开正文支持；卷二2020和张朵朵翻译参与有本人履历支持。卷一完整译者、ISBN、月及版次尚缺已采纳第一方编目。",
+      "limits": [
+        "新华网文章发表于2021，不将2021写为书的出版年。",
+        "卷二履历不能证明卷一具体版次。",
+        "官方/第一方页面证明该中文版本存在，不证明17章MD来自它。"
+      ]
+    },
+    {
+      "id": "user-md-edition-match",
+      "status": "needs_evidence",
+      "claim_scope": "本批用户MD与某中文出版版次的同一性。",
+      "evidence": [],
+      "conclusion": "保留中文译者、出版社、年份、版次未确认；原作与目录很可能匹配的上一轮结论不升级为中文版同一性。",
+      "limits": [
+        "缺版权页、ISBN、可靠转换来源和可比较的第一方中文版样页。",
+        "章节顺序可匹配原作内容，不足以确认具体中译本或印次。"
+      ],
+      "recommended_action": "保存已核实的外部版本存在信息与未采纳线索；不批量改写36卡的中文来源引文，不创建正式书目身份关系。"
+    }
+  ],
+  "unadopted_leads": [
+    {
+      "url": "https://zb.caa.edu.cn/fj/zhongguomeishuxueyuan2025nianzhuanyexingboshiyanjiushengzhaoshengmulu.pdf",
+      "title": "中国美术学院2025年专业型博士研究生招生目录",
+      "discovered_claim": "搜索摘要列维克多·马格林著，王树良等译，江苏凤凰美术出版社，2020年。",
+      "opened": true,
+      "usable_target_body": false,
+      "reason": "初次打开返回三页PDF及可读文本，但本次工具只展示第一页，目标第二页条目未实际读到；后续open/find/screenshot未取回可读目标条目。Python网络曾获取字节但缺PDF解析库，重试SSL失败，未绕过验证。不能把摘要当正文核验。"
+    },
+    {
+      "url": "https://book.douban.com/subject/35277727/",
+      "discovered_claim": "卷1ISBN9787558045196，2020-11，王树良等译。",
+      "opened": false,
+      "reason": "第三方书目搜索结果仅作线索；非本次要求的第一方编目证据。"
+    },
+    {
+      "url": "https://read01.com/zh-cn/8aegEzB.html",
+      "discovered_claim": "2020年12月20日新书首发研讨会，标来源江苏凤凰美术出版社。",
+      "opened": false,
+      "reason": "转载聚合页面，未取得原主办单位或出版社对应第一方页，不作为已核验来源。"
+    }
+  ],
+  "writeback": {
+    "ku_mutations": 0,
+    "source_mutations": 0,
+    "index_mutations": 0,
+    "only_output": "06-runtime/automation/2026-12-04-design-history-md-intake/continuation-bibliography.json"
+  },
+  "boundary": "本轮是中文书目定点补查；没有发现足以确认用户MD中文版身份的证据，不能把“未知”改成确定出版社/年份。"
+}

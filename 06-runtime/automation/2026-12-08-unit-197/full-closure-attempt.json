@@ -1,0 +1,11 @@
+{
+  "runs": 1,
+  "command": [
+    "F:\\知识蒸馏系统\\my-agent\\.venv\\Scripts\\python.exe",
+    "F:\\知识蒸馏系统\\my-agent\\scripts\\run_sync_closure.py",
+    "--refresh-generated",
+    "--full",
+    "--check-generated"
+  ],
+  "started_at": "2026-12-08T18:28:31.192324"
+}

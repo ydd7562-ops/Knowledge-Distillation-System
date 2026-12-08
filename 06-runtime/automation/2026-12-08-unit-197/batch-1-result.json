@@ -1,0 +1,142 @@
+{
+  "batch": 1,
+  "processed": 50,
+  "created": 26,
+  "deferred": 24,
+  "duplicate_hits": 0,
+  "merged": 0,
+  "applied": [
+    {
+      "candidate_id": "DH20261204-U-damascus-steel",
+      "path": "F:\\知识蒸馏系统\\my-agent\\04-knowledge\\units\\terms\\damascus-steel.md",
+      "sha256": "98167636d8d610fab5bea8af2768c64a27a4b02548148e25a55ca712a7c21f25"
+    },
+    {
+      "candidate_id": "DH20261204-U-qulliq",
+      "path": "F:\\知识蒸馏系统\\my-agent\\04-knowledge\\units\\terms\\qulliq.md",
+      "sha256": "d97323b6049c59b3930757a024ba67621ad9c79fbb0651c2adc71799becc6756"
+    },
+    {
+      "candidate_id": "DH20261204-U-savoy-magazine",
+      "path": "F:\\知识蒸馏系统\\my-agent\\04-knowledge\\units\\publications\\savoy-magazine.md",
+      "sha256": "a8a42af2c6751a5d81d65d7b2883fb675c89b8f7e0c6c2d8db69372469b5b9f2"
+    },
+    {
+      "candidate_id": "DH20261204-U-yellow-book",
+      "path": "F:\\知识蒸馏系统\\my-agent\\04-knowledge\\units\\publications\\yellow-book.md",
+      "sha256": "c2cbfca3e7291ffeeef3b688d244496983816ef1eb65caf0262bb1c9b5113a02"
+    },
+    {
+      "candidate_id": "DH20261204-U-nieuwe-kunst",
+      "path": "F:\\知识蒸馏系统\\my-agent\\04-knowledge\\units\\terms\\nieuwe-kunst.md",
+      "sha256": "1604e0c0ac839dd8232e611f5f09e1ac550953ccc0df56b054b67480371e42a6"
+    },
+    {
+      "candidate_id": "DH20261204-U-glasgow-school-of-art",
+      "path": "F:\\知识蒸馏系统\\my-agent\\04-knowledge\\units\\institutions\\glasgow-school-of-art.md",
+      "sha256": "74c5cfa8c746db3b3fd32f579aaa882693c251c3060bdbf50e2893bc71bbf17a"
+    },
+    {
+      "candidate_id": "DH20261204-U-debschitz-school",
+      "path": "F:\\知识蒸馏系统\\my-agent\\04-knowledge\\units\\institutions\\debschitz-school.md",
+      "sha256": "d83b95fe0576d59c5c4f03f5891a3dd89c36c474de8855a81f548853cbba6364"
+    },
+    {
+      "candidate_id": "DH20261204-U-form-and-function",
+      "path": "F:\\知识蒸馏系统\\my-agent\\04-knowledge\\units\\publications\\form-and-function.md",
+      "sha256": "18985cbeae8276a775371ee75f466dec100fc8cc3cd578bb2e4cdde9ed1c9dd5"
+    },
+    {
+      "candidate_id": "DH20261204-U-horatio-greenough",
+      "path": "F:\\知识蒸馏系统\\my-agent\\04-knowledge\\units\\persons\\horatio-greenough.md",
+      "sha256": "42d517000bba9e5944e30861e926469611e6136036df82b893eea81650a49d1c"
+    },
+    {
+      "candidate_id": "DH20261204-U-ann-lee",
+      "path": "F:\\知识蒸馏系统\\my-agent\\04-knowledge\\units\\persons\\ann-lee.md",
+      "sha256": "591a026757d35d561e30361c1bc63b61ad5c9293c895a58e465c5487fa3edc48"
+    },
+    {
+      "candidate_id": "DH20261204-U-emma-allison",
+      "path": "F:\\知识蒸馏系统\\my-agent\\04-knowledge\\units\\persons\\emma-allison.md",
+      "sha256": "341d742f062d7625af37dede3a8389fd79cda28620a488331c5d6ec6021ad1d3"
+    },
+    {
+      "candidate_id": "DH20261204-U-margaret-colvin",
+      "path": "F:\\知识蒸馏系统\\my-agent\\04-knowledge\\units\\persons\\margaret-colvin.md",
+      "sha256": "68ca03466b77ed7eb53ae06c504aefdbf0826928c41bed4d5e3704b995029881"
+    },
+    {
+      "candidate_id": "DH20261204-U-martha-coston",
+      "path": "F:\\知识蒸馏系统\\my-agent\\04-knowledge\\units\\persons\\martha-coston.md",
+      "sha256": "c9aa44c8f1ec46a092842720c841e7440683e86ca84eba12e357d15ba270a897"
+    },
+    {
+      "candidate_id": "DH20261204-U-mary-florence-potts",
+      "path": "F:\\知识蒸馏系统\\my-agent\\04-knowledge\\units\\persons\\mary-florence-potts.md",
+      "sha256": "e83278f608e9e3db730782a2398d13656c305a0b5d86864cb0b8ef3e1c440865"
+    },
+    {
+      "candidate_id": "DH20261204-U-sarah-worthington-king-peter",
+      "path": "F:\\知识蒸馏系统\\my-agent\\04-knowledge\\units\\persons\\sarah-worthington-king-peter.md",
+      "sha256": "bb9d914da08e955b4ef538df021a6643bbafece2e0521955c597968001b08842"
+    },
+    {
+      "candidate_id": "DH20261204-U-the-negro-artisan",
+      "path": "F:\\知识蒸馏系统\\my-agent\\04-knowledge\\units\\publications\\the-negro-artisan.md",
+      "sha256": "64fba862a7aa7f2d2e47739c085aaab1194fdb7bbb054a3a7e0fb40867170253"
+    },
+    {
+      "candidate_id": "DH20261204-U-walter-smith",
+      "path": "F:\\知识蒸馏系统\\my-agent\\04-knowledge\\units\\persons\\walter-smith.md",
+      "sha256": "754869a9bba1c10ae32d24609f9f61d5afb14daaacde572dd85a31edc5f96af6"
+    },
+    {
+      "candidate_id": "DH20261204-U-ah-andrews-company",
+      "path": "F:\\知识蒸馏系统\\my-agent\\04-knowledge\\units\\institutions\\ah-andrews-company.md",
+      "sha256": "844ec7ce99ebe8237f5e3f349400139f9b9cb93c26d721862d9138353b0f7596"
+    },
+    {
+      "candidate_id": "DH20261204-U-herter-brothers",
+      "path": "F:\\知识蒸馏系统\\my-agent\\04-knowledge\\units\\institutions\\herter-brothers.md",
+      "sha256": "06a321db3796df4040b2a39abdad8f570a32027d269fbe59eade6fd1fc06e024"
+    },
+    {
+      "candidate_id": "DH20261204-U-john-henry-belter",
+      "path": "F:\\知识蒸馏系统\\my-agent\\04-knowledge\\units\\persons\\john-henry-belter.md",
+      "sha256": "b1b095bb639373f7187b1333e6c87338064aeacd1bed6f064cddd0c106934729"
+    },
+    {
+      "candidate_id": "DH20261204-U-thomas-day",
+      "path": "F:\\知识蒸馏系统\\my-agent\\04-knowledge\\units\\persons\\thomas-day.md",
+      "sha256": "a0c196c1430ecdee716e8720d6d7b92568f2884be5f8bb7947652187ede0b424"
+    },
+    {
+      "candidate_id": "DH20261204-U-maria-longworth-nichols",
+      "path": "F:\\知识蒸馏系统\\my-agent\\04-knowledge\\units\\persons\\maria-longworth-nichols.md",
+      "sha256": "f51d1f9fdef1ba68f72d628f48b1f942291dda64dab9470417b7f3b74a13eff3"
+    },
+    {
+      "candidate_id": "DH20261204-U-mary-louise-mclaughlin",
+      "path": "F:\\知识蒸馏系统\\my-agent\\04-knowledge\\units\\persons\\mary-louise-mclaughlin.md",
+      "sha256": "ab459bcffbbdc643027d14061867cda24220de7c62c0fc8ef46c221afec3f74c"
+    },
+    {
+      "candidate_id": "DH20261204-U-rookwood-pottery",
+      "path": "F:\\知识蒸馏系统\\my-agent\\04-knowledge\\units\\institutions\\rookwood-pottery.md",
+      "sha256": "b6089ffc828b19a9ec06bc9e3e7567f38094bab8f703e6a993b50dba4ead9008"
+    },
+    {
+      "candidate_id": "DH20261204-U-elbert-hubbard",
+      "path": "F:\\知识蒸馏系统\\my-agent\\04-knowledge\\units\\persons\\elbert-hubbard.md",
+      "sha256": "6794a157e382e7afa06fc67239d8f654bb0f216f7263a28a9141d557dcfd3f55"
+    },
+    {
+      "candidate_id": "DH20261204-U-ellen-gates-starr",
+      "path": "F:\\知识蒸馏系统\\my-agent\\04-knowledge\\units\\persons\\ellen-gates-starr.md",
+      "sha256": "d694d2f42b0766fa503e9b6ddf475bb8690930c28150f175ef304010ee990b75"
+    }
+  ],
+  "transitions": 76,
+  "status": "applied_verified"
+}

@@ -1,0 +1,19 @@
+{
+  "candidate_id": "DH20261204-Q-C06-B09",
+  "md_sha256": "02351bddf0b647a57a642c96581c27f0b9b0b763b20cd39e88ad687a550f485d",
+  "md_line": 462,
+  "artifact_marker": "<|im\\_start|>",
+  "pdf": "F:/1A文献资料库/世界设计史/世界设计史I_章节切分/第6章 欧洲文艺复兴与奥斯曼帝国.pdf",
+  "pdf_sha256": "5284a00a4fb4f00db2fdac6f5d2c73df9a001dadba6de3d61f4cb838151ff134",
+  "pdf_page": 26,
+  "printed_page": "140",
+  "figure": "6.10",
+  "visual_assets": [
+    "batch-quality-008-c6-p26.png",
+    "batch-quality-012-tory-right-crop.png"
+  ],
+  "visual_finding": "图6.10是Tory《鲜花遍野》1529书页的R/Q字母与古法文排版。462行标记前后可识别的Bourges/Paris/R/S类片段对应右页印刷文字，原图对应处没有模型控制括号标记；它属于转换污染，不能当指令。",
+  "resolution": "将该损坏图版OCR整体排除为可校勘原文，只以图像和图注支持对象与字形排布；不尝试重建或引用整段法文。",
+  "read_boundary": "初次1000字节切片TRUNCATED如实保留，随后只取462控制标记邻域定位；未声称全文释读。",
+  "boundary": "图版校对与惰性数据分类，不是对16世纪法文全文或字体理论的外部核验。"
+}

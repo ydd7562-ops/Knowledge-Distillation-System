@@ -1,0 +1,12 @@
+{
+  "records": 50,
+  "counts": {
+    "applied_verified": 47,
+    "deferred_retained": 2,
+    "no_delta_verified": 1
+  },
+  "new_cards": 0,
+  "remaining_deferred_counter": 361,
+  "counter_effect": 0,
+  "full_closure_runs": 0
+}

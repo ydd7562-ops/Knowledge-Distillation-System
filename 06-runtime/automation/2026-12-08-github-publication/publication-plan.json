@@ -1,0 +1,18 @@
+{
+  "status": "prepared_for_commit",
+  "target": "https://github.com/ydd7562-ops/Knowledge-Distillation-System",
+  "branch": "main",
+  "history_integration": "merge both unrelated histories; common tracked content identical, no remote-only paths",
+  "graph": {
+    "nodes": 868,
+    "authoritative_unit_links": 8,
+    "topic_assigned": 697,
+    "unassigned": 171,
+    "html": "F:\\知识蒸馏系统\\my-agent\\05-outputs\\knowledge-graph.html",
+    "svg": "F:\\知识蒸馏系统\\my-agent\\06-runtime\\automation\\2026-12-08-github-publication\\knowledge-graph-868.svg"
+  },
+  "browser_checks": "F:\\知识蒸馏系统\\my-agent\\06-runtime\\automation\\2026-12-08-github-publication\\browser-acceptance.json",
+  "frozen_archive_nodes": 25,
+  "frozen_archive_preserved": true,
+  "source_write_policy": "no source contents changed in this publication task"
+}

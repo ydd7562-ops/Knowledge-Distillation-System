@@ -1,0 +1,3 @@
+{"id":"22","verdict":"approved","reason":"对海报视觉组织的形式分类，term/classification匹配；不泛化德国全部海报","refs":["batch-late-003-r08-input.json#22","DH-C17-B08"]}
+{"id":"23","verdict":"approved","reason":"商品海报与字型实践支持designer，核心排除可疑火柴形态和铸字厂身份","refs":["batch-late-003-r08-input.json#23","DH-C17-B08"]}
+{"id":"24","verdict":"deferred","reason":"已指认获奖海报，但原文形态疑误仍需可靠原图或馆藏对象记录裁清","refs":["batch-late-003-r08-input.json#24","DH-C17-B08"]}

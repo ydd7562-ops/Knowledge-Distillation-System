@@ -1,0 +1,253 @@
+{
+  "chapter": 18,
+  "reviewer": "agent:codex",
+  "source_file": "02-sources/2026-unknown-world-design-history-ch03-ch19/第18章 先锋派的艺术与文学.md",
+  "read_lines": [
+    1,
+    631
+  ],
+  "blocks": [
+    {
+      "span": [
+        1,
+        24
+      ],
+      "kind": "body_and_caption",
+      "summary": "先锋艺术与文学从题材再现转向形式、色彩与文字的感官关系；Mallarme以跨页空白和字形组织诗的声音，先锋实验仍依赖资本与赞助。",
+      "candidates": [
+        "avant-garde",
+        "un-coup-de-des"
+      ],
+      "uncertainty": [
+        "Mallarme1898去世，1914版本不能写为他当年亲自修改；译名大都市与国际都市归Cosmopolis。"
+      ]
+    },
+    {
+      "span": [
+        25,
+        49
+      ],
+      "kind": "body_and_caption",
+      "summary": "表现主义木版复兴经Gauguin、Brücke、维也纳Kokoschka与BlaueReiter，把手势、粗糙刻线、字与图的共同材料性带入出版和海报。",
+      "candidates": [
+        "expressionism",
+        "die-brucke",
+        "ernst-ludwig-kirchner",
+        "bruecke-manifesto-1906",
+        "oskar-kokoschka",
+        "der-blaue-reiter-almanac",
+        "klange"
+      ],
+      "uncertainty": [
+        "33成立1995明显误；Stephen Heym身份疑误；木版及石印媒介不能因总述而混同；抽象绘画第一不确认。"
+      ]
+    },
+    {
+      "span": [
+        50,
+        80
+      ],
+      "kind": "body_and_caption",
+      "summary": "分析与综合立体主义通过局部线索、印刷文字和实物拼贴改变画面物质性，Leger等将其转向书籍插图及现代城市叙事。",
+      "candidates": [
+        "cubism",
+        "collage",
+        "papier-colle",
+        "still-life-with-chair-caning",
+        "fruit-dish-and-glass",
+        "fernand-leger"
+      ],
+      "uncertainty": [
+        "54、58缺尾；Avignon1906年代待核；油布是印有藤编纹样的物品还是照片需图核；Tenora非单簧管等翻译保留差异。"
+      ]
+    },
+    {
+      "span": [
+        81,
+        102
+      ],
+      "kind": "body_and_caption",
+      "summary": "Orphism的色彩关系经Sonia Delaunay进入织物与装帧，Transsiberien折页图文与Apollinaire视觉诗、AlbertBirot SIC把同时性转成页面空间。",
+      "candidates": [
+        "orphism",
+        "sonia-delaunay",
+        "la-prose-du-transsiberien",
+        "calligramme",
+        "guillaume-apollinaire",
+        "sic-magazine",
+        "pierre-albert-birot"
+      ],
+      "uncertainty": [
+        "88把Sonia说成Cendrars妻子错误，须与81Robert妻子冲突记录；Calligrammes1916疑版本混；92缺尾；SIC不是一本意大利出版物。"
+      ]
+    },
+    {
+      "span": [
+        103,
+        184
+      ],
+      "kind": "body_and_caption",
+      "summary": "AlbertBirot海报诗样页的破碎词与节奏排列；捷克建筑家具以切面作为艺术自主和反功能主义语言，PUD与Brunner扩展到器物及平面。",
+      "candidates": [
+        "czech-cubism",
+        "pavel-janak",
+        "prague-artistic-workshops",
+        "vratislav-hugo-brunner"
+      ],
+      "uncertainty": [
+        "179接101；175图注1924超章节期段属回顾例；一次性应区分独件与一次使用。"
+      ]
+    },
+    {
+      "span": [
+        185,
+        190
+      ],
+      "kind": "body_and_caption",
+      "summary": "Marinetti在法国大众报纸发布宣言并以Poesia推广新文化，速度、战争和反传统为其纲领，不代表本次赞同。",
+      "candidates": [
+        "filippo-tommaso-marinetti",
+        "futurist-manifesto-1909",
+        "poesia-magazine"
+      ],
+      "uncertainty": [
+        "189句续372。"
+      ]
+    },
+    {
+      "span": [
+        191,
+        371
+      ],
+      "kind": "reproduced_specimen",
+      "summary": "Figaro样页OCR含未来主义宣言与周围新闻、广告，提供主流报纸发布位置的材料证据而非可靠逐字文本。",
+      "candidates": [
+        "le-figaro-futurism-page"
+      ],
+      "uncertainty": [
+        "334出现2014及355现代网址等污染；不依OCR重建法文宣言或抽取无关新闻实体。"
+      ]
+    },
+    {
+      "span": [
+        372,
+        427
+      ],
+      "kind": "body_and_caption",
+      "summary": "意大利未来主义跨绘画服装家具城市与排印；Balla与SantElia、Marinetti自由词及ZangTumbTumb、Cangiullo字母图像和Soffici视觉静物等以速度、噪音、同时性破坏传统版面。",
+      "candidates": [
+        "futurism",
+        "giacomo-balla",
+        "antonio-santelia",
+        "citta-nuova",
+        "parole-in-liberta",
+        "zang-tumb-tumb",
+        "lacerba",
+        "francesco-cangiullo",
+        "ardengo-soffici"
+      ],
+      "uncertainty": [
+        "Balla1895—1911生命期与1912创作冲突；374缺尾；拳头雕塑归属待核；March是不腐烂前进口号不是三月；1919是年份非第1919页。"
+      ]
+    },
+    {
+      "span": [
+        428,
+        458
+      ],
+      "kind": "body_and_caption",
+      "summary": "俄国未来主义联系民间经验与语言实验，zaum、手写石印、不统一纸张印章和拼贴等挑战精美书规范；Rozanova与Kruchenykh宇宙战争归属有争议，Kamensky混凝土诗以空间组织城市体验。",
+      "candidates": [
+        "russian-futurism",
+        "zaum",
+        "alexei-kruchenykh",
+        "velimir-khlebnikov",
+        "natalia-goncharova",
+        "olga-rozanova",
+        "universal-war",
+        "vasily-kamensky",
+        "tango-with-cows"
+      ],
+      "uncertainty": [
+        "434助手与不受意大利影响的上下文矛盾；zaum不是普通跨国语言；TeLiLi1994明显误；442缺尾；婚姻归属需核。"
+      ]
+    },
+    {
+      "span": [
+        459,
+        479
+      ],
+      "kind": "body_and_caption",
+      "summary": "英国Vorticism以Pound和WyndhamLewis、Blast两期的粗体不对称宣言及第二期战争图像挑战保守文化，并因战争分散。",
+      "candidates": [
+        "vorticism",
+        "wyndham-lewis",
+        "blast-magazine",
+        "ezra-pound"
+      ],
+      "uncertainty": [
+        "Egyptian指字体分类而非古埃及语。"
+      ]
+    },
+    {
+      "span": [
+        480,
+        506
+      ],
+      "kind": "body_and_caption",
+      "summary": "中立苏黎世CabaretVoltaire表演、声音诗和同时诗，Tzara杂志及Janco刻字封面形成Dada多路线，不能归一为单一纲领。",
+      "candidates": [
+        "dada",
+        "cabaret-voltaire",
+        "hugo-ball",
+        "emmy-hennings",
+        "tristan-tzara",
+        "marcel-janco",
+        "dada-magazine",
+        "la-premiere-aventure-celeste"
+      ],
+      "uncertainty": [
+        "492接503；艺术价值判断为作者评价；首期颜色材质需图核。"
+      ]
+    },
+    {
+      "span": [
+        507,
+        531
+      ],
+      "kind": "body_and_caption",
+      "summary": "Duchamp以现成品、签名与广告改写改变语境意义；Picabia机械肖像、291与391连接纽约苏黎世巴黎，作者质疑纽约时期的Dada命名。",
+      "candidates": [
+        "marcel-duchamp",
+        "readymade",
+        "fountain-duchamp",
+        "apolinere-enameled",
+        "lhooq",
+        "francis-picabia",
+        "291-magazine",
+        "391-magazine"
+      ],
+      "uncertainty": [
+        "Fountain签名杂种狗明显不可靠；513性解读为作者阐释；530后半续536。"
+      ]
+    },
+    {
+      "span": [
+        532,
+        631
+      ],
+      "kind": "bibliography_with_body_continuation",
+      "summary": "参考综述与书目覆盖视觉诗、拼贴、未来主义、漩涡和Dada；536混入530续文，Huelsenbeck柏林政治化及巴黎超现实过渡需接回正文。",
+      "candidates": [
+        "berlin-dada"
+      ],
+      "uncertainty": [
+        "550书目出版项缺失；书目不等于阅读其原著。"
+      ]
+    }
+  ],
+  "image_review": {
+    "method": "所有文字图注及样页OCR已读；独立视觉审查待进行。"
+  },
+  "acceptance_boundary": "631行完整读取；污染、缺尾与跨书目续文已识别；未外核及写回。"
+}

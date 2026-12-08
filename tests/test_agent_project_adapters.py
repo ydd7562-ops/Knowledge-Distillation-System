@@ -1,4 +1,6 @@
 import json
+import os
+import subprocess
 import unittest
 from pathlib import Path
 from tempfile import TemporaryDirectory
@@ -26,6 +28,32 @@ class AgentProjectAdapterTests(unittest.TestCase):
         (root / ".claude" / "skills" / "ingest").write_text(
             "../../.agents/skills/01-intake/ingest", encoding="utf-8"
         )
+
+    @unittest.skipUnless(os.name == "nt", "Windows junction behavior")
+    def test_windows_junction_to_canonical_skill_is_accepted(self):
+        with TemporaryDirectory() as temp_dir:
+            root = Path(temp_dir)
+            self.make_root(root)
+            alias = root / ".claude" / "skills" / "ingest"
+            alias.unlink()
+            target = root / ".agents" / "skills" / "01-intake" / "ingest"
+            subprocess.run(["cmd", "/c", "mklink", "/J", str(alias), str(target)],
+                           check=True, capture_output=True)
+            try:
+                self.assertEqual(rule_authority_check(root)["adapter_issues"], [])
+            finally:
+                os.rmdir(alias)  # Removes the junction entry, never its target.
+            self.assertTrue((target / "SKILL.md").is_file())
+
+    def test_copied_skill_directory_is_not_accepted_as_a_thin_adapter(self):
+        with TemporaryDirectory() as temp_dir:
+            root = Path(temp_dir)
+            self.make_root(root)
+            alias = root / ".claude" / "skills" / "ingest"
+            alias.unlink()
+            alias.mkdir()
+            (alias / "SKILL.md").write_text("duplicate skill", encoding="utf-8")
+            self.assertIn("missing Claude Skill adapter: ingest", rule_authority_check(root)["adapter_issues"])
 
     def test_complete_adapters_are_accepted(self):
         with TemporaryDirectory() as temp_dir:

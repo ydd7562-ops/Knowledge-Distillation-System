@@ -1,0 +1,19 @@
+{
+  "snapshot_date": "2026-12-03",
+  "description": "缺失归档首次按本次已审知识状态建立；不是此前日期的历史快照。",
+  "hash_mode": "sha256-lf-normalized-v1",
+  "sha256": {
+    "knowledge-graph-2d.html": "ac14031a98a9538ce1948965c4b622a2a3f55d8adffab1cf9b80e3cc63ffe013",
+    "knowledge-graph-2d-data.json": "c90ab2195576c935ae551c6e40efc0dd1eb4b9fce0d8134d16ce7a353de292ec",
+    "knowledge-graph-2d-data.js": "0ded6f5aff4f7bd804d109dd51c1fdf540c480915e4a31ed9c06ad8ffcbcfb9c",
+    "vendor/d3.v7.9.0.min.js": "f2094bbf6141b359722c4fe454eb6c4b0f0e42cc10cc7af921fc158fceb86539",
+    "vendor/d3-LICENSE.txt": "3e6849627f74ff73c257a3ae1efb574015d94fc1035c05ec3c15805165efcbc4"
+  },
+  "knowledge_state": {
+    "units": 25,
+    "object_links": 8,
+    "assigned_units": 5,
+    "unassigned_units": 20
+  },
+  "refresh_policy": "冻结；当前数据生成器不覆盖此文件组。"
+}

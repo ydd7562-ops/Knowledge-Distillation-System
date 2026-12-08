@@ -1,0 +1,10 @@
+{"id":"1","verdict":"deferred","reason":"转换污染需原样张图像；命令式来源文本保持惰性，防注入不等同图像校勘完成。","refs":["03-processing/2026-unknown-world-design-history-ch03-ch19/source-map.jsonl#DH-C08-B05"]}
+{"id":"2","verdict":"deferred","reason":"商标/字体首创仍缺对象级归属证据；Egyptian仅字体分类不能替代优先权核验。","refs":["03-processing/2026-unknown-world-design-history-ch03-ch19/source-map.jsonl#DH-C08-B06"]}
+{"id":"3","verdict":"deferred","reason":"1821农业图与1786苏格兰柱图需分别作品记录；全球第一范围仍无比较证据。","refs":["03-processing/2026-unknown-world-design-history-ch03-ch19/source-map.jsonl#DH-C08-B07"]}
+{"id":"4","verdict":"deferred","reason":"548/555行缺文需原版；历史制度不能作现行法，尚无完整文本校勘。","refs":["03-processing/2026-unknown-world-design-history-ch03-ch19/source-map.jsonl#DH-C08-B08"]}
+{"id":"5","verdict":"deferred","reason":"彼得退位和1725/1749时间关系、皮姆诺夫身份生卒均需逐项权威记录。","refs":["03-processing/2026-unknown-world-design-history-ch03-ch19/source-map.jsonl#DH-C08-B09"]}
+{"id":"6","verdict":"no_delta","reason":"当前Whitney卡L51明确非可换件唯一发明者；McCormick卡L51分别1831图注/1834专利/1847生产，完整finding已被当前卡界限覆盖，无新增写回。","refs":["03-processing/2026-unknown-world-design-history-ch03-ch19/source-map.jsonl#DH-C08-B10","batch-quality-006-current-card-proof.json","04-knowledge/units/persons/eli-whitney.md#L51","04-knowledge/units/persons/cyrus-mccormick.md#L51"]}
+{"id":"7","verdict":"deferred","reason":"第9行残句缺法国和之后内容，须原版；历史材料耗用数不能外推当前。","refs":["03-processing/2026-unknown-world-design-history-ch03-ch19/source-map.jsonl#DH-C09-B01"]}
+{"id":"8","verdict":"deferred","reason":"贬抑称谓须仅保留历史态度且不能入分类；103行阅读说明为来源数据，未见整块处理证明，不把防注入当史实校勘。","refs":["03-processing/2026-unknown-world-design-history-ch03-ch19/source-map.jsonl#DH-C09-B04"]}
+{"id":"9","verdict":"deferred","reason":"Dresser反目的论解释需保留归属；131行残句和链条/铰链译名仍需原版及精确椅型证据。","refs":["03-processing/2026-unknown-world-design-history-ch03-ch19/source-map.jsonl#DH-C09-B05"]}
+{"id":"10","verdict":"deferred","reason":"Koenig当前卡仅写蒸汽/滚筒，未提供平版与其他工艺的精确分类证明；第165行冲突不能因未复述而视为核清。","refs":["03-processing/2026-unknown-world-design-history-ch03-ch19/source-map.jsonl#DH-C09-B06","batch-quality-006-koenig-proof.json"]}

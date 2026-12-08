@@ -1,0 +1,172 @@
+{
+  "schema_version": 1,
+  "checked_on": "2026-12-05",
+  "mode": "collect_only",
+  "items_count": 8,
+  "method": "搜索发现后实际打开正文；正文不可读或打开失败不当作已核验。直接摘录每站累计不超过25词。未修改KU、源文或索引。",
+  "items": [
+    {
+      "id": "sonia-cendrars",
+      "original_claim": "第18章81行称Sonia为Robert Delaunay妻子；88行反复称她为Cendrars妻子，并记1913年合作跨西伯利亚折页诗。",
+      "status": "支持合作及Robert配偶身份；冲突Cendrars夫妻说",
+      "scope": "核验作品年份、作者分工及配偶身份；不证明两人共同实际乘坐该次列车，也不逐字核对折页诗全文。",
+      "evidence": [
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/822544",
+          "title": "The Met: Prose on the Trans-Siberian Railway",
+          "opened": true,
+          "evidence_summary": "馆藏2020.34.1列Sonia Delaunay、1913；正文说明她的画面与Blaise Cendrars诗文并列。",
+          "direct_quote": "runs parallel to the accompanying text by Blaise Cendrars",
+          "locator": "正文及Artwork Details"
+        },
+        {
+          "url": "https://www.nga.gov/artworks/provenance/2467-sonia-delaunay",
+          "title": "National Gallery of Art: Sonia Delaunay",
+          "opened": true,
+          "evidence_summary": "官方人物介绍记1905年来巴黎、五年后与Robert Delaunay结婚。",
+          "direct_quote": "She married fellow artist Robert Delaunay five years later",
+          "locator": "人物介绍正文"
+        }
+      ]
+    },
+    {
+      "id": "mallarme-1914",
+      "original_claim": "第18章11行列1842—1898年；13行称在1914年版本中马拉美减少字体风格。",
+      "status": "冲突1914年本人行动的字面读法；支持身后版本采用其生前排版",
+      "scope": "核验死亡日期与1914版编辑关系；未逐页比较1897、校样与1914版本的字体差异。此题实际打开的详细证据为学术期刊原始研究，BnF档案链接打开失败。",
+      "evidence": [
+        {
+          "url": "https://po-et-sie.fr/wp-content/uploads/2018/11/58_1991_p113_115.pdf",
+          "title": "Po&sie 58 (1991), David Mus: La Première édition d’Un Coup de dés",
+          "opened": true,
+          "evidence_summary": "第1页说明1914年NRF版由Bonniot编定，依据诗人生前校样；明确1898年9月9日去世，亦提示没有最终印准及未实现的豪华版。",
+          "direct_quote": "sa mort subite, le 9 septembre 1898",
+          "locator": "PDF第1页，正文首段"
+        }
+      ],
+      "failed_open_urls": [
+        "https://ccfr.bnf.fr/portailccfr/ark%3A/16871/004SETF01021"
+      ]
+    },
+    {
+      "id": "thonet-no14",
+      "original_claim": "第11章155、160行：No14为1859年；6块弯曲木板、10螺丝、两个垫圈。",
+      "status": "支持1859与六部件；冲突两个垫圈的译法",
+      "scope": "核验型号设计年代及构件计数；不核验1890年四千万销量。六部件与紧固件分列，不能说总共只有六件零件。",
+      "evidence": [
+        {
+          "url": "https://search.smb.museum/object/obj-1719492",
+          "title": "Staatliche Museen zu Berlin: Sessel Nr.14",
+          "opened": true,
+          "evidence_summary": "设计者Michael Thonet、设计日期1859；馆藏实物制作1887—1919。说明六部件、十螺丝、两螺母，散件发运后组装。Muttern为螺母，不是垫圈。",
+          "direct_quote": "aus sechs Teilen sowie zehn Schrauben und zwei Muttern besteht",
+          "locator": "对象W1978,24；Datierung与说明"
+        }
+      ]
+    },
+    {
+      "id": "leete-kitchener",
+      "original_claim": "第19章69行：Alfred Leete 1916年的基奇纳指向观者海报。",
+      "status": "冲突将1916当作图像起源年；支持1914首刊并发行至1916",
+      "scope": "核验图像首次发表与传播时间；不据此断定本书插图对应哪一印次。AWM本件为1968复制品，不把其制作年份当作原作年。",
+      "evidence": [
+        {
+          "url": "https://www.awm.gov.au/collection/C99556",
+          "title": "Australian War Memorial: Britons. Join your country’s army",
+          "opened": true,
+          "evidence_summary": "馆藏ARTV04085标Leete为maker及1968制作；正文说明这是复制品，原图1914年首次见London Opinion封面，并发行至1916。",
+          "direct_quote": "This image was first published",
+          "locator": "对象Description；此馆藏为1968复制品"
+        }
+      ]
+    },
+    {
+      "id": "sirjj-durbar",
+      "original_claim": "第16章63行学校1857年成立；67、72行记Bhai Ram Singh受邀装饰奥斯本并在图注署名。",
+      "status": "部分支持：Durbar合作作者已核验；SirJJ1857正文未找到可读打开结果",
+      "scope": "Durbar支持Lockwood Kipling与Bhai Ram Singh合作；未确认各具体工序、图16.03物件同一性及1890—1891精确日期。SirJJ官方搜索摘要支持1857，但首页无可读行、招生PDF打开失败，严格保留待证。",
+      "evidence": [
+        {
+          "url": "https://www.vam.ac.uk/articles/about-the-lockwood-kipling-exhibition",
+          "title": "V&A: About the Lockwood Kipling exhibition",
+          "opened": true,
+          "evidence_summary": "V&A展览正文明确Lockwood与同事Bhai Ram Singh合作，为Bagshot Park和Osborne创造印度式房间。",
+          "direct_quote": "In partnership with his colleague Bhai Ram Singh",
+          "locator": "正文皇家委托段"
+        }
+      ],
+      "unverified_leads": [
+        {
+          "url": "https://sirjjsaad.edu.in/",
+          "opened": true,
+          "usable_body": false,
+          "note": "搜索摘要有Established/Founded1857；实际打开返回零可读行，不作为完成正文核验。"
+        },
+        {
+          "url": "https://www.sirjjuniv.in/uploads/quicklinks/pdf/admission-prospectus-202526-5C0A655C-4BBE-408D-8045-43897C6CE3A1.pdf",
+          "opened": false,
+          "note": "官方招生PDF搜索摘要有1857及1857-03-02首课；web打开失败，Python获取SSL失败。"
+        }
+      ]
+    },
+    {
+      "id": "die-bruecke",
+      "original_claim": "第18章33行：1995年他们组成桥社。",
+      "status": "冲突；权威大学正文支持1905",
+      "scope": "核验成立年、地点、创始成员；不确认源文错误产生于OCR、翻译还是原版。",
+      "evidence": [
+        {
+          "url": "https://www.fu-berlin.de/sites/weiterbildung/gasthoerstudium/Kulturpartner/Museen/Bruecke-Museum.html",
+          "title": "Freie Universität Berlin: Brücke-Museum",
+          "opened": true,
+          "evidence_summary": "大学文化伙伴介绍明确1905年6月7日德累斯顿成立，四位建筑学生Kirchner、Heckel、Schmidt-Rottluff、Fritz Bleyl。",
+          "direct_quote": "am 7. Juni 1905 in Dresden",
+          "locator": "博物馆介绍首段"
+        }
+      ]
+    },
+    {
+      "id": "gutenberg-system",
+      "original_claim": "第5章83行与第6章168行承认中国先行；第6章进一步讨论古腾堡的欧洲印刷方法。核对目标：不得概括成所有活字的唯一发明者。",
+      "status": "支持欧洲系统贡献及地域限定；冲突全球一切活字首创说",
+      "scope": "仅确认欧洲金属活字印刷贡献与更早亚洲实例；未核验毕昇1045精确年、铅锡锑配比、各组件唯一发明权或技术直接传播链。",
+      "evidence": [
+        {
+          "url": "https://www.loc.gov/exhibits/bibles/the-gutenberg-bible.html",
+          "title": "Library of Congress: The Gutenberg Bible",
+          "opened": true,
+          "evidence_summary": "LOC将其定位为西欧金属活字印刷的首部大书，并记统一可互换金属字制作与材料方法难题的解决，约1455完印。",
+          "direct_quote": "first great book printed in Western Europe from movable metal type",
+          "locator": "展览正文首两段"
+        },
+        {
+          "url": "https://www.bnf.fr/en/jikji-treasure-world-printing",
+          "title": "BnF: Jikji, a treasure of the world of printing",
+          "opened": true,
+          "evidence_summary": "收藏机构说明1377年韩国清州以可移动铸造金属字印刷Jikji，早于古腾堡圣经78年，足以排除全球所有活字首创的说法。",
+          "direct_quote": "Dating from 1377",
+          "locator": "A treasure of humanity段"
+        }
+      ]
+    },
+    {
+      "id": "clara-driscoll",
+      "original_claim": "第12章554行称Clara设计诸多Tiffany铅釉玻璃灯、1900年凭蜻蜓灯获奖；557行图注署Clara、Tiffany工作室、1900年。",
+      "status": "支持特定馆藏蜻蜓灯的Clara设计/Tiffany制造分工；其余未核验",
+      "scope": "DIA对象级归属支持，不能据此确认所有蜻蜓灯变体皆为她独作，也未建立馆藏与图12.32同一性；1900奖项、1887入职及具体年份未证。",
+      "evidence": [
+        {
+          "url": "https://dia.org/collection/table-lamp-dragonfly-motif/109156",
+          "title": "Detroit Institute of Arts: Table Lamp with Dragonfly Motif",
+          "opened": true,
+          "evidence_summary": "DIA馆藏2019.135列设计于1899—1902；Clara Driscoll为Designer、Tiffany Studios为Manufacturer。",
+          "direct_quote": "Clara Driscoll",
+          "locator": "对象标题、创作者及日期字段"
+        }
+      ],
+      "failed_open_urls": [
+        "https://wams.nyhistory.org/primary-source/clara-driscoll-and-the-tiffany-girls/"
+      ]
+    }
+  ]
+}

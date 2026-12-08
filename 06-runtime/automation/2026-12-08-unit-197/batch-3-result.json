@@ -1,0 +1,172 @@
+{
+  "batch": 3,
+  "processed": 50,
+  "created": 32,
+  "deferred": 18,
+  "duplicate_hits": 0,
+  "merged": 0,
+  "applied": [
+    {
+      "candidate_id": "DH20261204-U-canadian-national-exhibition",
+      "path": "F:\\知识蒸馏系统\\my-agent\\04-knowledge\\units\\events\\canadian-national-exhibition.md",
+      "sha256": "5deddd262e90888030f45a6ec7342942a556c39f21e2bd67db0d7750f3fdf390"
+    },
+    {
+      "candidate_id": "DH20261204-U-waka-hourua",
+      "path": "F:\\知识蒸馏系统\\my-agent\\04-knowledge\\units\\terms\\waka-hourua.md",
+      "sha256": "2cfb930b6c33438986acd76f41d4952a394e3d0a9b5e912bdb6f09b75f9e0679"
+    },
+    {
+      "candidate_id": "DH20261204-U-calaveras-del-monton",
+      "path": "F:\\知识蒸馏系统\\my-agent\\04-knowledge\\units\\works\\calaveras-del-monton.md",
+      "sha256": "d2740a6d34875d34217e0a7ad81c222e12608277cbb01e9563afe6eb844c8957"
+    },
+    {
+      "candidate_id": "DH20261204-U-dar-al-fonoun",
+      "path": "F:\\知识蒸馏系统\\my-agent\\04-knowledge\\units\\institutions\\dar-al-fonoun.md",
+      "sha256": "ef4d5e26eab3b8d661fedc20faa3d17770f7a3df4861c7d3a936faef1316eb59"
+    },
+    {
+      "candidate_id": "DH20261204-U-priester-match-poster",
+      "path": "F:\\知识蒸馏系统\\my-agent\\04-knowledge\\units\\works\\priester-match-poster.md",
+      "sha256": "504692ef6ee759f1bc0d5bfc32b7d070c0271e6014806e282bfce5b67451bd3d"
+    },
+    {
+      "candidate_id": "DH20261204-U-avant-garde",
+      "path": "F:\\知识蒸馏系统\\my-agent\\04-knowledge\\units\\terms\\avant-garde.md",
+      "sha256": "07baf0e26990eaa65efe0a3fde53dfc5542e104e3b66d12db8e050035a2054b2"
+    },
+    {
+      "candidate_id": "DH20261204-U-un-coup-de-des",
+      "path": "F:\\知识蒸馏系统\\my-agent\\04-knowledge\\units\\works\\un-coup-de-des.md",
+      "sha256": "b79c330ae55a1fc3afa8dcbeb74bc3aac4034f05413e44c967a68d64394bad7f"
+    },
+    {
+      "candidate_id": "DH20261204-U-der-blaue-reiter-almanac",
+      "path": "F:\\知识蒸馏系统\\my-agent\\04-knowledge\\units\\publications\\der-blaue-reiter-almanac.md",
+      "sha256": "f8f29d9125dc9bff6df604037f8d528cbae6ab89cb78896f4fcc659d2caac7a2"
+    },
+    {
+      "candidate_id": "DH20261204-U-die-brucke",
+      "path": "F:\\知识蒸馏系统\\my-agent\\04-knowledge\\units\\institutions\\die-brucke.md",
+      "sha256": "4e1ec80d28498557ae9fc5d551ff915a35419dacb29b7e8b12f41061307fa533"
+    },
+    {
+      "candidate_id": "DH20261204-U-ernst-ludwig-kirchner",
+      "path": "F:\\知识蒸馏系统\\my-agent\\04-knowledge\\units\\persons\\ernst-ludwig-kirchner.md",
+      "sha256": "a09cb8702ca22f8bb8a6084d1ad146a32f293df5b588ab46633e336fc1fb3378"
+    },
+    {
+      "candidate_id": "DH20261204-U-klange",
+      "path": "F:\\知识蒸馏系统\\my-agent\\04-knowledge\\units\\publications\\klange.md",
+      "sha256": "9f7a8aba3f4f46920c8f1cd3d5032a6dbd94aff70c37e0d659a9f6b38d01b163"
+    },
+    {
+      "candidate_id": "DH20261204-U-collage",
+      "path": "F:\\知识蒸馏系统\\my-agent\\04-knowledge\\units\\terms\\collage.md",
+      "sha256": "c09663c8b65966d594ba8e3035802ff8ca451eed35ffff9c1241e6ac0636110e"
+    },
+    {
+      "candidate_id": "DH20261204-U-fernand-leger",
+      "path": "F:\\知识蒸馏系统\\my-agent\\04-knowledge\\units\\persons\\fernand-leger.md",
+      "sha256": "8d099aa503f783988a2d20d925e9ec0e434337586920f73a146a81d18ce65730"
+    },
+    {
+      "candidate_id": "DH20261204-U-fruit-dish-and-glass",
+      "path": "F:\\知识蒸馏系统\\my-agent\\04-knowledge\\units\\works\\fruit-dish-and-glass.md",
+      "sha256": "9a5573c680192b0678f65447e77891c8ea2a341fbff404c3caf5f5c6bfc02b36"
+    },
+    {
+      "candidate_id": "DH20261204-U-papier-colle",
+      "path": "F:\\知识蒸馏系统\\my-agent\\04-knowledge\\units\\terms\\papier-colle.md",
+      "sha256": "a6c32989739a0a5099bd2317cacee4eb786f6777f63dd5f58bdb54ac1ef76054"
+    },
+    {
+      "candidate_id": "DH20261204-U-still-life-with-chair-caning",
+      "path": "F:\\知识蒸馏系统\\my-agent\\04-knowledge\\units\\works\\still-life-with-chair-caning.md",
+      "sha256": "9e15d87093e9a888bff5b243d985f44b55eadeca8f3b17790ae734d641fbebbf"
+    },
+    {
+      "candidate_id": "DH20261204-U-calligramme",
+      "path": "F:\\知识蒸馏系统\\my-agent\\04-knowledge\\units\\terms\\calligramme.md",
+      "sha256": "b41e596f40b8661edefc5b58128190f9bd08e15099373bf11b39d0ab72fcd4c0"
+    },
+    {
+      "candidate_id": "DH20261204-U-guillaume-apollinaire",
+      "path": "F:\\知识蒸馏系统\\my-agent\\04-knowledge\\units\\persons\\guillaume-apollinaire.md",
+      "sha256": "2361638724a48e3fe6578c571b9d92ab32b35acd0c2a3a41fb3a101d069b9a95"
+    },
+    {
+      "candidate_id": "DH20261204-U-la-prose-du-transsiberien",
+      "path": "F:\\知识蒸馏系统\\my-agent\\04-knowledge\\units\\publications\\la-prose-du-transsiberien.md",
+      "sha256": "e2678a4167d0b71425b51eecc5075d7c84fa19f0e39a9cfec4264afcec3372a3"
+    },
+    {
+      "candidate_id": "DH20261204-U-orphism",
+      "path": "F:\\知识蒸馏系统\\my-agent\\04-knowledge\\units\\terms\\orphism.md",
+      "sha256": "fa686853fcb203a96ecd97b19f3148f113e29b0e3d70469c870a271fa7ebfd8f"
+    },
+    {
+      "candidate_id": "DH20261204-U-pierre-albert-birot",
+      "path": "F:\\知识蒸馏系统\\my-agent\\04-knowledge\\units\\persons\\pierre-albert-birot.md",
+      "sha256": "e3ac3ea2dd135e1a8f1aa1a79f7ac2d8f24cd0a6507f0b95a46ff71eeba46c9e"
+    },
+    {
+      "candidate_id": "DH20261204-U-sic-magazine",
+      "path": "F:\\知识蒸馏系统\\my-agent\\04-knowledge\\units\\publications\\sic-magazine.md",
+      "sha256": "a1c0f742539f1e6115bbe1defb8aa50d5f1d3af794bdbdc19f6429479569075a"
+    },
+    {
+      "candidate_id": "DH20261204-U-pavel-janak",
+      "path": "F:\\知识蒸馏系统\\my-agent\\04-knowledge\\units\\persons\\pavel-janak.md",
+      "sha256": "cce72d95e20fe41bb7f180491fac84d6f7a3c46cc9934520af909e1b9e1a547a"
+    },
+    {
+      "candidate_id": "DH20261204-U-prague-artistic-workshops",
+      "path": "F:\\知识蒸馏系统\\my-agent\\04-knowledge\\units\\institutions\\prague-artistic-workshops.md",
+      "sha256": "ca6a423ab995fdf6f7e0933a8806faa0eda31da3b512bb98b595040b4c5a6813"
+    },
+    {
+      "candidate_id": "DH20261204-U-vratislav-hugo-brunner",
+      "path": "F:\\知识蒸馏系统\\my-agent\\04-knowledge\\units\\persons\\vratislav-hugo-brunner.md",
+      "sha256": "0a57d5a449394da3ed40b1b7961416abbf1606b750ccfa5a13a5c45b54a043b6"
+    },
+    {
+      "candidate_id": "DH20261204-U-filippo-tommaso-marinetti",
+      "path": "F:\\知识蒸馏系统\\my-agent\\04-knowledge\\units\\persons\\filippo-tommaso-marinetti.md",
+      "sha256": "506548dd1f522de4290f21e23b32f5e13f55a119fcb10c9384c9acc552d9c765"
+    },
+    {
+      "candidate_id": "DH20261204-U-poesia-magazine",
+      "path": "F:\\知识蒸馏系统\\my-agent\\04-knowledge\\units\\publications\\poesia-magazine.md",
+      "sha256": "cad2334ef75bfa7afc7bd36da397302d116e9dba9a86024db4d1f6722651be17"
+    },
+    {
+      "candidate_id": "DH20261204-U-antonio-santelia",
+      "path": "F:\\知识蒸馏系统\\my-agent\\04-knowledge\\units\\persons\\antonio-santelia.md",
+      "sha256": "5125773cb24c638bd672cd5096a266834a29fa9e6627dd645d166c5ba786c26e"
+    },
+    {
+      "candidate_id": "DH20261204-U-ardengo-soffici",
+      "path": "F:\\知识蒸馏系统\\my-agent\\04-knowledge\\units\\persons\\ardengo-soffici.md",
+      "sha256": "bc95d4e355d15b91451b8e78ca44d33230e1cd8a363651d713e3fbb03a9ce225"
+    },
+    {
+      "candidate_id": "DH20261204-U-francesco-cangiullo",
+      "path": "F:\\知识蒸馏系统\\my-agent\\04-knowledge\\units\\persons\\francesco-cangiullo.md",
+      "sha256": "2e3e1910b63bae73dc6aaec695a6da5afc6754298ef336a0c1be49026fe95797"
+    },
+    {
+      "candidate_id": "DH20261204-U-giacomo-balla",
+      "path": "F:\\知识蒸馏系统\\my-agent\\04-knowledge\\units\\persons\\giacomo-balla.md",
+      "sha256": "772af9fd3d9d5507d0ac5f634d98abd0552aa96374967f64d174bb1bfb5608b3"
+    },
+    {
+      "candidate_id": "DH20261204-U-lacerba",
+      "path": "F:\\知识蒸馏系统\\my-agent\\04-knowledge\\units\\publications\\lacerba.md",
+      "sha256": "e60da8ad3ba71dc8b10bc0798ddf90c7880ea90eeb5d9bae3480bbfb822ba307"
+    }
+  ],
+  "transitions": 82,
+  "status": "applied_verified"
+}

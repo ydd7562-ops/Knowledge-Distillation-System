@@ -1,4 +1,4 @@
-# total: 20
+# total: 41
 # 断言表。total 必须与下方 `- claim_id:` 条目数一致，由 scripts/audit_rule_drift.py 校验。
 # 每条 claim 只绑定一个来源跨度；不支持逐字证据的断言不写在这里。
 # statement_en 为 statement_zh 的 Agent 直译，标 translation_status，不冒充来源原语。
@@ -344,3 +344,342 @@
   evidence_status: source_backed
   needs_evidence: false
   created: 2026-11-27
+
+# 2026-12-03 口袋公园综述：来源归属断言，非独立事实验证
+- claim_id: CLM-WU2023-IDENTITY
+  ku_path: 04-knowledge/units/publications/urban-pocket-parks-review-2023.md
+  claim_type: factual_claim
+  statement_zh: 该文题录列吴琼、李志刚、吴闽为作者，载于2023年《地球信息科学学报》25(12):2439—2455，DOI为10.12082/dqxxkx.2023.230608。
+  source:
+    doc_id: 2023-wu-urban-pocket-parks
+    source_span: full.md 第1—15行
+    source_file: 02-sources/2023-wu-urban-pocket-parks/full.md
+    quote_id: e01
+  supports: []
+  supported_by:
+  - 04-knowledge/units/publications/urban-pocket-parks-review-2023.md
+  evidence_status: source_backed
+  needs_evidence: false
+  created: '2026-12-03'
+  scope_note: 只记录该2023年综述的陈述，不表示外部验证、因果确认或当前规范。
+- claim_id: CLM-WU2023-TERM
+  ku_path: 04-knowledge/units/terms/pocket-park.md
+  claim_type: historiographic_claim
+  statement_zh: 吴琼等（2023）将口袋公园描述为小尺度、斑块状分布、直接服务周边居民并承担公共游憩功能的城市开放空间，区别于外延更广的微绿地。
+  source:
+    doc_id: 2023-wu-urban-pocket-parks
+    source_span: full.md 第29—55行
+    source_file: 02-sources/2023-wu-urban-pocket-parks/full.md
+    quote_id: e01
+  supports: []
+  supported_by:
+  - 04-knowledge/units/terms/pocket-park.md
+  evidence_status: source_backed
+  needs_evidence: false
+  created: '2026-12-03'
+  scope_note: 只记录该2023年综述的陈述，不表示外部验证、因果确认或当前规范。
+- claim_id: CLM-WU2023-C02
+  ku_path: 04-knowledge/units/publications/urban-pocket-parks-review-2023.md
+  claim_type: historiographic_claim
+  statement_zh: 吴琼等（2023）在该综述中报告：作者将研究置于存量更新、高密度城区、老龄化及近邻休闲需求背景；转述1963年Robert Zion提出概念、1990年代中国建设起步、2011年微绿地理念及2022年8月近3万个的统计。
+  source:
+    doc_id: 2023-wu-urban-pocket-parks
+    source_span: full.md 第25—32行
+    source_file: 02-sources/2023-wu-urban-pocket-parks/full.md
+    quote_id: wu-c02
+  supports: []
+  supported_by:
+  - 04-knowledge/units/publications/urban-pocket-parks-review-2023.md
+  evidence_status: source_backed
+  needs_evidence: false
+  created: '2026-12-03'
+  scope_note: 只记录该2023年综述的陈述，不表示外部验证、因果确认或当前规范。
+- claim_id: CLM-WU2023-C04
+  ku_path: 04-knowledge/units/publications/urban-pocket-parks-review-2023.md
+  claim_type: historiographic_claim
+  statement_zh: 吴琼等（2023）在该综述中报告：表1并列2019手册、2022住建部通知、江苏指南及上海导则，住建部通知和江苏指南给400—10000平方米范围；表2将街旁绿地、游园、微绿地按临街位置、独立游憩绿地和更广泛微型绿化空间区分。
+  source:
+    doc_id: 2023-wu-urban-pocket-parks
+    source_span: full.md 第47—56行
+    source_file: 02-sources/2023-wu-urban-pocket-parks/full.md
+    quote_id: wu-c04
+  supports: []
+  supported_by:
+  - 04-knowledge/units/publications/urban-pocket-parks-review-2023.md
+  evidence_status: source_backed
+  needs_evidence: false
+  created: '2026-12-03'
+  scope_note: 只记录该2023年综述的陈述，不表示外部验证、因果确认或当前规范。
+- claim_id: CLM-WU2023-C05
+  ku_path: 04-knowledge/units/publications/urban-pocket-parks-review-2023.md
+  claim_type: historiographic_claim
+  statement_zh: 吴琼等（2023）在该综述中报告：检索CNKI中口袋公园、袖珍公园、邮票绿地、微绿地、街旁绿地等主题及WoS中pocket park与China主题，系统检索加人工筛查后得498篇中文、7篇英文，共505篇。CiteSpace
+    6.2.R3图谱只基于498篇中文，综合分析基于505篇。
+  source:
+    doc_id: 2023-wu-urban-pocket-parks
+    source_span: full.md 第57—66行
+    source_file: 02-sources/2023-wu-urban-pocket-parks/full.md
+    quote_id: wu-c05
+  supports: []
+  supported_by:
+  - 04-knowledge/units/publications/urban-pocket-parks-review-2023.md
+  evidence_status: source_backed
+  needs_evidence: false
+  created: '2026-12-03'
+  scope_note: 只记录该2023年综述的陈述，不表示外部验证、因果确认或当前规范。
+- claim_id: CLM-WU2023-C06
+  ku_path: 04-knowledge/units/publications/urban-pocket-parks-review-2023.md
+  claim_type: interpretive_claim
+  statement_zh: 吴琼等（2023）在该综述中报告：研究将高频与高中心性视作热点信号；表3口袋公园频次220、中心性0.82，街旁绿地65/0.40，景观设计62/0.36，袖珍公园26/0.14；其余前十词为公共空间、风景园林、微绿地、街头绿地、设计策略、规划设计。图1显示新近的城市更新与微更新主题。
+  source:
+    doc_id: 2023-wu-urban-pocket-parks
+    source_span: full.md 第67—88行
+    source_file: 02-sources/2023-wu-urban-pocket-parks/full.md
+    quote_id: wu-c06
+  supports: []
+  supported_by:
+  - 04-knowledge/units/publications/urban-pocket-parks-review-2023.md
+  evidence_status: source_backed
+  needs_evidence: false
+  created: '2026-12-03'
+  scope_note: 只记录该2023年综述的陈述，不表示外部验证、因果确认或当前规范。
+- claim_id: CLM-WU2023-C07
+  ku_path: 04-knowledge/units/publications/urban-pocket-parks-review-2023.md
+  claim_type: interpretive_claim
+  statement_zh: 吴琼等（2023）在该综述中报告：Size大于10的聚类为口袋公园、街旁绿地、景观设计、袖珍公园、公共空间、街头绿地、公园绿地、优化策略、规划设计、小微绿地；报告Q=0.6106、S=0.88。作者解读口袋公园与公共空间、优化策略联系较强，2015年后公众参与、老旧社区、微空间等兴起。
+  source:
+    doc_id: 2023-wu-urban-pocket-parks
+    source_span: full.md 第89—105行
+    source_file: 02-sources/2023-wu-urban-pocket-parks/full.md
+    quote_id: wu-c07
+  supports: []
+  supported_by:
+  - 04-knowledge/units/publications/urban-pocket-parks-review-2023.md
+  evidence_status: source_backed
+  needs_evidence: false
+  created: '2026-12-03'
+  scope_note: 只记录该2023年综述的陈述，不表示外部验证、因果确认或当前规范。
+- claim_id: CLM-WU2023-C08
+  ku_path: 04-knowledge/units/publications/urban-pocket-parks-review-2023.md
+  claim_type: historiographic_claim
+  statement_zh: 吴琼等（2023）在该综述中报告：作者将2001—2006、2007—2018、2019—2022年发文量分别汇总为10、235、260篇，合计505篇。
+  source:
+    doc_id: 2023-wu-urban-pocket-parks
+    source_span: full.md 第106—110行
+    source_file: 02-sources/2023-wu-urban-pocket-parks/full.md
+    quote_id: wu-c08
+  supports: []
+  supported_by:
+  - 04-knowledge/units/publications/urban-pocket-parks-review-2023.md
+  evidence_status: source_backed
+  needs_evidence: false
+  created: '2026-12-03'
+  scope_note: 只记录该2023年综述的陈述，不表示外部验证、因果确认或当前规范。
+- claim_id: CLM-WU2023-C09
+  ku_path: 04-knowledge/units/publications/urban-pocket-parks-review-2023.md
+  claim_type: historiographic_claim
+  statement_zh: 吴琼等（2023）在该综述中报告：图3展示十类研究主题时间线，图4年度发文2001年1篇、2019年50篇、2020年54篇、2021年74篇、2022年82篇；2005年未显示，图4可见年度值合计505。图5显示早期街头绿地、袖珍公园，2007年起口袋公园，以及2019年后的更新、公平性等主题。
+  source:
+    doc_id: 2023-wu-urban-pocket-parks
+    source_span: full.md 第111—128行
+    source_file: 02-sources/2023-wu-urban-pocket-parks/full.md
+    quote_id: wu-c09
+  supports: []
+  supported_by:
+  - 04-knowledge/units/publications/urban-pocket-parks-review-2023.md
+  evidence_status: source_backed
+  needs_evidence: false
+  created: '2026-12-03'
+  scope_note: 只记录该2023年综述的陈述，不表示外部验证、因果确认或当前规范。
+- claim_id: CLM-WU2023-C10
+  ku_path: 04-knowledge/units/publications/urban-pocket-parks-review-2023.md
+  claim_type: interpretive_claim
+  statement_zh: 吴琼等（2023）在该综述中报告：作者分为基础研究2000—2006、稳步推进2007—2018、快速发展2019—2022；突现gamma=0.66、Minimum Duration=1，节点类型关键词。表式图6街旁绿地突现强度10.85、2009—2018，口袋公园8.44、2020—2022；微更新与城市更新均2.28、2019—2022。
+  source:
+    doc_id: 2023-wu-urban-pocket-parks
+    source_span: full.md 第129—137行
+    source_file: 02-sources/2023-wu-urban-pocket-parks/full.md
+    quote_id: wu-c10
+  supports: []
+  supported_by:
+  - 04-knowledge/units/publications/urban-pocket-parks-review-2023.md
+  evidence_status: source_backed
+  needs_evidence: false
+  created: '2026-12-03'
+  scope_note: 只记录该2023年综述的陈述，不表示外部验证、因果确认或当前规范。
+- claim_id: CLM-WU2023-C11
+  ku_path: 04-knowledge/units/publications/urban-pocket-parks-review-2023.md
+  claim_type: interpretive_claim
+  statement_zh: 吴琼等（2023）在该综述中报告：研究重点为基础研究、规划设计、评价研究。作者将400—10000平方米视为较公认的建设规模，同时承认不同研究与城市导则存在调整。
+  source:
+    doc_id: 2023-wu-urban-pocket-parks
+    source_span: full.md 第138—147行
+    source_file: 02-sources/2023-wu-urban-pocket-parks/full.md
+    quote_id: wu-c11
+  supports: []
+  supported_by:
+  - 04-knowledge/units/publications/urban-pocket-parks-review-2023.md
+  evidence_status: source_backed
+  needs_evidence: false
+  created: '2026-12-03'
+  scope_note: 只记录该2023年综述的陈述，不表示外部验证、因果确认或当前规范。
+- claim_id: CLM-WU2023-C12
+  ku_path: 04-knowledge/units/publications/urban-pocket-parks-review-2023.md
+  claim_type: historiographic_claim
+  statement_zh: 吴琼等（2023）在该综述中报告：表4存在10000平方米以内、350—10000、400—10000、300—10000、3000平方米以内等尺度，上海另按环线区位设下限并原则上限8000。表5按周边环境、绿地功能、利用模式、空间属性、人群、位置、形态、设计目的、绿地类型九轴分类；周边环境常分居住、工作、交通、游憩、商业。该跨度还包含生态功能段落，接B13。
+  source:
+    doc_id: 2023-wu-urban-pocket-parks
+    source_span: full.md 第148—166行
+    source_file: 02-sources/2023-wu-urban-pocket-parks/full.md
+    quote_id: wu-c12
+  supports: []
+  supported_by:
+  - 04-knowledge/units/publications/urban-pocket-parks-review-2023.md
+  evidence_status: source_backed
+  needs_evidence: false
+  created: '2026-12-03'
+  scope_note: 只记录该2023年综述的陈述，不表示外部验证、因果确认或当前规范。
+- claim_id: CLM-WU2023-C13
+  ku_path: 04-knowledge/units/publications/urban-pocket-parks-review-2023.md
+  claim_type: interpretive_claim
+  statement_zh: 吴琼等（2023）在该综述中报告：结合B12中的生态功能段落，作者归纳生态、景观、社会、经济、公共健康、文化建设六类功能：微气候与生境、城市形象、社交、周边增值与小商业、身心健康、地方文化展示教育。
+  source:
+    doc_id: 2023-wu-urban-pocket-parks
+    source_span: full.md 第154—176行
+    source_file: 02-sources/2023-wu-urban-pocket-parks/full.md
+    quote_id: wu-c13
+  supports: []
+  supported_by:
+  - 04-knowledge/units/publications/urban-pocket-parks-review-2023.md
+  evidence_status: source_backed
+  needs_evidence: false
+  created: '2026-12-03'
+  scope_note: 只记录该2023年综述的陈述，不表示外部验证、因果确认或当前规范。
+- claim_id: CLM-WU2023-C14
+  ku_path: 04-knowledge/units/publications/urban-pocket-parks-review-2023.md
+  claim_type: interpretive_claim
+  statement_zh: 吴琼等（2023）在该综述中报告：设计研究占主导，作者认为2018年后理论视角增多。表6与图7涉及公平正义、城市触媒、分形、交互、环境行为、心理、人性化、海绵城市、环境偏好、场所依恋、城市双修、微更新、恢复性环境、低碳、疗愈、环境可供性、场所精神等；技术包括GIS/RS、位置分配、空间句法、引力与密度、POI、实地调研、供需适配。布局兼顾服务半径、按需、公平和上下互动规划。
+  source:
+    doc_id: 2023-wu-urban-pocket-parks
+    source_span: full.md 第177—201行
+    source_file: 02-sources/2023-wu-urban-pocket-parks/full.md
+    quote_id: wu-c14
+  supports: []
+  supported_by:
+  - 04-knowledge/units/publications/urban-pocket-parks-review-2023.md
+  evidence_status: source_backed
+  needs_evidence: false
+  created: '2026-12-03'
+  scope_note: 只记录该2023年综述的陈述，不表示外部验证、因果确认或当前规范。
+- claim_id: CLM-WU2023-C15
+  ku_path: 04-knowledge/units/publications/urban-pocket-parks-review-2023.md
+  claim_type: interpretive_claim
+  statement_zh: 吴琼等（2023）在该综述中报告：景观研究涉及植物种类、乔灌组合、常绿应用、高度，以及物质形态、文化心理、生态景观；适老改造强调安全、无障碍、便捷、易记忆、绿色、积极，寒地强调安全、适冬、可持续、参与、地域性。
+  source:
+    doc_id: 2023-wu-urban-pocket-parks
+    source_span: full.md 第202—206行
+    source_file: 02-sources/2023-wu-urban-pocket-parks/full.md
+    quote_id: wu-c15
+  supports: []
+  supported_by:
+  - 04-knowledge/units/publications/urban-pocket-parks-review-2023.md
+  evidence_status: source_backed
+  needs_evidence: false
+  created: '2026-12-03'
+  scope_note: 只记录该2023年综述的陈述，不表示外部验证、因果确认或当前规范。
+- claim_id: CLM-WU2023-C16
+  ku_path: 04-knowledge/units/publications/urban-pocket-parks-review-2023.md
+  claim_type: interpretive_claim
+  statement_zh: 吴琼等（2023）在该综述中报告：作者综述POE、IPA、AHP、专家打分、BWS与条件Logit等，评价适宜性、适老性、儿童友好性、安全感、重要性、满意度、公平性；使用调查、GIS数据库与加权方法。
+  source:
+    doc_id: 2023-wu-urban-pocket-parks
+    source_span: full.md 第207—216行
+    source_file: 02-sources/2023-wu-urban-pocket-parks/full.md
+    quote_id: wu-c16
+  supports: []
+  supported_by:
+  - 04-knowledge/units/publications/urban-pocket-parks-review-2023.md
+  evidence_status: source_backed
+  needs_evidence: false
+  created: '2026-12-03'
+  scope_note: 只记录该2023年综述的陈述，不表示外部验证、因果确认或当前规范。
+- claim_id: CLM-WU2023-C17
+  ku_path: 04-knowledge/units/publications/urban-pocket-parks-review-2023.md
+  claim_type: interpretive_claim
+  statement_zh: 吴琼等（2023）在该综述中报告：评价设施使用、美学、生态、行为心理、社会文化、海绵城市雨水改造效果，常见POE、AHP、Delphi和统计分析。图8明确数据采集层包含基础地理、遥感、政府、实地、爬虫，技术层再支撑社会效益、景观效益、空间结构三类评价。
+  source:
+    doc_id: 2023-wu-urban-pocket-parks
+    source_span: full.md 第217—226行
+    source_file: 02-sources/2023-wu-urban-pocket-parks/full.md
+    quote_id: wu-c17
+  supports: []
+  supported_by:
+  - 04-knowledge/units/publications/urban-pocket-parks-review-2023.md
+  evidence_status: source_backed
+  needs_evidence: false
+  created: '2026-12-03'
+  scope_note: 只记录该2023年综述的陈述，不表示外部验证、因果确认或当前规范。
+- claim_id: CLM-WU2023-C18
+  ku_path: 04-knowledge/units/publications/urban-pocket-parks-review-2023.md
+  claim_type: interpretive_claim
+  statement_zh: 吴琼等（2023）在该综述中报告：空间结构研究结合GIS/RS、空间句法、空间回归、高斯两步移动搜索、ANP、MCDM和供需适配，围绕服务半径、可达性、适宜性和多目标选址，样本来自调研、爬虫等。
+  source:
+    doc_id: 2023-wu-urban-pocket-parks
+    source_span: full.md 第227—232行
+    source_file: 02-sources/2023-wu-urban-pocket-parks/full.md
+    quote_id: wu-c18
+  supports: []
+  supported_by:
+  - 04-knowledge/units/publications/urban-pocket-parks-review-2023.md
+  evidence_status: source_backed
+  needs_evidence: false
+  created: '2026-12-03'
+  scope_note: 只记录该2023年综述的陈述，不表示外部验证、因果确认或当前规范。
+- claim_id: CLM-WU2023-T30
+  ku_path: 04-knowledge/units/terms/streetside-green-space.md
+  claim_type: historiographic_claim
+  statement_zh: 吴琼等（2023）表2对街旁绿地的界定为：位于城市道路用地之外、紧邻街道且相对独立成片的绿地；综述也将街道广场绿地和小型沿街绿化纳入。
+  source:
+    doc_id: 2023-wu-urban-pocket-parks
+    source_span: full.md 第55—55行
+    source_file: 02-sources/2023-wu-urban-pocket-parks/full.md
+    quote_id: e01
+  supports: []
+  supported_by:
+  - 04-knowledge/units/terms/streetside-green-space.md
+  evidence_status: source_backed
+  needs_evidence: false
+  created: '2026-12-03'
+  scope_note: 只记录该2023年综述的陈述，不表示外部验证、因果确认或当前规范。
+- claim_id: CLM-WU2023-T31
+  ku_path: 04-knowledge/units/terms/small-urban-garden.md
+  claim_type: historiographic_claim
+  statement_zh: 吴琼等（2023）表2对游园的界定为：用地独立、规模较小或形状多样，方便居民就近进入并具有一定游憩功能的绿地。
+  source:
+    doc_id: 2023-wu-urban-pocket-parks
+    source_span: full.md 第55—55行
+    source_file: 02-sources/2023-wu-urban-pocket-parks/full.md
+    quote_id: e01
+  supports: []
+  supported_by:
+  - 04-knowledge/units/terms/small-urban-garden.md
+  evidence_status: source_backed
+  needs_evidence: false
+  created: '2026-12-03'
+  scope_note: 只记录该2023年综述的陈述，不表示外部验证、因果确认或当前规范。
+- claim_id: CLM-WU2023-T32
+  ku_path: 04-knowledge/units/terms/micro-green-space.md
+  claim_type: historiographic_claim
+  statement_zh: 吴琼等（2023）表2对微绿地的界定为：面向公众开放的小尺度公共空间，既可包含小型公园、街旁或附属绿地，也可包含建筑和构筑物上面积有限的屋顶、天台、阳台等立体绿化。
+  source:
+    doc_id: 2023-wu-urban-pocket-parks
+    source_span: full.md 第55—55行
+    source_file: 02-sources/2023-wu-urban-pocket-parks/full.md
+    quote_id: e01
+  supports: []
+  supported_by:
+  - 04-knowledge/units/terms/micro-green-space.md
+  evidence_status: source_backed
+  needs_evidence: false
+  created: '2026-12-03'
+  scope_note: 只记录该2023年综述的陈述，不表示外部验证、因果确认或当前规范。

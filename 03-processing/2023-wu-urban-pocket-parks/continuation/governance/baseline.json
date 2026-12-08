@@ -1,0 +1,184 @@
+{
+  "findings": [
+    {
+      "issue": "missing_referenced_file",
+      "declared_in": "AGENTS.md key entries",
+      "path": ".agents/skills/<category>/<name>/SKILL.md"
+    },
+    {
+      "issue": "script_not_in_settings",
+      "script": "scripts/audit_other_pool.py"
+    },
+    {
+      "issue": "script_not_in_settings",
+      "script": "scripts/audit_system_upgrade_chain.py"
+    },
+    {
+      "issue": "script_not_in_settings",
+      "script": "scripts/audit_taxonomy_debt.py"
+    },
+    {
+      "issue": "verification_log_scope_unclear",
+      "file": "04-knowledge/quality/verification-log.md"
+    },
+    {
+      "issue": "active_reference_target_missing",
+      "file": "01-domain/index.md",
+      "path": "04-knowledge/structure/dimension-candidates.md"
+    },
+    {
+      "issue": "active_reference_target_missing",
+      "file": "01-domain/index.md",
+      "path": "04-knowledge/structure/taxonomy/type-candidates.md"
+    },
+    {
+      "issue": "active_reference_target_missing",
+      "file": "01-domain/taxonomy-registry.md",
+      "path": "04-knowledge/structure/taxonomy/type-candidates.md"
+    },
+    {
+      "issue": "active_reference_target_missing",
+      "file": ".agents/skills/09-display/knowledge-graph/SKILL.md",
+      "path": "05-outputs/knowledge-graph.html"
+    },
+    {
+      "issue": "active_reference_target_missing",
+      "file": ".agents/skills/08-inspection/inspector/references/index-layering-contract.md",
+      "path": "04-knowledge/structure/dimension-candidates.md"
+    },
+    {
+      "issue": "active_reference_target_missing",
+      "file": ".agents/skills/08-inspection/inspector/references/index-layering-contract.md",
+      "path": "05-outputs/index/persons.md"
+    },
+    {
+      "issue": "active_reference_target_missing",
+      "file": ".agents/skills/08-inspection/inspector/references/index-layering-contract.md",
+      "path": "05-outputs/index/places.md"
+    },
+    {
+      "issue": "active_reference_target_missing",
+      "file": ".agents/skills/08-inspection/inspector/references/index-layering-contract.md",
+      "path": "05-outputs/index/publications.md"
+    },
+    {
+      "issue": "active_reference_target_missing",
+      "file": ".agents/skills/08-inspection/inspector/references/index-layering-contract.md",
+      "path": "05-outputs/index/works.md"
+    },
+    {
+      "issue": "active_reference_target_missing",
+      "file": ".agents/skills/09-display/knowledge-graph/references/data-schema.md",
+      "path": "05-outputs/knowledge-graph-2d-manifest.json"
+    },
+    {
+      "issue": "active_reference_target_missing",
+      "file": ".agents/skills/09-display/knowledge-graph/references/data-schema.md",
+      "path": "05-outputs/knowledge-graph-2d.html"
+    },
+    {
+      "issue": "active_reference_target_missing",
+      "file": ".agents/skills/09-display/knowledge-graph/references/data-schema.md",
+      "path": "05-outputs/knowledge-graph.html"
+    },
+    {
+      "issue": "active_reference_target_missing",
+      "file": ".agents/skills/09-display/knowledge-graph/references/data-schema.md",
+      "path": "05-outputs/vendor/d3.v7.9.0.min.js"
+    },
+    {
+      "issue": "knowledge_graph_direct_data_script_missing",
+      "file": "05-outputs/knowledge-graph.html"
+    },
+    {
+      "issue": "knowledge_graph_local_runtime_missing",
+      "file": "05-outputs/knowledge-graph.html"
+    },
+    {
+      "issue": "knowledge_graph_version_artifact_missing",
+      "path": "05-outputs/knowledge-graph.html"
+    },
+    {
+      "issue": "knowledge_graph_version_artifact_missing",
+      "path": "05-outputs/knowledge-graph-2d.html"
+    },
+    {
+      "issue": "knowledge_graph_version_artifact_missing",
+      "path": "05-outputs/knowledge-graph-2d-data.json"
+    },
+    {
+      "issue": "knowledge_graph_version_artifact_missing",
+      "path": "05-outputs/knowledge-graph-2d-data.js"
+    },
+    {
+      "issue": "knowledge_graph_version_artifact_missing",
+      "path": "05-outputs/knowledge-graph-2d-manifest.json"
+    },
+    {
+      "issue": "knowledge_graph_version_artifact_missing",
+      "path": "05-outputs/vendor/d3.v7.9.0.min.js"
+    },
+    {
+      "issue": "non_main_local_branch",
+      "branch": "refs/heads/publish"
+    },
+    {
+      "issue": "origin_fetch_not_main_only",
+      "refspecs": [
+        "+refs/heads/*:refs/remotes/origin/*"
+      ]
+    },
+    {
+      "issue": "origin_url_mismatch",
+      "url": "https://github.com/ydd7562-ops/Knowledge-Distillation-System.git"
+    }
+  ],
+  "knowledge_hashes": {
+    "04-knowledge/units/architectures/neolithic-dwelling.md": "sha256:1af7437b19ac63131626cb593cc86e073fa26492444596d753507bd9b5c38b59",
+    "04-knowledge/units/archives/book-of-the-dead.md": "sha256:d486f01b29102a1fd6b30355bc386c4a69d8408ea28a483f2469daac7396f373",
+    "04-knowledge/units/archives/cuneiform-tablet.md": "sha256:75aad00cb5e752431ed6478a05f789ff30ff41818df963edc17ec25e0da26ad7",
+    "04-knowledge/units/archives/oracle-bone-inscriptions.md": "sha256:e4fc51769e1bccbcd09a8ed1e8659cc9d07df833a3c0ee2edb6dc0c157239a60",
+    "04-knowledge/units/events/discovery-of-tutankhamen-tomb.md": "sha256:10d57e077bd06873931a3099be0bc6ecd995d451e1a0aca72cdab567b2fd5de8",
+    "04-knowledge/units/persons/daniel-wilson.md": "sha256:266407ec5749c029e5a1ee1a187ace23ca1cfc48b3e4222bc7d11d9df90c3c82",
+    "04-knowledge/units/persons/jurgensen-thomsen.md": "sha256:a8445a7ed6feb9ac9a9b84a9e301a04cd23212c46cf5be98a4b074fd05e58658",
+    "04-knowledge/units/persons/louis-leakey.md": "sha256:50ac8b25202f6d31d4283112d1dcd9e2fd03d7dc90bb258013c87604a2377eb9",
+    "04-knowledge/units/persons/tutankhamen.md": "sha256:20cceeab91c013a95b0b5ca7c2a5af340d0a275265ea5b66ecc108664af10d45",
+    "04-knowledge/units/places/mohenjo-daro.md": "sha256:fbf76633e49d8164c52042a668516a620403843603baeaa493b63532e1965156",
+    "04-knowledge/units/polities/egyptian-dynasties.md": "sha256:1d8430e52aac6dd926f015ab6c115cccf050282a8c75d817577cc1475542e6fd",
+    "04-knowledge/units/polities/persian-empire.md": "sha256:eccc176f74e2951b4f495a9cccd2b0d2ea3187e85f7f31dbf6a78b7d89248813",
+    "04-knowledge/units/polities/sumerian-city-states.md": "sha256:f26c1cd8ae7dc7a011f16c81f62807151b317f12407a2f4598fcb754649f22d2",
+    "04-knowledge/units/procedures/faience-glazing-process.md": "sha256:87efc5bc615c467f6e3de76468b148ca715b5a8aa6400a120bbc23f612e5e7c2",
+    "04-knowledge/units/procedures/levallois-technique.md": "sha256:7ee53862bf83b2f2d06fa5c558431e95082b9f1652f946afb6d098dbe6be11d8",
+    "04-knowledge/units/procedures/phoenician-shipbuilding-method.md": "sha256:f2766c506a4a4161e1ffd7ed4cb729367577151ca11c1a9c6aca5cd820f7dbd4",
+    "04-knowledge/units/procedures/piece-mold-casting.md": "sha256:ecf1f351ee8a5ea8a9f6ab4bbb76a2d0ac73b8a7b057657c6e59c88b1c2045bc",
+    "04-knowledge/units/publications/artificers-record.md": "sha256:c574c5cc4ecaf1996678c159655e471fc98041d9e816bc7802c2f86446eededd",
+    "04-knowledge/units/publications/urban-pocket-parks-review-2023.md": "sha256:89f9f2647bea4058b79cd149138dba22b879a17fdb3a8fb06e31f0f33e3e0f7b",
+    "04-knowledge/units/terms/micro-green-space.md": "sha256:91b316c4413ccb1e7f0a07c97bd11f44e0f4487ccb4e343b581946ddd532351e",
+    "04-knowledge/units/terms/oldowan-culture.md": "sha256:d9aabeb040c09f0ed13d79ca157d90595108279ec63956fbd82ba5104216180c",
+    "04-knowledge/units/terms/pocket-park.md": "sha256:bdeeff1375e4c08efebe325dc475fe1139328777e082f891c6f8d7c189356a51",
+    "04-knowledge/units/terms/small-urban-garden.md": "sha256:576a70131d34822d9aa12d7faf2d583d2990c4e57ea52cdb91962095a25c8f12",
+    "04-knowledge/units/terms/streetside-green-space.md": "sha256:7c1cb384393e9fb0d7fe99727fa6e2195873253d8a76c287e9d2a85c6292f41b",
+    "04-knowledge/units/terms/three-age-system.md": "sha256:c7b6dd4f18db0499b5eb955e244331982dbd7a2b894b85a195e67e1d993a2813"
+  },
+  "source_hashes": {
+    "02-sources/.gitkeep": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "02-sources/_catalog.md": "sha256:5b9de4c73b1837db67a771e8559b8a29a8d6cc85d65bb4b8157d2e4530093ede",
+    "02-sources/2023-wu-urban-pocket-parks/citation.md": "sha256:8527c922c79f21ab3eda332f6f11f32946036a2cd6a906a4dc30c93c4f04f8e1",
+    "02-sources/2023-wu-urban-pocket-parks/full.md": "sha256:4c20d1a87a6a6b8fe185a3d6ebb1bc91af62e8b71071c662b4c19ecb1213faf8",
+    "02-sources/2025-design-history-ch01-prehistoric/original.pdf": "sha256:8fde5164af8ddfb681948278dea959d0d8cd474f18e866f736328871bcf0b276",
+    "02-sources/2025-design-history-ch01-prehistoric/source.md": "sha256:5dc54f87e5d6ac56a7f6c99f40912f8a1ef9ec5ad50e25b557fe80ab22f73b91",
+    "02-sources/2025-design-history-ch01-prehistoric/working-copy.md": "sha256:b3044e8f5ee828bd94be95fc3a01db76b6e8c11b23de12be4dcd44c3fb7b6438",
+    "02-sources/2026-design-history-ch02-early-civilizations/original-extract.md": "sha256:1df722ece8564c8da2a2ef1df052f28326db9daf80414cf6ce600ed182147edb",
+    "02-sources/2026-design-history-ch02-early-civilizations/original.pdf": "sha256:2a40740b3a5abeb780226fc733ffe5b115446b241705c90f207c25273efd8602",
+    "02-sources/2026-design-history-ch02-early-civilizations/source.md": "sha256:0c276a6a409766377c3fac37d493c6f19d4db8e2e891c7285e7cac750e0a1678",
+    "02-sources/2026-design-history-ch02-early-civilizations/working-copy.md": "sha256:09839a844b9f56abd05cccf3b85005604e1398e606ef746385894a238be1046e",
+    "02-sources/2023-wu-urban-pocket-parks/images/325a584d3e5ca86363db581528a372198dc5943d35057a73825eff5190f2a25b.jpg": "sha256:b67ad820a145ac8dc584076768c29dba183893eddc6b75fffbb9eb132cb56ee9",
+    "02-sources/2023-wu-urban-pocket-parks/images/7ad06afcd7a62c831ffd29284ef577e7204dbd29d6103be3cd130511d25b6a06.jpg": "sha256:2d77d92e289b56126034298dcbcd4806df03bc981b24300907f2cb60337b4caf",
+    "02-sources/2023-wu-urban-pocket-parks/images/7d05b5ce8cf6c42bc315f069aad2b7b23264a133ae157215cc688ed97ab89093.jpg": "sha256:c244b8a680e2ac19148645c6da2a73981827a5cb86019d1c64aa3655e956456f",
+    "02-sources/2023-wu-urban-pocket-parks/images/a19587f95fcce6e46c03ce265ecc6bffa71bed9cb6181aae7aa615f718b22f1a.jpg": "sha256:a61e6c24ec7ea333ff1606da136e58cb6879c1bf8bed592a45885c267ee3cf6d",
+    "02-sources/2023-wu-urban-pocket-parks/images/c0e9c1bdd92b19408912f580f4df4ef108f71c87b51e713b1219498bfb9ddbbc.jpg": "sha256:ddf4d7f2306d087753136fdfdc1d2039c9020940ab1ae522081ceeb3b3c3fb49",
+    "02-sources/2023-wu-urban-pocket-parks/images/d5d17ab9ec17a8322f09f1ea3e1212d10f4d961a78609ebaa09952958246da0d.jpg": "sha256:fc5d7609a28f2d73d944c27e56fe9186132e492fe1bc76e36a719e5b453d966e",
+    "02-sources/2023-wu-urban-pocket-parks/images/e05d5a7c5bc30aecbfe222e52e10c7658b96061b2b4d8c4d0cccddea9664c2ff.jpg": "sha256:b8829597917dc1287b27cc8a41f7a5bb0eba9b9c4c174e0f1b4724c7e9335257"
+  },
+  "scope": "继续修复全库规则与配置；不改知识事实或来源，不提交推送。"
+}

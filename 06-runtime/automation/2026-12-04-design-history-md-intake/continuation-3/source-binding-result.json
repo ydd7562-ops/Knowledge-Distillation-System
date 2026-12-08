@@ -1,0 +1,147 @@
+{
+  "status": "completed",
+  "applied": 28,
+  "completed_at": "2026-12-05T19:51:13.442592+08:00",
+  "results": [
+    {
+      "path": "04-knowledge/units/works/terracotta-army.md",
+      "before_sha256": "sha256:41e56d1d4836dc551dfb2557591480d1de59d9d519074a632240be2fa562ede0",
+      "after_sha256": "sha256:be18d7cebe75c7ef74ec5964552c126bcfe2839a3273c8172550123c9b88a5fc"
+    },
+    {
+      "path": "04-knowledge/units/procedures/woodblock-printing.md",
+      "before_sha256": "sha256:95dba1719578514a3da25af2d64cd7ecb87753baac6ae99f2ba71b0c37bffcaf",
+      "after_sha256": "sha256:c01fd9bb0935d90ea14ed827f0497f38e2bb4ebb599682917ee7d936b8c08088"
+    },
+    {
+      "path": "04-knowledge/units/terms/disegno.md",
+      "before_sha256": "sha256:778fe37d34305b372935549a62c0aaa12f567c96062d9e58a7c2c36f7ba807d5",
+      "after_sha256": "sha256:06898b80de259591b03ab0e85bbc713db382e91db901e8be4a3ed6c88ecbff64"
+    },
+    {
+      "path": "04-knowledge/units/terms/carolingian-minuscule.md",
+      "before_sha256": "sha256:9cd8ced98d366b9124580e233fdb62cb05a6908eb97a8922d75fb6824ec8e222",
+      "after_sha256": "sha256:9818aa2c8e42b5f896f7b16d3acea268b83dae1b154ceb1167e7d6ddad961e6d"
+    },
+    {
+      "path": "04-knowledge/units/works/klismos.md",
+      "before_sha256": "sha256:5322e0088a0785a9e962b690114ec61a1354265a80edb2af2c7509326c7c9468",
+      "after_sha256": "sha256:8e67c7e8aa68adf1edebdbb9126390ba92d8ceae0a831b21deea2a9d1d03214b"
+    },
+    {
+      "path": "04-knowledge/units/works/birchbark-canoe.md",
+      "before_sha256": "sha256:7e7213cd4c7c66a970161594955abed5bc1f18bddbe432c5402aa661b367069b",
+      "after_sha256": "sha256:1808ad101b4898d363494c81defbd5fe4ceaaf207348e16bf596dfe2b601e109"
+    },
+    {
+      "path": "04-knowledge/units/works/windsor-chair.md",
+      "before_sha256": "sha256:099b5b53745235b2e19a815a95e2406368810ef2aee2389f29533db752623f1e",
+      "after_sha256": "sha256:e42ef23499063d9b27257a827e6e5faadc427c49551cf46183ceece89edb05ca"
+    },
+    {
+      "path": "04-knowledge/units/works/coolgardie-safe.md",
+      "before_sha256": "sha256:a2e7b2a1a07432532616e7654d2f305b8d3b5554851f04edcc707e652e0759ce",
+      "after_sha256": "sha256:8dc574467c738c2f44bc70e405789cff72ac580ded8345cf9ed505ab3e230dd6"
+    },
+    {
+      "path": "04-knowledge/units/persons/bertha-goudy.md",
+      "before_sha256": "sha256:7040795694eee57c5ea4390369739ba4e5cc37c0bec2d80438d18e543c257542",
+      "after_sha256": "sha256:16752e00c4c917b4c6e2f7f638b1a83807ab4b3de0319f7f163142f404b2dc1d"
+    },
+    {
+      "path": "04-knowledge/units/persons/candace-wheeler.md",
+      "before_sha256": "sha256:ee4dcfdfcd3bdd11d4a3065b33a05a506842558e0f2526d1890e93c04ba178d4",
+      "after_sha256": "sha256:cc1d327ebfe3c92381030ae6d1b1e6f5dbd339ed5cce01d65cc0effacf5592e0"
+    },
+    {
+      "path": "04-knowledge/units/persons/lillian-gilbreth.md",
+      "before_sha256": "sha256:44f7824785acb8e542871dfdce1cf7b82c5fe05ef1d8c1653a97b5e12044c839",
+      "after_sha256": "sha256:bcbaacca8b803beab26bf2e7d9193c91fe84a82104e703a247f66da6edaffad9"
+    },
+    {
+      "path": "04-knowledge/units/persons/josiah-wedgwood.md",
+      "before_sha256": "sha256:09b510ae86297b06cd206f8c4626a4e1f3ae090a5f8a51a880616ec38f0aa4a3",
+      "after_sha256": "sha256:ee788fb769830b37d89e386a95ba5873d739436510745b67a620077a1765f0a1"
+    },
+    {
+      "path": "04-knowledge/units/publications/grammar-of-ornament.md",
+      "before_sha256": "sha256:999c1610c1ec798b66e5046693997f53ce8223f982c6492224022d801deb3fae",
+      "after_sha256": "sha256:63e439c6c676ed7741b7ac212b74f8614d57fe96f0cb00c915e010a098f8f100"
+    },
+    {
+      "path": "04-knowledge/units/institutions/kelmscott-press.md",
+      "before_sha256": "sha256:6663ecb871938389ba7ebfc462e4d224de5690685858b29eeb390135139d5d7c",
+      "after_sha256": "sha256:461f23360a311586c781828fd1aac10719dc5d89f2fd2ad156679ff5fa391b8b"
+    },
+    {
+      "path": "04-knowledge/units/persons/john-baskerville.md",
+      "before_sha256": "sha256:5a595acfeff2fdae9358ca8b2940963151b6f0538d748af03a98f439b732478d",
+      "after_sha256": "sha256:76d2f511d144058027fbdb8eec0c4f0f0a188f829ce462f5915716dcde10ae49"
+    },
+    {
+      "path": "04-knowledge/units/persons/william-playfair.md",
+      "before_sha256": "sha256:33b91d67d2814fda6fa6f066da0fa81c26d8e8c5354353aaa332822b60270514",
+      "after_sha256": "sha256:61ea391646cbc99a33c4bfb28474800a30001d503f4d03766fc2c0f83d1a1c3b"
+    },
+    {
+      "path": "04-knowledge/units/persons/william-morris.md",
+      "before_sha256": "sha256:4f72902721b4d76b37f1788b18f3569746d59f85a3efbb9f7b9620a8627bf495",
+      "after_sha256": "sha256:703becf0fd701e819de028e41a799b14bcd3106d17cf00842b01116337f9ae72"
+    },
+    {
+      "path": "04-knowledge/units/persons/bruce-rogers.md",
+      "before_sha256": "sha256:148f991317d72c76f97b0de5d0aa4b617e0d724f2f5151a6cde4863c3ffc4e8e",
+      "after_sha256": "sha256:cb9cd3328f2d1ebf91eebf542f9bb12c047e05856c3856825780e5e5a1d02279"
+    },
+    {
+      "path": "04-knowledge/units/persons/panchanan-karmakar.md",
+      "before_sha256": "sha256:cdf85f55ca3b4b49bd6b57bcb4b251c5f82e55656d390e1200a407bd81caefb1",
+      "after_sha256": "sha256:2ff8f80c06a3a2509460e3a8ed3fb96162b7fb009076d55ab82a3687e6e1f384"
+    },
+    {
+      "path": "04-knowledge/units/terms/craft-guild.md",
+      "before_sha256": "sha256:eeced9c198e361abef466e4fdc6e5d537adaf23b30c0aa5e9211d2634ebdc9a3",
+      "after_sha256": "sha256:51d3f4c6395b48d920235239c57e7ddcb1c362ae6f4a0ee8c59be607c3153a51"
+    },
+    {
+      "path": "04-knowledge/units/events/art-nouveau.md",
+      "before_sha256": "sha256:92ee87122ff85a1b6aa5ffbd5a9838f95fa312f49c290e9d4df5626aaf41ba49",
+      "after_sha256": "sha256:3de047b55d79f0324ad48421e9493ff55b16260db2da3de4d63a2b8875d92565"
+    },
+    {
+      "path": "04-knowledge/units/events/arts-and-crafts-movement.md",
+      "before_sha256": "sha256:012f4ad0c6ee0189450fbe969b2ae9b9b972c5ec5fa3240d43cf9e5be537edb0",
+      "after_sha256": "sha256:0187af019bb78516793b513bfc290d255e3360468b7a149fc7065fd7fec55b6c"
+    },
+    {
+      "path": "04-knowledge/units/events/great-exhibition-1851.md",
+      "before_sha256": "sha256:2d844fd3d6be86216f53890e59fbe2ea8ebd16467f142a52dde70ce060b99d03",
+      "after_sha256": "sha256:1a6545221993038ca3ae2a96cf533c38ad7d5291a698ca6c3a6b9cbaff1b560a"
+    },
+    {
+      "path": "04-knowledge/units/institutions/deutscher-werkbund.md",
+      "before_sha256": "sha256:a27cc0b1df02a862bb096a826159cd4f6c482af94eada3d829fce2f134453135",
+      "after_sha256": "sha256:b4fd4b58e9802a472d47b2e5646a2bc701d43614cbdc33d3ab2c2238ccd1191a"
+    },
+    {
+      "path": "04-knowledge/units/works/aeg-electric-kettle.md",
+      "before_sha256": "sha256:edf5ef068b3460e513854914bf39ce86cf435cef89ff9c6c7384ede367a3cde8",
+      "after_sha256": "sha256:0f58a58e7803930b6a2ba6d6ede9fbf8bc1ea8697d3a36a8a3c05daf31288821"
+    },
+    {
+      "path": "04-knowledge/units/works/i-want-you-for-us-army.md",
+      "before_sha256": "sha256:89cf30f85e7cfcc2fc83576fd351a0d63030596e7be8d5a1fd7977fdf326be73",
+      "after_sha256": "sha256:f847d5b1bb60f248373cee85e864c52684ec3ce6f6c3198c045333f3ff90f770"
+    },
+    {
+      "path": "04-knowledge/units/publications/zang-tumb-tumb.md",
+      "before_sha256": "sha256:d842db162e900e3f267436476224f8a4993f8cc62673a9b31518eba69c78785c",
+      "after_sha256": "sha256:ec6f8b69d7f384ce315764d63bc6ebbee0a6defdecee31ce97dc102bb74b93cc"
+    },
+    {
+      "path": "04-knowledge/units/publications/dianshizhai-pictorial.md",
+      "before_sha256": "sha256:9864d876a88cb78d00c30aec6ed2806c2b4bfa2f4e03669a6b2c5bc3845dc18a",
+      "after_sha256": "sha256:a3680d55917e2f2bad05009482ec9b6994541cad9669ecbb6368a09b0ca6780a"
+    }
+  ]
+}

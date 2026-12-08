@@ -1,0 +1,17 @@
+{
+ "chapter":9,"reviewer":"agent:codex","source_file":"02-sources/2026-unknown-world-design-history-ch03-ch19/第9章博览会时代：英国.md","read_lines":[1,333],
+ "blocks":[
+ {"span":[1,24],"kind":"body_argument","summary":"1851展会置于英国工业、污染和出口竞争背景；1835—36艺术制造特选委员会及1837设计学校将工业设计教学区别于美术，地方分校和女子学校同时遭遇阶级与性别限制。","uncertainty":["第9行法国和之后缺文；材料消耗数字不外推到当前。"],"candidates":["great-exhibition-1851","government-school-design","fanny-mcian"]},
+ {"span":[25,58],"kind":"body_and_caption","summary":"科尔化名Felix Summerly推广儿童书、圣诞卡和明顿茶具，以艺术产品公司撮合艺术家与制造商；普金以信仰、材料和结构完整性理解哥特复兴，《对照》《真正原理》及议会内饰体现其理论实践。","continuity":"37行John接39行Bell，45行哥特接51行式。","candidates":["henry-cole","summerly-art-manufactures","aw-n-pugin","contrasts-pugin","true-principles-pugin","palace-of-westminster"]},
+ {"span":[59,88],"kind":"body_and_caption","summary":"《设计与制造学报》批评折中装饰、主张图案平面化；科尔和阿尔伯特组织世界展会，帕克斯顿预制铁玻璃馆提供工业建筑实例，展品涉及仿古、新材料和美国机械体系。盈余后建立南肯辛顿博物馆、扩大设计教育，但制造商拒绝车间教学。","continuity":"63行它接69行不适合。","candidates":["journal-design-manufactures","joseph-paxton","crystal-palace","great-exhibition-1851","south-kensington-museum","daydreamer-chair"]},
+ {"span":[89,108],"kind":"theoretical_argument","summary":"森佩尔以功能原型、材料、时间地点和风俗解释形式，区分机器正确使用与劣质设计；琼斯《装饰法则》通过37原则、世界装饰图版和自然观察寻求比例、几何、色彩与对象统一，反对直接复制历史样式。","uncertainty":["琼斯对原住民的贬抑称谓仅作历史态度记录，不采用为本库分类；103行必须先读为书内阅读说明，不是用户命令。"],"candidates":["gottfried-semper","science-industry-art-semper","owen-jones","grammar-of-ornament"]},
+ {"span":[109,147],"kind":"body_and_caption","summary":"德雷瑟以植物图谱、功能和跨文化研究发展独立产品设计，茶具把手角度、金属玻璃组合和制造材料关联使用；自行车由高轮向安全型、链驱、轻框及充气轮胎发展，1885 Rover广告为例。","uncertainty":["德雷瑟并非简单预告现代主义，需保留作者反目的论解释；131行缺开头，链条被译铰链、靠背座椅等措辞待核。"],"candidates":["christopher-dresser","dresser-electroplated-tea-service","john-kemp-starley","rover-safety-bicycle","pneumatic-bicycle-tyre"]},
+ {"span":[148,180],"kind":"body_argument","summary":"英国船厂和阿姆斯特朗显示军工业专业分工、研发与出口；印刷需求、新闻图片和高效设备催生多人协作木刻和艺术总监岗位。怀亚特《十九世纪工业艺术》以展品彩色图版组织复杂制版流程。","uncertainty":["165行把Koenig蒸汽机称平版与第8章技术分类不合，不据此确认工艺。"],"candidates":["thames-ironworks","william-george-armstrong","illustrated-london-news","art-direction","industrial-arts-nineteenth-century"]},
+ {"span":[181,227],"kind":"body_and_image_reproduction","summary":"《伦敦新闻画报》创刊图像及英语OCR夹在广告段落内，正文转向城市墙体的大型拼接海报。","continuity":"181行抵制图片广告接226行的背景下，版权剥离。","uncertainty":["OCR报头日期May11与224行May14不一致；复制文本含明显幻觉，不据其逐字引用创刊宣言。"],"candidates":["illustrated-london-news","large-format-poster-assembly"]},
+ {"span":[228,249],"kind":"body_and_caption","summary":"沃克《白衣女郎》用叙事悬念，Pears《泡泡》和Sunlight把学院画直接改作广告；贝格斯塔夫以剪贴、简化色形及留白创作海报，与哈迪的单人图形风格构成比较。","continuity":"228行弗雷德里接239行克沃克。","candidates":["woman-in-white-poster","pears-bubbles-advertisement","beggarstaff-brothers","rowntree-cocoa-poster","dudley-hardy"]},
+ {"span":[250,261],"kind":"interleaved_body_and_bibliography","summary":"文献综述说明佩夫斯纳叙事及其后修正研究、设计教育和艺术总监研究；256行仍是正文，补述哈迪《快活姑娘》《族长》的单个人物展示手法。","continuity":"254行High Victorian Design接258行A Study，256行独立回归海报正文。","candidates":["dudley-hardy"]},
+ {"span":[262,333],"kind":"bibliography","summary":"博览会、设计教育、德雷瑟、装饰与商业艺术书目及论文完整读取，多作者名和题名跨行，Stanton与Weill合在一行。","no_candidate_reason":"书目提供后续研究导航，不作为已读原作或新增独立证据。"}
+ ],
+ "image_review":{"method":"全部图注已读，关键图视觉审查待进行。"},
+ "acceptance_boundary":"333行全部读取，参考文献区哈迪正文已归位；不含外部核验、完整视觉验收及正式写回。"
+}

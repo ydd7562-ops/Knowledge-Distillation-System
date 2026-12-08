@@ -1,0 +1,53 @@
+{
+  "reviewer": "agent:codex",
+  "reviewed_at": "2026-12-04T19:16:10.789373+08:00",
+  "unit_inventory_count": 25,
+  "claim_registry_sha256": "6ee1c5a26d172f8639304db2d307556f31deb63debe807841deeae12f2308ed7",
+  "relation_index_sha256": "97c50446eb5083e184e0420405bbdb33f70a791fe739de1053e4a16f54e20622",
+  "approved_novel_slugs": [
+    "klismos",
+    "craft-guild",
+    "carolingian-minuscule",
+    "terracotta-army",
+    "woodblock-printing",
+    "disegno",
+    "gutenberg-printing-system",
+    "birchbark-canoe",
+    "windsor-chair",
+    "josiah-wedgwood",
+    "john-baskerville",
+    "william-playfair",
+    "great-exhibition-1851",
+    "grammar-of-ornament",
+    "arts-and-crafts-movement",
+    "william-morris",
+    "kelmscott-press",
+    "thonet-chair-14",
+    "art-nouveau",
+    "clara-driscoll",
+    "candace-wheeler",
+    "bertha-goudy",
+    "bruce-rogers",
+    "coolgardie-safe",
+    "robert-coupland-harding",
+    "notomi-kaijiro",
+    "dianshizhai-pictorial",
+    "panchanan-karmakar",
+    "raja-ravi-varma",
+    "deutscher-werkbund",
+    "aeg-electric-kettle",
+    "edward-johnston",
+    "lillian-gilbreth",
+    "sonia-delaunay",
+    "zang-tumb-tumb",
+    "i-want-you-for-us-army"
+  ],
+  "alias_merge_decisions": [
+    {
+      "from": "mon",
+      "to": "kamon",
+      "reason": "家纹同一日语概念，第7章kamon与第15章mon，不按两个英文转写建卡。"
+    }
+  ],
+  "boundary": "精确召回无同slug；36建卡对象已对照既有标题身份。其他召回仅完成库存筛查，身份、类型及同批非精确别名仍待专项审查，knowledge_match=undetermined。"
+}

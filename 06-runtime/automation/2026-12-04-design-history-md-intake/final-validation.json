@@ -1,0 +1,19 @@
+{
+  "processing_package_valid": true,
+  "scope_lines": 8817,
+  "scope_line_gaps": 0,
+  "new_units": 36,
+  "total_units": 61,
+  "new_links_broken": 0,
+  "yaml_or_type_errors": 0,
+  "source_asset_fingerprints": "valid",
+  "parallel_review": "findings_corrected_and_rechecked",
+  "known_contract_exceptions": {
+    "work_sub_type_auditor_mismatch": 8
+  },
+  "sync_closure_status": "passed",
+  "boundary": "8 work子类型项依taxonomy明确例外，不计为内容修复完成或审计零发现。",
+  "sync_closure_exit_code": 0,
+  "sync_log_original_bytes_sha256": "sha256:4ab31e691157bf18fded8ff28ccb16439016bd3343658c34c2b2bf63f2d2c4f4",
+  "sync_log_encoding_note": "子进程日志混用UTF-8与Windows代码页；逐行无损转为UTF-8，闭包命令本身exit0。"
+}

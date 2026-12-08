@@ -1,2 +1,64 @@
-# 新项目输出登记；尚无输出。
-[]
+records:
+- output_id: knowledge-graph-data-current
+  output_type: derived-graph-data
+  artifact_patterns:
+  - 05-outputs/knowledge-graph-data.json
+  - 05-outputs/knowledge-graph-data.js
+  - 05-outputs/knowledge-graph.html
+  - 05-outputs/vendor/d3.v7.9.0.min.js
+  - 05-outputs/vendor/d3-LICENSE.txt
+  used_units: &id001
+  - 04-knowledge/units/architectures/neolithic-dwelling.md
+  - 04-knowledge/units/archives/book-of-the-dead.md
+  - 04-knowledge/units/archives/cuneiform-tablet.md
+  - 04-knowledge/units/archives/oracle-bone-inscriptions.md
+  - 04-knowledge/units/events/discovery-of-tutankhamen-tomb.md
+  - 04-knowledge/units/persons/daniel-wilson.md
+  - 04-knowledge/units/persons/jurgensen-thomsen.md
+  - 04-knowledge/units/persons/louis-leakey.md
+  - 04-knowledge/units/persons/tutankhamen.md
+  - 04-knowledge/units/places/mohenjo-daro.md
+  - 04-knowledge/units/polities/egyptian-dynasties.md
+  - 04-knowledge/units/polities/persian-empire.md
+  - 04-knowledge/units/polities/sumerian-city-states.md
+  - 04-knowledge/units/procedures/faience-glazing-process.md
+  - 04-knowledge/units/procedures/levallois-technique.md
+  - 04-knowledge/units/procedures/phoenician-shipbuilding-method.md
+  - 04-knowledge/units/procedures/piece-mold-casting.md
+  - 04-knowledge/units/publications/artificers-record.md
+  - 04-knowledge/units/publications/urban-pocket-parks-review-2023.md
+  - 04-knowledge/units/terms/micro-green-space.md
+  - 04-knowledge/units/terms/oldowan-culture.md
+  - 04-knowledge/units/terms/pocket-park.md
+  - 04-knowledge/units/terms/small-urban-garden.md
+  - 04-knowledge/units/terms/streetside-green-space.md
+  - 04-knowledge/units/terms/three-age-system.md
+  used_claims: &id002 []
+  used_relations: &id003 []
+  source_refs: &id004
+  - 04-knowledge/quality/relation-index.yml
+  - 04-knowledge/structure/hierarchy/index.md
+  uncertain_points:
+  - 仅派生数据投影；不增加独立知识或验证
+  - 原20张卡缺失层级；本次5张为pilot
+  - 距离为布局算法，不表示关系强度；只展示权威索引中的对象关系
+  candidate_refs: &id005 []
+  file_back_status: reviewed_no_candidates
+- output_id: knowledge-graph-snapshot-20261203
+  output_type: frozen-graph-view
+  artifact_patterns:
+  - 05-outputs/knowledge-graph-2d.html
+  - 05-outputs/knowledge-graph-2d-data.json
+  - 05-outputs/knowledge-graph-2d-data.js
+  - 05-outputs/vendor/d3.v7.9.0.min.js
+  - 05-outputs/vendor/d3-LICENSE.txt
+  - 05-outputs/knowledge-graph-2d-manifest.json
+  used_units: *id001
+  used_claims: *id002
+  used_relations: *id003
+  source_refs: *id004
+  uncertain_points:
+  - 2026-12-03首次恢复的冻结视图，不冒充早期历史快照
+  - 单源pilot及待组织知识均原样保留
+  candidate_refs: *id005
+  file_back_status: reviewed_no_candidates

@@ -1,0 +1,3 @@
+{"id":"13","verdict":"approved","reason":"具名铅字制造企业不属学校出版社等枚举，明确institution/other；未证字样源流不采","refs":["batch-late-004-r05-input.json#13","DH-C17-B14"]}
+{"id":"14","verdict":"approved","reason":"具名字体独立work；摘要明确Inkunabula，补中文（原名）标题，不把单源字距年份外核化","refs":["batch-late-004-r05-input.json#14","DH-C17-B14"]}
+{"id":"15","verdict":"approved","reason":"具名银器合作设计实践支持designer；排除橡木误译，不确认图中具体型号","refs":["batch-late-004-r05-input.json#15","DH-C17-B15"]}

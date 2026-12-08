@@ -1,0 +1,9 @@
+{
+  "semantic_input_bytes": 2258,
+  "supplemental_semantic_metadata_bytes": 0,
+  "control_footer_max_bytes": 100,
+  "decision_input_upper_bound_bytes": 2358,
+  "decision_count": 5,
+  "full_semantic_fields_untruncated": true,
+  "boundary": "仅本批Agent语义裁决输入计量；恢复入口和机械写回预检输出独立记录，不冒充本轮新读原文"
+}

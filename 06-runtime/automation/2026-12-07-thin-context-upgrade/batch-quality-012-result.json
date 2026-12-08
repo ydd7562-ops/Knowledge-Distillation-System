@@ -1,0 +1,13 @@
+{
+  "decision_count": 1,
+  "verdicts": {
+    "approved": 1
+  },
+  "text_semantic_bytes": 1363,
+  "text_budget_le_3kb": true,
+  "image_inputs": 1,
+  "image_budget_separate": true,
+  "actual_total_input_le_3kb_including_images": false,
+  "initial_slice_truncated": true,
+  "resolution_not_transcription": true
+}

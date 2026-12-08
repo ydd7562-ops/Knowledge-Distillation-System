@@ -1,0 +1,11 @@
+{
+  "chapters": 17,
+  "lines": 8817,
+  "blocks": 221,
+  "semantic_units": 221,
+  "unit_candidates": 934,
+  "quality_candidates": 178,
+  "approved_units": 36,
+  "source_label_merge_count": 1,
+  "span_gaps": 0
+}

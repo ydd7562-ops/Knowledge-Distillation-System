@@ -1,0 +1,243 @@
+{
+  "empty_body": [],
+  "empty_frontmatter_values": [
+    {
+      "file": "04-knowledge/units/works/mechanical-clock.md",
+      "issue": "frontmatter 字段为空: sub_type"
+    },
+    {
+      "file": "04-knowledge/units/works/heavy-wheeled-plough.md",
+      "issue": "frontmatter 字段为空: sub_type"
+    },
+    {
+      "file": "04-knowledge/units/works/spectacles.md",
+      "issue": "frontmatter 字段为空: sub_type"
+    },
+    {
+      "file": "04-knowledge/units/works/albarello.md",
+      "issue": "frontmatter 字段为空: sub_type"
+    },
+    {
+      "file": "04-knowledge/units/works/chinese-junk.md",
+      "issue": "frontmatter 字段为空: sub_type"
+    },
+    {
+      "file": "04-knowledge/units/works/ding-ware.md",
+      "issue": "frontmatter 字段为空: sub_type"
+    },
+    {
+      "file": "04-knowledge/units/works/cizhou-ceramic-pillow.md",
+      "issue": "frontmatter 字段为空: sub_type"
+    },
+    {
+      "file": "04-knowledge/units/works/paddle-wheel-ship.md",
+      "issue": "frontmatter 字段为空: sub_type"
+    },
+    {
+      "file": "04-knowledge/units/works/wang-zhen-typecase.md",
+      "issue": "frontmatter 字段为空: sub_type"
+    },
+    {
+      "file": "04-knowledge/units/works/nok-terracotta.md",
+      "issue": "frontmatter 字段为空: sub_type"
+    },
+    {
+      "file": "04-knowledge/units/works/moche-portrait-vessel.md",
+      "issue": "frontmatter 字段为空: sub_type"
+    },
+    {
+      "file": "04-knowledge/units/works/maya-polychrome-vase.md",
+      "issue": "frontmatter 字段为空: sub_type"
+    },
+    {
+      "file": "04-knowledge/units/works/zapotec-funerary-urn.md",
+      "issue": "frontmatter 字段为空: sub_type"
+    },
+    {
+      "file": "04-knowledge/units/works/verrocchio-bronze-candelabrum.md",
+      "issue": "frontmatter 字段为空: sub_type"
+    },
+    {
+      "file": "04-knowledge/units/works/cassone.md",
+      "issue": "frontmatter 字段为空: sub_type"
+    },
+    {
+      "file": "04-knowledge/units/works/murano-glass.md",
+      "issue": "frontmatter 字段为空: sub_type"
+    },
+    {
+      "file": "04-knowledge/units/works/caravel.md",
+      "issue": "frontmatter 字段为空: sub_type"
+    },
+    {
+      "file": "04-knowledge/units/works/carrack.md",
+      "issue": "frontmatter 字段为空: sub_type"
+    },
+    {
+      "file": "04-knowledge/units/works/fluyt.md",
+      "issue": "frontmatter 字段为空: sub_type"
+    },
+    {
+      "file": "04-knowledge/units/works/vargueno.md",
+      "issue": "frontmatter 字段为空: sub_type"
+    },
+    {
+      "file": "04-knowledge/units/works/cellini-salt-cellar.md",
+      "issue": "frontmatter 字段为空: sub_type"
+    },
+    {
+      "file": "04-knowledge/units/works/romain-du-roi.md",
+      "issue": "frontmatter 字段为空: sub_type"
+    },
+    {
+      "file": "04-knowledge/units/works/fell-types.md",
+      "issue": "frontmatter 字段为空: sub_type"
+    },
+    {
+      "file": "04-knowledge/units/works/iznik-ceramics.md",
+      "issue": "frontmatter 字段为空: sub_type"
+    },
+    {
+      "file": "04-knowledge/units/works/ottoman-brazier.md",
+      "issue": "frontmatter 字段为空: sub_type"
+    },
+    {
+      "file": "04-knowledge/units/works/asante-goldweights.md",
+      "issue": "frontmatter 字段为空: sub_type"
+    },
+    {
+      "file": "04-knowledge/units/works/african-headrest.md",
+      "issue": "frontmatter 字段为空: sub_type"
+    },
+    {
+      "file": "04-knowledge/units/works/asipim.md",
+      "issue": "frontmatter 字段为空: sub_type"
+    },
+    {
+      "file": "04-knowledge/units/works/aztec-sun-stone.md",
+      "issue": "frontmatter 字段为空: sub_type"
+    },
+    {
+      "file": "04-knowledge/units/works/urpu.md",
+      "issue": "frontmatter 字段为空: sub_type"
+    },
+    {
+      "file": "04-knowledge/units/works/paccha.md",
+      "issue": "frontmatter 字段为空: sub_type"
+    },
+    {
+      "file": "04-knowledge/units/works/quipu.md",
+      "issue": "frontmatter 字段为空: sub_type"
+    },
+    {
+      "file": "04-knowledge/units/works/join-or-die.md",
+      "issue": "frontmatter 字段为空: sub_type"
+    },
+    {
+      "file": "04-knowledge/units/works/indo-european-furniture.md",
+      "issue": "frontmatter 字段为空: sub_type"
+    },
+    {
+      "file": "04-knowledge/units/works/officials-hat-chair.md",
+      "issue": "frontmatter 字段为空: sub_type"
+    },
+    {
+      "file": "04-knowledge/units/works/li-yu-warming-chair.md",
+      "issue": "frontmatter 字段为空: sub_type"
+    },
+    {
+      "file": "04-knowledge/units/works/raku-ware.md",
+      "issue": "frontmatter 字段为空: sub_type"
+    },
+    {
+      "file": "04-knowledge/units/works/red-seal-ship.md",
+      "issue": "frontmatter 字段为空: sub_type"
+    },
+    {
+      "file": "04-knowledge/units/works/spinning-jenny.md",
+      "issue": "frontmatter 字段为空: sub_type"
+    },
+    {
+      "file": "04-knowledge/units/works/queens-ware.md",
+      "issue": "frontmatter 字段为空: sub_type"
+    },
+    {
+      "file": "04-knowledge/units/works/jasperware.md",
+      "issue": "frontmatter 字段为空: sub_type"
+    },
+    {
+      "file": "04-knowledge/units/works/baskerville-type.md",
+      "issue": "frontmatter 字段为空: sub_type"
+    },
+    {
+      "file": "04-knowledge/units/works/warrens-blacking-advertisement.md",
+      "issue": "frontmatter 字段为空: sub_type"
+    },
+    {
+      "file": "04-knowledge/units/works/samovar.md",
+      "issue": "frontmatter 字段为空: sub_type"
+    },
+    {
+      "file": "04-knowledge/units/works/cotton-gin.md",
+      "issue": "frontmatter 字段为空: sub_type"
+    },
+    {
+      "file": "04-knowledge/units/works/clermont-steamboat.md",
+      "issue": "frontmatter 字段为空: sub_type"
+    },
+    {
+      "file": "04-knowledge/units/works/wood-type.md",
+      "issue": "frontmatter 字段为空: sub_type"
+    }
+  ],
+  "missing_sections": [],
+  "text_corruption": [],
+  "title_format": [],
+  "duplicate_titles": [],
+  "cross_type_same_name": [],
+  "body_verify_vs_fm": [],
+  "local_file_broken": [],
+  "body_type_residue": [],
+  "h1_in_body": [],
+  "english_headings": [],
+  "placeholder_content": [],
+  "fm_body_verify_conflict": [],
+  "type_summary": [
+    {
+      "type": "architectures",
+      "count": 5
+    },
+    {
+      "type": "archives",
+      "count": 6
+    },
+    {
+      "type": "institutions",
+      "count": 9
+    },
+    {
+      "type": "persons",
+      "count": 68
+    },
+    {
+      "type": "places",
+      "count": 1
+    },
+    {
+      "type": "procedures",
+      "count": 19
+    },
+    {
+      "type": "publications",
+      "count": 24
+    },
+    {
+      "type": "terms",
+      "count": 36
+    },
+    {
+      "type": "works",
+      "count": 47
+    }
+  ]
+}

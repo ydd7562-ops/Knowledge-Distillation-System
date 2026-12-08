@@ -1,0 +1,3 @@
+{"id":"16","verdict":"deferred","reason":"餐具作品存在但Acorn型号未在跨度明确，需目录或藏品图录，不由slug修专名","refs":["batch-late-004-r06-input.json#16","DH-C17-B15"]}
+{"id":"17","verdict":"approved","reason":"具名电器制造企业可独立，非列举职能选institution/other；不写当前规模排名或首创","refs":["batch-late-004-r06-input.json#17","DH-C17-B15"]}
+{"id":"18","verdict":"approved","reason":"具名工程制造公司可独立，institution/other适用；军方订单不推Krupp从属或同集团","refs":["batch-late-004-r06-input.json#18","DH-C17-B15"]}

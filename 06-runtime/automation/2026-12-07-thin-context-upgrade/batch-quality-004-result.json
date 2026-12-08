@@ -1,0 +1,14 @@
+{
+  "combined_semantic_bytes": 1448,
+  "actual_total_semantic_input_le_3kb": true,
+  "decision_count": 10,
+  "verdicts": {
+    "deferred": 10
+  },
+  "read_boundary": "只读完整findings题目卡；未额外读取原文、全账本、当前KU或网页；无证据不关闭。",
+  "unavoidable_original_page_gaps": [
+    "C06-B02 残句",
+    "C06-B06 拉丁OCR",
+    "C06-B09 图版OCR/控制标记来源污染"
+  ]
+}

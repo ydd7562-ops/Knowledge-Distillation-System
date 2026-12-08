@@ -1,0 +1,51 @@
+{
+  "batch_id": "2026-12-04-design-history-md-intake-continuation-2",
+  "status": "completed",
+  "current_stage": "verify_apply",
+  "updated_at": "2026-12-05T04:41:44+00:00",
+  "events": [
+    {
+      "at": "2026-12-05T04:41:44+00:00",
+      "event": "stage_started",
+      "stage": "verify_apply"
+    },
+    {
+      "at": "2026-12-05T04:41:44+00:00",
+      "event": "item_processed",
+      "item_id": "DH20261205-R2-E-edward-johnston"
+    },
+    {
+      "at": "2026-12-05T04:41:44+00:00",
+      "event": "item_processed",
+      "item_id": "DH20261205-R2-E-notomi-kaijiro"
+    },
+    {
+      "at": "2026-12-05T04:41:44+00:00",
+      "event": "item_processed",
+      "item_id": "DH20261205-R2-E-raja-ravi-varma"
+    },
+    {
+      "at": "2026-12-05T04:41:44+00:00",
+      "event": "item_processed",
+      "item_id": "DH20261205-R2-E-robert-coupland-harding"
+    },
+    {
+      "at": "2026-12-05T04:41:44+00:00",
+      "event": "checkpoint",
+      "name": "apply_committed"
+    },
+    {
+      "at": "2026-12-05T04:41:44+00:00",
+      "event": "stage_completed",
+      "stage": "verify_apply"
+    }
+  ],
+  "processed_items": [
+    "DH20261205-R2-E-edward-johnston",
+    "DH20261205-R2-E-notomi-kaijiro",
+    "DH20261205-R2-E-raja-ravi-varma",
+    "DH20261205-R2-E-robert-coupland-harding"
+  ],
+  "failed_items": [],
+  "input_fingerprint": "sha256:7f69c5f4fce023e4b6963f3f104b27c5c8517e39a60b2b54797551924d397d75"
+}

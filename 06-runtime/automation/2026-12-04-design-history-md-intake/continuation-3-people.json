@@ -1,0 +1,184 @@
+{
+  "schema_version": 1,
+  "mode": "collect_only",
+  "reviewer": "agent:/root/people_round3",
+  "checked_at": "2026-12-05T12:48:59.669288+08:00",
+  "items_count": 4,
+  "method": "先完整读取四张当前卡及各自MD引用跨度（大输出截断处已分段补读），再实际打开机构策展、馆藏与档案指南正文；不采用搜索摘要或百科为已证。四卡均仅建议局部外核。",
+  "source_spans": {
+    "bertha-goudy": [
+      790,
+      850
+    ],
+    "candace-wheeler": [
+      193,
+      214
+    ],
+    "lillian-gilbreth": [
+      465,
+      514
+    ],
+    "josiah-wedgwood": [
+      71,
+      102
+    ]
+  },
+  "items": [
+    {
+      "id": "bertha-goudy",
+      "ku_path": "04-knowledge/units/persons/bertha-goudy.md",
+      "ku_sha256": "sha256:852394c7e7d57d67abf6070311add3e0ee5c6d69d7d9a9a012b04f4145c0220b",
+      "source_block_refs": [
+        "DH-C13-B17"
+      ],
+      "original_claim": "来源叙述Bertha与Frederic共同经营Village Press，专攻排版并广泛使用Village字体；图13.26样页体现文本组织。",
+      "evidence": [
+        {
+          "url": "https://guides.loc.gov/frederic-and-bertha-goudy-collection",
+          "title": "Library of Congress: Frederic and Bertha Goudy Collection, Introduction",
+          "opened": true,
+          "locator": "正文20—21行，Bertha人物段；馆藏由Rare Book and Special Collections Division持有",
+          "evidence_summary": "LOC馆藏指南明确Bertha、Frederic及Will Ransom于1903年共同创办Village Press，Bertha长期担任主要排字者；The Alphabet (1918)和Elements of Lettering (1922)由Frederic撰绘、Bertha排字，支持分工与独立排版贡献。",
+          "direct_quote": "Bertha typeset two works",
+          "source_independence_group": "library-of-congress",
+          "source_authority": "馆藏机构直接编写的藏品与人物研究指南"
+        }
+      ],
+      "conclusion": "支持Bertha作为Village Press共同创办者及主要排字者的贡献，不能把经营与书籍劳动全部归为丈夫；共同创办者还包括Will Ransom。",
+      "scope_limitations": "本轮不外证她在几乎所有印本中都使用Village字体的数量范围，不将具体书的排字贡献说成字体字形的共同设计权，也未逐字读取图13.26或完成图像同一性复核。LOC的31年说法不据起止年机械另算以替换。",
+      "failed_leads": [],
+      "source_findings": [
+        "当前卡不把共同经营说成只有两名创办者，保持此非排他性边界；新增外证可明确Will Ransom参与。"
+      ],
+      "card_fully_read": true,
+      "referenced_md_span_fully_read": true,
+      "recommended_status": "partially_verified/L3; confidence=medium and consensus=tentative unchanged"
+    },
+    {
+      "id": "candace-wheeler",
+      "ku_path": "04-knowledge/units/persons/candace-wheeler.md",
+      "ku_sha256": "sha256:dbea9b76870d46c5b566884f24488db04403f9f74a7cc6fdd37515aec5414854",
+      "source_block_refs": [
+        "DH-C13-B06"
+      ],
+      "original_claim": "来源将Wheeler从纽约装饰艺术组织转向Associated Artists的经历，同女性培训销售、协作分工及商业自主联系起来。",
+      "evidence": [
+        {
+          "url": "https://www.metmuseum.org/essays/candace-wheeler-1827-1923",
+          "title": "The Met / Amelia Peck: Candace Wheeler (1827–1923)",
+          "opened": true,
+          "locator": "正文122—128行；作者Amelia Peck, The American Wing，2004",
+          "evidence_summary": "馆方策展研究说明她以经济独立为目标培训女性谋生，1877年创办Society of Decorative Art，并在由女性运营的Associated Artists培养设计者；支持教育、职业支持和企业组织核心。",
+          "direct_quote": "training women to earn their own living",
+          "source_independence_group": "metropolitan-museum-of-art",
+          "source_authority": "馆藏部门策展研究"
+        },
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/17543",
+          "title": "The Met: Candace Wheeler, Portiere",
+          "opened": true,
+          "locator": "对象2003.48；标题与作者24—28行、说明31—33行",
+          "evidence_summary": "具体门帘列设计者Candace Wheeler、Associated Artists，约1883；馆方说明它曾与另一绣作一起在Wheeler新设全女性设计公司的1884年展示中展出，支持具体作品与企业实践。",
+          "direct_quote": "her new all-woman design firm",
+          "source_independence_group": "metropolitan-museum-of-art",
+          "source_authority": "收藏机构对象级编目与说明"
+        }
+      ],
+      "conclusion": "支持女性职业培训、经济自立目标及Associated Artists的企业设计实践；对象级馆藏也确认她具有具体织物设计贡献。",
+      "scope_limitations": "两页均属Met一个独立性组。未据此核验原MD的2000名投稿者、40—50员工、全部价格层次或公司股权权力，也不将合作办公室全部作品归于她一人。培训支持与实际企业权力仍分开。",
+      "failed_leads": [],
+      "source_findings": [],
+      "card_fully_read": true,
+      "referenced_md_span_fully_read": true,
+      "recommended_status": "partially_verified/L3; confidence=medium and consensus=tentative unchanged"
+    },
+    {
+      "id": "lillian-gilbreth",
+      "ku_path": "04-knowledge/units/persons/lillian-gilbreth.md",
+      "ku_sha256": "sha256:4bb6d04548fc7f36b33f4865cd9ea638c61c1ee12d8d8bfa453d14e809315c6b",
+      "source_block_refs": [
+        "DH-C17-B16"
+      ],
+      "original_claim": "来源称Lillian为心理学家，与Frank合作进行影像动作研究，并与Taylor偏重计时的方法区分，联系效率、监督及工人自主。",
+      "evidence": [
+        {
+          "url": "https://collections.lib.purdue.edu/fa/pdf/Gilbreth_papers_MSP7.pdf",
+          "title": "Purdue University Libraries: Inventory to the Frank and Lillian Gilbreth Papers, revised 2012",
+          "opened": true,
+          "locator": "PDF印刷9—10页（零基8—9），正文194—214行；Related Materials印刷6页84—89行",
+          "evidence_summary": "档案保管机构指南说明Lillian是Frank事业完整合作者，合撰论文、讲演及书籍；1915心理学博士训练进入咨询工作，重视工人满意度；二人采用静态照片与电影片段研究动作，1914年与Taylor分离后强调人和技术两面。",
+          "direct_quote": "used still photographs and film strips",
+          "source_independence_group": "purdue-university-archives",
+          "source_authority": "本人档案保管机构编写的研究指南"
+        }
+      ],
+      "conclusion": "支持Lillian的心理学贡献、与Frank的协作及影像动作研究，也支持与Taylor体系存在方法和关注点差异；不是只证明配偶身份。",
+      "scope_limitations": "只读取指南指定人物与馆藏概述段，未通读137页全部档案清单，更未实际阅读其全部原始论文或影片。不能据指南宣称方法在所有场合均有效、全面解决工人自主问题；对Taylor的价值判断和现代管理健康效果不做外证提升。原文“延时拍摄”不从film strips推导具体摄影机制。",
+      "failed_leads": [
+        {
+          "url": "https://archives.lib.purdue.edu/repositories/2/resources/1106",
+          "result": "实际web打开Internal Error；搜索结果不作已读依据，采用可读官方PDF。"
+        }
+      ],
+      "source_findings": [
+        "相邻MD第471行Taylor生年1865与同PDF主题词1856存在冲突；此为另一人物子问题，不据Lillian核验包宣称整组管理史疑点解决。"
+      ],
+      "card_fully_read": true,
+      "referenced_md_span_fully_read": true,
+      "recommended_status": "partially_verified/L3; confidence=medium and consensus=tentative unchanged"
+    },
+    {
+      "id": "josiah-wedgwood",
+      "ku_path": "04-knowledge/units/persons/josiah-wedgwood.md",
+      "ku_sha256": "sha256:e4b2810dc4a3c8863fdf564d48244d458e47753cb4a5d5b1aeac2f6e940aa20b",
+      "source_block_refs": [
+        "DH-C08-B03"
+      ],
+      "original_claim": "来源以Etruria工厂、Queen’s ware、Jasperware、受雇艺术家模型和目录接单说明设计与生产组织。",
+      "evidence": [
+        {
+          "url": "https://www.vam.ac.uk/articles/wedgwood-an-introduction/",
+          "title": "V&A: Wedgwood, An introduction",
+          "opened": true,
+          "locator": "32—55行，特别是43—44材料试验、47—50王后陶与营销、53工厂布局、55Jasperware",
+          "evidence_summary": "馆方介绍支持Josiah I作为制造、设计和营销组织者，通过大量材料试验改进creamware与Jasperware，Queen’s ware由王室委托与推广形成，Etruria工厂有按生产顺序安排的布局。",
+          "direct_quote": "logical and efficient sequence of production",
+          "source_independence_group": "victoria-and-albert-museum",
+          "source_authority": "Wedgwood馆藏机构研究介绍"
+        },
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/814756",
+          "title": "The Met: Two-handled vase with maidens from the Dancing Hours",
+          "opened": true,
+          "locator": "对象2018.889.9；正文26—31行，元数据58—66行",
+          "evidence_summary": "该件由Wedgwood and Bentley制造，装饰原型由John Flaxman制作；馆方说明依赖雕塑家重新解释古代造型，《Dancing Hours》浮雕设计约1776—1778，支持设计模型与制造协作。",
+          "direct_quote": "originally modeled by John Flaxman",
+          "source_independence_group": "metropolitan-museum-of-art",
+          "source_authority": "具体馆藏对象的制造者与模型作者编目"
+        },
+        {
+          "url": "https://collections.lacma.org/object/38747",
+          "title": "LACMA: Dancing Hours Salt",
+          "opened": true,
+          "locator": "馆藏编号M.82.206.8，Date Made第94—98行，编号106—107行",
+          "evidence_summary": "本章图8.06版权注明M.82.206.8；当前同编号馆藏题名Dancing Hours Salt，制作日期约1780—1785，媒材蓝色jasper炻器配白色贴饰。来源图注1776—1778与此当前实物制作日期不一致。",
+          "direct_quote": "circa 1780-1785",
+          "source_independence_group": "los-angeles-county-museum-of-art",
+          "source_authority": "来源插图所引同一馆藏编号的当前官方对象记录"
+        }
+      ],
+      "conclusion": "支持材料试验、工厂生产组织、王后陶与Jasperware及艺术家模型协作；不能把全部产品视作本人独立设计。另发现来源图8.06所引同编号M.82.206.8当前馆藏实物制作期约1780—1785，宜同Flaxman浮雕设计约1776—1778分开记录。",
+      "scope_limitations": "未直接读取18世纪订单目录或生产账册，目录接单流程和全部工人职责分工仍限章节支持；不以1920年公司目录证明18世纪创办者做法。LACMA网页多位Artist or Maker未逐项消歧，故不从杂列姓名推导额外合作关系。模型设计年和实物制作年不混同，原MD只读保留。",
+      "failed_leads": [],
+      "source_findings": [
+        "图8.06文字“约1776—1778”不能无说明地当作LACMA该实物当前制造年；可能混入模型设计时段，本轮不判断错误产生环节。"
+      ],
+      "card_fully_read": true,
+      "referenced_md_span_fully_read": true,
+      "recommended_status": "partially_verified/L3; confidence=medium and consensus=tentative unchanged"
+    }
+  ],
+  "knowledge_mutations": 0,
+  "new_visual_coverage": false,
+  "boundary": "仅收集证据，未改KU、02-sources、索引或验证状态；具体未核范围见各项。"
+}

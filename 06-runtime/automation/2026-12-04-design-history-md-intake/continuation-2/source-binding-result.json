@@ -1,0 +1,27 @@
+{
+  "status": "completed",
+  "applied": 4,
+  "updated_at": "2026-12-05T12:42:33.648031+08:00",
+  "results": [
+    {
+      "path": "04-knowledge/units/persons/edward-johnston.md",
+      "before_sha256": "sha256:52828d75b2ab977952bdb4051fc6f6f1ce3ea360e9203571652ee1a70e3a2e55",
+      "after_sha256": "sha256:170d9a2dd6eb60785ab366f0bc8b4a6e2e5f76bd32347d7fa95b48dde5e768e5"
+    },
+    {
+      "path": "04-knowledge/units/persons/notomi-kaijiro.md",
+      "before_sha256": "sha256:e9f83ad727336c6e8ebb14ac4ed4015018228122f491d45d0c3be54cd3d7bad9",
+      "after_sha256": "sha256:fc65e0d2c503739eaf620d9c62fd26032fd3e1e54ad37d3442c99d7c8865cb51"
+    },
+    {
+      "path": "04-knowledge/units/persons/raja-ravi-varma.md",
+      "before_sha256": "sha256:0f06148a194471ed09ac4e9fffc2654a79d4f704b2f8be88c17de955da060ebd",
+      "after_sha256": "sha256:68fe44cb62299197abe916d5c976cc6417a61f34c24ff6acb2f9978292282b9f"
+    },
+    {
+      "path": "04-knowledge/units/persons/robert-coupland-harding.md",
+      "before_sha256": "sha256:63cf662ddd2a366a74ae020d553c4daf3b2b887d5ace9d63f7cc54b246ff0611",
+      "after_sha256": "sha256:5b125ffb62ce63d2f674ad6d656d81eaa77e94c165a4b18f57b62c27c757c5ad"
+    }
+  ]
+}

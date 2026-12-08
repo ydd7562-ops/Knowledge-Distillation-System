@@ -1,0 +1,438 @@
+{
+  "reviewer": "agent:/root/recheck_late_resume",
+  "reviewed_at": "2026-12-05T12:24:34.761834+08:00",
+  "scope": "unit-apply-plan.jsonl第19—36卡，以当前KU为准，逐卡完整阅读其引用的原始MD文本跨度；检查事实、身份类型及限制。",
+  "instructions_read": [
+    "AGENTS.md",
+    "01-domain/taxonomy-registry.yml",
+    "01-domain/taxonomy-registry.md（相关边界与6.1/6.2）"
+  ],
+  "review_boundary": "只核对本地来源文本。未外网核验；未重新独立打开图像，故本报告不为卡片既有“已看图”叙述新增视觉覆盖证明。pass仅表示在该边界内未见需改问题，不等于外部史实已证。",
+  "current_card_corrections_respected": [
+    "panchanan-karmakar为person/other，非初始计划designer",
+    "deutscher-werkbund当前引用118–149及184–197两段",
+    "lillian-gilbreth当前定位465–514/B16，非初始计划515–540/B17"
+  ],
+  "counts": {
+    "cards_reviewed": 18,
+    "complete_source_span_reads": 19,
+    "pass": 15,
+    "finding": 3,
+    "medium_findings": 1,
+    "low_findings": 2
+  },
+  "cards": [
+    {
+      "ordinal": 19,
+      "candidate_id": "DH20261204-U-art-nouveau",
+      "ku_path": "04-knowledge/units/events/art-nouveau.md",
+      "ku_sha256": "9731d0459c2bf8f91d2864a0272e917b41c5bd0e29b5f2c51d81088ff4eb6d89",
+      "type": "event",
+      "sub_type": "movement",
+      "read_status": "complete",
+      "source_location_current_card": "第12章，MD第1—26行；对应DH-C12-B01",
+      "source_spans": [
+        {
+          "source_file": "02-sources/2026-unknown-world-design-history-ch03-ch19/第12章 新艺术和装饰的冲动.md",
+          "line_start": 1,
+          "line_end": 26,
+          "fully_read": true
+        }
+      ],
+      "verdict": "finding",
+      "rationale": "运动本体与event/movement相符，跨地区多元性和不设统一纲领均获支持；核心句有两项细节超出当前引用跨度。",
+      "findings": [
+        {
+          "id": "late-19-evidence-scope",
+          "severity": "medium",
+          "category": "evidence_scope",
+          "claim": "核心内容中的“材料实验与工业系列”",
+          "evidence": "ch12 1–26明确植物曲线、Mackintosh直线格网及批量生产倾向，但未在此跨度给出材料实验与工业系列的具体支持。",
+          "recommendation": "将核心句缩为植物曲线、直线格网等多元路线；如保留两短语，先补读并引用具体支持跨度。"
+        }
+      ]
+    },
+    {
+      "ordinal": 20,
+      "candidate_id": "DH20261204-U-clara-driscoll",
+      "ku_path": "04-knowledge/units/persons/clara-driscoll.md",
+      "ku_sha256": "8a1ae79e1b2836fec64000ccebbce8da9c2f08dc25760f21cfd22d1c15f83bec",
+      "type": "person",
+      "sub_type": "designer",
+      "read_status": "complete",
+      "source_location_current_card": "第12章，MD第528—559行；对应DH-C12-B13",
+      "source_spans": [
+        {
+          "source_file": "02-sources/2026-unknown-world-design-history-ch03-ch19/第12章 新艺术和装饰的冲动.md",
+          "line_start": 528,
+          "line_end": 559,
+          "fully_read": true
+        }
+      ],
+      "verdict": "pass",
+      "rationale": "554行明确女性雇员与Driscoll设计贡献，557行图注署名蜻蜓灯，类型designer及品牌归属限制适当。",
+      "findings": []
+    },
+    {
+      "ordinal": 21,
+      "candidate_id": "DH20261204-U-candace-wheeler",
+      "ku_path": "04-knowledge/units/persons/candace-wheeler.md",
+      "ku_sha256": "dbea9b76870d46c5b566884f24488db04403f9f74a7cc6fdd37515aec5414854",
+      "type": "person",
+      "sub_type": "designer",
+      "read_status": "complete",
+      "source_location_current_card": "第13章，MD第193—214行；对应DH-C13-B06",
+      "source_spans": [
+        {
+          "source_file": "02-sources/2026-unknown-world-design-history-ch03-ch19/第13章美国.md",
+          "line_start": 193,
+          "line_end": 214,
+          "fully_read": true
+        }
+      ],
+      "verdict": "pass",
+      "rationale": "205–213行覆盖培训销售、Associated Artists、织物设计与女性商业独立；designer可由明确设计劳动支持。",
+      "findings": []
+    },
+    {
+      "ordinal": 22,
+      "candidate_id": "DH20261204-U-bertha-goudy",
+      "ku_path": "04-knowledge/units/persons/bertha-goudy.md",
+      "ku_sha256": "852394c7e7d57d67abf6070311add3e0ee5c6d69d7d9a9a012b04f4145c0220b",
+      "type": "person",
+      "sub_type": "designer",
+      "read_status": "complete",
+      "source_location_current_card": "第13章，MD第790—850行；对应DH-C13-B17",
+      "source_spans": [
+        {
+          "source_file": "02-sources/2026-unknown-world-design-history-ch03-ch19/第13章美国.md",
+          "line_start": 790,
+          "line_end": 850,
+          "fully_read": true
+        }
+      ],
+      "verdict": "pass",
+      "rationale": "828–841行明确排版专长及Village Press合作，字体创作与排版劳动分开表述；designer由页面构图实践支持。",
+      "findings": []
+    },
+    {
+      "ordinal": 23,
+      "candidate_id": "DH20261204-U-bruce-rogers",
+      "ku_path": "04-knowledge/units/persons/bruce-rogers.md",
+      "ku_sha256": "9c942f72712610373c0826676837c4c47e4802b9765f93e321a61749e88234e1",
+      "type": "person",
+      "sub_type": "designer",
+      "read_status": "complete",
+      "source_location_current_card": "第13章，MD第736—789行；对应DH-C13-B16",
+      "source_spans": [
+        {
+          "source_file": "02-sources/2026-unknown-world-design-history-ch03-ch19/第13章美国.md",
+          "line_start": 736,
+          "line_end": 789,
+          "fully_read": true
+        }
+      ],
+      "verdict": "pass",
+      "rationale": "750、766、768–770行支持整体书籍设计、历史先例、Centaur与按书籍择形；未固化有疑点的精确年份。",
+      "findings": []
+    },
+    {
+      "ordinal": 24,
+      "candidate_id": "DH20261204-U-coolgardie-safe",
+      "ku_path": "04-knowledge/units/works/coolgardie-safe.md",
+      "ku_sha256": "99dd1ed3f696c29f2a980d9e23b1d7679eb53b31f85905c45e8c385540ea00ee",
+      "type": "work",
+      "sub_type": null,
+      "read_status": "complete",
+      "source_location_current_card": "第14章，MD第114—168行；对应DH-C14-B05",
+      "source_spans": [
+        {
+          "source_file": "02-sources/2026-unknown-world-design-history-ch03-ch19/第14章 加拿大、澳大利亚和新西兰.md",
+          "line_start": 114,
+          "line_end": 168,
+          "fully_read": true
+        }
+      ],
+      "verdict": "pass",
+      "rationale": "143行支持蒸发冷却结构，并明确原住民肉食柜原型仅为可能；作品本体可承载该器具类型，work无子类符合登记。",
+      "findings": []
+    },
+    {
+      "ordinal": 25,
+      "candidate_id": "DH20261204-U-robert-coupland-harding",
+      "ku_path": "04-knowledge/units/persons/robert-coupland-harding.md",
+      "ku_sha256": "ea16201d8a1b1db78bb6ac5ca691cc8756bf7736221dbbe6e17b347fa481dcde",
+      "type": "person",
+      "sub_type": "designer",
+      "read_status": "complete",
+      "source_location_current_card": "第14章，MD第314—361行；对应DH-C14-B10",
+      "source_spans": [
+        {
+          "source_file": "02-sources/2026-unknown-world-design-history-ch03-ch19/第14章 加拿大、澳大利亚和新西兰.md",
+          "line_start": 314,
+          "line_end": 361,
+          "fully_read": true
+        }
+      ],
+      "verdict": "pass",
+      "rationale": "322–334行明确排版专家、边框设计、年鉴与Typo、国际批评和标准倡议；designer由版面设计实践支持，异译归并正确。",
+      "findings": []
+    },
+    {
+      "ordinal": 26,
+      "candidate_id": "DH20261204-U-notomi-kaijiro",
+      "ku_path": "04-knowledge/units/persons/notomi-kaijiro.md",
+      "ku_sha256": "f8adae9078f808f0b3937b196d16c463d446c2caa461926799757f362e5e915b",
+      "type": "person",
+      "sub_type": "scholar",
+      "read_status": "complete",
+      "source_location_current_card": "第15章，MD第264—301行；对应DH-C15-B06",
+      "source_spans": [
+        {
+          "source_file": "02-sources/2026-unknown-world-design-history-ch03-ch19/第15章其他各个地区的初步工业化.md",
+          "line_start": 264,
+          "line_end": 301,
+          "fully_read": true
+        }
+      ],
+      "verdict": "pass",
+      "rationale": "294–296行明确第一代设计教育家之一与两校课程，scholar符合教育研究身份，不把之一升级为唯一第一。",
+      "findings": []
+    },
+    {
+      "ordinal": 27,
+      "candidate_id": "DH20261204-U-dianshizhai-pictorial",
+      "ku_path": "04-knowledge/units/publications/dianshizhai-pictorial.md",
+      "ku_sha256": "3551e964d08af9208c0ab7aad4543c197c10e4ed2dfbc14b00033725197fbccd",
+      "type": "publication",
+      "sub_type": "serial_publication",
+      "read_status": "complete",
+      "source_location_current_card": "第15章，MD第374—402行；对应DH-C15-B09",
+      "source_spans": [
+        {
+          "source_file": "02-sources/2026-unknown-world-design-history-ch03-ch19/第15章其他各个地区的初步工业化.md",
+          "line_start": 374,
+          "line_end": 402,
+          "fully_read": true
+        }
+      ],
+      "verdict": "pass",
+      "rationale": "385–395行支持发行时段、频率、吴友如、中西画法和消费语境；连续出版物判定正确，未沿用优先权和影响因果为已证。",
+      "findings": []
+    },
+    {
+      "ordinal": 28,
+      "candidate_id": "DH20261204-U-panchanan-karmakar",
+      "ku_path": "04-knowledge/units/persons/panchanan-karmakar.md",
+      "ku_sha256": "87de53a282f712b8dd7f57781c07bfdc0c947c8c32ab1b3a2d8ecfb62bd9a589",
+      "type": "person",
+      "sub_type": "other",
+      "read_status": "complete",
+      "source_location_current_card": "第16章，MD第109—128行；对应DH-C16-B06",
+      "source_spans": [
+        {
+          "source_file": "02-sources/2026-unknown-world-design-history-ch03-ch19/第16章亚非地区及前工业化国家.md",
+          "line_start": 109,
+          "line_end": 128,
+          "fully_read": true
+        }
+      ],
+      "verdict": "finding",
+      "rationale": "113–117行明确印度锻造工身份及字模设计铸刻、Wilkins合作和Serampore；other符合源文身份优先，但首句类别词不足。",
+      "findings": [
+        {
+          "id": "late-28-other-first-sentence",
+          "severity": "low",
+          "category": "taxonomy_body",
+          "rule": "01-domain/taxonomy-registry.md:192，sub_type other须正文首句写明具体类别词。",
+          "evidence": "当前描述首句为“重要本地工作者”；translation_note虽写刻字与锻造工匠，但非正文首句。源文ch16:113明确印度锻造工。",
+          "recommendation": "描述首句明确“刻字与锻造工匠”，保留字模制作贡献与person/other。"
+        }
+      ]
+    },
+    {
+      "ordinal": 29,
+      "candidate_id": "DH20261204-U-raja-ravi-varma",
+      "ku_path": "04-knowledge/units/persons/raja-ravi-varma.md",
+      "ku_sha256": "da60a44702b81570bac601b427a22ceba8a9ad1388ce8c50407da52e0a2d0aa3",
+      "type": "person",
+      "sub_type": "artist",
+      "read_status": "complete",
+      "source_location_current_card": "第16章，MD第129—155行；对应DH-C16-B07",
+      "source_spans": [
+        {
+          "source_file": "02-sources/2026-unknown-world-design-history-ch03-ch19/第16章亚非地区及前工业化国家.md",
+          "line_start": 129,
+          "line_end": 155,
+          "fully_read": true
+        }
+      ],
+      "verdict": "pass",
+      "rationale": "144–154行支持1894出版社、油画复制、婴儿食品与奶瓶广告改作；artist明确，色彩及分工未作越界断言。",
+      "findings": []
+    },
+    {
+      "ordinal": 30,
+      "candidate_id": "DH20261204-U-deutscher-werkbund",
+      "ku_path": "04-knowledge/units/institutions/deutscher-werkbund.md",
+      "ku_sha256": "c459110703919a17e9e496f33bd6b58a53d94a7f6044f7510076a1109f4f8d18",
+      "type": "institution",
+      "sub_type": "other",
+      "read_status": "complete",
+      "source_location_current_card": "第17章，MD第118—149、184—197行；对应DH-C17-B05/B07",
+      "source_spans": [
+        {
+          "source_file": "02-sources/2026-unknown-world-design-history-ch03-ch19/第17章 欧美现代设计.md",
+          "line_start": 118,
+          "line_end": 149,
+          "fully_read": true
+        },
+        {
+          "source_file": "02-sources/2026-unknown-world-design-history-ch03-ch19/第17章 欧美现代设计.md",
+          "line_start": 184,
+          "line_end": 197,
+          "fully_read": true
+        }
+      ],
+      "verdict": "finding",
+      "rationale": "126、140–146行支持1907成立与联合改革，186–196行支持类型化争论、出口民族主义与社会价值；institution正确，other首句类别词不足。",
+      "findings": [
+        {
+          "id": "late-30-other-first-sentence",
+          "severity": "low",
+          "category": "taxonomy_body",
+          "rule": "01-domain/taxonomy-registry.md:192，sub_type other须正文首句写明具体类别词。",
+          "evidence": "当前首句只称“德国组织”，未明确联合会/设计改革团体等具体类别。",
+          "recommendation": "首句写明“德国行业设计改革团体”或“联合会”，不修改institution/other本体。"
+        }
+      ]
+    },
+    {
+      "ordinal": 31,
+      "candidate_id": "DH20261204-U-aeg-electric-kettle",
+      "ku_path": "04-knowledge/units/works/aeg-electric-kettle.md",
+      "ku_sha256": "3194845c7ee68be1094966eaa172b815f59f1602248f194d9923905ebbc06339",
+      "type": "work",
+      "sub_type": null,
+      "read_status": "complete",
+      "source_location_current_card": "第17章，MD第150—183行；对应DH-C17-B06",
+      "source_spans": [
+        {
+          "source_file": "02-sources/2026-unknown-world-design-history-ch03-ch19/第17章 欧美现代设计.md",
+          "line_start": 150,
+          "line_end": 183,
+          "fully_read": true
+        }
+      ],
+      "verdict": "pass",
+      "rationale": "164行直接支持三种形状、金属、肌理、把手底座和目录价格，保留手工/机器可能性；work不设子类正确。",
+      "findings": []
+    },
+    {
+      "ordinal": 32,
+      "candidate_id": "DH20261204-U-edward-johnston",
+      "ku_path": "04-knowledge/units/persons/edward-johnston.md",
+      "ku_sha256": "fb18c5ca8e9c6f5aeabae4bef948c33ba159e0fee38109cff108e13528b79141",
+      "type": "person",
+      "sub_type": "designer",
+      "read_status": "complete",
+      "source_location_current_card": "第17章，MD第350—384行；对应DH-C17-B12",
+      "source_spans": [
+        {
+          "source_file": "02-sources/2026-unknown-world-design-history-ch03-ch19/第17章 欧美现代设计.md",
+          "line_start": 350,
+          "line_end": 384,
+          "fully_read": true
+        }
+      ],
+      "verdict": "pass",
+      "rationale": "370–379行支持书法家教学著作、1916地铁字样与标志协调，英文Edward Johnston使源文中文异译可归并。",
+      "findings": []
+    },
+    {
+      "ordinal": 33,
+      "candidate_id": "DH20261204-U-lillian-gilbreth",
+      "ku_path": "04-knowledge/units/persons/lillian-gilbreth.md",
+      "ku_sha256": "4bb6d04548fc7f36b33f4865cd9ea638c61c1ee12d8d8bfa453d14e809315c6b",
+      "type": "person",
+      "sub_type": "scholar",
+      "read_status": "complete",
+      "source_location_current_card": "第17章，MD第465—514行；对应DH-C17-B16",
+      "source_spans": [
+        {
+          "source_file": "02-sources/2026-unknown-world-design-history-ch03-ch19/第17章 欧美现代设计.md",
+          "line_start": 465,
+          "line_end": 514,
+          "fully_read": true
+        }
+      ],
+      "verdict": "pass",
+      "rationale": "481行直接称心理学家并与Frank共同分解动作，471与481行区分时间和动作焦点；已纠正定位至465–514/B16，scholar适当。",
+      "findings": []
+    },
+    {
+      "ordinal": 34,
+      "candidate_id": "DH20261204-U-sonia-delaunay",
+      "ku_path": "04-knowledge/units/persons/sonia-delaunay.md",
+      "ku_sha256": "8f24ab9877b8f5a9a37efda01dfaa00782dee2e53543a0061f12d41fe3f77dde",
+      "type": "person",
+      "sub_type": "designer",
+      "read_status": "complete",
+      "source_location_current_card": "第18章，MD第81—102行；对应DH-C18-B04",
+      "source_spans": [
+        {
+          "source_file": "02-sources/2026-unknown-world-design-history-ch03-ch19/第18章 先锋派的艺术与文学.md",
+          "line_start": 81,
+          "line_end": 102,
+          "fully_read": true
+        }
+      ],
+      "verdict": "pass",
+      "rationale": "81、85、88行支持纺织服装装帧与1913图文合作；卡片显式保留内部配偶身份冲突并不沿用88行误称，designer有明确工作支持。",
+      "findings": []
+    },
+    {
+      "ordinal": 35,
+      "candidate_id": "DH20261204-U-zang-tumb-tumb",
+      "ku_path": "04-knowledge/units/publications/zang-tumb-tumb.md",
+      "ku_sha256": "d97e23054d733a9b74efba5c8fc53ec3b729014ac3eba42e44f35460c3c04b3a",
+      "type": "publication",
+      "sub_type": "monograph",
+      "read_status": "complete",
+      "source_location_current_card": "第18章，MD第372—427行；对应DH-C18-B08",
+      "source_spans": [
+        {
+          "source_file": "02-sources/2026-unknown-world-design-history-ch03-ch19/第18章 先锋派的艺术与文学.md",
+          "line_start": 372,
+          "line_end": 427,
+          "fully_read": true
+        }
+      ],
+      "verdict": "pass",
+      "rationale": "387、393行支持1914出版、字号重复字母粗体空白和战争噪音；书籍本体为publication/monograph，不将其复制成运动卡。",
+      "findings": []
+    },
+    {
+      "ordinal": 36,
+      "candidate_id": "DH20261204-U-i-want-you-for-us-army",
+      "ku_path": "04-knowledge/units/works/i-want-you-for-us-army.md",
+      "ku_sha256": "4dfaebbe4f72c00ce962395e3c3a6c563337570d2304f918a9eac14c85d08b85",
+      "type": "work",
+      "sub_type": null,
+      "read_status": "complete",
+      "source_location_current_card": "第19章，MD第61—78行；对应DH-C19-B04",
+      "source_spans": [
+        {
+          "source_file": "02-sources/2026-unknown-world-design-history-ch03-ch19/第19章第一次世界大战.md",
+          "line_start": 61,
+          "line_end": 78,
+          "fully_read": true
+        }
+      ],
+      "verdict": "pass",
+      "rationale": "73、76行支持Flagg、1917、伸指招募与Kitchener图式关联；保留归属源文而非原始委托证据，work不设子类正确。",
+      "findings": []
+    }
+  ],
+  "writes": "仅本recheck-late.json；未改KU、源文件或索引。"
+}

@@ -1,0 +1,362 @@
+build_relation_index.py v2.1
+  关系总数: 168
+  来源: explicit=72 inferred_by_rule=96 migrated_from_related=0
+  双向补全: 4
+  类型覆盖: 11/75
+  written: F:\知识蒸馏系统\my-agent\04-knowledge\quality\relation-index.yml
+plan_relation_candidates.py v2.3
+  已排除正式 relation pairs: 130
+  已排除 weak_associations pairs: 0
+  候选关系总数: 0
+  [DRY RUN]
+wrote=F:\知识蒸馏系统\my-agent\06-runtime\automation\index.md
+  written: F:\知识蒸馏系统\my-agent\04-knowledge\quality\translation-index.yml (43 entries)
+Generated F:\知识蒸馏系统\my-agent\05-outputs\knowledge-graph-data.json and F:\知识蒸馏系统\my-agent\05-outputs\knowledge-graph-data.js: 61 nodes, 8 links
+  architecture: 1
+  archive: 3
+  event: 4
+  family: 0
+  institution: 2
+  person: 19
+  place: 1
+  polity: 3
+  procedure: 6
+  publication: 5
+  term: 9
+  work: 8
+{"total": 1172, "by_origin_type": {"source": 1172}, "by_candidate_type": {"claim": 17, "evidence": 183, "hierarchy_change": 2, "topic": 5, "unit": 965}, "by_state": {"applied": 84, "candidate": 5, "deferred": 1076, "needs_evidence": 5, "no_delta": 1, "rejected": 1}, "by_lifecycle_class": {"active": 1086, "terminal": 86}}
+Exported registry to F:\知识蒸馏系统\my-agent\06-runtime\state\skill-registry.json
+content_quality_findings=8
+wrote=F:\知识蒸馏系统\my-agent\06-runtime\state\current-health.json
+structural_health=120
+wrote=F:\知识蒸馏系统\my-agent\06-runtime\governance\governance-backlog.md
+system_p0=1
+system_p1=1
+system_p2=0
+research_debt=4
+candidate_opportunities=2
+written=05-outputs/index/output-gallery.md outputs=2
+written=05-outputs/index/index.md health_snapshot=synchronized
+wrote=F:\知识蒸馏系统\my-agent\06-runtime\state\generated-projections-manifest.json
+审查范围: 61 个知识元
+
+总发现: 8
+
+============================================================
+ 内容质量全量审查报告
+ 审查范围: 61 个知识元 | 总发现: 8
+============================================================
+
+边界: 仅检查可机械判定的结构、编码、占位、链接和状态一致性；不评估语义细节密度、事实充分性或知识价值。
+
+
+## frontmatter 空字段 (8 项)
+  - [04-knowledge/units/works/aeg-electric-kettle.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/birchbark-canoe.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/coolgardie-safe.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/i-want-you-for-us-army.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/klismos.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/terracotta-army.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/thonet-chair-14.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/windsor-chair.md] frontmatter 字段为空: sub_type
+audit_relation_consistency.py
+  broken target: 0
+  invalid relation_type: 0
+  missing inverse: 0
+  weak evidence: 0
+  unbaselined generic evidence-backed: 0
+  isolated units (0 relations): 0
+  isolated preview rows: 0
+  over-connected (>50): 0
+{
+  "structural_health": {
+    "score_kind": "structural_contract_health",
+    "max_score": 130,
+    "total": 120,
+    "rule_authority": 20,
+    "frontmatter": 12,
+    "verification_semantics": 20,
+    "traceability": 15,
+    "dataflow": 8,
+    "report_freshness": 10,
+    "engineering_safety": 5,
+    "recall_quality": 15,
+    "semantic_artifact_integrity": 15
+  },
+  "knowledge_maturity": {
+    "metric_kind": "unscored_semantic_maturity",
+    "total_units": 61,
+    "source_count_distribution": {
+      "missing_or_invalid": 25,
+      "single_source": 36
+    },
+    "confidence_distribution": {
+      "medium": 37,
+      "missing": 24
+    },
+    "consensus_distribution": {
+      "missing": 24,
+      "tentative": 37
+    },
+    "evidence_status_distribution": {
+      "externally_verified": 1,
+      "missing": 22,
+      "partially_verified": 2,
+      "source_backed": 36
+    },
+    "isolated_units": {
+      "count": 7,
+      "sample": [
+        "architectures/neolithic-dwelling.md",
+        "archives/book-of-the-dead.md",
+        "archives/cuneiform-tablet.md",
+        "archives/oracle-bone-inscriptions.md",
+        "polities/egyptian-dynasties.md",
+        "polities/persian-empire.md",
+        "polities/sumerian-city-states.md"
+      ]
+    },
+    "candidate_debt": {
+      "total": 1086,
+      "by_origin_type": {
+        "source": 1086
+      },
+      "by_candidate_type": {
+        "evidence": 183,
+        "unit": 903
+      },
+      "by_state": {
+        "candidate": 5,
+        "deferred": 1076,
+        "needs_evidence": 5
+      }
+    },
+    "candidate_inventory": {
+      "total": 1172,
+      "by_origin_type": {
+        "source": 1172
+      },
+      "by_candidate_type": {
+        "claim": 17,
+        "evidence": 183,
+        "hierarchy_change": 2,
+        "topic": 5,
+        "unit": 965
+      },
+      "by_state": {
+        "applied": 84,
+        "candidate": 5,
+        "deferred": 1076,
+        "needs_evidence": 5,
+        "no_delta": 1,
+        "rejected": 1
+      },
+      "by_lifecycle_class": {
+        "active": 1086,
+        "terminal": 86
+      }
+    },
+    "research_debt": {
+      "single_source_units": 36,
+      "tentative_units": 37,
+      "low_confidence_units": 0,
+      "candidates_needing_evidence": 5,
+      "units_missing_hierarchy_assignment": 20
+    }
+  },
+  "summary": {
+    "total_units": 61,
+    "type_coverage": "11/12",
+    "base_type_coverage": "11/12",
+    "structure_node_coverage": "4/4",
+    "deprecated_type_drift": 0,
+    "hierarchy_version": "v0.2.0"
+  },
+  "rule_authority": {
+    "agents_dir_exists": true,
+    "agents_settings_exists": true,
+    "codex_hooks_exists": true,
+    "claude_entry_exists": true,
+    "claude_settings_exists": true,
+    "claude_skill_adapters_exist": true,
+    "agent_guard_exists": true,
+    "adapter_issues": [],
+    "legacy_references": 0
+  },
+  "verification_semantic_issues": {
+    "l7_high_confidence": [],
+    "source_count_1_high_confidence": [],
+    "confirmed_without_external_or_multisource": [],
+    "body_status_frontmatter_conflict": [],
+    "identity_only_external_overreach": []
+  },
+  "written_back_field_missing": {
+    "confidence": [
+      "04-knowledge/units/persons/daniel-wilson.md",
+      "04-knowledge/units/persons/jurgensen-thomsen.md",
+      "04-knowledge/units/persons/tutankhamen.md",
+      "04-knowledge/units/places/mohenjo-daro.md",
+      "04-knowledge/units/polities/egyptian-dynasties.md",
+      "04-knowledge/units/polities/persian-empire.md",
+      "04-knowledge/units/polities/sumerian-city-states.md",
+      "04-knowledge/units/architectures/neolithic-dwelling.md",
+      "04-knowledge/units/publications/artificers-record.md",
+      "04-knowledge/units/publications/urban-pocket-parks-review-2023.md",
+      "04-knowledge/units/archives/book-of-the-dead.md",
+      "04-knowledge/units/archives/cuneiform-tablet.md",
+      "04-knowledge/units/archives/oracle-bone-inscriptions.md",
+      "04-knowledge/units/terms/micro-green-space.md",
+      "04-knowledge/units/terms/oldowan-culture.md",
+      "04-knowledge/units/terms/pocket-park.md",
+      "04-knowledge/units/terms/small-urban-garden.md",
+      "04-knowledge/units/terms/streetside-green-space.md",
+      "04-knowledge/units/terms/three-age-system.md",
+      "04-knowledge/units/procedures/faience-glazing-process.md",
+      "04-knowledge/units/procedures/levallois-technique.md",
+      "04-knowledge/units/procedures/phoenician-shipbuilding-method.md",
+      "04-knowledge/units/procedures/piece-mold-casting.md",
+      "04-knowledge/units/events/discovery-of-tutankhamen-tomb.md"
+    ],
+    "consensus": [
+      "04-knowledge/units/persons/daniel-wilson.md",
+      "04-knowledge/units/persons/jurgensen-thomsen.md",
+      "04-knowledge/units/persons/tutankhamen.md",
+      "04-knowledge/units/places/mohenjo-daro.md",
+      "04-knowledge/units/polities/egyptian-dynasties.md",
+      "04-knowledge/units/polities/persian-empire.md",
+      "04-knowledge/units/polities/sumerian-city-states.md",
+      "04-knowledge/units/architectures/neolithic-dwelling.md",
+      "04-knowledge/units/publications/artificers-record.md",
+      "04-knowledge/units/publications/urban-pocket-parks-review-2023.md",
+      "04-knowledge/units/archives/book-of-the-dead.md",
+      "04-knowledge/units/archives/cuneiform-tablet.md",
+      "04-knowledge/units/archives/oracle-bone-inscriptions.md",
+      "04-knowledge/units/terms/micro-green-space.md",
+      "04-knowledge/units/terms/oldowan-culture.md",
+      "04-knowledge/units/terms/pocket-park.md",
+      "04-knowledge/units/terms/small-urban-garden.md",
+      "04-knowledge/units/terms/streetside-green-space.md",
+      "04-knowledge/units/terms/three-age-system.md",
+      "04-knowledge/units/procedures/faience-glazing-process.md",
+      "04-knowledge/units/procedures/levallois-technique.md",
+      "04-knowledge/units/procedures/phoenician-shipbuilding-method.md",
+      "04-knowledge/units/procedures/piece-mold-casting.md",
+      "04-knowledge/units/events/discovery-of-tutankhamen-tomb.md"
+    ],
+    "updated": [
+      "04-knowledge/units/persons/daniel-wilson.md",
+      "04-knowledge/units/persons/jurgensen-thomsen.md",
+      "04-knowledge/units/persons/tutankhamen.md",
+      "04-knowledge/units/places/mohenjo-daro.md",
+      "04-knowledge/units/polities/egyptian-dynasties.md",
+      "04-knowledge/units/polities/persian-empire.md",
+      "04-knowledge/units/polities/sumerian-city-states.md",
+      "04-knowledge/units/architectures/neolithic-dwelling.md",
+      "04-knowledge/units/publications/artificers-record.md",
+      "04-knowledge/units/archives/book-of-the-dead.md",
+      "04-knowledge/units/archives/cuneiform-tablet.md",
+      "04-knowledge/units/archives/oracle-bone-inscriptions.md",
+      "04-knowledge/units/terms/micro-green-space.md",
+      "04-knowledge/units/terms/oldowan-culture.md",
+      "04-knowledge/units/terms/small-urban-garden.md",
+      "04-knowledge/units/terms/streetside-green-space.md",
+      "04-knowledge/units/terms/three-age-system.md",
+      "04-knowledge/units/procedures/faience-glazing-process.md",
+      "04-knowledge/units/procedures/levallois-technique.md",
+      "04-knowledge/units/procedures/phoenician-shipbuilding-method.md",
+      "04-knowledge/units/procedures/piece-mold-casting.md",
+      "04-knowledge/units/events/discovery-of-tutankhamen-tomb.md"
+    ],
+    "last_verified": [
+      "04-knowledge/units/persons/daniel-wilson.md",
+      "04-knowledge/units/persons/jurgensen-thomsen.md",
+      "04-knowledge/units/persons/tutankhamen.md",
+      "04-knowledge/units/places/mohenjo-daro.md",
+      "04-knowledge/units/polities/egyptian-dynasties.md",
+      "04-knowledge/units/polities/persian-empire.md",
+      "04-knowledge/units/polities/sumerian-city-states.md",
+      "04-knowledge/units/architectures/neolithic-dwelling.md",
+      "04-knowledge/units/publications/artificers-record.md",
+      "04-knowledge/units/archives/book-of-the-dead.md",
+      "04-knowledge/units/archives/cuneiform-tablet.md",
+      "04-knowledge/units/archives/oracle-bone-inscriptions.md",
+      "04-knowledge/units/terms/micro-green-space.md",
+      "04-knowledge/units/terms/oldowan-culture.md",
+      "04-knowledge/units/terms/small-urban-garden.md",
+      "04-knowledge/units/terms/streetside-green-space.md",
+      "04-knowledge/units/terms/three-age-system.md",
+      "04-knowledge/units/procedures/faience-glazing-process.md",
+      "04-knowledge/units/procedures/levallois-technique.md",
+      "04-knowledge/units/procedures/phoenician-shipbuilding-method.md",
+      "04-knowledge/units/procedures/piece-mold-casting.md",
+      "04-knowledge/units/events/discovery-of-tutankhamen-tomb.md"
+    ],
+    "version": [
+      "04-knowledge/units/persons/daniel-wilson.md",
+      "04-knowledge/units/persons/jurgensen-thomsen.md",
+      "04-knowledge/units/persons/tutankhamen.md",
+      "04-knowledge/units/places/mohenjo-daro.md",
+      "04-knowledge/units/polities/egyptian-dynasties.md",
+      "04-knowledge/units/polities/persian-empire.md",
+      "04-knowledge/units/polities/sumerian-city-states.md",
+      "04-knowledge/units/architectures/neolithic-dwelling.md",
+      "04-knowledge/units/publications/artificers-record.md",
+      "04-knowledge/units/archives/book-of-the-dead.md",
+      "04-knowledge/units/archives/cuneiform-tablet.md",
+      "04-knowledge/units/archives/oracle-bone-inscriptions.md",
+      "04-knowledge/units/terms/micro-green-space.md",
+      "04-knowledge/units/terms/oldowan-culture.md",
+      "04-knowledge/units/terms/small-urban-garden.md",
+      "04-knowledge/units/terms/streetside-green-space.md",
+      "04-knowledge/units/terms/three-age-system.md",
+      "04-knowledge/units/procedures/faience-glazing-process.md",
+      "04-knowledge/units/procedures/levallois-technique.md",
+      "04-knowledge/units/procedures/phoenician-shipbuilding-method.md",
+      "04-knowledge/units/procedures/piece-mold-casting.md",
+      "04-knowledge/units/events/discovery-of-tutankhamen-tomb.md"
+    ]
+  }
+}
+规则漂移: 0 (所有规则文档与磁盘一致)
+OK: 18 个 Skill（18 leaf, 0 router）均由磁盘契约确定
+warning: in the working copy of '.agents/settings.json', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '.agents/skills/06-growth/synthesize/references/work-package-contract.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '.agents/skills/08-inspection/inspector/references/index-layering-contract.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '.agents/skills/08-inspection/inspector/references/mainline-only-git-governance.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '.agents/skills/09-display/knowledge-graph/SKILL.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '.agents/skills/09-display/knowledge-graph/references/data-schema.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '01-domain/dimension-registry.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '01-domain/domain-registry.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '01-domain/taxonomy-registry.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '04-knowledge/quality/claim-registry.yml', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '05-outputs/output-registry.yml', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '06-runtime/governance/system-upgrade-log.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'AGENTS.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'README.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'scripts/audit_content_quality.py', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'scripts/audit_repo.py', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'scripts/audit_rule_drift.py', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'scripts/build_discovery_index.py', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'scripts/build_generated_projection_manifest.py', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'scripts/build_knowledge_graph_data.py', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'tests/test_agent_project_adapters.py', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'tests/test_audit_content_quality.py', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'tests/test_audit_rule_drift.py', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'tests/test_build_discovery_index.py', LF will be replaced by CRLF the next time Git touches it
+[1/16] build relation index
+[2/16] build relation candidates
+[3/16] build runtime index
+[4/16] build translation index
+[5/16] build knowledge graph data
+[6/16] build discovery index
+[7/16] export skill registry
+[8/16] write health and backlog
+[9/16] build output gallery and navigation
+[10/16] build generated projection manifest
+[11/16] audit content quality
+[12/16] audit relation consistency
+[13/16] audit repository
+[14/16] audit rule drift
+[15/16] validate skill registry
+[16/16] check whitespace
+sync closure passed

@@ -1,0 +1,20 @@
+{
+  "1": {
+    "candidate_id": "DH20261204-U-hvittrask",
+    "expected_state": "deferred",
+    "review_ref": "06-runtime/automation/2026-12-07-thin-context-upgrade/batch-middle-014-proposals.jsonl",
+    "record_key": "DH20261204-U-hvittrask"
+  },
+  "2": {
+    "candidate_id": "DH20261204-U-stile-liberty",
+    "expected_state": "deferred",
+    "review_ref": "06-runtime/automation/2026-12-07-thin-context-upgrade/batch-middle-014-proposals.jsonl",
+    "record_key": "DH20261204-U-stile-liberty"
+  },
+  "3": {
+    "candidate_id": "DH20261204-U-carlo-bugatti",
+    "expected_state": "deferred",
+    "review_ref": "06-runtime/automation/2026-12-07-thin-context-upgrade/batch-middle-014-proposals.jsonl",
+    "record_key": "DH20261204-U-carlo-bugatti"
+  }
+}

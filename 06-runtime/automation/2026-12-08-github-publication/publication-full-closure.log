@@ -1,0 +1,627 @@
+build_relation_index.py v2.1
+  关系总数: 1422
+  来源: explicit=72 inferred_by_rule=1350 migrated_from_related=0
+  双向补全: 4
+  类型覆盖: 11/75
+  written: F:\知识蒸馏系统\my-agent\04-knowledge\quality\relation-index.yml
+plan_relation_candidates.py v2.3
+  已排除正式 relation pairs: 1384
+  已排除 weak_associations pairs: 0
+  候选关系总数: 0
+  [DRY RUN]
+wrote=F:\知识蒸馏系统\my-agent\06-runtime\automation\index.md
+  written: F:\知识蒸馏系统\my-agent\04-knowledge\quality\translation-index.yml (770 entries)
+Generated F:\知识蒸馏系统\my-agent\05-outputs\knowledge-graph-data.json and F:\知识蒸馏系统\my-agent\05-outputs\knowledge-graph-data.js: 868 nodes, 8 links
+  architecture: 29
+  archive: 9
+  event: 21
+  family: 0
+  institution: 111
+  person: 315
+  place: 2
+  polity: 3
+  procedure: 34
+  publication: 109
+  term: 92
+  work: 143
+{"total": 1227, "by_origin_type": {"source": 1227}, "by_candidate_type": {"claim": 17, "evidence": 238, "hierarchy_change": 2, "topic": 5, "unit": 965}, "by_state": {"applied": 939, "candidate": 5, "deferred": 178, "needs_evidence": 82, "no_delta": 11, "rejected": 12}, "by_lifecycle_class": {"active": 265, "terminal": 962}}
+Exported registry to F:\知识蒸馏系统\my-agent\06-runtime\state\skill-registry.json
+content_quality_findings=147
+wrote=F:\知识蒸馏系统\my-agent\06-runtime\state\current-health.json
+structural_health=108
+wrote=F:\知识蒸馏系统\my-agent\06-runtime\governance\governance-backlog.md
+system_p0=1
+system_p1=1
+system_p2=1
+research_debt=4
+candidate_opportunities=2
+written=05-outputs/index/output-gallery.md outputs=2
+written=05-outputs/index/index.md health_snapshot=synchronized
+wrote=F:\知识蒸馏系统\my-agent\06-runtime\state\generated-projections-manifest.json
+审查范围: 868 个知识元
+
+============================================================
+ 内容质量全量审查报告
+ 审查范围: 868 个知识元 | 总发现: 147
+============================================================
+
+边界: 仅检查可机械判定的结构、编码、占位、链接和状态一致性；不评估语义细节密度、事实充分性或知识价值。
+
+
+## frontmatter 空字段 (143 项)
+  - [04-knowledge/units/works/acanthus-wallpaper.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/aeg-electric-kettle.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/aeolipile.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/african-headrest.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/albarello.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/apolinere-enameled.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/arrow-collar-man.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/asante-goldweights.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/asipim.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/auriol-type.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/aztec-sun-stone.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/baskerville-type.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/behrens-schrift.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/benz-patent-motorwagen.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/bibendum.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/billy-tea-trademark.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/birchbark-canoe.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/boomerang.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/breguet-14.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/brownie-camera.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/bugatti-type-13.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/calaveras-del-monton.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/caravel.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/carrack.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/cassone.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/cellini-salt-cellar.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/chinese-junk.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/cizhou-ceramic-pillow.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/clermont-steamboat.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/columbia-electric-car.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/coolgardie-safe.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/cotton-gin.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/crosby-garrett-helmet.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/cymric.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/daydreamer-chair.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/de-havilland-dh4.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/delftsche-slaolie-poster.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/didot-greek-type.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/ding-ware.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/dragonfly-lamp.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/dresser-electroplated-tea-service.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/dunedin-refrigerated-ship.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/eckmann-type.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/ericsson-telephone.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/fell-types.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/fluyt.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/folding-chair-type.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/ford-model-t.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/fordson-model-f.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/franklin-gothic.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/fruit-dish-and-glass.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/furphy-water-cart.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/gibson-girl.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/golden-type.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/gundestrup-cauldron.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/heavy-wheeled-plough.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/horse-collar.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/i-want-you-for-us-army.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/indian-third-class-double-deck-carriage.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/indo-european-furniture.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/inkunabula-type.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/iznik-ceramics.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/jasperware.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/jinrikisha.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/johnston-railway-type.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/join-or-die.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/kaiser-wilhelm-der-grosse.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/kanban.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/karl-arnold-chair-cartoon.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/kayak.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/klismos.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/kylix.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/la-dame-camelias-poster.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/lait-pur-sterilise-poster.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/levha.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/lhooq.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/li-yu-warming-chair.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/little-wanzer.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/london-underground-roundel.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/malling-hansen-writing-ball.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/mark-i-tank.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/maschinenmobel.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/maya-polychrome-vase.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/mechanical-clock.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/mellins-food-shakuntala-poster.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/moche-portrait-vessel.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/moulin-rouge-poster-1891.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/murano-glass.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/nargile.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/nok-terracotta.md] frontmatter 字段为空: sub_type
+总发现: 147
+
+  - [04-knowledge/units/works/officials-hat-chair.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/olivetti-m1.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/ottoman-brazier.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/paccha.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/paddle-wheel-ship.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/pears-bubbles-advertisement.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/pneumatic-bicycle-tyre.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/portland-vase.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/poulain-siam-trade-card.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/prasident-automobile.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/priester-match-poster.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/queens-ware.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/quipu.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/r80-airship.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/rajah-poster.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/raku-ware.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/red-seal-ship.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/remington-no2-typewriter.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/ridley-stripper.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/rolls-royce-silver-ghost.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/romain-du-roi.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/rover-safety-bicycle.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/rowntree-cocoa-poster.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/samovar.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/sella-curulis.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/sitzmaschine.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/snail-room.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/spectacles.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/spinning-jenny.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/still-life-with-chair-caning.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/stump-jump-plough.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/sunshine-harvester.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/sussex-chair.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/terracotta-army.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/thonet-chair-14.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/trellis-wallpaper.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/trireme.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/tropon-poster.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/tudric.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/umiak.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/un-coup-de-des.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/urpu.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/vargueno.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/verrocchio-bronze-candelabrum.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/wang-zhen-typecase.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/warrens-blacking-advertisement.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/weiss-fraktur.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/windsor-chair.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/wolseley-shearing-machine.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/woman-in-white-poster.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/wood-type.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/wright-flyer.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/zapotec-funerary-urn.md] frontmatter 字段为空: sub_type
+
+## title 格式问题 (4 项)
+  - [04-knowledge/units/publications/typo-newspaper.md] title 未统一为中英双语: 《Typo》
+  - [04-knowledge/units/works/cymric.md] title 含中英文但不符合“中文（English）”格式: Cymric金银器系列
+  - [04-knowledge/units/works/lhooq.md] title 未统一为中英双语: L.H.O.O.Q.（L.H.O.O.Q.）
+  - [04-knowledge/units/works/tudric.md] title 含中英文但不符合“中文（English）”格式: Tudric白镴器系列
+audit_relation_consistency.py
+  broken target: 0
+  invalid relation_type: 0
+  missing inverse: 0
+  weak evidence: 0
+  unbaselined generic evidence-backed: 0
+  isolated units (0 relations): 146
+  isolated preview rows: 100
+  over-connected (>50): 8
+{
+  "structural_health": {
+    "score_kind": "structural_contract_health",
+    "max_score": 130,
+    "total": 108,
+    "rule_authority": 20,
+    "frontmatter": 0,
+    "verification_semantics": 20,
+    "traceability": 15,
+    "dataflow": 8,
+    "report_freshness": 10,
+    "engineering_safety": 5,
+    "recall_quality": 15,
+    "semantic_artifact_integrity": 15
+  },
+  "knowledge_maturity": {
+    "metric_kind": "unscored_semantic_maturity",
+    "total_units": 868,
+    "source_count_distribution": {
+      "missing_or_invalid": 25,
+      "multi_source": 47,
+      "single_source": 796
+    },
+    "confidence_distribution": {
+      "medium": 844,
+      "missing": 24
+    },
+    "consensus_distribution": {
+      "missing": 24,
+      "tentative": 844
+    },
+    "evidence_status_distribution": {
+      "externally_verified": 1,
+      "missing": 22,
+      "partially_verified": 43,
+      "source_backed": 802
+    },
+    "isolated_units": {
+      "count": 187,
+      "sample": [
+        "architectures/aeg-turbine-factory.md",
+        "architectures/atelier-elvira.md",
+        "architectures/beurs-van-berlage.md",
+        "architectures/bloemenwerf.md",
+        "architectures/bruno-taut-glass-pavilion.md",
+        "architectures/crystal-palace.md",
+        "architectures/eiffel-tower.md",
+        "architectures/galerie-des-machines-1889.md",
+        "architectures/great-mosque-of-kairouan.md",
+        "architectures/gwalior-gateway.md",
+        "architectures/hill-house.md",
+        "architectures/hotel-tassel.md",
+        "architectures/hvittrask.md",
+        "architectures/igloo.md",
+        "architectures/maison-cubiste.md",
+        "architectures/morris-green-dining-room.md",
+        "architectures/neolithic-dwelling.md",
+        "architectures/palace-of-westminster.md",
+        "architectures/palais-stoclet.md",
+        "architectures/paris-metro-entrances.md",
+        "architectures/park-guell.md",
+        "architectures/peacock-room.md",
+        "architectures/purkersdorf-sanatorium.md",
+        "architectures/red-house.md",
+        "architectures/sagrada-familia.md"
+      ]
+    },
+    "candidate_debt": {
+      "total": 265,
+      "by_origin_type": {
+        "source": 265
+      },
+      "by_candidate_type": {
+        "evidence": 183,
+        "unit": 82
+      },
+      "by_state": {
+        "candidate": 5,
+        "deferred": 178,
+        "needs_evidence": 82
+      }
+    },
+    "candidate_inventory": {
+      "total": 1227,
+      "by_origin_type": {
+        "source": 1227
+      },
+      "by_candidate_type": {
+        "claim": 17,
+        "evidence": 238,
+        "hierarchy_change": 2,
+        "topic": 5,
+        "unit": 965
+      },
+      "by_state": {
+        "applied": 939,
+        "candidate": 5,
+        "deferred": 178,
+        "needs_evidence": 82,
+        "no_delta": 11,
+        "rejected": 12
+      },
+      "by_lifecycle_class": {
+        "active": 265,
+        "terminal": 962
+      }
+    },
+    "research_debt": {
+      "single_source_units": 796,
+      "tentative_units": 844,
+      "low_confidence_units": 0,
+      "candidates_needing_evidence": 82,
+      "units_missing_hierarchy_assignment": 171
+    }
+  },
+  "summary": {
+    "total_units": 868,
+    "type_coverage": "11/12",
+    "base_type_coverage": "11/12",
+    "structure_node_coverage": "4/4",
+    "deprecated_type_drift": 0,
+    "hierarchy_version": "v0.2.0"
+  },
+  "rule_authority": {
+    "agents_dir_exists": true,
+    "agents_settings_exists": true,
+    "codex_hooks_exists": true,
+    "claude_entry_exists": true,
+    "claude_settings_exists": true,
+    "claude_skill_adapters_exist": true,
+    "agent_guard_exists": true,
+    "adapter_issues": [],
+    "legacy_references": 0
+  },
+  "verification_semantic_issues": {
+    "l7_high_confidence": [],
+    "source_count_1_high_confidence": [],
+    "confirmed_without_external_or_multisource": [],
+    "body_status_frontmatter_conflict": [],
+    "identity_only_external_overreach": []
+  },
+  "written_back_field_missing": {
+    "confidence": [
+      "04-knowledge/units/persons/daniel-wilson.md",
+      "04-knowledge/units/persons/jurgensen-thomsen.md",
+      "04-knowledge/units/persons/tutankhamen.md",
+      "04-knowledge/units/places/mohenjo-daro.md",
+      "04-knowledge/units/polities/egyptian-dynasties.md",
+      "04-knowledge/units/polities/persian-empire.md",
+      "04-knowledge/units/polities/sumerian-city-states.md",
+      "04-knowledge/units/architectures/neolithic-dwelling.md",
+      "04-knowledge/units/publications/artificers-record.md",
+      "04-knowledge/units/publications/urban-pocket-parks-review-2023.md",
+      "04-knowledge/units/archives/book-of-the-dead.md",
+      "04-knowledge/units/archives/cuneiform-tablet.md",
+      "04-knowledge/units/archives/oracle-bone-inscriptions.md",
+      "04-knowledge/units/terms/micro-green-space.md",
+      "04-knowledge/units/terms/oldowan-culture.md",
+      "04-knowledge/units/terms/pocket-park.md",
+      "04-knowledge/units/terms/small-urban-garden.md",
+      "04-knowledge/units/terms/streetside-green-space.md",
+      "04-knowledge/units/terms/three-age-system.md",
+      "04-knowledge/units/procedures/faience-glazing-process.md",
+      "04-knowledge/units/procedures/levallois-technique.md",
+      "04-knowledge/units/procedures/phoenician-shipbuilding-method.md",
+      "04-knowledge/units/procedures/piece-mold-casting.md",
+      "04-knowledge/units/events/discovery-of-tutankhamen-tomb.md"
+    ],
+    "consensus": [
+      "04-knowledge/units/persons/daniel-wilson.md",
+      "04-knowledge/units/persons/jurgensen-thomsen.md",
+      "04-knowledge/units/persons/tutankhamen.md",
+      "04-knowledge/units/places/mohenjo-daro.md",
+      "04-knowledge/units/polities/egyptian-dynasties.md",
+      "04-knowledge/units/polities/persian-empire.md",
+      "04-knowledge/units/polities/sumerian-city-states.md",
+      "04-knowledge/units/architectures/neolithic-dwelling.md",
+      "04-knowledge/units/publications/artificers-record.md",
+      "04-knowledge/units/publications/urban-pocket-parks-review-2023.md",
+      "04-knowledge/units/archives/book-of-the-dead.md",
+      "04-knowledge/units/archives/cuneiform-tablet.md",
+      "04-knowledge/units/archives/oracle-bone-inscriptions.md",
+      "04-knowledge/units/terms/micro-green-space.md",
+      "04-knowledge/units/terms/oldowan-culture.md",
+      "04-knowledge/units/terms/pocket-park.md",
+      "04-knowledge/units/terms/small-urban-garden.md",
+      "04-knowledge/units/terms/streetside-green-space.md",
+      "04-knowledge/units/terms/three-age-system.md",
+      "04-knowledge/units/procedures/faience-glazing-process.md",
+      "04-knowledge/units/procedures/levallois-technique.md",
+      "04-knowledge/units/procedures/phoenician-shipbuilding-method.md",
+      "04-knowledge/units/procedures/piece-mold-casting.md",
+      "04-knowledge/units/events/discovery-of-tutankhamen-tomb.md"
+    ],
+    "updated": [
+      "04-knowledge/units/persons/daniel-wilson.md",
+      "04-knowledge/units/persons/jurgensen-thomsen.md",
+      "04-knowledge/units/persons/tutankhamen.md",
+      "04-knowledge/units/places/mohenjo-daro.md",
+      "04-knowledge/units/polities/egyptian-dynasties.md",
+      "04-knowledge/units/polities/persian-empire.md",
+      "04-knowledge/units/polities/sumerian-city-states.md",
+      "04-knowledge/units/architectures/neolithic-dwelling.md",
+      "04-knowledge/units/publications/artificers-record.md",
+      "04-knowledge/units/archives/book-of-the-dead.md",
+      "04-knowledge/units/archives/cuneiform-tablet.md",
+      "04-knowledge/units/archives/oracle-bone-inscriptions.md",
+      "04-knowledge/units/terms/micro-green-space.md",
+      "04-knowledge/units/terms/oldowan-culture.md",
+      "04-knowledge/units/terms/small-urban-garden.md",
+      "04-knowledge/units/terms/streetside-green-space.md",
+      "04-knowledge/units/terms/three-age-system.md",
+      "04-knowledge/units/procedures/faience-glazing-process.md",
+      "04-knowledge/units/procedures/levallois-technique.md",
+      "04-knowledge/units/procedures/phoenician-shipbuilding-method.md",
+      "04-knowledge/units/procedures/piece-mold-casting.md",
+      "04-knowledge/units/events/discovery-of-tutankhamen-tomb.md"
+    ],
+    "last_verified": [
+      "04-knowledge/units/persons/daniel-wilson.md",
+      "04-knowledge/units/persons/jurgensen-thomsen.md",
+      "04-knowledge/units/persons/tutankhamen.md",
+      "04-knowledge/units/places/mohenjo-daro.md",
+      "04-knowledge/units/polities/egyptian-dynasties.md",
+      "04-knowledge/units/polities/persian-empire.md",
+      "04-knowledge/units/polities/sumerian-city-states.md",
+      "04-knowledge/units/architectures/neolithic-dwelling.md",
+      "04-knowledge/units/publications/artificers-record.md",
+      "04-knowledge/units/archives/book-of-the-dead.md",
+      "04-knowledge/units/archives/cuneiform-tablet.md",
+      "04-knowledge/units/archives/oracle-bone-inscriptions.md",
+      "04-knowledge/units/terms/micro-green-space.md",
+      "04-knowledge/units/terms/oldowan-culture.md",
+      "04-knowledge/units/terms/small-urban-garden.md",
+      "04-knowledge/units/terms/streetside-green-space.md",
+      "04-knowledge/units/terms/three-age-system.md",
+      "04-knowledge/units/procedures/faience-glazing-process.md",
+      "04-knowledge/units/procedures/levallois-technique.md",
+      "04-knowledge/units/procedures/phoenician-shipbuilding-method.md",
+      "04-knowledge/units/procedures/piece-mold-casting.md",
+      "04-knowledge/units/events/discovery-of-tutankhamen-tomb.md"
+    ],
+    "version": [
+      "04-knowledge/units/persons/daniel-wilson.md",
+      "04-knowledge/units/persons/jurgensen-thomsen.md",
+      "04-knowledge/units/persons/tutankhamen.md",
+      "04-knowledge/units/places/mohenjo-daro.md",
+      "04-knowledge/units/polities/egyptian-dynasties.md",
+      "04-knowledge/units/polities/persian-empire.md",
+      "04-knowledge/units/polities/sumerian-city-states.md",
+      "04-knowledge/units/architectures/neolithic-dwelling.md",
+      "04-knowledge/units/publications/artificers-record.md",
+      "04-knowledge/units/archives/book-of-the-dead.md",
+      "04-knowledge/units/archives/cuneiform-tablet.md",
+      "04-knowledge/units/archives/oracle-bone-inscriptions.md",
+      "04-knowledge/units/terms/micro-green-space.md",
+      "04-knowledge/units/terms/oldowan-culture.md",
+      "04-knowledge/units/terms/small-urban-garden.md",
+      "04-knowledge/units/terms/streetside-green-space.md",
+      "04-knowledge/units/terms/three-age-system.md",
+      "04-knowledge/units/procedures/faience-glazing-process.md",
+      "04-knowledge/units/procedures/levallois-technique.md",
+      "04-knowledge/units/procedures/phoenician-shipbuilding-method.md",
+      "04-knowledge/units/procedures/piece-mold-casting.md",
+      "04-knowledge/units/events/discovery-of-tutankhamen-tomb.md"
+    ]
+  }
+}
+规则漂移: 0 (所有规则文档与磁盘一致)
+OK: 18 个 Skill（18 leaf, 0 router）均由磁盘契约确定
+warning: in the working copy of '.agents/skills/08-inspection/inspector/references/index-layering-contract.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '.agents/skills/08-inspection/inspector/references/mainline-only-git-governance.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '.agents/skills/09-display/knowledge-graph/SKILL.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '.agents/skills/09-display/knowledge-graph/references/data-schema.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '01-domain/dimension-registry.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '01-domain/domain-registry.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '01-domain/taxonomy-registry.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '04-knowledge/quality/claim-registry.yml', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '05-outputs/output-registry.yml', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '06-runtime/governance/system-upgrade-log.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'README.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'scripts/audit_content_quality.py', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'scripts/audit_repo.py', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'scripts/audit_rule_drift.py', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'scripts/build_discovery_index.py', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'scripts/build_generated_projection_manifest.py', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'scripts/build_knowledge_graph_data.py', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'tests/test_agent_project_adapters.py', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'tests/test_audit_content_quality.py', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'tests/test_audit_rule_drift.py', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'tests/test_build_discovery_index.py', LF will be replaced by CRLF the next time Git touches it
+{
+  "summary": {
+    "total_checks": 18,
+    "pass": 18,
+    "fail": 0,
+    "behavioral_ready": true
+  },
+  "checks": [
+    {
+      "check": "required upgrade contracts",
+      "status": "pass",
+      "detail": "all current contracts exist"
+    },
+    {
+      "check": "event routing replaces fixed pipeline",
+      "status": "pass",
+      "detail": "router defines loops and event routes without fixed stage numbering"
+    },
+    {
+      "check": "new processing uses the compact profile",
+      "status": "pass",
+      "detail": "new sources use five compact artifacts; legacy packages are history only"
+    },
+    {
+      "check": "duplicate and conflict screening is signal-routed",
+      "status": "pass",
+      "detail": "every source candidate is screened; full reconcile runs only on conflict signals"
+    },
+    {
+      "check": "hierarchy roles and attachment debt are explicit",
+      "status": "pass",
+      "detail": "domain, dimension, theme, topic and KU roles are distinct; Cluster is discovery-only; missing attachment is measured"
+    },
+    {
+      "check": "skill names are unique",
+      "status": "pass",
+      "detail": "18 declared names are unique"
+    },
+    {
+      "check": "skill roles match the lean architecture",
+      "status": "pass",
+      "detail": "18 active skills are classified as independent leaf workflows"
+    },
+    {
+      "check": "Codex and Claude use thin project adapters",
+      "status": "pass",
+      "detail": "both clients share AGENTS and the executable guard without duplicating semantic rules"
+    },
+    {
+      "check": "repository has one active skill root",
+      "status": "pass",
+      "detail": ".agents/skills is the only repository Skill root"
+    },
+    {
+      "check": "navigation categories are not runnable skills",
+      "status": "pass",
+      "detail": "quality, growth and output are README navigation categories"
+    },
+    {
+      "check": "retired skill semantics stay absent",
+      "status": "pass",
+      "detail": "fixed loops, implicit enrich and count-based promotion are absent"
+    },
+    {
+      "check": "skill registry fails closed",
+      "status": "pass",
+      "detail": "registry returns non-zero when issues exist"
+    },
+    {
+      "check": "generated refresh is explicit",
+      "status": "pass",
+      "detail": "default closure is read-only; generated refresh is opt-in"
+    },
+    {
+      "check": "batch runner cannot perform git closeout",
+      "status": "pass",
+      "detail": "runner has no git add/commit/push executor"
+    },
+    {
+      "check": "verification state is batch-local",
+      "status": "pass",
+      "detail": "verify apply fingerprints batch input, commits atomically and uses only batch-local state"
+    },
+    {
+      "check": "candidate and file-back contract is traceable",
+      "status": "pass",
+      "detail": "unified candidate envelope and honest file-back state are present"
+    },
+    {
+      "check": "relation discovery excludes formal pairs",
+      "status": "pass",
+      "detail": "relation candidates use the unified envelope and exclude already-formal pairs"
+    },
+    {
+      "check": "entrypoint versions agree",
+      "status": "pass",
+      "detail": "version 1.1.0 is consistent"
+    }
+  ]
+}
+........................................................ [ 19%]
+........................................................................ [ 44%]
+........................................................................ [ 69%]
+................................................................... [ 93%]
+...................                                                      [100%]
+286 passed, 21 subtests passed in 18.88s
+[1/18] build relation index
+[2/18] build relation candidates
+[3/18] build runtime index
+[4/18] build translation index
+[5/18] build knowledge graph data
+[6/18] build discovery index
+[7/18] export skill registry
+[8/18] write health and backlog
+[9/18] build output gallery and navigation
+[10/18] build generated projection manifest
+[11/18] audit content quality
+[12/18] audit relation consistency
+[13/18] audit repository
+[14/18] audit rule drift
+[15/18] validate skill registry
+[16/18] check whitespace
+[17/18] audit system upgrade chain
+[18/18] run tests
+sync closure passed

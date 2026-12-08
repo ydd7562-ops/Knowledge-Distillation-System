@@ -1,0 +1,31 @@
+{
+  "reviewed_at": "2026-12-05T20:05:06.761428+08:00",
+  "records": [
+    {
+      "candidate_id": "DH20261204-Q-C05-B14",
+      "resolution": "同一Met URL在267行粘连重复。只保留为同一未读书目线索，不产生第二来源绑定；原始文本不改。",
+      "source_locations": [
+        "ch05:267"
+      ],
+      "external_historical_claims_verified": false
+    },
+    {
+      "candidate_id": "DH20261204-Q-C17-B19",
+      "resolution": "此项是来源计数治理要求，现有卡的sources实际绑定与source_count一致，章节参考书目未转为已读独立来源。治理检查已满足，无须作为未证历史命题无限延期。",
+      "source_locations": [
+        "ch17:633-827"
+      ],
+      "external_historical_claims_verified": false
+    },
+    {
+      "candidate_id": "DH20261204-Q-C18-B06",
+      "resolution": "实际比对第189行末“更”和372行首“美丽”，确认导出排版打断的同句续接。仅建立阅读连续性，不重译引语或外证宣言全文。",
+      "source_locations": [
+        "ch18:189",
+        "ch18:372"
+      ],
+      "external_historical_claims_verified": false
+    }
+  ],
+  "boundary": "解决具体数据处理/治理问题，不声称恢复原始页面或验证全部书目。"
+}

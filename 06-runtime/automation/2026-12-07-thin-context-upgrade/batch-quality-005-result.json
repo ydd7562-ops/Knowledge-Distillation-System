@@ -1,0 +1,9 @@
+{
+  "combined_semantic_bytes": 1661,
+  "actual_total_semantic_input_le_3kb": true,
+  "decision_count": 10,
+  "verdicts": {
+    "deferred": 10
+  },
+  "partial_proof_only": "Nueva Coronica手稿身份不覆盖整块所有原图/术语，不关闭C07-B03。"
+}

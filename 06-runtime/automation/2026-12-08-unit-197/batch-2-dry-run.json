@@ -1,0 +1,13 @@
+{
+  "batch": 2,
+  "processed": 50,
+  "creates": 27,
+  "deferred": 23,
+  "duplicate_hits": 0,
+  "plan_sha256": "83123e492483463bbb52015d2dcbf1e0f8ac0cfc116f7d931dc133e19d149624",
+  "diff_sha256": "30f24a712170166d82ad94d55df361bb2034157de09d9c8cb280aea5a95ab414",
+  "expected_absent": true,
+  "source_hashes": {
+    "F:\\知识蒸馏系统\\my-agent\\02-sources\\2026-unknown-world-design-history-ch03-ch19\\第13章美国.md": "a4368d45357f7dd6e8fd6bf924e7eab1f5f99f07a9762057bc813da54e31cb22"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "guard": "large whole-file CLI deny tested; allows silent",
+  "slice": "line union, IDs intersection, UTF8 budget, TRUNCATED tested",
+  "tests": "21 targeted passed; tests/test_read_slice.py tests/test_agent_guard.py tests/test_run_sync_closure.py",
+  "real_50_item_batch": "batch-004",
+  "card_bytes": 1931,
+  "additional_semantic_bytes": 525,
+  "tool_wrapper_reserve_bytes": 256,
+  "combined_upper_bound_bytes": 2712,
+  "decisions": 50,
+  "handoff_lines": 12,
+  "full_closure_runs": 0,
+  "limitations": [
+    "客户端无主动压缩API；压缩触发与恢复实测尚未满足",
+    "若额外语义输入超预算，该批不能复用为合格验收；late003已退回重裁",
+    "Hook客户端信任/启用状态未由配置存在证明"
+  ],
+  "latest_targeted_tests": "22 passed: test_read_slice + test_agent_guard + test_run_sync_closure"
+}

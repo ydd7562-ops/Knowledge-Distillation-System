@@ -1,0 +1,3 @@
+{"id":"13","verdict":"rejected","reason":"跨建筑产品平面的召回聚合标签，非独立命名流程；内容回归人物及具体项目","refs":["batch-late-003-r05-input.json#13","DH-C17-B06"]}
+{"id":"14","verdict":"approved","reason":"明确工业建筑独立；非居住用途选architecture/other，不独归艺术家结构设计","refs":["batch-late-003-r05-input.json#14","DH-C17-B06"]}
+{"id":"15","verdict":"deferred","reason":"公司字样与铅字字体家族身份未绑定，年代和版本需对象记录后再建work","refs":["batch-late-003-r05-input.json#15","DH-C17-B06"]}

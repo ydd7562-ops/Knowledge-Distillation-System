@@ -1,0 +1,1 @@
+{"id":"1","verdict":"approved","reason":"已精确定位MD462的控制标记并视觉对照PDF p26图6.10右页：该处为历史印刷文字，模型标记属转换污染；损坏OCR不作原文释读，保留为惰性图像，完整finding处理。","refs":["batch-quality-012-md-slice.txt","batch-quality-012-marker-context.json","batch-quality-012-evidence.json","batch-quality-012-tory-right-crop.png"]}

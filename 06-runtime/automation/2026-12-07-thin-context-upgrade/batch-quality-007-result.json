@@ -1,0 +1,20 @@
+{
+  "decision_count": 1,
+  "verdicts": {
+    "approved": 1
+  },
+  "candidate_id": "DH20261204-Q-C03-B13",
+  "text_semantic_input_bytes": 1215,
+  "generated_evidence_bytes": 991,
+  "text_artifacts_sum": 2206,
+  "image_inputs": 2,
+  "image_budget_separate": true,
+  "actual_total_input_le_3kb_including_images": false,
+  "boundary": "图像另计，不能将文本<3KB称整个多模态输入<=3KB；本批非严格纯文本验收样本。",
+  "not_changed": [
+    "02-sources",
+    "历史MD",
+    "KU",
+    "候选账本"
+  ]
+}

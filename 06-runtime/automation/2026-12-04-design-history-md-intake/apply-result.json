@@ -1,0 +1,368 @@
+{
+  "status": "applied",
+  "applied_at": "2026-12-04T19:18:48.033726+08:00",
+  "unit_creates": 36,
+  "hierarchy_and_navigation_files": 15,
+  "results": [
+    {
+      "target": "04-knowledge/units/works/klismos.md",
+      "sha256": "sha256:0ce36883f88d40bea6cb64f8d3fc36ab73748c299c26a4ed6b30b6a02f41978a",
+      "action": "create_unit",
+      "candidate_id": "DH20261204-U-klismos",
+      "status": "applied"
+    },
+    {
+      "target": "04-knowledge/units/institutions/craft-guild.md",
+      "sha256": "sha256:9de0fd04619cacdffceabad2a033b67b5aebba3d7bb3d258bfde360aee2de1a2",
+      "action": "create_unit",
+      "candidate_id": "DH20261204-U-craft-guild",
+      "status": "applied"
+    },
+    {
+      "target": "04-knowledge/units/terms/carolingian-minuscule.md",
+      "sha256": "sha256:5d002d30d784e110cd97b18a70b7c94c6deb1c1b35e16f2f830b33422b9378e2",
+      "action": "create_unit",
+      "candidate_id": "DH20261204-U-carolingian-minuscule",
+      "status": "applied"
+    },
+    {
+      "target": "04-knowledge/units/works/terracotta-army.md",
+      "sha256": "sha256:bd840ad2d9ced42a22406cfc7b2aeaf7dc0a84cd258fb14607273905297d3288",
+      "action": "create_unit",
+      "candidate_id": "DH20261204-U-terracotta-army",
+      "status": "applied"
+    },
+    {
+      "target": "04-knowledge/units/procedures/woodblock-printing.md",
+      "sha256": "sha256:6e81ddedb1751c5b45042c430f57280d1d5821be4fd0db56dc1817c26fa1bcf8",
+      "action": "create_unit",
+      "candidate_id": "DH20261204-U-woodblock-printing",
+      "status": "applied"
+    },
+    {
+      "target": "04-knowledge/units/terms/disegno.md",
+      "sha256": "sha256:428f499f13fb6f6e2bdb22ea685fe426e65418015402d05b4e7bee3b9a31880b",
+      "action": "create_unit",
+      "candidate_id": "DH20261204-U-disegno",
+      "status": "applied"
+    },
+    {
+      "target": "04-knowledge/units/procedures/gutenberg-printing-system.md",
+      "sha256": "sha256:ac6c56be9b8d47358df6c61cf784df7e5c54ed47e9cf7f14bdad5afab746bcdc",
+      "action": "create_unit",
+      "candidate_id": "DH20261204-U-gutenberg-printing-system",
+      "status": "applied"
+    },
+    {
+      "target": "04-knowledge/units/works/birchbark-canoe.md",
+      "sha256": "sha256:e2fc8e55c928c9634d89e728fa0dd77d5e06e88f3a4569867dce2eb558895216",
+      "action": "create_unit",
+      "candidate_id": "DH20261204-U-birchbark-canoe",
+      "status": "applied"
+    },
+    {
+      "target": "04-knowledge/units/works/windsor-chair.md",
+      "sha256": "sha256:4e023e87427ff137579564382edfbe3baa65d6e5a828048d7b0e63ed0328c720",
+      "action": "create_unit",
+      "candidate_id": "DH20261204-U-windsor-chair",
+      "status": "applied"
+    },
+    {
+      "target": "04-knowledge/units/persons/josiah-wedgwood.md",
+      "sha256": "sha256:dae2ed81833a6db7a7f5844a8a43883fc89f33e9f4e45fd48ec892737c409da3",
+      "action": "create_unit",
+      "candidate_id": "DH20261204-U-josiah-wedgwood",
+      "status": "applied"
+    },
+    {
+      "target": "04-knowledge/units/persons/john-baskerville.md",
+      "sha256": "sha256:c937d5a0931d65f1f8554579966149ad953b9f65bae00ef2c5d62f9b0261fff8",
+      "action": "create_unit",
+      "candidate_id": "DH20261204-U-john-baskerville",
+      "status": "applied"
+    },
+    {
+      "target": "04-knowledge/units/persons/william-playfair.md",
+      "sha256": "sha256:555442dd2be49c2b15d2c8c43f3f562260df79176e6fa542fd3c524537f87079",
+      "action": "create_unit",
+      "candidate_id": "DH20261204-U-william-playfair",
+      "status": "applied"
+    },
+    {
+      "target": "04-knowledge/units/events/great-exhibition-1851.md",
+      "sha256": "sha256:2f987f4edc64e4f9d4231e02cfefc1dcd106a6904d9584617e2c360cb5bbbc5f",
+      "action": "create_unit",
+      "candidate_id": "DH20261204-U-great-exhibition-1851",
+      "status": "applied"
+    },
+    {
+      "target": "04-knowledge/units/publications/grammar-of-ornament.md",
+      "sha256": "sha256:69abd419a8d3777e88ed08a952364fe8d30d4acb1855d4f32884ad702b869e13",
+      "action": "create_unit",
+      "candidate_id": "DH20261204-U-grammar-of-ornament",
+      "status": "applied"
+    },
+    {
+      "target": "04-knowledge/units/events/arts-and-crafts-movement.md",
+      "sha256": "sha256:6ca69c9ad8ba546d7cf5cbe5c22c49b6d53498798ae8c9d14344e5b02ecbe50f",
+      "action": "create_unit",
+      "candidate_id": "DH20261204-U-arts-and-crafts-movement",
+      "status": "applied"
+    },
+    {
+      "target": "04-knowledge/units/persons/william-morris.md",
+      "sha256": "sha256:9a09dc14a9ee66a6224b77e2c3fc5c402469ef9ac3fbde9e0b31559e0a1c9326",
+      "action": "create_unit",
+      "candidate_id": "DH20261204-U-william-morris",
+      "status": "applied"
+    },
+    {
+      "target": "04-knowledge/units/institutions/kelmscott-press.md",
+      "sha256": "sha256:5579c5ae6f9b9ffb07d7ae6858732028e4996d4fab17069121a678623a3bea47",
+      "action": "create_unit",
+      "candidate_id": "DH20261204-U-kelmscott-press",
+      "status": "applied"
+    },
+    {
+      "target": "04-knowledge/units/works/thonet-chair-14.md",
+      "sha256": "sha256:509e13515b5cba5b6989644d5be33fe65ae5d82294872780f95c03d5372681e6",
+      "action": "create_unit",
+      "candidate_id": "DH20261204-U-thonet-chair-14",
+      "status": "applied"
+    },
+    {
+      "target": "04-knowledge/units/events/art-nouveau.md",
+      "sha256": "sha256:9c878b4383698ec68ff311459a587a895924d0e683fc12013c32a13f3bc2420d",
+      "action": "create_unit",
+      "candidate_id": "DH20261204-U-art-nouveau",
+      "status": "applied"
+    },
+    {
+      "target": "04-knowledge/units/persons/clara-driscoll.md",
+      "sha256": "sha256:8a1ae79e1b2836fec64000ccebbce8da9c2f08dc25760f21cfd22d1c15f83bec",
+      "action": "create_unit",
+      "candidate_id": "DH20261204-U-clara-driscoll",
+      "status": "applied"
+    },
+    {
+      "target": "04-knowledge/units/persons/candace-wheeler.md",
+      "sha256": "sha256:dbea9b76870d46c5b566884f24488db04403f9f74a7cc6fdd37515aec5414854",
+      "action": "create_unit",
+      "candidate_id": "DH20261204-U-candace-wheeler",
+      "status": "applied"
+    },
+    {
+      "target": "04-knowledge/units/persons/bertha-goudy.md",
+      "sha256": "sha256:852394c7e7d57d67abf6070311add3e0ee5c6d69d7d9a9a012b04f4145c0220b",
+      "action": "create_unit",
+      "candidate_id": "DH20261204-U-bertha-goudy",
+      "status": "applied"
+    },
+    {
+      "target": "04-knowledge/units/persons/bruce-rogers.md",
+      "sha256": "sha256:9c942f72712610373c0826676837c4c47e4802b9765f93e321a61749e88234e1",
+      "action": "create_unit",
+      "candidate_id": "DH20261204-U-bruce-rogers",
+      "status": "applied"
+    },
+    {
+      "target": "04-knowledge/units/works/coolgardie-safe.md",
+      "sha256": "sha256:99dd1ed3f696c29f2a980d9e23b1d7679eb53b31f85905c45e8c385540ea00ee",
+      "action": "create_unit",
+      "candidate_id": "DH20261204-U-coolgardie-safe",
+      "status": "applied"
+    },
+    {
+      "target": "04-knowledge/units/persons/robert-coupland-harding.md",
+      "sha256": "sha256:ea16201d8a1b1db78bb6ac5ca691cc8756bf7736221dbbe6e17b347fa481dcde",
+      "action": "create_unit",
+      "candidate_id": "DH20261204-U-robert-coupland-harding",
+      "status": "applied"
+    },
+    {
+      "target": "04-knowledge/units/persons/notomi-kaijiro.md",
+      "sha256": "sha256:f8adae9078f808f0b3937b196d16c463d446c2caa461926799757f362e5e915b",
+      "action": "create_unit",
+      "candidate_id": "DH20261204-U-notomi-kaijiro",
+      "status": "applied"
+    },
+    {
+      "target": "04-knowledge/units/publications/dianshizhai-pictorial.md",
+      "sha256": "sha256:3551e964d08af9208c0ab7aad4543c197c10e4ed2dfbc14b00033725197fbccd",
+      "action": "create_unit",
+      "candidate_id": "DH20261204-U-dianshizhai-pictorial",
+      "status": "applied"
+    },
+    {
+      "target": "04-knowledge/units/persons/panchanan-karmakar.md",
+      "sha256": "sha256:806ceb7db56a36cf25de352ef21565c9ea2d44796262d109e6a733cfc4a4be0b",
+      "action": "create_unit",
+      "candidate_id": "DH20261204-U-panchanan-karmakar",
+      "status": "applied"
+    },
+    {
+      "target": "04-knowledge/units/persons/raja-ravi-varma.md",
+      "sha256": "sha256:da60a44702b81570bac601b427a22ceba8a9ad1388ce8c50407da52e0a2d0aa3",
+      "action": "create_unit",
+      "candidate_id": "DH20261204-U-raja-ravi-varma",
+      "status": "applied"
+    },
+    {
+      "target": "04-knowledge/units/institutions/deutscher-werkbund.md",
+      "sha256": "sha256:abfb28f6464e857043081b1dc492357c74e2f9119ac71b697f19e0aebd671f82",
+      "action": "create_unit",
+      "candidate_id": "DH20261204-U-deutscher-werkbund",
+      "status": "applied"
+    },
+    {
+      "target": "04-knowledge/units/works/aeg-electric-kettle.md",
+      "sha256": "sha256:3194845c7ee68be1094966eaa172b815f59f1602248f194d9923905ebbc06339",
+      "action": "create_unit",
+      "candidate_id": "DH20261204-U-aeg-electric-kettle",
+      "status": "applied"
+    },
+    {
+      "target": "04-knowledge/units/persons/edward-johnston.md",
+      "sha256": "sha256:fb18c5ca8e9c6f5aeabae4bef948c33ba159e0fee38109cff108e13528b79141",
+      "action": "create_unit",
+      "candidate_id": "DH20261204-U-edward-johnston",
+      "status": "applied"
+    },
+    {
+      "target": "04-knowledge/units/persons/lillian-gilbreth.md",
+      "sha256": "sha256:9d67bd6a613583cc456936e7388aa0f9a2af08cdacae13b41973c4f95566020e",
+      "action": "create_unit",
+      "candidate_id": "DH20261204-U-lillian-gilbreth",
+      "status": "applied"
+    },
+    {
+      "target": "04-knowledge/units/persons/sonia-delaunay.md",
+      "sha256": "sha256:8f24ab9877b8f5a9a37efda01dfaa00782dee2e53543a0061f12d41fe3f77dde",
+      "action": "create_unit",
+      "candidate_id": "DH20261204-U-sonia-delaunay",
+      "status": "applied"
+    },
+    {
+      "target": "04-knowledge/units/publications/zang-tumb-tumb.md",
+      "sha256": "sha256:e032da85ecb223634a2e7a1c7a07d68cf4c80d2a9e72518ebab8a565dfa1cee0",
+      "action": "create_unit",
+      "candidate_id": "DH20261204-U-zang-tumb-tumb",
+      "status": "applied"
+    },
+    {
+      "target": "04-knowledge/units/works/i-want-you-for-us-army.md",
+      "sha256": "sha256:4dfaebbe4f72c00ce962395e3c3a6c563337570d2304f918a9eac14c85d08b85",
+      "action": "create_unit",
+      "candidate_id": "DH20261204-U-i-want-you-for-us-army",
+      "status": "applied"
+    },
+    {
+      "target": "04-knowledge/structure/dimensions/making-and-design-organization.md",
+      "sha256": "sha256:060e174d73a658fdf6f726818f720150f5d1f52d015252220d939cd702536692",
+      "action": "create_reviewed_structure",
+      "candidate_id": "DH20261204-H-BC-PILOT",
+      "status": "applied"
+    },
+    {
+      "target": "04-knowledge/structure/dimensions/text-image-and-visual-communication.md",
+      "sha256": "sha256:c49e77c4caaf0632b0d6908447aa5686a97ba4668cd1d7373060c9faf1596d8b",
+      "action": "create_reviewed_structure",
+      "candidate_id": "DH20261204-H-BC-PILOT",
+      "status": "applied"
+    },
+    {
+      "target": "04-knowledge/structure/themes/materials-and-scaled-production.md",
+      "sha256": "sha256:130bde2b3df1dfedbd04cf2519fbd9c7220b79716151032fe8a96b5390e8b973",
+      "action": "create_reviewed_structure",
+      "candidate_id": "DH20261204-H-BC-PILOT",
+      "status": "applied"
+    },
+    {
+      "target": "04-knowledge/structure/topics/materials-components-and-distribution.md",
+      "sha256": "sha256:6a2fd4e22e6f9f33a80a778cfab319ae45a80110b0abbbd40e1a5dc78ee18ec2",
+      "action": "create_reviewed_structure",
+      "candidate_id": "DH20261204-H-BC-PILOT",
+      "status": "applied"
+    },
+    {
+      "target": "04-knowledge/structure/themes/design-labor-education-and-reform.md",
+      "sha256": "sha256:b8fddba23bea3590a01c4fa1f42c01f760dcf9e31408e7a4e924908b3de36b0a",
+      "action": "create_reviewed_structure",
+      "candidate_id": "DH20261204-H-BC-PILOT",
+      "status": "applied"
+    },
+    {
+      "target": "04-knowledge/structure/topics/design-knowledge-and-labor-organization.md",
+      "sha256": "sha256:af4f3a97d6c58e6de02f8b435dc3c71c3b47ef410a72dd08b0d8c1447752aec7",
+      "action": "create_reviewed_structure",
+      "candidate_id": "DH20261204-H-BC-PILOT",
+      "status": "applied"
+    },
+    {
+      "target": "04-knowledge/structure/themes/writing-type-and-book-systems.md",
+      "sha256": "sha256:08157c835de4c551192a21d725513b088d5b42e49e27047098042fd1c0c4d5bf",
+      "action": "create_reviewed_structure",
+      "candidate_id": "DH20261204-H-BC-PILOT",
+      "status": "applied"
+    },
+    {
+      "target": "04-knowledge/structure/topics/writing-and-reproduction-systems.md",
+      "sha256": "sha256:85b5ada33560c71965adf27538f880cb40c778b8e2fb8272feb690fcde501f22",
+      "action": "create_reviewed_structure",
+      "candidate_id": "DH20261204-H-BC-PILOT",
+      "status": "applied"
+    },
+    {
+      "target": "04-knowledge/structure/themes/commercial-and-public-visual-communication.md",
+      "sha256": "sha256:aefb40b004f84710313cfcd9c08a674e8cb67f2e8072750f1cb3e17e2d6053c3",
+      "action": "create_reviewed_structure",
+      "candidate_id": "DH20261204-H-BC-PILOT",
+      "status": "applied"
+    },
+    {
+      "target": "04-knowledge/structure/topics/public-images-and-audience-construction.md",
+      "sha256": "sha256:b8d3e3cece138fe823e76a15ff6aeeb9e89c6f5bc88ef3aaa28ea9ca6e95b48e",
+      "action": "create_reviewed_structure",
+      "candidate_id": "DH20261204-H-BC-PILOT",
+      "status": "applied"
+    },
+    {
+      "target": "04-knowledge/structure/hierarchy/archive/v0.1.0.md",
+      "sha256": "sha256:0d4bc47337d6e3dac713684cf4b29e3aaed86dd1e1c85d577dadaa1f873af588",
+      "action": "create_reviewed_structure",
+      "candidate_id": "DH20261204-H-BC-PILOT",
+      "status": "applied"
+    },
+    {
+      "target": "04-knowledge/structure/hierarchy/index.md",
+      "sha256": "sha256:eeb8708a91825d1c24023520fcda036ff462d108e4a2626539bd7196d4a61396",
+      "action": "replace_reviewed_structure",
+      "candidate_id": "DH20261204-H-BC-PILOT",
+      "status": "applied"
+    },
+    {
+      "target": "04-knowledge/structure/domains/design-history.md",
+      "sha256": "sha256:81224b6a8546bd2f86671ec2e4e02e2d534a71d95338fef23839b19edc41d2bf",
+      "action": "replace_reviewed_structure",
+      "candidate_id": "DH20261204-H-BC-PILOT",
+      "status": "applied"
+    },
+    {
+      "target": "01-domain/dimension-registry.md",
+      "sha256": "sha256:a8819136ea5ba82da55d65667b7c7ff9696a03bc6e9022642fb3695bac94abe2",
+      "action": "replace_reviewed_structure",
+      "candidate_id": "DH20261204-H-BC-PILOT",
+      "status": "applied"
+    },
+    {
+      "target": "01-domain/domain-registry.md",
+      "sha256": "sha256:60477010f6e8b8bd10d0bb9012ca28cb1e09008f34bc5822278789af5df031fe",
+      "action": "replace_reviewed_structure",
+      "candidate_id": "DH20261204-H-BC-PILOT",
+      "status": "applied"
+    }
+  ],
+  "validation_status": "passed_with_documented_taxonomy_auditor_exception",
+  "correction_result_ref": "correction-apply-result.json",
+  "final_unit_count": 36
+}

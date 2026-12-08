@@ -1,0 +1,23 @@
+{
+  "created": 2,
+  "rejected": 0,
+  "projection_validated": true,
+  "targeted_content": {
+    "empty_body": 0,
+    "empty_frontmatter_values": 1,
+    "missing_sections": 0,
+    "text_corruption": 0,
+    "title_format": 0,
+    "duplicate_titles": 0,
+    "cross_type_same_name": 0,
+    "body_verify_vs_fm": 0,
+    "local_file_broken": 0,
+    "body_type_residue": 0,
+    "h1_in_body": 0,
+    "english_headings": 0,
+    "placeholder_content": 0,
+    "fm_body_verify_conflict": 0
+  },
+  "handoff_lines": 12,
+  "full_closure_runs": 0
+}

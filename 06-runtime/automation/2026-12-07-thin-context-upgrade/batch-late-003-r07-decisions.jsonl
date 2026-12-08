@@ -1,0 +1,3 @@
+{"id":"19","verdict":"approved","reason":"具名漫画对象可独立，未看图不补人物细部；刊名不作艺术画派","refs":["batch-late-003-r07-input.json#19","DH-C17-B07"]}
+{"id":"20","verdict":"approved","reason":"文本支持德国连续刊物身份，serial_publication匹配，不沿用公司误称","refs":["batch-late-003-r07-input.json#20","DH-C17-B08"]}
+{"id":"21","verdict":"approved","reason":"本材料主要身份收藏及传播行动者，明确选person/other，并防常见同名误并","refs":["batch-late-003-r07-input.json#21","DH-C17-B08"]}

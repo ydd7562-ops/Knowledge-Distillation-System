@@ -1,0 +1,207 @@
+{
+  "schema_version": 1,
+  "mode": "collect_only",
+  "reviewer": "agent:/root/objects_round3",
+  "checked_at": "2026-12-05T12:49:16.860025+08:00",
+  "items_count": 4,
+  "method": "实际卡片及引用MD跨度完整阅读；机构官网实际打开正文并定位。搜索摘要与失败open未计为已核验。所有外证均限定到具体形制/项目/藏品/用途，不冒称整卡全证。",
+  "items": [
+    {
+      "id": "klismos",
+      "ku_path": "04-knowledge/units/works/klismos.md",
+      "source_block_refs": [
+        "DH-C03-B03"
+      ],
+      "original_claim": "来源以Hegeso浮雕说明Klismos弧形靠背、曲腿与比例，将其联系居家舒适并与X形折叠椅比较。",
+      "evidence": [
+        {
+          "url": "https://www.getty.edu/vow/AATFullDisplay?find=&logic=AND&note=work&subjectid=300037867",
+          "title": "Getty Art & Architecture Thesaurus: klismoi / klismos",
+          "opened": true,
+          "locator": "AAT 300037867，Note第20行",
+          "evidence_summary": "Getty自己的受控词表将其定义为古希腊椅，顶部横档向前弯曲、具军刀形曲腿，通常无装饰；其语义超过名字命中。",
+          "direct_quote": "sabre legs",
+          "source_independence_group": "getty-research-institute",
+          "source_authority": "第一方术语权威词表"
+        },
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/1658",
+          "title": "The Metropolitan Museum of Art: Chair (American, ca.1825)",
+          "opened": true,
+          "locator": "第29行对象说明；标题与年代字段26行",
+          "evidence_summary": "Met以所藏约1825年美国仿古椅说明希腊Klismos形制通过古希腊陶瓶图像与大理石浮雕获知，后部支柱呈流畅曲线、上部有宽而深弯的靠背。该物本身不是古希腊原椅。",
+          "direct_quote": "broad, deeply curved tablet",
+          "source_independence_group": "metropolitan-museum-of-art",
+          "source_authority": "第一方馆藏说明"
+        }
+      ],
+      "conclusion": "可局部核验Klismos的希腊椅形身份、曲腿及弯曲靠背；图像与浮雕是相关形制认识的重要来源。",
+      "scope_limitations": "未核验Hegeso图3.02具体同一性及约前420日期、全部希腊椅子的规格统一、尺寸结构或居家舒适的普遍程度。Met的ca.1825藏品是后世仿古例，不能当作原书古代实物或直接证明前5世纪制造实践。本轮仅读网页文字，没有新增图片视觉覆盖。",
+      "failed_leads": [],
+      "ku_sha256": "sha256:0ce36883f88d40bea6cb64f8d3fc36ab73748c299c26a4ed6b30b6a02f41978a",
+      "card_fully_read": true,
+      "source_spans": [
+        {
+          "source_file": "02-sources/2026-unknown-world-design-history-ch03-ch19/第3章 古典时期和早期拜占庭.md",
+          "line_start": 35,
+          "line_end": 46,
+          "fully_read": true
+        }
+      ],
+      "recommended_status": "partially_verified/L3 after root review and verify writer; retain medium/tentative"
+    },
+    {
+      "id": "birchbark-canoe",
+      "ku_path": "04-knowledge/units/works/birchbark-canoe.md",
+      "source_block_refs": [
+        "DH-C07-B05"
+      ],
+      "original_claim": "来源描述桦树皮包覆木架、根须缝合、树脂封缝，以及载货、猎人和渔夫用途；不把不同原住民族船型技术全等同。",
+      "evidence": [
+        {
+          "url": "https://parks.canada.ca/pn-np/ns/kejimkujik/culture/autochtone-indigenous/canot-canoe",
+          "title": "Parks Canada: Traditional Mi’kmaw birchbark canoes",
+          "opened": true,
+          "locator": "Building a Mi’kmaw-style birchbark canoe，第68—93行；Todd Labrador项目说明第19—60行",
+          "evidence_summary": "由加拿大公园局记录Mi’kmaw匠人Todd Labrador及家族实践，说明云杉根连接树皮，木肋、板条与船舷形成支撑，传统树胶封缝；并明确当代匠人使用现代密封材料，避免将当代每一步与历史等同。",
+          "direct_quote": "Spruce roots are used to lash the bark together",
+          "source_independence_group": "parks-canada-mikmaw-canoe-project",
+          "source_authority": "第一方原住民合作项目与遗产管理机构"
+        },
+        {
+          "url": "https://peabody.harvard.edu/reviving-canoe-culture",
+          "title": "Peabody Museum: Reviving Canoe Culture",
+          "opened": true,
+          "locator": "第40—41行项目来源；48—66行V2至V10文字说明；71—83行影片权属与制作",
+          "evidence_summary": "博物馆页面介绍Penobscot Nation与D’Arcy Marsh Films于2002年合作纪录的造舟工作坊，文字说明树皮船壳、木肋/板条、云杉根连接和缝隙密封。影片由Penobscot Nation授权使用；本轮读的是网页文字，未观看全部影片。",
+          "direct_quote": "stitched with spruce root",
+          "source_independence_group": "penobscot-nation-marsh-peabody-project",
+          "source_authority": "第一方原住民族合作纪录项目页面"
+        }
+      ],
+      "conclusion": "Mi’kmaw和Penobscot/Wabanaki的具体项目可支持桦树皮船壳、木质支撑、根须连接及密封的材料组织。",
+      "scope_limitations": "这些是特定族群、工坊及历史传承的记录，不能推广为所有北美原住民完全相同技术。未核验来源的最先使用优先权、典型15英尺与100英尺、20桨手等数字，也未以本轮页面核实所有载货/猎人/渔夫用途。仅网页文字阅读，不新增影片或图片视觉覆盖。",
+      "failed_leads": [
+        {
+          "url": "https://collections.peabody.harvard.edu/objects/details/45884",
+          "result": "检索返回详细馆藏描述，但实际open失败，不能把搜索结果当本轮已打开正文；另尝试无details路径及17701记录亦失败。"
+        },
+        {
+          "url": "https://www.si.edu/object/birchbark-canoe-model:nmnhanthropology_8343200",
+          "result": "实际open失败，未采用搜索结果中的原料与用途描述。"
+        }
+      ],
+      "ku_sha256": "sha256:d4ac80597023b1716813ea782a16ff9a515bf126fff4b6d922a0dc26ec7c8368",
+      "card_fully_read": true,
+      "source_spans": [
+        {
+          "source_file": "02-sources/2026-unknown-world-design-history-ch03-ch19/第7章文化的交汇.md",
+          "line_start": 154,
+          "line_end": 212,
+          "fully_read": true
+        }
+      ],
+      "recommended_status": "partially_verified/L3 after root review and verify writer; retain medium/tentative"
+    },
+    {
+      "id": "windsor-chair",
+      "ku_path": "04-knowledge/units/works/windsor-chair.md",
+      "source_block_refs": [
+        "DH-C07-B05"
+      ],
+      "original_claim": "来源把温莎椅置于殖民北美消费中，指其进入各阶层家庭、酒馆旅店及公园花园；本卡不补精确发明人和起源。",
+      "evidence": [
+        {
+          "url": "https://emuseum.colonialwilliamsburg.org/objects/47215/side-chair-bowback-windsor",
+          "title": "Colonial Williamsburg: Side chair, bow-back Windsor",
+          "opened": true,
+          "locator": "馆藏1981-143，1800—1820；Label Text第32—38行",
+          "evidence_summary": "馆藏研究说明革命前弗吉尼亚士绅从费城、纽约及英国输入温莎椅，1790年代Petersburg开始形成当地生产，具体藏品体现费城与Petersburg的区域联系。可支持殖民与早期美国的流通/生产，不能单凭士绅例证明各阶层。",
+          "direct_quote": "Virginia gentry",
+          "source_independence_group": "colonial-williamsburg-foundation",
+          "source_authority": "第一方馆藏研究"
+        },
+        {
+          "url": "https://www.metmuseum.org/about-the-met/collection-areas/the-american-wing/period-rooms/alexandria-ballroom",
+          "title": "The Metropolitan Museum of Art: Alexandria Ballroom",
+          "opened": true,
+          "locator": "Moira Gallagher文章第50—55行；City Hotel/Tavern第63—67行",
+          "evidence_summary": "文章说明1792年City Hotel及相邻Gadsby’s Tavern空间，舞厅为多用途而配置温莎侧椅；可支持旅店/酒馆公共社交用途，但1792为早期共和国，不是殖民期所有阶层统计。",
+          "direct_quote": "Windsor side chairs",
+          "source_independence_group": "metropolitan-museum-of-art",
+          "source_authority": "第一方馆藏空间研究"
+        },
+        {
+          "url": "https://emuseum.colonialwilliamsburg.org/objects/21252/windsor-armchair",
+          "title": "Colonial Williamsburg: Windsor armchair (ca.1765)",
+          "opened": true,
+          "locator": "馆藏1967-108，英国可能伦敦；Label Text第47—48行",
+          "evidence_summary": "英式约1765年特制温莎扶手椅的说明区分少见高规格用途与更常见的彩绘温莎椅，后者用于花园、门廊与走道。此例说明用途与等级不同，并不证明美洲公园的普遍性。",
+          "direct_quote": "gardens, porches, and passages",
+          "source_independence_group": "colonial-williamsburg-foundation",
+          "source_authority": "第一方馆藏说明"
+        }
+      ],
+      "conclusion": "可支持温莎椅在殖民及早期北美流通和区域生产，以及酒馆/旅店公共空间用途；英式馆藏说明支持户外与过渡空间用途及不同规格。",
+      "scope_limitations": "未确认1725费城起始、原图7.10同一性与1700—1750精确年。士绅材料不足以证明原文所有阶层的普遍性；1792公共空间例不能当作殖民期直接统计；英国花园例不能直接推广为美洲所有公园。两条Colonial Williamsburg页面属于同一机构组，不算两个独立来源。",
+      "failed_leads": [],
+      "ku_sha256": "sha256:36ecf1fb3f216258a33f29de2e4a192816bc54aadfa829f5e24ee91ba489cb5b",
+      "card_fully_read": true,
+      "source_spans": [
+        {
+          "source_file": "02-sources/2026-unknown-world-design-history-ch03-ch19/第7章文化的交汇.md",
+          "line_start": 154,
+          "line_end": 212,
+          "fully_read": true
+        }
+      ],
+      "recommended_status": "partially_verified/L3 after root review and verify writer; retain medium/tentative"
+    },
+    {
+      "id": "coolgardie-safe",
+      "ku_path": "04-knowledge/units/works/coolgardie-safe.md",
+      "source_block_refs": [
+        "DH-C14-B05"
+      ],
+      "original_claim": "来源描述木架、防蝇网、供水托盘与湿包覆材料，并以图14.08显示柜体支脚；原MD第143行说木架下面托盘为湿材料供水，并称用于冷冻肉类。",
+      "evidence": [
+        {
+          "url": "https://collection.powerhouse.com.au/object/67860",
+          "title": "Powerhouse Collection: Coolgardie safe from Australia",
+          "opened": true,
+          "locator": "馆藏86/806；12—15行原理及通常结构，Production说明",
+          "evidence_summary": "馆藏研究明确蒸发降温而非机械冷冻；通常为木架、麻布包覆、上方水盘或水箱供水，脚下另一水盘用于防蚁。通风和干燥影响蒸发。发明归属采用was said to而非无条件确定。",
+          "direct_quote": "a rectangular tray or small round tank of water on the top",
+          "source_independence_group": "powerhouse-museum",
+          "source_authority": "第一方馆藏与策展研究"
+        },
+        {
+          "url": "https://collection.powerhouse.com.au/object/260620",
+          "title": "Powerhouse Collection: Australian Coolgardie safe",
+          "opened": true,
+          "locator": "馆藏K1245，11—14及23—26行；1900—1910对象记录",
+          "evidence_summary": "该藏品为镀锌铁架及网面而非通常木架麻布；顶部支架原应支撑水桶，底部浅盘接水，展示变体与上部供水/下部集水的功能区分。该对象年代与书图相近，但未作图像同一性判断。",
+          "direct_quote": "a shallow tray to catch the water",
+          "source_independence_group": "powerhouse-museum",
+          "source_authority": "第一方馆藏对象说明"
+        }
+      ],
+      "conclusion": "可支持蒸发与通风降温、湿包覆材料和水槽组织；需明确通常上方供水，不能沿用原MD“底部托盘供水”的一概描述，底部可能为集水或防蚁。卡片未指定托盘上下，可补明e02的结构差异。",
+      "scope_limitations": "不把类型全部概括成同一材料/结构。两条Powerhouse记录同源，不冒充两个独立机构。未证明本书图14.08即K1245、1892卡尔古利首展或原住民袋鼠皮肉食柜原型；不把蒸发食柜等同冷冻冰箱，也不提供现代食品安全保证。本轮未重新看原图。",
+      "failed_leads": [],
+      "ku_sha256": "sha256:99dd1ed3f696c29f2a980d9e23b1d7679eb53b31f85905c45e8c385540ea00ee",
+      "card_fully_read": true,
+      "source_spans": [
+        {
+          "source_file": "02-sources/2026-unknown-world-design-history-ch03-ch19/第14章 加拿大、澳大利亚和新西兰.md",
+          "line_start": 114,
+          "line_end": 168,
+          "fully_read": true
+        }
+      ],
+      "recommended_status": "partially_verified/L3 after root review and verify writer; retain medium/tentative"
+    }
+  ],
+  "knowledge_mutations": 0,
+  "new_visual_coverage": false
+}

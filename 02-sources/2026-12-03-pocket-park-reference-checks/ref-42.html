@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=0">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="format-detection" content="telephone=no">
+    <meta name="format-detection" content="telephone=no">
+    <meta name="format-detection" content="email=no">
+    <meta name="msapplication-tap-highlight" content="no"/>
+    <title>基于GIS的北京市核心区口袋公园分布特征研究 - 中国知网</title>
+    <link rel="shortcut icon" href="https://piccache.cnki.net/nxgp/kcms/20261201r/images/gb/kcms8/favicon.ico" type="image/x-icon"/>
+    <link rel="stylesheet" type="text/css" href="https://piccache.cnki.net/nxgp/kcms/20261201r/css/gb/kcms8/layout3.css">
+    <link rel="stylesheet" type="text/css" href="https://piccache.cnki.net/nxgp/kcms/20261201r/css/gb/kcms8/global.css">
+    <script type="text/javascript" src="https://piccache.cnki.net/nxgp/kcms/20261201r/js/jquery-3.7.1.min.js"></script>
+    <script type="text/javascript" src="https://piccache.cnki.net/nxgp/kcms/20261201r/js/apidata/nxgpdata-stucture-analysis-1.0.js"></script>
+    <script type="text/javascript" src="https://piccache.cnki.net/nxgp/kcms/20261201r/js/common.js"></script>
+    <script type="text/javascript" src="https://piccache.cnki.net/nxgp/kcms/20261201r/js/detail.js"></script>
+    <script type="text/javascript" src="https://piccache.cnki.net/nxgp/kcms/20261201r/js/kajax.js"></script>
+    <script type="text/javascript" src="https://piccache.cnki.net/nxgp/kcms/20261201r/js/layer.js"></script>
+    <script type="text/javascript" src="https://piccache.cnki.net/nxgp/kcms/20261201r/js/pagination/jquery.pagination.js"></script>
+    <script type="text/javascript" src="https://piccache.cnki.net/nxgp/kcms/20261201r/js/apidata/nxgpdata-request.js"></script>
+    <script type="text/javascript" src="https://piccache.cnki.net/nxgp/kcms/20261201r/js/apidata/nxgp-literature-data-request.js"></script>
+    <script type="text/javascript"
+            src="https://piccache.cnki.net/nxgp/clientverify/20250612v1/scripts/vue@2.js"></script>
+    <script type="text/javascript"
+            src="https://piccache.cnki.net/nxgp/clientverify/20250612v1/scripts/index.umd.min.js"></script>
+    <script type="text/javascript"
+            src="https://piccache.cnki.net/nxgp/kcms/20261201r/plugins/rbook/index.rbook.min.js"></script>
+</head>
+<body>
+<div>
+    <div id="ModuleHeader" >
+        <script type="text/javascript" src="https://piccache.cnki.net/nxgp/kcms/20261201r/js/collectlog.js"></script>
+        <script type="text/javascript" src="https://piccache.cnki.net/2022/nxgp/head/20260915v1/loginhead/loginhead.js"></script>
+        <header>
+            <script type="text/javascript">
+                //objselect: 加载到的头部html页面要放的标签的选择器，默认放到header标签里
+                //callback：回调函数，目前只有AI检索需要回调，因为AI检索无法区分是那个检索
+                FUNCTION_LOGINHEAD.load();
+                $(".headsch").removeClass("active")
+
+            </script>
+        </header>
+        <input class="resource-url" type="hidden"  value="https://piccache.cnki.net/nxgp/kcms/20261201r/"/>
+        <input class="turnpage-switch" type="hidden"  value="1"/>
+        <input class="video-recommend-switch" type="hidden"  value="1"/>
+    </div>
+    <div class="author-banner"></div>
+    <p class="page-title">文献知网节</p>
+
+</div>
+<div id="slider-container"></div>
+<div class="wrapper">
+    <div class="main">
+        <div class="sidebar-a is-off" id="left_part" style="height: 1356px;width: 0px;">
+            <i class="icon icon-arrow" title=""></i>
+            <div class="sidebar-a-con">
+                <script>$("#left_part").show()</script>
+                <h5>文章目录</h5>
+                <div class="catalog-listDiv" style="max-height: 575px;overflow: auto;border-bottom: 1px solid #e2e2e2;">
+                    <span><ul class='catalog-list'> <li class='title-1' title='1 口袋公园概念和功能'>1 口袋公园概念和功能</li> <li class='title-2' title='&nbsp;&nbsp;&nbsp;&nbsp;1.1 口袋公园的概念'>&nbsp;&nbsp;&nbsp;&nbsp;1.1 口袋公园的概念</li> <li class='title-2' title='&nbsp;&nbsp;&nbsp;&nbsp;1.2 口袋公园的功能'>&nbsp;&nbsp;&nbsp;&nbsp;1.2 口袋公园的功能</li> <li class='title-2' title='&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.2.1 文化功能'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.2.1 文化功能</li> <li class='title-2' title='&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.2.2 景观功能'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.2.2 景观功能</li> <li class='title-2' title='&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.2.3 社会功能'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.2.3 社会功能</li> <li class='title-2' title='&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.2.4 生态功能'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.2.4 生态功能</li> <li class='title-1' title='2 研究范围和方法'>2 研究范围和方法</li> <li class='title-2' title='&nbsp;&nbsp;&nbsp;&nbsp;2.1 研究范围'>&nbsp;&nbsp;&nbsp;&nbsp;2.1 研究范围</li> <li class='title-2' title='&nbsp;&nbsp;&nbsp;&nbsp;2.2 研究方法'>&nbsp;&nbsp;&nbsp;&nbsp;2.2 研究方法</li> <li class='title-1' title='3 研究结果'>3 研究结果</li> <li class='title-2' title='&nbsp;&nbsp;&nbsp;&nbsp;3.1 北京核心区口袋公园面积分布特征'>&nbsp;&nbsp;&nbsp;&nbsp;3.1 北京核心区口袋公园面积分布特征</li> <li class='title-2' title='&nbsp;&nbsp;&nbsp;&nbsp;3.2 北京核心区口袋公园分布模式'>&nbsp;&nbsp;&nbsp;&nbsp;3.2 北京核心区口袋公园分布模式</li> <li class='title-2' title='&nbsp;&nbsp;&nbsp;&nbsp;3.3 北京核心区口袋公园分布密度'>&nbsp;&nbsp;&nbsp;&nbsp;3.3 北京核心区口袋公园分布密度</li> <li class='title-1' title='4 讨 论'>4 讨 论</li></ul></span>
+                </div>
+            </div>
+
+        </div>
+        <div class="sidebar-out" id="right_part_ai">
+            <!--<a class="icon icon-arrow" title=""></a>-->
+            <!DOCTYPE html>
+<html lang="en">
+<body>
+<div class="right-content side-content">
+    <div class="right-item item-question">
+        <!--<div class="title">
+            <p class="text">推荐问题<img th:src="${resourceurl}+'images/gb/kcms8/show/ailogo.png'"></p>
+            &lt;!&ndash;<span class="icon-display">
+                    <img th:src="${resourceurl}+'images/gb/kcms8/show/icon-cate-black.png'">
+                </span>&ndash;&gt;
+        </div>-->
+        <div class="ai-ask-content">
+            <!--<ul class="ai-ask-question">
+                <li>
+                    <span> 1. 企业数字化转型如何影响其股票流动性？ </span>
+                    <img th:src="${resourceurl}+'images/gb/kcms8/show/arrow-right.png'" alt="">
+                </li>
+                <li>
+                <span>
+                  2. 数字化转型对企业股票流动性的提升是否存在结构异质...否存在结构否存在结构否存在结构否存在结构否存在结构否存在结构
+                </span>
+                    <img th:src="${resourceurl}+'images/gb/kcms8/show/arrow-right.png'" alt="">
+                </li>
+                <li>
+                    <span> 3. 企业数字化转型通过哪些渠道机制提升股票流动性？ </span>
+                    <img th:src="${resourceurl}+'images/gb/kcms8/show/arrow-right.png'" alt="">
+                </li>
+            </ul>-->
+        </div>
+
+    </div>
+</div>
+</body>
+</html>
+            <!DOCTYPE html>
+<html lang="en">
+<body>
+    <div id="kcms-data-common-service"  class="tab-wrap tab-wrap-recommend dis-show sidebar-Recommendedrelated">
+            <div class="Recommendedrelated">
+                <div class="title">服务推荐 </div>
+                <div class="service-list">
+                </div>
+            </div>
+        <div class="book-list" id="booklist"> </div>
+        <div class="recommenda" id="recommend"></div>
+    </div>
+    <!--图书图片推荐模块-->
+    <!--<div id="hotBooks"></div>-->
+</body>
+</html>
+        </div>
+        <div class="container">
+            <div class="doc">
+                <div class="doc-top">
+                    <div class="top-first">
+                        <div class="top-tip">
+                            <span>
+                                <a target="_blank" href="https://navi.cnki.net/knavi/detail?p=hjhi6GYOI6MD8VGvLKY25PQcu1EWSeieF6WjI72wSCZgZwvjJuhzwV4H9-8eIzkSaSVwbifOuX8nc8ZHWVkKziyRG3YJc14i0b1k47XoL0s=">北京农学院学报 .
+                                </a>
+                                
+                               <a target="_blank"
+                                  href="https://navi.cnki.net/knavi/detail?p=hjhi6GYOI6MD8VGvLKY25PQcu1EWSeieOdu5sg_vby5GjWSLIFe3S3DVXFVSHxC5VwT5Ri7-KYAk_9BQ1sEyDzy4VUKw74USfjzl3r8Fcso8Wjd-06UjqtBNWTYT_5Dp">
+                                   2020
+                                   ,35
+                                   (02)
+                               </a>
+                                
+                                <span>: 94-99</span>
+                                <a target="_blank" title="查看该刊数据库收录来源"
+                                   href="https://navi.cnki.net/knavi/detail?p=hjhi6GYOI6MD8VGvLKY25PQcu1EWSeieF6WjI72wSCZgZwvjJuhzwV4H9-8eIzkSaSVwbifOuX8nc8ZHWVkKziyRG3YJc14i0b1k47XoL0s=&amp;index=1">查看该刊数据库收录来源</a>
+                                <a class='ydsm'
+                                   target='_blank' title='使用帮助'
+                                   href='https://piccache.cnki.net/kdn/index/newhelper/manual.html#frame4-1-1-4'><i></i></a>
+                            </span>
+                        </div>
+                        <div class="other-versions"></div>
+                    </div>
+                </div>
+                <div class="top-second">
+                    <div class="head-time">
+                        
+                        
+                        
+                        
+                        
+                    </div>
+                    <!DOCTYPE html>
+<html lang="en">
+<body>
+    <div class="optsfun">
+        <div class="btn-tool">
+            <ul class="other-btns">
+
+                <li class="btn-quote" title="引用">
+                    <a href="javascript:void(0)"  onclick="getQuotes()">
+                        <i></i>
+                    </a>
+                    
+                </li>
+
+                <li id="addfavtokpc" class="btn-collect" title="收藏">
+                    <a href="javascript:void(0)"  onclick="AddFavToMyCnki(1,0)" >
+                        <i></i>
+                    </a>
+                </li>
+
+                <li class="btn-share"  onmouseover="sharedet(1)" onmouseout="sharedet(0)" title="分享">
+                    <i class="share-all"></i>
+                </li>
+                <li class="btn-print" title="打印">
+                    <a href="javascript:void(0);" onclick="window.print();">
+                        <i></i>
+                        <!--打印-->
+                    </a>
+                </li>
+
+                <li id="RefTrack" class="btn-follow" title="关注">
+                    <a href="javascript:void(0)" onclick="AddConvernToMyCnki(1,0)">
+                        <i></i>
+                    </a>
+                </li>
+
+               
+                <!--<li class="btn-yxyd" style="display:none" th:if="${#strings.equalsIgnoreCase(uniplatform,'CHKD')}">
+                   <a target="_blank" th:href="${metaDataMap.get('YX_READER_CHKD_URL')}">
+                       <i></i>
+                   </a>
+               </li>-->
+                <li class="btn-note" title="记笔记"> <!--非文艺文汇期刊 或者  非 视频文献-->
+                    <a href="https://xtest.cnki.net/web/page/auth-check?redirectsource=yxread&amp;redirectjump=yxread&amp;filesourcetype=1&amp;dbcode=CJFQ&amp;tablename=CJFDLAST2020&amp;filename=BNXB202002021" target="_blank">
+                        <i></i>
+                    </a>
+                </li>
+                <li class="btn-recommend"  onclick="gundong(this)" data-anchor='literature-recommend' data-index='3' title="推荐">
+                    <i></i>
+                </li>
+                <li class="btn-ai-reader" id="cnkiAiReader" title="CNKI AI阅读">
+                    <a target="_blank" href="https://ai.cnki.net/trans?path=study&amp;cid=Pe2nFq1PBOM11SpCErZ-LwM1UHjV0uMR_icN4IXwgiccnNIeQ0y7TPo3LCm31-4wEEfY0n_fp6i21JGY4BNHB3-s4n4jlL7XQKLOuexh_op3KAUBlVIsgcb0E8u_YkCK&amp;mimetype=XML&amp;srid=kcms">
+                        <i></i>
+                    </a>
+                </li>
+
+            </ul>
+        </div>
+
+
+    </div>
+</body>
+</html>
+                </div>
+                <div><div class="brief">    <div class="wx-tit">        <h1> 基于GIS的北京市核心区口袋公园分布特征研究                                                                                                            <span id="corr-video" class="type" style="display: none">附视频</span>        </h1>        <h3 class="author" id="authorpart">            <span>                <a target="_blank" href="https://kns.cnki.net/kcms2/author/detail?v=UvyXjb1MNoMsFFmgvRnmeI9_KmELjBL2H2FLRi_4i6lmv_CBRLVSDWbdK711HIRUMIp35q2BbJ8XmcBWHsijb_25Mq02sgzpFHOAmnvselIORNq1TnNnfjf18o3UJXxQ_hjtPtgdnm44EuWMQ4tPhg==">方昕<sup>1</sup></a>                                            </span><span>                <a target="_blank" href="https://kns.cnki.net/kcms2/author/detail?v=UvyXjb1MNoMsFFmgvRnmeI9_KmELjBL2DdaGwWh4XhEas_fCktqpyjWuKe9LLS-8PcDi-GFLDxley47GPJtNbzMxBi4rkkftVHzMj9wPTU4NZsW7GKdLsNXyyPqI5PztGGOx2r6cfY2DybYQkBjIi0x-kGYsZNhq">马晓燕<sup>2</sup></a>                                            </span>        </h3>                <h3 class="author">            <span>                <a target="_blank" href="https://kns.cnki.net/kcms2/organ/detail?v=UvyXjb1MNoNIFHyTPAumrtkm0RtT11W0xKyblNrPoxTQzsP3_NbUf6P-pOQ4ynFYG16_k1elFyzDg5UnxAjWoUIAQn92xVUZd61ySSmmUl_NntWbr98vq02OWvgOC3EPra2Xl_kaZtaPVqFjbERQ15CP8T-NBRUSxOSZf26jf7cLmz_ExrVC4AyZ_f4wyVr2Iti9w3mJMueElNvZ97bBxANWRySyABVV">                    1.北京农学院园林学院</a>                            </span><span>                <a target="_blank" href="https://kns.cnki.net/kcms2/organ/detail?v=UvyXjb1MNoNIFHyTPAumrpkHbzkNdhD5q9zjP1Phc6T0qkeHF-cwpgzgwFt4PeauOOgiL043KvysFi6Uwk9FsHt1hXDFI8WwD7S5RmxeHXCae7CYjLWkBLpWhEqhdZODQ0375Tad9xp4qH1u6KTfCPtW7M0GNSwcudHGkqHBJ3JKwuSVKwneq_Rp0hs02hVYvYOhPN-mrHjWWyvn2O4pb_HZ1SIgnOGuxuT4nCL7eC9_iEyKSk2pjg==">                    2.城乡生态环境北京实验室</a>                            </span>        </h3>            </div></div><input type="hidden" id="abstract_text" value="【目的】以分析北京核心区口袋公园的分布特征为主要目的。【方法】采用矢量数据整理与ArcGIS空间分析相结合的研究方法,以2018年北京市遥感影像图（坐标系为GCS&lt;sub&gt;W&lt;/sub&gt;GS&lt;sub&gt;1&lt;/sub&gt;984）为基础,利用ArcGIS软件对北京核心区口袋公园进行矢量化处理,得到2018年北京核心区口袋公园地理数据库。基于数据库进行空间统计分析,对北京核心区口袋公园分布特征做出定量、客观的评价。【结果】北京核心区口袋公园面积整体偏小,平均面积为0.22 hm&lt;sup&gt;2&lt;/sup&gt;,具有一定的绿化占比;分布模式呈聚类分布,二环内口袋公园聚类程度比二三环之间更高;分布密度高,具有多个散落的分布重心。【结论】提出目前北京核心区口袋公园布局建设中存在的问题及改善建议,希望对北京核心区以及其他城市中心城区口袋公园建设和旧城更新提供理论参考。"><div class="row">    <span class="rowtit">摘要：</span>    <span id="ChDivSummary" name="ChDivSummary" class="abstract-text"> 【目的】以分析北京核心区口袋公园的分布特征为主要目的。【方法】采用矢量数据整理与ArcGIS空间分析相结合的研究方法,以2018年北京市遥感影像图（坐标系为GCS<sub>W</sub>GS<sub>1</sub>984）为基础,利用ArcGIS软件对北京核心区口袋公园进行矢量化处理,得到2018年北京核心区口袋公园地理数据库。基于数据库进行空间统计分析,对北京核心区口袋公园分布特征做出定量、客观的评价。【结果】北京核心区口袋公园面积整体偏小,平均面积为0.22 hm<sup>2</sup>,具有一定的绿化占比;分布模式呈聚类分布,二环内口袋公园聚类程度比二三环之间更高;分布密度高,具有多个散落的分布重心。【结论】提出目前北京核心区口袋公园布局建设中存在的问题及改善建议,希望对北京核心区以及其他城市中心城区口袋公园建设和旧城更新提供理论参考。</span>    <span>        <a id="ChDivSummaryMore" onclick="MoreSummary('ChDivSummary','ChDivSummaryMore','ChDivSummaryReset')"           style="display:none">更多</a>        <a id="ChDivSummaryReset" onclick="ResetSummary('ChDivSummary','ChDivSummaryMore','ChDivSummaryReset')"           style="display:none">还原</a>    </span>    <script type="text/javascript">        AbstractFilter('ChDivSummary', 'ChDivSummaryMore', 'ChDivSummaryReset');    </script></div><div class="row video-abstract" style="display:none;">    <span class="rowtit">视频摘要：</span>    <div id="video-content">        <div id="video"></div>        <div id="video-mask">            <div class="video-mask-content" >                <p>请登录后观看</p>                <p class="video-login">登录</p>            </div>        </div>    </div></div><div class="row">    <span class="rowtit">关键词：</span>    <p class="keywords">        <a target="_blank" href="https://kns.cnki.net/kcms2/keyword/detail?v=UvyXjb1MNoMsFFmgvRnmeBUy2poOn4YWl6R-vjqA_eM5jMy_UuPxQKoI5eBZAmsOPFN5N3-VRimK9JlQF57FG0dKSDlz67zG2UTBToGlgQse-yM5BkbxNretBhwQUAQAR0NxUwWrXqY=">核心区;</a><a target="_blank" href="https://kns.cnki.net/kcms2/keyword/detail?v=UvyXjb1MNoMsFFmgvRnmeBUy2poOn4YWl6R-vjqA_eN6yywOwM7YzBURy643xm_kcfs4sYkkhkAMvxzNwko0pqtlVHDBddCYG8e1vRGkIx0CVoQ1_jl9Nh87sqMG_PRiPAwLkAyja1OE6-BAoLqLdA==">口袋公园;</a><a target="_blank" href="https://kns.cnki.net/kcms2/keyword/detail?v=UvyXjb1MNoMsFFmgvRnmeBUy2poOn4YWl6R-vjqA_eND8lvrPVw5A8WsGr49I14KxeRjrfYp8cvSlLko24Hjt58SMH1tvq14B2OKbx9RCuzdeQ2Rzs4KhtqjRqxYqON9iYe-SsTUZ7fgaz2LdCP0Lw==">分布特征;</a>    </p>    </div><div class="row">    <span class="rowtit">基金资助：</span>    <p class="funds">        <span>                        <span>科技创新服务能力建设-城乡生态环境北京实验室建设项目(PXM2019_014207)；</span>        </span>    </p></div><div class="row">    <ul>        <li class="top-space">            <span class="rowtit">DOI：</span>            <p>10.13473/j.cnki.issn.1002-3186.2020.0220</p>        </li>                <li class="top-space">            <span class="rowtit">专辑：</span>            <p>农业科技;工程科技Ⅱ辑</p>        </li>        <li class="top-space">            <span class="rowtit">专题：</span>            <p>建筑科学与工程</p>        </li>        <li class="top-space">            <span class="rowtit">分类号：</span>            <p class="clc-code">TU986.5</p>        </li>        <li class="top-space">            <span class="rowtit">在线公开时间：</span>            <p>2019-12-30 11:11（知网平台在线公开时间，不代表文献的发表时间）</p>        </li>    </ul></div><div class="row show-video" style="display: none">    <span class="rowtit">观看视频：</span>    <a target="_blank" class="a-video"></a></div></div>
+                <!--医药文献主题词&药物名称术语-->
+                
+                <div id="zqfilelist"></div>
+                <!DOCTYPE html>
+<html lang="en">
+<body>
+<div class="stats-moudle">
+    <p class="stats-item quote">
+        <span class="stats-sprites cf-num"></span><span class="num" >36</span>
+    </p>
+    <p class="stats-item download">
+        <span class="stats-sprites dfr-num"></span><span class="num" >1049</span>
+    </p>
+    <!--<p class="stats-item quote">
+        <span class="stats-sprites cf-num"></span><span class="num" th:if="${!#strings.isEmpty(metaDataMap.get('CF')) && metaDataMap.get('CF')!='0'}">36</span>
+    </p>
+    <p class="stats-item download">
+        <span class="stats-sprites dfr-num"></span><span class="num" th:if="${!#strings.isEmpty(metaDataMap.get('DFR')) && metaDataMap.get('DFR')!='0'}">1049</span>
+    </p>-->
+    <p class="stats-item share">
+       <!-- <span class="text">分享：<span class="num share-num"></span></span>-->
+        <span class="stats-sprites"></span><span class="num share-num"></span>
+    </p>
+   <!-- <p class="stats-item share">
+        <span class="stats-sprites"></span><span class="num share-num"></span>
+    </p>-->
+    <p class="stats-item applaud">
+        <span class="stats-sprites"></span><span class="num like-num"></span>
+    </p>
+    <p class="stats-item collect">
+        <span class="stats-sprites"></span><span class="num collect-num"></span>
+    </p>
+
+    
+</div>
+</body>
+</html>
+                <div><div class="operate" id="DownLoadParts">    <div class="operate-left">        <ul class="operate-btn">                        <div class="extend-btns">                <li class="btn-cnki-ai">                    <a target="_blank" href="https://ai.cnki.net/trans?path=study&amp;cid=Pe2nFq1PBOM11SpCErZ-LwM1UHjV0uMR_icN4IXwgiccnNIeQ0y7TPo3LCm31-4wEEfY0n_fp6i21JGY4BNHB3-s4n4jlL7XQKLOuexh_op3KAUBlVIsgcb0E8u_YkCK&amp;mimetype=XML&amp;srid=kcms">                        <i></i>CNKI AI阅读                    </a>                </li>                <li class="btn-html">                    <a target="_blank" href="https://bar.cnki.net/bar/download/order?id=Pmp%2F5es3RB81cmauPwpbvsPMJcfwHgIZAnUyOJG6Kdp9xMFmkePYI07tBv7fXudT41s3iZOpi%2F7eqMldH%2BKp7gyNI2CJbW7lEIY%2BwB97fr2L6pUY4deTV2VvozAOFIpRZPJZEQefXW1RVS3a1v8jK%2F1BfoaD1y1Qo7XRFd7QjHpuNlDuxMvlZu263io%2FYiDKaul1dsBYtTi0d7iCbJHlGVN1bKyTDrJlPSEAEwGf0RyBysZOCvT5J08MBHu1geG84eByK2%2BXqu1WJmJcg8kSm49dceze%2Bi8VXUMKNInsdoXxm%2Bhi8jh6HjWy9akG%2FO2ldygFAZVSLIHG9BPLv2JAig%3D%3D"><i></i>HTML阅读</a>                </li>                <li class="btn-yb-reader">                    <a target="_blank" href="https://bar.cnki.net/bar/download/order?id=Pmp%2F5es3RB81cmauPwpbvsPMJcfwHgIZAnUyOJG6Kdp9xMFmkePYI07tBv7fXudT41s3iZOpi%2F7eqMldH%2BKp7jxEYk7MgTcUAk5d9hwV5Tbbi9VqGRvU9Wt%2FNNXK2WCeZjr7C894tvO6YOYHK%2FxbW35Ty4NWPQW7DsbkwrQYomVkRqaapKH5IslUaOzv%2BNve4lZFB%2BJpWQyPSZLOS8E7X1zwklhYNUBQB3W0Wun0x8Bu4flGGyv%2FdAxC2lUXR54hWzG90%2BuScGKvieC2F2f8MenCC%2BtISrPNEFBOwmJM3%2FtgqZT9WZjHlF0GVcRx0CXC"><i></i>原版阅读</a>                </li>            </div>            <div class="download-btns">                <li class="btn-dlcaj">                    <a onclick="WriteKrsDownLog()" target="_blank" id="cajDown" name="cajDown"                       href="https://bar.cnki.net/bar/download/order?id=Pmp%2F5es3RB81cmauPwpbvsPMJcfwHgIZAnUyOJG6Kdp9xMFmkePYI07tBv7fXudT41s3iZOpi%2F7eqMldH%2BKp7mCNJuARjZyrye19T7HwdjJ7b5mY%2FmsIpB5E%2FKF94iQVtRGRF3wJSTnwmOEEZ8vwAlK57xT%2B8LhM%2BfEqYWvBGm0igmLMld3nSvbU4a5%2BOkNaUlSU0HSLnl9m7MwOtW%2FIk9oFSipGtkfJ5EYQOCKsdDM2CEkHpPQNW9%2Bcr%2FhXrozWdehHr25nzB2P6zLEyZoNdKtKS7XX7WGlSOnp1057AV0nwekMTmFMiEfDzKBef%2B3L"><i></i>CAJ下载</a>                </li>                <li class="btn-dlpdf">                    <a onclick="WriteKrsDownLog()" target="_blank" id="pdfDown" name="pdfDown"                       href="https://bar.cnki.net/bar/download/order?id=Pmp%2F5es3RB81cmauPwpbvsPMJcfwHgIZAnUyOJG6Kdp9xMFmkePYI07tBv7fXudT41s3iZOpi%2F7eqMldH%2BKp7mCNJuARjZyrye19T7HwdjJ7b5mY%2FmsIpB5E%2FKF94iQVwddxEU3rL3oTHoiWc6PitFK57xT%2B8LhM%2BfEqYWvBGm0igmLMld3nSvbU4a5%2BOkNaUlSU0HSLnl9m7MwOtW%2FIk9oFSipGtkfJ5EYQOCKsdDM2CEkHpPQNW9%2Bcr%2FhXrozWdehHr25nzB2P6zLEyZoNdKtKS7XX7WGlSOnp1057AV0nwekMTmFMiEfDzKBef%2B3L"><i></i>PDF下载</a>                </li>                <li class="btn-grcg">                    <a target="_blank" href="https://au.cnki.net/author/workbench/myAchievement?platform=kns">                        <i></i>我是作者，免费下载                    </a>                </li>                            </div>        </ul>                    </div>    <div class="operate-right">        <div class="img-box"><img alt="" class="newqrflag" src="https://piccache.cnki.net/nxgp/kcms/20261201r/images/gb/kcms8/icon-qrcode-download.jpg"></div>        <p class="text">手机扫码阅读</p>    </div></div></div>
+                <!-- 核心文献推荐 -->
+                <div id="kcms-data-quoted-corefirerecomend" style="display:none"
+                     class="tab-wrap tab-wrap-recommend dis-show"></div>
+
+                <div id="refpartdiv" class="dis-show">
+                    <h5 class="module-title">
+                        <span><b>引文网络</b></span>
+                    </h5>
+                    <ul class="module-tab tpl_lieteratures" id="BNXB202002021">
+                        <li data-id="references" class="cur references" onclick="changeRefTypeTag(this)">参考文献</li>
+                        <li data-id="citations" class="citations" onclick="changeRefTypeTag(this)">引证文献</li>
+                        <li data-id="coreferences" class="coreferences" onclick="changeRefTypeTag(this)">共引文献</li>
+                        <li data-id="cocitations" class="cocitations" onclick="changeRefTypeTag(this)">同被引文献</li>
+                        <li data-id="secondreferences" class="secondreferences" onclick="changeRefTypeTag(this)">
+                            二级参考文献
+                        </li>
+                        <li data-id="secondcitations" class="secondcitations" onclick="changeRefTypeTag(this)">
+                            二级引证文献
+                        </li>
+                    </ul>
+                    <div id="MapArea">
+                        <div id="quoted-refcountpart" class="MapAreaLeft"></div>
+                        <div id="div-literatureRef">
+                            <div id="quoted-references" data-id="references"></div>
+                            <div id="quoted-citations" data-id="citations"></div>
+                            <div id="quoted-coreferences" data-id="co-references"></div>
+                            <div id="quoted-cocitations" data-id="co-citations"></div>
+                            <div id="quoted-secondreferences" data-id="second-references"></div>
+                            <div id="quoted-secondcitations" data-id="second-citations"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="literature-recommend" class="dis-none">
+                    <h5 class="module-title">
+                        <span><b>相关文献推荐</b></span>
+                        <input type="hidden" id="param-filename" value="BNXB202002021">
+                        
+                            <input type="hidden" class="param-keyrowd" value="核心区"><input type="hidden" class="param-keyrowd" value="口袋公园"><input type="hidden" class="param-keyrowd" value="分布特征">
+                        
+                    </h5>
+                    <ul class="module-tab" id="Literature-tab">
+                        <li data-id="kcms-data-similar" class="cur"
+                            onclick="turnAndWriteEncryptionhz(this,'doc-list-similar')">相似文献
+                        </li>
+                        <li data-id="kcms-data-reader-recommend"
+                            onclick="turnAndWriteEncryptionhz(this,'doc-list-araDownload')">读者推荐
+                        </li>
+                        <li data-id="kcms-related-fund-literature"
+                            onclick="turnAndWriteEncryptionhz(this,'doc-list-fundFile')">相关基金文献
+                        </li>
+                        <li data-id="kcms-associated-author" onclick="turnAndWriteEncryptionhz(this,'doc-list-author')">
+                            关联作者
+                        </li>
+                        <li data-id="kcms-recommend-video" onclick="turnAndWriteEncryptionhz(this,'doc-list-recVideo')">
+                            相关视频
+                        </li>
+                        <li data-id="kcms-recommend-law" onclick="turnAndWriteEncryptionhz(this,'doc-list-law')">
+                            相关法规
+                        </li>
+                        <!--<li data-id="kcms-recommend-hk-law" onclick="turnAndWriteEncryptionhz(this,'doc-list-hk-law')">
+                            香港特区法律法规
+                        </li>-->
+                        <!--<li class="bulkdown" onclick="exportestudy(1)">批量下载</li>-->
+                        <!--                            <span class="bulkdown" onclick="moreexport()">导出</span>-->
+                    </ul>
+                    <div id="kcms-data-similar" class="mianbaoxian essayBox"></div>
+                    <div id="kcms-data-reader-recommend" class="mianbaoxian essayBox" style="display:none"></div>
+                    <div id="kcms-related-fund-literature" class="mianbaoxian essayBox" style="display:none"></div>
+                    <div id="kcms-associated-author" class="mianbaoxian essayBox" style="display:none"></div>
+                    <div id="kcms-recommend-video" class="mianbaoxian video-list" style="display:none"></div>
+                    <div id="kcms-recommend-law" class="mianbaoxian essayBox" style="display:none"></div>
+                </div>
+                <!--图书推荐模块-->
+                <div id="relBooks"></div>
+                <!--<div id="book-recommend">
+                    <h5 class="module-title">
+                        <span><b>相关图书推荐</b></span>
+                    </h5>
+                    <ul class="module-tab" id="book-tab">
+                        <li data-id="kcms-data-ebook" class="cur" onclick="turnAndWriteEncryptionhz(this,'doc-list-ebook')">电子图书</li>
+                        <li data-id="kcms-data-pbook" onclick="turnAndWriteEncryptionhz(this,'doc-list-pbook')">纸质图书</li>
+                    </ul>
+                    <div id="kcms-data-ebook" class="mianbaoxian essayBox"></div>
+                    &lt;!&ndash;图书条目推荐模块&ndash;&gt;
+                    <div id="relBooks"></div>
+                </div>-->
+
+            </div>
+        </div>
+    </div>
+    <div class="clearfix"></div>
+</div>
+<div class="operate-fixed" style="display: none;">
+    <div class="fixed-btn">
+        <ul class="operate-btn">
+            <li class="btn-cnki-ai">
+                <a target="_blank" href="https://ai.cnki.net/trans?path=study&amp;cid=Pe2nFq1PBOM11SpCErZ-LwM1UHjV0uMR_icN4IXwgiccnNIeQ0y7TPo3LCm31-4wEEfY0n_fp6i21JGY4BNHB3-s4n4jlL7XQKLOuexh_op3KAUBlVIsgcb0E8u_YkCK&amp;mimetype=XML&amp;srid=kcms">
+                    <i></i>CNKI AI阅读
+                </a>
+            </li>
+            <li class="btn-html">
+                <a target="_blank" href="https://bar.cnki.net/bar/download/order?id=Pmp%2F5es3RB81cmauPwpbvsPMJcfwHgIZAnUyOJG6Kdp9xMFmkePYI07tBv7fXudT41s3iZOpi%2F7eqMldH%2BKp7gyNI2CJbW7lEIY%2BwB97fr2L6pUY4deTV2VvozAOFIpRZPJZEQefXW1RVS3a1v8jK%2F1BfoaD1y1Qo7XRFd7QjHpuNlDuxMvlZu263io%2FYiDKaul1dsBYtTi0d7iCbJHlGVN1bKyTDrJlPSEAEwGf0RyBysZOCvT5J08MBHu1geG84eByK2%2BXqu1WJmJcg8kSm49dceze%2Bi8VXUMKNInsdoXxm%2Bhi8jh6HjWy9akG%2FO2ldygFAZVSLIHG9BPLv2JAig%3D%3D"><i></i>HTML阅读</a>
+            </li>
+            <li class="btn-yb-reader">
+                <a onclick="WriteKrsDownLog()" target="_blank" href="https://bar.cnki.net/bar/download/order?id=Pmp%2F5es3RB81cmauPwpbvsPMJcfwHgIZAnUyOJG6Kdp9xMFmkePYI07tBv7fXudT41s3iZOpi%2F7eqMldH%2BKp7jxEYk7MgTcUAk5d9hwV5Tbbi9VqGRvU9Wt%2FNNXK2WCeZjr7C894tvO6YOYHK%2FxbW35Ty4NWPQW7DsbkwrQYomVkRqaapKH5IslUaOzv%2BNve4lZFB%2BJpWQyPSZLOS8E7X1zwklhYNUBQB3W0Wun0x8Bu4flGGyv%2FdAxC2lUXR54hWzG90%2BuScGKvieC2F2f8MenCC%2BtISrPNEFBOwmJM3%2FtgqZT9WZjHlF0GVcRx0CXC"><i></i>原版阅读</a>
+            </li>
+            <li class="btn-dlcaj">
+                <a onclick="WriteKrsDownLog()" target="_blank" id="cajDown" name="cajDown"
+                   href="https://bar.cnki.net/bar/download/order?id=Pmp%2F5es3RB81cmauPwpbvsPMJcfwHgIZAnUyOJG6Kdp9xMFmkePYI07tBv7fXudT41s3iZOpi%2F7eqMldH%2BKp7mCNJuARjZyrye19T7HwdjJ7b5mY%2FmsIpB5E%2FKF94iQVtRGRF3wJSTnwmOEEZ8vwAlK57xT%2B8LhM%2BfEqYWvBGm0igmLMld3nSvbU4a5%2BOkNaUlSU0HSLnl9m7MwOtW%2FIk9oFSipGtkfJ5EYQOCKsdDM2CEkHpPQNW9%2Bcr%2FhXrozWdehHr25nzB2P6zLEyZoNdKtKS7XX7WGlSOnp1057AV0nwekMTmFMiEfDzKBef%2B3L"><i></i>CAJ下载</a>
+            </li>
+            <li class="btn-dlpdf">
+                <a onclick="WriteKrsDownLog()" target="_blank" id="pdfDown" name="pdfDown"
+                   href="https://bar.cnki.net/bar/download/order?id=Pmp%2F5es3RB81cmauPwpbvsPMJcfwHgIZAnUyOJG6Kdp9xMFmkePYI07tBv7fXudT41s3iZOpi%2F7eqMldH%2BKp7mCNJuARjZyrye19T7HwdjJ7b5mY%2FmsIpB5E%2FKF94iQVwddxEU3rL3oTHoiWc6PitFK57xT%2B8LhM%2BfEqYWvBGm0igmLMld3nSvbU4a5%2BOkNaUlSU0HSLnl9m7MwOtW%2FIk9oFSipGtkfJ5EYQOCKsdDM2CEkHpPQNW9%2Bcr%2FhXrozWdehHr25nzB2P6zLEyZoNdKtKS7XX7WGlSOnp1057AV0nwekMTmFMiEfDzKBef%2B3L"><i></i>PDF下载</a>
+            </li>
+        </ul>
+    </div>
+</div>
+<!--<div class="img-wrap" th:if="${!#strings.isEmpty(metaDataMap.get('CLS'))}">
+    <div class="dz-carousel"
+         style="position: relative;z-index: 0;margin-top:-30px;padding: 0 27px 20px;background-color: #f9f9f9;"
+         id="dz-carousel">
+        <script type="text/javascript"
+                th:src="'https://search.cnki.net/adfiles/ad/R021.js?sc='+${metaDataMap.get('CLS')}"></script>
+    </div>
+</div>-->
+<div id="ModuleFooter">
+    <script type="text/javascript" src="https://piccache.cnki.net/kdn/20260805/footer/footer.js">
+    </script>
+    <script type="text/javascript">
+        var waSrc = "https://t.cnki.net/ql.js";
+        if(waSrc){
+            window.WA_SITE_ID = "bh7tic7m";
+            window.WA_ENDPOINT = "https://t.cnki.net/ql.gif";
+            window.WA_PAYLOAD_MODE = "compact";
+            window.WA_AUTO_TRACK_PAGEVIEW = true;
+        }
+    </script>
+    <script async src="https://t.cnki.net/ql.js"> </script>
+</div>
+<a id="backtop" class="back-top-kcms" href="javascript:scroll(0,0);" target="_self" title="返回顶部"><i
+        class="icon-backtop"></i></a>
+<input id="paramresource" type="hidden" value="JOURNAL"/>
+<input id="apiHost" type="hidden" value="https://kns.cnki.net/restapi"/>
+<input id="paramkcmslink" type="hidden" value="v=UvyXjb1MNoMpiI2Fswu0XZYT9IWdKvFUobjKECDf1mxBj8H9797bw584tFTzX9Zl1TcjwVc63drlg0w4J4L1PfQsoyBXqO6sshg9j7D-hR0es34ieBYZU2JlKXxYLiYXxlR5MOoOmbd0L3fmBagCnJPOKmNETOuP&amp;uniplatform=NZKPT">
+<input id="literature-api-clientId" type="hidden" value="21acf44c-2945-4933-b50c-6aa3723df6eb"/>
+<input id="literature-api-vv" type="hidden"
+       value="4c3b0816b52bbd3a6f59ebdd0f68be6601738505a749395254d161b89be5e332b9caf89977232285d7dcef194e308ccc6377eb3a50f1dd2b6106c673a7c4b105"/>
+<input id="params-nvsmkeywors" type="hidden" value="口袋公园;分布模式;GIS;核心区;北京市;分布特征;">
+<input id="piccachelink" type="hidden" value="https://piccache.cnki.net/nxgp/kcms/20261201r/">
+<input id="filetype" type="hidden" value="XML;EPUB;"/>
+<input id="rbook-api" type="hidden" value="https://t.cnki.net/rbook-api/v1/criteria/query?uniplatform=NRBOOK">
+<input id="mycnkiApiHost" type="hidden" value="https://recsys.cnki.net/RCDService"/>
+<input id="copy" type="hidden" value="v=UvyXjb1MNoMpiI2Fswu0XZYT9IWdKvFUobjKECDf1mxBj8H9797bw584tFTzX9Zl1TcjwVc63drlg0w4J4L1PfQsoyBXqO6sshg9j7D-hR0es34ieBYZU1ZHXdQqXikLr15iXaqu-IdQbxWa1KMCrDZRFax4v9fBm9boCd-9TOc=&amp;uniplatform=NZKPT"/>
+<input id="weibo" type="hidden" value="v=UvyXjb1MNoMpiI2Fswu0XZYT9IWdKvFUobjKECDf1mxBj8H9797bw584tFTzX9Zl1TcjwVc63drlg0w4J4L1PfQsoyBXqO6sshg9j7D-hR0es34ieBYZU1ZHXdQqXikLMRA6K_yJzeHjov5fLCz_f-p4j8u8rxqsVMyB86-ZBS4=&amp;uniplatform=NZKPT"/>
+<input id="qr" type="hidden" value="v=UvyXjb1MNoMpiI2Fswu0XZYT9IWdKvFUobjKECDf1mxBj8H9797bw584tFTzX9Zl1TcjwVc63drlg0w4J4L1PfQsoyBXqO6sshg9j7D-hR0es34ieBYZU1ZHXdQqXikLG_ko2h0bQuVbuoOjHMewEsykXnmoPSRauPa-wrwya1M=&amp;uniplatform=NZKPT"/>
+<input id="export-id" type="hidden" value="Pe2nFq1PBOM11SpCErZ-LwM1UHjV0uMR_icN4IXwgiccnNIeQ0y7TPo3LCm31-4wEEfY0n_fp6i21JGY4BNHB3-s4n4jlL7XQKLOuexh_op3KAUBlVIsgcb0E8u_YkCK"/>
+<input id="export-url" type="hidden" value="https://kns.cnki.net/dm8/API/GetExport"/>
+<input id="ly-code" type="hidden" value="BNXB"/>
+<input id="docpre-url" type="hidden" value="https://kns.cnki.net/docpre/api/inner/statusex"/>
+<input id="login-url" type="hidden" value="https://login.cnki.net/login">
+<input id="video-url" type="hidden" value="https:///c61.cnki.net">
+<input id="videoapi-url" type="hidden" value="https://video.cnki.net">
+<input id="npm" type="hidden" value=""/>
+<input id="traceability" type="hidden" value="DOI"/>
+<input id="captcha-env" type="hidden" value="prod"/>
+<input id="tHost" type="hidden" value="https://t.cnki.net"/>
+
+<div id="cauem" style="display:none;"></div>
+<!DOCTYPE html>
+<html lang="en">
+<body>
+<input id="video-recommend-url" type="hidden" value="https://k.cnki.net/kedu/pub/resource/KNS"/>
+<input id="page-count" type="hidden" value="6"/>
+<input id="page-pange" type="hidden" value="98-103"/>
+<input id="prite-page-num" type="hidden" value="94-99"/>
+<input id="fund-code" type="hidden" value="#;"/>
+<input id="video-id" type="hidden" value="6FxpBL2dT4IOgbpeWOWef_SX9tAgULSj0J_RqdZxFCvrlqd-tYaZGzZ434CGg78zDH_Ax-PRPAAPshvR0ztxpoTSVVtdbI0fGcyTo3ugRm1JJY0ykvEyH3EgN-n_-R925GyCStZvwdJigyhCtUaJfYBsmhxQlJ8oF3hGjG4rvfWVyYQFsLmMFePyYUVY8qeAZDBbQRYU9kehqr65unHVRA!!"/>
+
+<input id="class-code" type="hidden" value="C038_3;"/>
+<input id="article-year" type="hidden" value="2020"/>
+<input id="article-qi" type="hidden" value="02"/>
+</body>
+</html>
+</body>
+<script>
+    $(document).ready(function () {
+        //因现在收藏、关注必须登录个人账号后才能操作，故页面初始化时只有登录后才能初始化 关注、收藏状态
+        utype = getUInfoFromECP("utype");
+        if (utype) {
+            AddFavToMyCnki(0);
+            AddConvernToMyCnki(0, 0);
+        }
+    });
+
+    var cf = "36";
+    if (parseInt(cf) > 0) {
+        $("#right_part").show();
+    }
+
+    //通讯作者地址
+    var cau = "马晓燕;";
+    if (cau) {
+        /*var cauem = "";*/
+        var cauem = $('#cauem').attr('data-cauem') || '';
+        var aum ="";
+        if(!aum){
+            setAUCommFlag(cau, cauem);
+        }
+
+
+
+    }
+
+    //期刊预检服务
+    var yjq = "JUTW88JzdVkC/Vq/UL9cKsA5CDdqgAOB8shKxhFz9fjYnTn+C5QNx2yzdRN1NhExJP2L8cS32PRhPZDu7SiqlqlU6xxj5RT0vZrPK0RW0BK64UAJWwMOMCxR84eEBMh+6rQkrelvx+pusTtSDmP/QycbUnuMWGZW9Wh3pWjERLvQTToxp9HcyQDbkjyFHS8IG54RNJRuSThS5E4sdgHEUA==";
+    if (!!yjq && yjq.length > 0) {
+        RenderAjaxYjDownLoad(yjq);
+    }
+
+    //文献附件
+    var npm = "";
+    if (!!npm && npm.length > 0 && npm.indexOf("ZQ") > -1) {
+        attachments();
+    }
+
+    //出版过程
+    var ppf = "Y";
+    if (!!ppf && ppf.length > 0 && (ppf.indexOf("Y") > -1 || ppf.indexOf("A") > -1 || ppf.indexOf("N") > -1)
+        && !"XML;EPUB;".indexOf("DS") > -1) {
+        getPublishProcess("");
+    }
+
+    getZbtjData();
+
+    //网络首发证书查询
+    var st = "";
+    if (st != "2") {
+        var pfn = "BNXB20191230000";
+        getSfZhengShu(pfn);
+    }
+
+    var srcCode = "BNXB";
+    var ztCode = "C038;";
+    var src = "北京农学院学报";
+    getAdsScript(srcCode, ztCode, src);
+
+    var keyword = "核心区;;口袋公园;;分布特征";
+    getBookAdsScript(keyword, ztCode);
+    //CHKD医药主题词&研学阅读
+    if ("NZKPT".toUpperCase() == "CHKD") {
+        var param = {
+            "MFLAG": "",
+            "TOPIC": "",
+            "SUS": "",
+            "AMZTC": "",
+            "MZYC": "",
+            "MCYC": "",
+            "MZYXC": "",
+            "MCYXC": ""
+        }
+        RenderAjaxYYThemeWords(JSON.stringify(param));
+        var utype = getUInfoFromECP("utype");
+        if (utype) {
+            getYxRights();
+        }
+    } else {
+        //获取对应视频信息
+        getCorrVideo("journal");
+    }
+
+    /*
+        initCNKIAiToolSiler("NZKPT", "CJFQ", "JOURNAL", "BNXB202002021", "Pe2nFq1PBOM11SpCErZ-LwM1UHjV0uMR_icN4IXwgiccnNIeQ0y7TPo3LCm31-4wEEfY0n_fp6i21JGY4BNHB3-s4n4jlL7XQKLOuexh_op3KAUBlVIsgcb0E8u_YkCK","基于GIS的北京市核心区口袋公园分布特征研究");
+    */
+</script>
+<div id="refbook-layer"></div>
+</html>

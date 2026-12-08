@@ -1,0 +1,14 @@
+{
+  "1": {
+    "candidate_id": "DH20261204-U-thorvald-bindesboll",
+    "expected_state": "deferred",
+    "review_ref": "06-runtime/automation/2026-12-07-thin-context-upgrade/batch-middle-012-proposals.jsonl",
+    "record_key": "DH20261204-U-thorvald-bindesboll"
+  },
+  "2": {
+    "candidate_id": "DH20261204-U-georg-jensen",
+    "expected_state": "deferred",
+    "review_ref": "06-runtime/automation/2026-12-07-thin-context-upgrade/batch-middle-012-proposals.jsonl",
+    "record_key": "DH20261204-U-georg-jensen"
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "checked_on": "2026-12-05",
+  "reviewer": "agent:codex",
+  "method": "原文定位与机构网页正文对照；结论限定到明确子命题。",
+  "items": [
+    {
+      "id": "al-jazari-chronology",
+      "source_block_refs": [
+        "DH-C04-B18"
+      ],
+      "candidate_refs": [
+        "DH20261204-Q-C04-B18"
+      ],
+      "original_claim": "第4章195行1206成书，197行1198开始且历时28年，三者不能同时成立。",
+      "evidence": [
+        {
+          "url": "https://zkm.de/en/exhibition/2015/10/globale-allahs-automata",
+          "title": "ZKM: GLOBALE Allah’s Automata",
+          "opened": true,
+          "locator": "展览正文第40行所列四部手稿",
+          "evidence_summary": "举办展览的ZKM将al-Jazari机械艺术汇编标为1206 CE，支持书的1206纪年。",
+          "direct_quote": "by Ibn al-Razzāz al-Jazarī (1206 CE)"
+        }
+      ],
+      "conclusion": "1206纪年获机构展览支持；1198起始与28年写作期未获足够证据，不能自行用减法将起始改成1178。",
+      "scope_limitations": "不将展览一句年代扩展为写作起止时间考订，也不借此证明所有装置的首次发明权。",
+      "resolution": "partially_supported"
+    },
+    {
+      "id": "linotype-1866",
+      "source_block_refs": [
+        "DH-C13-B12"
+      ],
+      "candidate_refs": [
+        "DH20261204-Q-C13-B12"
+      ],
+      "original_claim": "第13章466行称Mergenthaler在1866发明Linotype。",
+      "evidence": [
+        {
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co37926/three-small-printing-formes-representing-various-phases-of-linotype",
+          "title": "Science Museum Group: Three small printing formes representing various phases of Linotype",
+          "opened": true,
+          "locator": "馆藏1928-1067，说明第43及45行",
+          "evidence_summary": "馆藏说明明确Mergenthaler于1886开发Linotype整行铸排机，并列1886公司及英国分支1889。",
+          "direct_quote": "in 1886"
+        }
+      ],
+      "conclusion": "原1866与机构对Linotype开发的1886纪年冲突。采用1886描述该机构所指系统节点，不将其推广为每项原理、专利或原型的同一首创年。",
+      "scope_limitations": "未逐项审查Mergenthaler各阶段专利，1866错误来源不明。",
+      "resolution": "resolved_for_named_date"
+    },
+    {
+      "id": "linotype-monotype-distinction",
+      "source_block_refs": [
+        "DH-C13-B12",
+        "DH-C17-B09"
+      ],
+      "candidate_refs": [
+        "DH20261204-Q-C13-B12",
+        "DH20261204-Q-C17-B09"
+      ],
+      "original_claim": "第17章257行将Linotype和Monotype写成美英不同称谓；第13章468行记1885专利及英国人Lanston。",
+      "evidence": [
+        {
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co37926/three-small-printing-formes-representing-various-phases-of-linotype",
+          "title": "Science Museum Group: Linotype printing formes",
+          "opened": true,
+          "locator": "馆藏说明第43行",
+          "evidence_summary": "Linotype为整行铸排系统。",
+          "direct_quote": "complete lines of type"
+        },
+        {
+          "url": "https://collection.sciencemuseumgroup.org.uk/people/cp97038/the-lanston-monotype-corporation-ltd",
+          "title": "Science Museum Group: The Lanston Monotype Corporation Ltd",
+          "opened": true,
+          "locator": "第40—41行；Nationality字段指公司",
+          "evidence_summary": "Lanston来自Washington DC，Monotype键盘和铸字机1887在美国首次专利，1897才有英国公司；页面British国籍字段属于公司，不能移给Lanston个人。",
+          "direct_quote": "first patented in the USA in 1887"
+        },
+        {
+          "url": "https://blog.sciencemuseumgroup.org.uk/studying-the-monotype-collection/",
+          "title": "Science Museum Group: Studying the Monotype Collection",
+          "opened": true,
+          "locator": "35及40行，作者Hannah Brignell，2020-12-07",
+          "evidence_summary": "Monotype在美国由Lanston于1887发明；铸造单个金属活字。与Linotype整行构成不同系统，而非英美名称变体。",
+          "direct_quote": "single pieces of metal type"
+        }
+      ],
+      "conclusion": "不接受美英同物异名说；区分整行铸排与单字铸排，原1885与该机构1887专利纪年不符。英国公司身份不能用作发明人国籍证据。",
+      "scope_limitations": "三页属同一机构独立性组，不当作三个独立来源；未据此裁定Lanston全部专利或法律国籍。",
+      "resolution": "resolved_for_system_distinction_partial_for_person"
+    },
+    {
+      "id": "balla-life-dates",
+      "source_block_refs": [
+        "DH-C18-B08"
+      ],
+      "candidate_refs": [
+        "DH20261204-Q-C18-B08"
+      ],
+      "original_claim": "第18章374行Giacomo Balla生卒写作1895—1911，与1912创作叙述冲突。",
+      "evidence": [
+        {
+          "url": "https://www.museotorino.it/view/s/8097d879412f4c6eb6e4665d177e258e",
+          "title": "MuseoTorino: Giacomo Balla (Torino 1871 - Roma 1958)",
+          "opened": true,
+          "locator": "42—46行出生/死亡字段，56—66行人物正文",
+          "evidence_summary": "都灵城市博物馆记1871-07-18生于都灵、1958-03-01卒于罗马；与来源生卒不符。",
+          "direct_quote": "Nascita: 18 Luglio 1871"
+        }
+      ],
+      "conclusion": "身份生卒可按1871—1958记录；源1895—1911不作为人物生命期。",
+      "scope_limitations": "仅身份年代；未验证来源提及每件作品、服装宣言日期与《拳头》雕塑归属。",
+      "resolution": "resolved_for_life_dates",
+      "failed_leads": [
+        "Guggenheim Venice页面返回验证提示，不采用正文证据；NGA页面二次打开失败，采用可读MuseoTorino。"
+      ]
+    }
+  ]
+}

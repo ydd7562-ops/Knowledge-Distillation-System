@@ -27,7 +27,8 @@ description: >
 
 ### 2. Read and map
 
-- Agent 逐段阅读正文、标题、图注、表格、脚注、参考文献和必要图片。
+- Agent 使用 `scripts/read_slice.py --file ... --lines ... --max-tokens ...` 受控切片复读正文、标题、图注、表格、脚注、参考文献和必要图片；每片语义结论即时落盘。片段须沿语义边界衔接，TRUNCATED 表示尚未读完，不得算作覆盖。
+- 切片器仅供只读导航，不构造语义块、候选或执行状态，不恢复退役的固定行切块摄入器。
 - 每个 source block 写入 `source-map.jsonl`，记录 span、类型、read status、连续性和排除理由。
 - 校验器必须以所有 scope 资产的行跨度并集证明无缺口；块数相等不能代替 `coverage = 100%`。`unread = 0` 才能进入候选构造。
 

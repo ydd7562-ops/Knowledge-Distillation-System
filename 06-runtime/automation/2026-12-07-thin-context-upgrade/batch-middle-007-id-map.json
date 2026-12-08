@@ -1,0 +1,32 @@
+{
+  "1": {
+    "candidate_id": "DH20261204-U-purkersdorf-sanatorium",
+    "expected_state": "deferred",
+    "review_ref": "06-runtime/automation/2026-12-04-design-history-md-intake/resolve-inventory-middle.json",
+    "record_key": "DH20261204-U-purkersdorf-sanatorium"
+  },
+  "2": {
+    "candidate_id": "DH20261204-U-sitzmaschine",
+    "expected_state": "deferred",
+    "review_ref": "06-runtime/automation/2026-12-04-design-history-md-intake/resolve-inventory-middle.json",
+    "record_key": "DH20261204-U-sitzmaschine"
+  },
+  "3": {
+    "candidate_id": "DH20261204-U-palais-stoclet",
+    "expected_state": "deferred",
+    "review_ref": "06-runtime/automation/2026-12-04-design-history-md-intake/resolve-inventory-middle.json",
+    "record_key": "DH20261204-U-palais-stoclet"
+  },
+  "4": {
+    "candidate_id": "DH20261204-U-adolf-loos",
+    "expected_state": "deferred",
+    "review_ref": "06-runtime/automation/2026-12-04-design-history-md-intake/resolve-inventory-middle.json",
+    "record_key": "DH20261204-U-adolf-loos"
+  },
+  "5": {
+    "candidate_id": "DH20261204-U-ver-sacrum",
+    "expected_state": "deferred",
+    "review_ref": "06-runtime/automation/2026-12-04-design-history-md-intake/resolve-inventory-middle.json",
+    "record_key": "DH20261204-U-ver-sacrum"
+  }
+}

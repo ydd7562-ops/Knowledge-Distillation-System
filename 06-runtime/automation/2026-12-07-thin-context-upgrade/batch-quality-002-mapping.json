@@ -1,0 +1,152 @@
+{
+  "1": {
+    "candidate_id": "DH20261204-Q-C04-B08",
+    "findings": [
+      "机器名称、早期日期及产品清单中的电线可能译误；不补作技术操作规范。"
+    ],
+    "refs": [
+      {
+        "source_file": "02-sources/2026-unknown-world-design-history-ch03-ch19/第4章 中世纪欧洲和伊斯兰世界.md",
+        "line_start": 68,
+        "line_end": 77,
+        "block_id": "DH-C04-B08"
+      }
+    ],
+    "origin_ref": "03-processing/2026-unknown-world-design-history-ch03-ch19/source-map.jsonl#DH-C04-B08"
+  },
+  "2": {
+    "candidate_id": "DH20261204-Q-C04-B09",
+    "findings": [
+      "世界第一污染城市、第一国家反污染法等优先权论断未核实；不把历史法规当作现行法。"
+    ],
+    "refs": [
+      {
+        "source_file": "02-sources/2026-unknown-world-design-history-ch03-ch19/第4章 中世纪欧洲和伊斯兰世界.md",
+        "line_start": 78,
+        "line_end": 87,
+        "block_id": "DH-C04-B09"
+      }
+    ],
+    "origin_ref": "03-processing/2026-unknown-world-design-history-ch03-ch19/source-map.jsonl#DH-C04-B09"
+  },
+  "3": {
+    "candidate_id": "DH20261204-Q-C04-B11",
+    "findings": [
+      "林堡兄弟作画期1412—1416与图注1485—1489不能当作同一创作阶段；来源可能涉及后续完成，未补足证据。"
+    ],
+    "refs": [
+      {
+        "source_file": "02-sources/2026-unknown-world-design-history-ch03-ch19/第4章 中世纪欧洲和伊斯兰世界.md",
+        "line_start": 106,
+        "line_end": 120,
+        "block_id": "DH-C04-B11"
+      }
+    ],
+    "origin_ref": "03-processing/2026-unknown-world-design-history-ch03-ch19/source-map.jsonl#DH-C04-B11"
+  },
+  "4": {
+    "candidate_id": "DH20261204-Q-C04-B12",
+    "findings": [
+      "将750—900全段赋予查理曼个人不严谨，保留为王朝语境待核。"
+    ],
+    "refs": [
+      {
+        "source_file": "02-sources/2026-unknown-world-design-history-ch03-ch19/第4章 中世纪欧洲和伊斯兰世界.md",
+        "line_start": 121,
+        "line_end": 126,
+        "block_id": "DH-C04-B12"
+      }
+    ],
+    "origin_ref": "03-processing/2026-unknown-world-design-history-ch03-ch19/source-map.jsonl#DH-C04-B12"
+  },
+  "5": {
+    "candidate_id": "DH20261204-Q-C04-B14",
+    "findings": [
+      "不把伊斯兰不鼓励宗教肖像等同于全部伊斯兰艺术没有具象图像。"
+    ],
+    "refs": [
+      {
+        "source_file": "02-sources/2026-unknown-world-design-history-ch03-ch19/第4章 中世纪欧洲和伊斯兰世界.md",
+        "line_start": 135,
+        "line_end": 146,
+        "block_id": "DH-C04-B14"
+      }
+    ],
+    "origin_ref": "03-processing/2026-unknown-world-design-history-ch03-ch19/source-map.jsonl#DH-C04-B14"
+  },
+  "6": {
+    "candidate_id": "DH20261204-Q-C04-B15",
+    "findings": [
+      "图4.07图注明称卡洛林文本，实际图像为阿拉伯书法，确认图文错配；雅古特师承与本特·艾巴瑞生卒的时间链有疑问，不能建确定师承关系。"
+    ],
+    "refs": [
+      {
+        "source_file": "02-sources/2026-unknown-world-design-history-ch03-ch19/第4章 中世纪欧洲和伊斯兰世界.md",
+        "line_start": 147,
+        "line_end": 160,
+        "block_id": "DH-C04-B15"
+      }
+    ],
+    "origin_ref": "03-processing/2026-unknown-world-design-history-ch03-ch19/source-map.jsonl#DH-C04-B15"
+  },
+  "7": {
+    "candidate_id": "DH20261204-Q-C04-B16",
+    "findings": [
+      "沙兹为首位署名者等优先权说法不确认；釉和白胎术语可能混淆，不生成工艺配方。"
+    ],
+    "refs": [
+      {
+        "source_file": "02-sources/2026-unknown-world-design-history-ch03-ch19/第4章 中世纪欧洲和伊斯兰世界.md",
+        "line_start": 161,
+        "line_end": 174,
+        "block_id": "DH-C04-B16"
+      }
+    ],
+    "origin_ref": "03-processing/2026-unknown-world-design-history-ch03-ch19/source-map.jsonl#DH-C04-B16"
+  },
+  "8": {
+    "candidate_id": "DH20261204-Q-C04-B17",
+    "findings": [
+      "兄弟成员生卒被重复赋值、首个锥阀和首个风力喷泉均需独立核实。"
+    ],
+    "refs": [
+      {
+        "source_file": "02-sources/2026-unknown-world-design-history-ch03-ch19/第4章 中世纪欧洲和伊斯兰世界.md",
+        "line_start": 175,
+        "line_end": 194,
+        "block_id": "DH-C04-B17"
+      }
+    ],
+    "origin_ref": "03-processing/2026-unknown-world-design-history-ch03-ch19/source-map.jsonl#DH-C04-B17"
+  },
+  "9": {
+    "candidate_id": "DH20261204-Q-C04-B18",
+    "findings": [
+      "1198年开始、历时28年、1206年成书三项不能同时成立；书名、译名及年代应保留疑点，不能自行选一个消除冲突。"
+    ],
+    "refs": [
+      {
+        "source_file": "02-sources/2026-unknown-world-design-history-ch03-ch19/第4章 中世纪欧洲和伊斯兰世界.md",
+        "line_start": 195,
+        "line_end": 200,
+        "block_id": "DH-C04-B18"
+      }
+    ],
+    "origin_ref": "03-processing/2026-unknown-world-design-history-ch03-ch19/source-map.jsonl#DH-C04-B18"
+  },
+  "10": {
+    "candidate_id": "DH20261204-Q-C05-B01",
+    "findings": [
+      "导言称只有中国用文字记载手工技术，以及地区落后、种姓导致停滞等概括有明显范围问题，不作为已证实事实。"
+    ],
+    "refs": [
+      {
+        "source_file": "02-sources/2026-unknown-world-design-history-ch03-ch19/第5章亚洲、非洲和美洲.md",
+        "line_start": 1,
+        "line_end": 18,
+        "block_id": "DH-C05-B01"
+      }
+    ],
+    "origin_ref": "03-processing/2026-unknown-world-design-history-ch03-ch19/source-map.jsonl#DH-C05-B01"
+  }
+}

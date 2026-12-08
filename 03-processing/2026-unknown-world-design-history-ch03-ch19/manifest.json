@@ -1,0 +1,2474 @@
+{
+  "processing_profile": "compact-v4",
+  "doc_id": "2026-unknown-world-design-history-ch03-ch19",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "source_assets": [
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/第3章 古典时期和早期拜占庭.md",
+      "sha256": "sha256:41f3fa75ec4a9a20f1d8f756fbedcc9881cfe09ca3bf8d467fcdfd5a0649640c",
+      "raw_sha256": "sha256:c33e9eb39122462e6eb718bc2c7650c30abcac88f1fbed7c98eba873c233c954",
+      "role": "primary_text",
+      "language": "zh-Hans"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/第4章 中世纪欧洲和伊斯兰世界.md",
+      "sha256": "sha256:a85f72d8ce6a0abdf6b47af320fb5f3f7509e4e4d8b9a4f89580ddef5c6dcf6b",
+      "raw_sha256": "sha256:dedc4e1ae3021c9b889defef29663faf480d7cbfb55123fe4fe91056b7b736bb",
+      "role": "primary_text",
+      "language": "zh-Hans"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/第5章亚洲、非洲和美洲.md",
+      "sha256": "sha256:cef280c0b0a3c052e5acf2f1ec59b305e13cdb0568b211cc42c8c31242e43b0d",
+      "raw_sha256": "sha256:22eb18d257f57467b306035c7ed537cad05bd3336210f2995deffcae61a42d1f",
+      "role": "primary_text",
+      "language": "zh-Hans"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/第6章 欧洲文艺复兴与奥斯曼帝国.md",
+      "sha256": "sha256:818361c275d52bd85ca733e1ecd2eecc963e4e19543f2efd66a0749afffa922e",
+      "raw_sha256": "sha256:02351bddf0b647a57a642c96581c27f0b9b0b763b20cd39e88ad687a550f485d",
+      "role": "primary_text",
+      "language": "zh-Hans"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/第7章文化的交汇.md",
+      "sha256": "sha256:f41fbd9e22f3f00c7276733d873486a74386e70752d45b0c8086d9073f186a6e",
+      "raw_sha256": "sha256:f4d5cbbbd37b7916716b05f2bdc2e16585e944421b52d7d616aebaa178776d02",
+      "role": "primary_text",
+      "language": "zh-Hans"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/第8章 欧洲与美国的工业革命.md",
+      "sha256": "sha256:d44794aef7f8bfe064af489d3b6f2b2f5ab3691e323dc8ac5aa46d92fb4a9998",
+      "raw_sha256": "sha256:b29274b6c714726beea1dc80bc75e9d5d36dcbe9c2073a09568dbe47d6315f42",
+      "role": "primary_text",
+      "language": "zh-Hans"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/第9章博览会时代：英国.md",
+      "sha256": "sha256:65ab102b16dd7d4dd606f13bc443610e48c1168625f50fd47052c8382fc85580",
+      "raw_sha256": "sha256:2e8770e66f0a07f0dcd86288fa867369da4238044b02dc4aebb5d06b07f216d1",
+      "role": "primary_text",
+      "language": "zh-Hans"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/第10章手工艺理想与艺术运动：英国及其他地区.md",
+      "sha256": "sha256:6bf89182e8a2a0420165ffdcbe5ddb5090e6e2bc3a3e51d8c223e08869199c94",
+      "raw_sha256": "sha256:7e302cfd3a062dff4fc4042c73f5326949a5f76b14fceab8fdee675588b32b41",
+      "role": "primary_text",
+      "language": "zh-Hans"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/第11章 博览会时代：英国之外的欧洲.md",
+      "sha256": "sha256:6d73507f00fdeb716277f91f9efb53e287c224c2dce00b905334e1d96248ce46",
+      "raw_sha256": "sha256:2916b0cc9d5f0bc7f9e9a62052f97fad8b78e2a4aafbc5e4ed8db38c2e3eb6b3",
+      "role": "primary_text",
+      "language": "zh-Hans"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/第12章 新艺术和装饰的冲动.md",
+      "sha256": "sha256:e92f808cdb4cf45d15239e108201b6971b13ac2af0ba008472cadbcc2fd8beb5",
+      "raw_sha256": "sha256:8d2b7e8adee99cc678c154b9d13100d77c99bf8fd8abbf14bdc3811ac572df9c",
+      "role": "primary_text",
+      "language": "zh-Hans"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/第13章美国.md",
+      "sha256": "sha256:52978a6213a552c5332459320ea71b12b2fdefea0be93e90f5bfc6c88c4636e2",
+      "raw_sha256": "sha256:a4368d45357f7dd6e8fd6bf924e7eab1f5f99f07a9762057bc813da54e31cb22",
+      "role": "primary_text",
+      "language": "zh-Hans"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/第14章 加拿大、澳大利亚和新西兰.md",
+      "sha256": "sha256:045b7869d845e5e9b7e470e5a15204e988824b90a012ae6eab23cdc6f3c17174",
+      "raw_sha256": "sha256:01377ae2d3af41406330f91b3ddd8e2d8d68623a0f44dc3909b4d9a7f69f2189",
+      "role": "primary_text",
+      "language": "zh-Hans"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/第15章其他各个地区的初步工业化.md",
+      "sha256": "sha256:601e8c44ea0f58a288744479927b836d16dd16f25700ff30a0de5d2a6f3ed2d8",
+      "raw_sha256": "sha256:963519a3d44f7068c1f2f911f0a08bd595d82311f8ec88b4a4fa9a6c44a6c286",
+      "role": "primary_text",
+      "language": "zh-Hans"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/第16章亚非地区及前工业化国家.md",
+      "sha256": "sha256:ce13a494aadb501c4bcc9130c81f3b46a58085765f52e6cca1548ca4fae081bb",
+      "raw_sha256": "sha256:e2e3718b7de5347d874cb5b87d843c3949994b24b645b167d9212ba51679e89a",
+      "role": "primary_text",
+      "language": "zh-Hans"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/第17章 欧美现代设计.md",
+      "sha256": "sha256:c535f44c3fd4cade42b6f9d8cf47bce79a7a6e5defff4c9d1378f52df2b098ae",
+      "raw_sha256": "sha256:2b877382d88ecc8b298c86a56c4fd602b9502e8e49b9501db45c86871fe402f3",
+      "role": "primary_text",
+      "language": "zh-Hans"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/第18章 先锋派的艺术与文学.md",
+      "sha256": "sha256:218d9b7af6d37b363bd810f6a5d647e466dcadf03f495b5aaf3d699a27018ac3",
+      "raw_sha256": "sha256:904d517cf03b07d9ad3cec402137dcf6186df7aa565d3a03e55c26d217fd9281",
+      "role": "primary_text",
+      "language": "zh-Hans"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/第19章第一次世界大战.md",
+      "sha256": "sha256:a9a5de64317defff70fecf26dec893897cda6d04f320865814f8640dd76161ee",
+      "raw_sha256": "sha256:b101e8b552cb5c98f1d4b73aa2dd7c087f11321c1d9693197ae4c44374ebf3a0",
+      "role": "primary_text",
+      "language": "zh-Hans"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第10章手工艺理想与艺术运动：英国及其他地区/1246f14769982d1f77ef672081c4de54f3f0b1847792da90a709490b929c0d89.jpg",
+      "sha256": "sha256:9ae68f68b89ef25688eeae1771d14cc6ec039e80e9ce73027353bd0451108c2f",
+      "raw_sha256": "sha256:2cf96915b95bdd5a27bc06e18c647f04bfdf67dbd339d2d7f156a7ebb0d7644d",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第10章手工艺理想与艺术运动：英国及其他地区/188331e0b00c4fa142983fc713449f040c352f41795c0bb159a1d2d295a51dd5.jpg",
+      "sha256": "sha256:a9104a353ec4a30fb44b08b7c0ce3d4a8cf7364af6dcbfb939e6f3dbcb33d425",
+      "raw_sha256": "sha256:7ded8df2ab7e2537f34c7274237d37d0eec15d5c1114164f4317e968d5d1edc3",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第10章手工艺理想与艺术运动：英国及其他地区/18c6d6f2818f8e3067375d956623492afd9667e2fd80653f68c503ea68cc330b.jpg",
+      "sha256": "sha256:277c60abfc6f24ebd5cb45a84f39deb3e1b66fa51ad3cab2d3c20bc54c7f7211",
+      "raw_sha256": "sha256:507e17878fe936f1d8a7570de5947a26c89ff0f44e8b513cc2667276897715ea",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第10章手工艺理想与艺术运动：英国及其他地区/27f49ef3d11abd59240dcc1aa660d2721a1b57eeaf397399d2f6c563c1ade537.jpg",
+      "sha256": "sha256:42a6c16cd4a80e8cc6920ae49f1c8797ba289a3dbcf89d8d2a3126e8fc71f018",
+      "raw_sha256": "sha256:be3e29b387a47a5953c6c739de55b085c1498025e740b8cd8c7edfc20501ab5e",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第10章手工艺理想与艺术运动：英国及其他地区/3b63f7b7c3314707490bfbea70c8e2c4b200cea8fa2e6c059a654478655cf136.jpg",
+      "sha256": "sha256:0037c7282fc913d9438e4c9b4f3e07a3b8cb75a0dc5ffbefc36d8f484b9b34eb",
+      "raw_sha256": "sha256:a7dfb96402c4a8b00ad3ba1ec362fea313c489005ebd59677fbafb256229fccd",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第10章手工艺理想与艺术运动：英国及其他地区/3be92fea14011ad912564d3814d175aef9c9590035411c353c20dbd515f95316.jpg",
+      "sha256": "sha256:307a0637db612fefd696fdc62c877d35f38d523b833d7513d601e572ec14e389",
+      "raw_sha256": "sha256:81268d31694147e405406260a2f5e006c348e1f0d151ef71db435892baf71b87",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第10章手工艺理想与艺术运动：英国及其他地区/9e086db392a3f8e46cfec848323554cfe33f4a6e53a7708a79c2d91661498d2d.jpg",
+      "sha256": "sha256:04064384eea4d06a78dd9a7c230beeb7feabc077f798c7eb604a20dae58ffd6d",
+      "raw_sha256": "sha256:1e446b4866f54cd08d2cdfdd36603f27d01bd9222a84f5b9644a77d6108fcc42",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第10章手工艺理想与艺术运动：英国及其他地区/a2ce64ea7cd8a994daef8906779b1674ce4e469cde971ad41217c856445699d0.jpg",
+      "sha256": "sha256:b47d26ce854f02aa707bf8b538790efe5e4dfa74e2b418c1d8a5c4936cdf0191",
+      "raw_sha256": "sha256:b47d26ce854f02aa707bf8b538790efe5e4dfa74e2b418c1d8a5c4936cdf0191",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第10章手工艺理想与艺术运动：英国及其他地区/ac35764cfea83916cbada9de285a0eeb252ae887290fe3260c5cd929c01808f8.jpg",
+      "sha256": "sha256:2b49f38fb420b1550f363996abbb3a2f54253a3874a02308aa9139202bdf24b0",
+      "raw_sha256": "sha256:b3b9d869b346a3beceb6d1e349e290b5375769ff92110296469ee31fa33f8fc2",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第10章手工艺理想与艺术运动：英国及其他地区/c595167366236155f415abeb79ddad25ed093c1d22f9d6c45f8baf9d303dd2df.jpg",
+      "sha256": "sha256:b2d6a3e9f230ff899a06b7053f5e9869536bd6a335f864e74525daedf811156d",
+      "raw_sha256": "sha256:0253da17f855ba47e4ec5b1a876519c8f5527412d11e8805478c3e7a39fcdb1a",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第10章手工艺理想与艺术运动：英国及其他地区/cbd3787aba7ef3640e00258ba747b2596c813fc562c96e47f237cc05ec996535.jpg",
+      "sha256": "sha256:823b047d1a54efc371364108d79d887ac9a26dc5c538ec7d71fc20a8e6ea0edb",
+      "raw_sha256": "sha256:823b047d1a54efc371364108d79d887ac9a26dc5c538ec7d71fc20a8e6ea0edb",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第10章手工艺理想与艺术运动：英国及其他地区/cc26d54dfabae2398cf752f2ba2a7580183409c021171d5f5857cf03ab1e4bc6.jpg",
+      "sha256": "sha256:65a3274c1ab36665b13ca685dba5eec4879570fa2e669d9bb5f0a3a79b56443d",
+      "raw_sha256": "sha256:6e0e6fbbc42b91852d7975aa88910788a36bec9003b50c7eb11a1225280b73b5",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第10章手工艺理想与艺术运动：英国及其他地区/d268fbcd8d9d056d6f6890a775c2fc2eae260fe84397468798b1df87c4b9b6c5.jpg",
+      "sha256": "sha256:a0b454c4845993f748da7d4e9781c94eefe1688c87a0015f957829b06a723274",
+      "raw_sha256": "sha256:317965060e17b2e301a5c6e4968daeea02a6c63af97e7e140cd10484dbafcea0",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第10章手工艺理想与艺术运动：英国及其他地区/d2715579f60490b11682bce65948ab02f9661db50e0032e9127d413189b0cc18.jpg",
+      "sha256": "sha256:f5c1cf359be7de94c4465b59f7f77883354782d1a9938652cd65e39b736915ab",
+      "raw_sha256": "sha256:f5c1cf359be7de94c4465b59f7f77883354782d1a9938652cd65e39b736915ab",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第10章手工艺理想与艺术运动：英国及其他地区/e6a6220cb469d93f70d86ec64788867dbbbef8fca06d07924a813543ba2e0952.jpg",
+      "sha256": "sha256:96b7e9839e68791eea253b81f6ee6a5ef67cb43c9b5f553b59a5df9b11b3a199",
+      "raw_sha256": "sha256:78a076111ff4a5de521392bdb77a13e4b6564bb94516d1dadcf51bb52d044cbb",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第10章手工艺理想与艺术运动：英国及其他地区/f0497cca4c0f9a04ac64f478d9e88f2d607663222a3d408c84f6bdbd906e7433.jpg",
+      "sha256": "sha256:bda90acb9d893f1f85189b993ab9d8ec50b3bf8182e2de25f6285083db408785",
+      "raw_sha256": "sha256:bda90acb9d893f1f85189b993ab9d8ec50b3bf8182e2de25f6285083db408785",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第11章 博览会时代：英国之外的欧洲/088fd2951857eb5fcfecbcda24d88c3c3730d8ae86954d0d3150c1bc049cec86.jpg",
+      "sha256": "sha256:e26280b9ac3ff60f832100edc72d0acb39b917a97121adf0716706b4d9513087",
+      "raw_sha256": "sha256:e26280b9ac3ff60f832100edc72d0acb39b917a97121adf0716706b4d9513087",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第11章 博览会时代：英国之外的欧洲/1b3dbefc52089af41161cbc53c0ea54aa474b0deaae9d71b063571191ed3bfa6.jpg",
+      "sha256": "sha256:61645cdc89ada011aaf449915909851e0d0408d50ca508a2ea0cffdc51222e4a",
+      "raw_sha256": "sha256:61645cdc89ada011aaf449915909851e0d0408d50ca508a2ea0cffdc51222e4a",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第11章 博览会时代：英国之外的欧洲/61ad62ee397d029812b418ac4661cd7b394a8c42444992a20c197906477be385.jpg",
+      "sha256": "sha256:f5cabf5d7185f7625b7f5ff2f16a121dbe926bd41997270c700e1729b798fd1a",
+      "raw_sha256": "sha256:b2f6e8f378f1b7a871eb1d220cf08d6bda8adaa4f448789665e08e12ead46fc5",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第11章 博览会时代：英国之外的欧洲/6e06b9d7327782a96c93ee5a6d8ac2e65100ea94eb30179dab5f90f74bb63605.jpg",
+      "sha256": "sha256:7929863fef4e8be0b26fb51d2efdeb4e19546243a9bce4993a7bd4f04bc9e39c",
+      "raw_sha256": "sha256:7929863fef4e8be0b26fb51d2efdeb4e19546243a9bce4993a7bd4f04bc9e39c",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第11章 博览会时代：英国之外的欧洲/7c06104c67992742fb7613405a1373439c689071e6e7d1ddf74e2e0edbb822ec.jpg",
+      "sha256": "sha256:36d30ca22606ff1ac3245cec42332003bc495f50af46e129463666719ba86cc1",
+      "raw_sha256": "sha256:36d30ca22606ff1ac3245cec42332003bc495f50af46e129463666719ba86cc1",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第11章 博览会时代：英国之外的欧洲/7dc7ec2d46fed226c6339df968989276c0161c3354b8233e9d92ea1f45a20c89.jpg",
+      "sha256": "sha256:c8cc8e1a993d4538e0339f836d474dcef18ef1a84f42f02107b780bad66ce886",
+      "raw_sha256": "sha256:bed6ffc827b360d69c8a2ffb5a7e742b5e3130bb1676805f4eece0a0a4faaeac",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第11章 博览会时代：英国之外的欧洲/8017a951831e307496069462de241c9527ef79f2b6c20e1dce9798b333f823e2.jpg",
+      "sha256": "sha256:2d210d8b4ad112f59489a5b70ddf843c95a851cb9d6321e371705bb340df4611",
+      "raw_sha256": "sha256:58044083a27cb76ea2fd269f83bc4e92c5c0e85e440c278d777f43bf48da073b",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第11章 博览会时代：英国之外的欧洲/838502650318c5caf3b8818d04383a47911aa831db264b5070bd7dd936b68c89.jpg",
+      "sha256": "sha256:d50a177fd9656111627c2b4ab8d8dccd8e90dcc53409ade3e74901d68ba3cd25",
+      "raw_sha256": "sha256:bc29c4e5c5c8418bfc354ef66a5b57eab995dc81ed8b505034ca6d1cac95b41b",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第11章 博览会时代：英国之外的欧洲/8a1206d8f42cedd227f8695e865565ff31743616648b3d8a25b89f8dfdf35af4.jpg",
+      "sha256": "sha256:edc300a549955f22752269bba1a1b2a3ca9479c4fcab26be1c85faf4db7cea1b",
+      "raw_sha256": "sha256:9bc7bab3a504dd7c04ea51f008d9ac61e23f5d358a99cb27aaf3cd6a4844823e",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第11章 博览会时代：英国之外的欧洲/9c66b80b905fab77ce63ee8693dce575fde89d99ffc7adbd389ee2940ea22441.jpg",
+      "sha256": "sha256:cd8558c598c4bc61ce240c8596811f73d6437a0a5ad275383f95e19fdd7828c6",
+      "raw_sha256": "sha256:2e3381c265d47489ab552db437b64e4e50dab7924c9b92cb05c940d98a155542",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第11章 博览会时代：英国之外的欧洲/baf8f8771210e0dc89cdde5d8e2c640260ec56ece63e0b94a14665a0844c395f.jpg",
+      "sha256": "sha256:fe0ebe56c99e8417ba3bbee4f32ddc0b580e09fb8e9b1300b80c235fc91335b1",
+      "raw_sha256": "sha256:5dbc31079105673498ac999c8663b458f7ae1d6b0a6e86e0644703fa00c0dc42",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第11章 博览会时代：英国之外的欧洲/cbfb83cfd7f1c29cb91590e5892fa9c688251747fcf97caf0c9d794267efe534.jpg",
+      "sha256": "sha256:90b779d4e8882012f71c372e267550535506bbf89583863b7c851ddb2b472f06",
+      "raw_sha256": "sha256:90b779d4e8882012f71c372e267550535506bbf89583863b7c851ddb2b472f06",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第11章 博览会时代：英国之外的欧洲/cc70aa2f076da8708cad4c805214660f147536aa198ba9a6855a41790c3b952e.jpg",
+      "sha256": "sha256:ca07095cfca82775ab629e71f3461e54927563ce4a40c458fd61ddb2157e85b4",
+      "raw_sha256": "sha256:ca07095cfca82775ab629e71f3461e54927563ce4a40c458fd61ddb2157e85b4",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第11章 博览会时代：英国之外的欧洲/d391f1a4f2cf62938c34943ab2ea1063fab9413b021889ee70686595882b0804.jpg",
+      "sha256": "sha256:80920af3e453daae859419da3ab89d077af03ef8c7ba39b619a0d8c708a7019e",
+      "raw_sha256": "sha256:af708c9592d37758c40eb70646ac07abfd0db73bd947aa2667c5937375d589c1",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第11章 博览会时代：英国之外的欧洲/dca704d4be948b6763f2fdb42a088cb352a6be8633564b588a6e6ac2da63523a.jpg",
+      "sha256": "sha256:26d44a2571f70a442e00bc41cf184e6244021920e54ef979059fd5376cad15ff",
+      "raw_sha256": "sha256:26d44a2571f70a442e00bc41cf184e6244021920e54ef979059fd5376cad15ff",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第11章 博览会时代：英国之外的欧洲/e1743d03a1b33b72439422d432c4cf3893f09f5d4e739a7ca3a174bfef041943.jpg",
+      "sha256": "sha256:8b5cde8bab2d9bc3f2219ca2b9d13a475838f599ce33596fe4592ec53993407e",
+      "raw_sha256": "sha256:8b5cde8bab2d9bc3f2219ca2b9d13a475838f599ce33596fe4592ec53993407e",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第12章 新艺术和装饰的冲动/096a37b04299391159822fd5c4286316d95f78ace9410ac8213c1ab879b86748.jpg",
+      "sha256": "sha256:ae29f6485df344d161e54c6f365233565a56b80958b8a1dd5fb672982ca4e41e",
+      "raw_sha256": "sha256:099c1269dbaa9a797d9c3d3a59fc0fd327228c2a92e8bfc1b7ea46ec1c5f8a97",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第12章 新艺术和装饰的冲动/1016ba7c4a52715600a4f4d028574bac73b0ffeaaed7cccc57e9e78dda32fa04.jpg",
+      "sha256": "sha256:92b9a020a23e1c99fdf41b2e2bec0dc21ebc09cb74b46a9d7a2775937cc229c9",
+      "raw_sha256": "sha256:b6c9729f543be550ccf7454620cad685b1ed711eff1e92322720bbb4d995d20d",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第12章 新艺术和装饰的冲动/19cfae64f552996e5ae64563a1e549260bcc5b1bbfd80499d2916d80ebcc3eaf.jpg",
+      "sha256": "sha256:8ed3a9e5be88c3f62c6ebfe686379360a9798ffaf2e80482eb6b4c59c8940968",
+      "raw_sha256": "sha256:8ed3a9e5be88c3f62c6ebfe686379360a9798ffaf2e80482eb6b4c59c8940968",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第12章 新艺术和装饰的冲动/299cec30fe2d5d6e12d6f546c0f7c7c8e97dc890e70c07e8d62ca6a04b1c966b.jpg",
+      "sha256": "sha256:969206e084fcc765852ac4408cc8578be2ca3bb8628e86c75300f7018960e7f0",
+      "raw_sha256": "sha256:126ce389890d421b530159885cca1f99567b7dcfa37c2dbe4f7b0086bcb74c3e",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第12章 新艺术和装饰的冲动/2bb16cca6d95ac75bbcab7cfbc327ed5cae851811ff612f65c9d1e3088161507.jpg",
+      "sha256": "sha256:22fc12a9279cc0f121f989dd18e84ff2e5ef3997b7e5c636af5144fdfc411683",
+      "raw_sha256": "sha256:22fc12a9279cc0f121f989dd18e84ff2e5ef3997b7e5c636af5144fdfc411683",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第12章 新艺术和装饰的冲动/305f6d1a7f3775da329fa192ff569ef35e50faa3b495a2957cc91d18739c00d2.jpg",
+      "sha256": "sha256:b0189e5ac33dfff45429e188587135a8f299cbf84a365259ec84b1131ce969fc",
+      "raw_sha256": "sha256:b0189e5ac33dfff45429e188587135a8f299cbf84a365259ec84b1131ce969fc",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第12章 新艺术和装饰的冲动/337c55775a9b3dcb0f8e9f17e13790a272d0be7dca559b6c9466a01f9873a269.jpg",
+      "sha256": "sha256:3ac6aa9172261fbf28ac0d42cd6ce9895bf16bb61d0ea8394237249c6960f06e",
+      "raw_sha256": "sha256:3ac6aa9172261fbf28ac0d42cd6ce9895bf16bb61d0ea8394237249c6960f06e",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第12章 新艺术和装饰的冲动/365b99503a3794bf29adf8665a30f1c98cc387f411875f6664be627757a682cb.jpg",
+      "sha256": "sha256:e48d184404f205fcfe3bea13b1de1cf640848245cbd7a6b4949bf1209e526b0a",
+      "raw_sha256": "sha256:a4d2eacdf7acb8ce5120b205b06664836f56a0705763c710e76be988fb71d8aa",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第12章 新艺术和装饰的冲动/43a413ed4308726302668d00aafa62cc15cce9ca3f03cd2a19c92d4b56c439a5.jpg",
+      "sha256": "sha256:70d6eda08b37a6a6fec20f958c32e9d096768352041fd17f07befda1754e046d",
+      "raw_sha256": "sha256:70d6eda08b37a6a6fec20f958c32e9d096768352041fd17f07befda1754e046d",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第12章 新艺术和装饰的冲动/4bf248160aaaedafa5140384d37f02735a89be3545f124d23cc9eb38fb6b4d9b.jpg",
+      "sha256": "sha256:be147bbab508bd60daaa84df5ca8b54080a4e689ea0b83bf4b8d6cf83e2b9c8e",
+      "raw_sha256": "sha256:0dc005122a2eb8da24524827f942322cee56c3456692efc14e1a52511113f049",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第12章 新艺术和装饰的冲动/4f3eda7688f4f6a803499454c8a08028ad2448c681ccad2e0722e3dffc801485.jpg",
+      "sha256": "sha256:9f08a4c5c9ae0aa1956ef566702cf7d2a952aaf3f86751c03473afbd6b4965c1",
+      "raw_sha256": "sha256:9f08a4c5c9ae0aa1956ef566702cf7d2a952aaf3f86751c03473afbd6b4965c1",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第12章 新艺术和装饰的冲动/51ca1e7e5e48f9df497a0edac7026f17b2ed222e2badf4b4c610ea90b621ceb8.jpg",
+      "sha256": "sha256:7d9dfc32ee3f5ea2e6bd49d9404b3789090aabf11f859ab4ead6d7984e85589f",
+      "raw_sha256": "sha256:7d9dfc32ee3f5ea2e6bd49d9404b3789090aabf11f859ab4ead6d7984e85589f",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第12章 新艺术和装饰的冲动/551c05f4a36637ed08a334401ce4868821db618bea0ea7a074cd6f1556f303eb.jpg",
+      "sha256": "sha256:a57c0b818b27fd7f1db64480f0593769c8cfd48f44f55dec703e1a7c4c00856e",
+      "raw_sha256": "sha256:178e8e4e15fddd4f3fc6621eac5d3b69beccd7c618344360a430febeffbfef72",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第12章 新艺术和装饰的冲动/5cd45e4c59657d26253c7934391d03f76d00f6d423103ef4e7a9cfd0138a8295.jpg",
+      "sha256": "sha256:8ca32692bad0618a10b8e7a4a395a06e61ebda5a5c7047ad16dbd24700e86758",
+      "raw_sha256": "sha256:1c5eda31193afa24e1c6a76e8a506783999a41c8a48b26fdf2c078779cbbc790",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第12章 新艺术和装饰的冲动/5f886bb89e8902aa9fc93d1f1df1411af816d8c186fe532ae405638d950a3090.jpg",
+      "sha256": "sha256:085b160eee654bf92d33810cad69e1d0a179bcdebc4eba3045264ecf2e24342c",
+      "raw_sha256": "sha256:e53908e6f7a57ea255efdff838fcd9b43788ecea07fb9368e1ec641df47993b0",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第12章 新艺术和装饰的冲动/6501b0bf5a9bba62e992fef472506a7157a0e655ad47ca1795f58ed3bb7c6dc7.jpg",
+      "sha256": "sha256:25dc929b965ce1a0378bdb2ce7405c2374694438e1196a253f96f77548a8ed2e",
+      "raw_sha256": "sha256:f8fe82ca1bc7a2b4e7d0d5a72f70dadb743a869769ec58c35248328ff418b8f9",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第12章 新艺术和装饰的冲动/656fc466a655cb94cb252f13968422aeb843387c6b05c3919b925c308549c35e.jpg",
+      "sha256": "sha256:b0edf09e152a7d695be84508dbb2fb2e608104cc9516c7391ade767fae617f3e",
+      "raw_sha256": "sha256:b0edf09e152a7d695be84508dbb2fb2e608104cc9516c7391ade767fae617f3e",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第12章 新艺术和装饰的冲动/6588b2494b859958b35dd5dd470a64236202e4b9fe6bca0d2c6f41c21fc8e19f.jpg",
+      "sha256": "sha256:1da3414b723fca0d15e4ef597c802299f7aaaf35f2f8dec280955c755795cddc",
+      "raw_sha256": "sha256:1da3414b723fca0d15e4ef597c802299f7aaaf35f2f8dec280955c755795cddc",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第12章 新艺术和装饰的冲动/66632c030ce08a00e744a7647ba71645091a391960bc1a804bd39bf0435e2638.jpg",
+      "sha256": "sha256:610df75a1566bc403fce0e8c8650e7007de7acf9f8278b9ab1b8db3c22f866fe",
+      "raw_sha256": "sha256:9114f1842f300c568182739f6e1b52e9b8a1cf06bf764aee9deb6711132f47f1",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第12章 新艺术和装饰的冲动/6af636cc4d9fe0c57d0946df27afb41a7ae46cc7871afec164b34db7bdcb5657.jpg",
+      "sha256": "sha256:40b161c2bdac49cfe3ece54c73087ade49636ef83fdeb8ab2f9c30b5b47ef62b",
+      "raw_sha256": "sha256:677d8f4ad8167e2fe9a787039bd07e5b5642d2b6128df2f0abac081cb77b84d9",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第12章 新艺术和装饰的冲动/75fcec8481447bc7acfad23f62df71ddcd46be3be433f75d3be15e0d53d2d87b.jpg",
+      "sha256": "sha256:d4f1d943adeb456632f44b18ab007d61df9afbc0937599bbdf79cdbae2c41e54",
+      "raw_sha256": "sha256:6db361e4ceb0c813542a66875357d57e7ebba9cac073294e20ff395c52ca9359",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第12章 新艺术和装饰的冲动/79294da8240acb9d91eb59d993406910b9a8e868d4ef839337698f2d903ed209.jpg",
+      "sha256": "sha256:13486b88f323f64b91d0fd6a95e4f547373a09eb79377b24ab502da1ca290f41",
+      "raw_sha256": "sha256:31bd74d0082ab8e17d13ab590ff87b29a96a71a5be654eab4b3abace827ee1ce",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第12章 新艺术和装饰的冲动/8239fd52bac2b5a3ae9e08058b7f0cb1b569183a6eef3e05f8965116f0f588c3.jpg",
+      "sha256": "sha256:eea5ae09c2e44ab4a2d9de6168167186f3362dd57478d3891e11e3be7aea651a",
+      "raw_sha256": "sha256:996522b2438bc5fa053a0cbaab48a5e5df65cb4edfee4805212c64eb7b47c9b2",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第12章 新艺术和装饰的冲动/85e6b0d84a4e01d27bc59169e606c55ba1a85f108c9336390243156211fd8cbe.jpg",
+      "sha256": "sha256:8ff22abe27ba842c52109beade5f0db366b261baaebbbc2ab6b2d0688005d11a",
+      "raw_sha256": "sha256:8ff22abe27ba842c52109beade5f0db366b261baaebbbc2ab6b2d0688005d11a",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第12章 新艺术和装饰的冲动/8a58ccda842160ecfb1ea6584de17d518b41740b7c968878548eeb81f50f46b8.jpg",
+      "sha256": "sha256:a846a30e23ea9d0eb33a70aa0d29280ae7df9be265fde73714fad8955288f6cc",
+      "raw_sha256": "sha256:4bec4605ba20bfcba3ff68cb65420d964f4160b7055463fbf06dc77d2d5f1f9f",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第12章 新艺术和装饰的冲动/a78cba5e2673748ecca8aee6b04db82438f8ddbc4c328be6b6cb9d9831f317eb.jpg",
+      "sha256": "sha256:6b082d80705861aa1fd79b13ef23cb7e5477cd6cde9260da0e9b757aa6a335cf",
+      "raw_sha256": "sha256:6b082d80705861aa1fd79b13ef23cb7e5477cd6cde9260da0e9b757aa6a335cf",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第12章 新艺术和装饰的冲动/acb5dcf2152733ee4403f8d3c8d5a21b9e24582c9948c00f487e8a000b4e5b57.jpg",
+      "sha256": "sha256:e466e74b0e6b33734cbe3a758fe4a491ca6b60baf040f468306ddc38e691aab4",
+      "raw_sha256": "sha256:e466e74b0e6b33734cbe3a758fe4a491ca6b60baf040f468306ddc38e691aab4",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第12章 新艺术和装饰的冲动/b736d7f8961cd007600e96173ac64578d90297b556aa0a8cdd9070f5d9bcab30.jpg",
+      "sha256": "sha256:dacd253f0632ec2cb8e7bda17c420ab3858e55bfe4f5872798dcb8518139d583",
+      "raw_sha256": "sha256:d042b022f900e6c8b2f2b8dd820428f71f4086fcb47903a917e425bff6c69ddd",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第12章 新艺术和装饰的冲动/c172255e1d3fcd5c52b2e36520418eceda88845a6fe49c440a063d0b2d6a6b4d.jpg",
+      "sha256": "sha256:114cc25ee8b53b4738229e4c7a676fe3b67a8c58a7fffd5abd32379fab783bc1",
+      "raw_sha256": "sha256:f6c2f9fd741664fb2e8d234284d52de83b38a20b33b655adc46544b0f483a454",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第12章 新艺术和装饰的冲动/ccb482dbb65549c34e927929e10b01e4511c8dcdb3cb5ece737fc4b610c6938c.jpg",
+      "sha256": "sha256:f2c5242694b4f3d9d728e11db2b1554707a436346c53a7cd86ab689f44375d5e",
+      "raw_sha256": "sha256:f2c5242694b4f3d9d728e11db2b1554707a436346c53a7cd86ab689f44375d5e",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第12章 新艺术和装饰的冲动/cf2339bc79ed1dc3c7734c582e34cdac6917ef9a84d4569c583369e76d1aa01a.jpg",
+      "sha256": "sha256:4642724b0d659382b7b09e365b7250f2461ccd944a5468606b07890e65d3db58",
+      "raw_sha256": "sha256:4642724b0d659382b7b09e365b7250f2461ccd944a5468606b07890e65d3db58",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第12章 新艺术和装饰的冲动/d24cdaa61237864414f3f7f80d3cbeb7bdf11035d3d6cd06b71a9b169bb2e140.jpg",
+      "sha256": "sha256:2782e0f69fcbadc1154014d0e801e1f745f55a8bf5156666e1be0967b22a1a7d",
+      "raw_sha256": "sha256:2782e0f69fcbadc1154014d0e801e1f745f55a8bf5156666e1be0967b22a1a7d",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第12章 新艺术和装饰的冲动/d87d5b3f8af32599f6c69283c48f47410fc3c267907294847158ace70a010ec6.jpg",
+      "sha256": "sha256:5b85e5a9caa6dcbe33dead8e0ef8bfd053de8db963f9a00b907d54ea5c2a2c40",
+      "raw_sha256": "sha256:5b85e5a9caa6dcbe33dead8e0ef8bfd053de8db963f9a00b907d54ea5c2a2c40",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第12章 新艺术和装饰的冲动/e5755fdb595b488acf1c51c529cc54374c5f7e2244e753725f9f6fbde1024639.jpg",
+      "sha256": "sha256:bf9f37d05de7a992cd730dd2f8c53fef90d945d37800496994ddce82ead3fa74",
+      "raw_sha256": "sha256:bf9f37d05de7a992cd730dd2f8c53fef90d945d37800496994ddce82ead3fa74",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第13章美国/03b14f663e36f52fc95bc6ef902a51e874d4270de5c1921c2606de653a1d4e11.jpg",
+      "sha256": "sha256:6d72bbf517d04c63fbdf2e5d7582ba597116fa3d97dbb7a58222a36a50b5acc1",
+      "raw_sha256": "sha256:8647954e550e9732503c85ee838336a1a94e44febd5d637894d430afe8d13536",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第13章美国/0ed5d1c3d0a9626a23dfada90af33cb1e25b339270e25c9577d09543ba6cc720.jpg",
+      "sha256": "sha256:3b209ff656d0128cccb54b2c698b5c48964d7793af1b13ff434af021a46e3f9b",
+      "raw_sha256": "sha256:002776911b1983a2e038810b9d8c9ccfb464f0960935687d5ed8c09d9afacf66",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第13章美国/1068868ff3025aa95ea271145439a517002933282b4e4c07e4f4b5d7de49f245.jpg",
+      "sha256": "sha256:341a51252dcea6217dff35eeb89af3fbce00e4b65999a793b45c59a3a8cbe33b",
+      "raw_sha256": "sha256:4df5420293c1fa69af6bff0173d6425a507e4fd56a0faabd91d57c72a118af5f",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第13章美国/140adf51de095414f91707b94d2b9d4a6b9d005d2709fc832005fb6eadfa01a6.jpg",
+      "sha256": "sha256:5569a87c8d5e2d9baea8ce0f068e1a1d24ccb461562bf87aabeb2248fd04c54c",
+      "raw_sha256": "sha256:9115c202ced03014105c682e168f7db3797b7467ed8d81d852be6f06cd86a4e1",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第13章美国/20ba86b587ecd1df0d8de583478bb73a8d6013469ce244d09087345ad3e82225.jpg",
+      "sha256": "sha256:0074f601cb38e25d241f24b85f40019c4615008f1cba7e2a9a1ae600508d9ba5",
+      "raw_sha256": "sha256:4d69ada00ec932554b2bd4492ebb49f6de367cc25fd939aa4f105467bf4c189a",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第13章美国/2aacd9835e4c2f0c78cfeca2f77d282e36d52e9c923932d4a6a755217bb20081.jpg",
+      "sha256": "sha256:1ba809bd7a0191ab3bc4060e25fc81f0f1650d9bed2f09c9874aff84074301d2",
+      "raw_sha256": "sha256:1ba809bd7a0191ab3bc4060e25fc81f0f1650d9bed2f09c9874aff84074301d2",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第13章美国/3c2c94125b57be671286453a7ee001e224d72e5b64fbb78122a37849f7502c6a.jpg",
+      "sha256": "sha256:82fa8849e83dc629c67e44eb43c65eaa7a2e3d2bbd7c1240a6d59c9a4273688f",
+      "raw_sha256": "sha256:82fa8849e83dc629c67e44eb43c65eaa7a2e3d2bbd7c1240a6d59c9a4273688f",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第13章美国/408a8d01d35b45b6b313ce4f7be3ae457cd876aca13a0956dd027d8bc7f39e8c.jpg",
+      "sha256": "sha256:ec8185127bdc683248d92e017fd39ce5baae76c0b286b8dceab4256679fdb51a",
+      "raw_sha256": "sha256:ec8185127bdc683248d92e017fd39ce5baae76c0b286b8dceab4256679fdb51a",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第13章美国/429c911435ee4450af532632799ccd22b7dec2a6df880284c4a1849cf0a5759d.jpg",
+      "sha256": "sha256:186f58ea84c4f960783a454ddec9cfc75acd35af59425d5a0e98bb8cc0dc9cc9",
+      "raw_sha256": "sha256:186f58ea84c4f960783a454ddec9cfc75acd35af59425d5a0e98bb8cc0dc9cc9",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第13章美国/4354a1f3aba3a31d56e22dedee57b086e2562f8753a9ec51ced7ff9b4f5cac93.jpg",
+      "sha256": "sha256:58a6ae9fa357419c8358fc47c3e5404c8d37f66da30e54ae31c4a56acc9c00e3",
+      "raw_sha256": "sha256:58a6ae9fa357419c8358fc47c3e5404c8d37f66da30e54ae31c4a56acc9c00e3",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第13章美国/47ec202892faed0742db1ea2360f6d19eaf41ec1de2a062315318537df6cce90.jpg",
+      "sha256": "sha256:949fb473a80a6ab4564b5ee50041bd9c7c4185bbbc8242d64697f7279b52aad8",
+      "raw_sha256": "sha256:4a7600c5d0f7bfca17f2bbd6f8f931fafca16e3f91bfacaaf534b46d08ecfcb9",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第13章美国/54ce731441166ee805b580da31ef03bfc89503477e446c87f6ffbbd2cbea6bd8.jpg",
+      "sha256": "sha256:c31dce727e46c51b440f26bd85207d21f825c67906b24321f5e8b15a30e809c6",
+      "raw_sha256": "sha256:b4f5f57d296fb9145d01f984aed6de4e5a89980b8997501837be269a14bce9c3",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第13章美国/594c3f558fa1ce827c8f8e54b439f0da7d28c55f8c9c88a18ccdec0a14c009d1.jpg",
+      "sha256": "sha256:26525c7a97116a14a6ffbe3523019472a13711eb260b113b0b416513e57f0b07",
+      "raw_sha256": "sha256:93e292a82f9f4fe8d0855ebb7ac3663611da7753e16d926ff414880e3bebc008",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第13章美国/5ff0e61eb39666fd178aa87d00e9d04735b064548031533d06f3f9ca2659f27a.jpg",
+      "sha256": "sha256:4ac6cf9362c6437008c392e6a2c038eec1e0d6dd6420039f89b82d4ee9c5c6f3",
+      "raw_sha256": "sha256:86ccfc35995ee1c1c4c868eafc110633ad1312a6e2875b190255b2179bf6998e",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第13章美国/7863340857c2607604f29b5d63030a4338823b891f3d4437686b8215677580e0.jpg",
+      "sha256": "sha256:f4738713db432af57744d6eeb76fc9d24b482124386c245ef575e40603c098d6",
+      "raw_sha256": "sha256:f4738713db432af57744d6eeb76fc9d24b482124386c245ef575e40603c098d6",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第13章美国/788e19331bb557d66191adec0883fadaf87c7a489b94da4edc0c3e0d3465e48d.jpg",
+      "sha256": "sha256:1210fd8f1c79ecdbec1bf7951a74dbef7fb0b6461090eb14005216200c649483",
+      "raw_sha256": "sha256:1210fd8f1c79ecdbec1bf7951a74dbef7fb0b6461090eb14005216200c649483",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第13章美国/7ccb40ed29220869f875aa84075c15be8ce07b3227f1c6e05bd04cd383fc48af.jpg",
+      "sha256": "sha256:6e0f6359e0106316eaf90648f994947748677f65bf6559531d6a0f15e6a080c0",
+      "raw_sha256": "sha256:cb09f230524efb24a763581f8e9e46e10f81131dc79e0eabfeb698264805ec25",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第13章美国/7cec9b8187154b229501ad4aaae300b57a9cc357b0a6051a0a4653b465e3a1ec.jpg",
+      "sha256": "sha256:8de00a6e587ca72920013f079bf77bf3f09418cd4065d27a627eb743e51c2159",
+      "raw_sha256": "sha256:8de00a6e587ca72920013f079bf77bf3f09418cd4065d27a627eb743e51c2159",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第13章美国/7e373f864f2ce4615f5d56d1c02d9ae9911ab36ab405b224a2da3c7fb30f80bf.jpg",
+      "sha256": "sha256:dcc355121c93e24e6c7d1dc1ae94b6c2308bde2a21bd83960adc32f4aaebd17f",
+      "raw_sha256": "sha256:dcc355121c93e24e6c7d1dc1ae94b6c2308bde2a21bd83960adc32f4aaebd17f",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第13章美国/827523b9129c0b20a8016246fea477a6b36257de54f45f1b394c34ce853ed218.jpg",
+      "sha256": "sha256:3dc9eba6778b593a87ab83e1f28685c9f9ceaa1929657c692d46852da29c02c7",
+      "raw_sha256": "sha256:9f95eb271c52e5c055af8368dd852ef765bbe9a34f79ab84afe12b0849ab3aa5",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第13章美国/8aa9b3c2442900d0741c72e38bafcbfc6775b196dd2ae7aed9e66d4e66199154.jpg",
+      "sha256": "sha256:7c34682c265e85f6f0147e6dc5cd8e6ff09cb6ca4ab057029a5f173a81c27549",
+      "raw_sha256": "sha256:7c34682c265e85f6f0147e6dc5cd8e6ff09cb6ca4ab057029a5f173a81c27549",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第13章美国/8d78097048cf20733a95a51dc142f8a19df5798d12ce01b20eebc7141f0de50e.jpg",
+      "sha256": "sha256:fc262a2060b67ab71ff71a821da6d94c1ee5945f84e50bfefa5e72918e3c2a61",
+      "raw_sha256": "sha256:15f79a3ba8065a417fc6ed9c78a638cfcd7db3f192860387b15ab227149c86ab",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第13章美国/9b13dcaba46c455b809c99b24ba085c231d80cd40667b703ee3e6625aa1898f0.jpg",
+      "sha256": "sha256:e907f504ee4e6d8b65bcf632467941ed6b35e1c896aa6774d2b2d2e8c425571a",
+      "raw_sha256": "sha256:e907f504ee4e6d8b65bcf632467941ed6b35e1c896aa6774d2b2d2e8c425571a",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第13章美国/9df92be624759767e7f87afafb8cd213ca210eeb9120f72b1379ee8ed160ff5c.jpg",
+      "sha256": "sha256:538f2ed98da55f43b5a81d790ce4f48eff5b1179499d17ee21d93de4fb52bab4",
+      "raw_sha256": "sha256:538f2ed98da55f43b5a81d790ce4f48eff5b1179499d17ee21d93de4fb52bab4",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第13章美国/b649201642f1b706c0ce6d20b0fbd7fb10c79a99623a167a6c80875a415c05af.jpg",
+      "sha256": "sha256:e7c111ab52a8e904687ab5a03b3cceca14469db41a5dc9e0898101b7273978f0",
+      "raw_sha256": "sha256:12db74cb8290703a6ab9c31ad458f203f87d79c4eb4b2a7d531816c8dacbf877",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第13章美国/b91856b523529ce36e2175d6460728d94ce9a46b768a898858b0dd25e16204be.jpg",
+      "sha256": "sha256:2011d4201a6f75a1cf7f5859f574f3d8929345bd312a4090d45e5d7e024723fe",
+      "raw_sha256": "sha256:7a285ee899776827f131ead0d53cacc8dfc57ce005c0d374acca2b0d9af37e62",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第13章美国/ba531c0bfd7775d8a06ce9761bdf6a744d982141f0e9ebffe7c938d0c2843e89.jpg",
+      "sha256": "sha256:a75179bc0d665dffe181c3f8aa388354a51b80ef8f7ac30ce7129db0578e87b5",
+      "raw_sha256": "sha256:a75179bc0d665dffe181c3f8aa388354a51b80ef8f7ac30ce7129db0578e87b5",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第13章美国/bccf87a693d6894ade0aaa00e9d68fe6dae759ef239452025c092d224e7b3370.jpg",
+      "sha256": "sha256:c26fcb8d92fa3f32936c684215bf10d9f05d89753c1ff6fc60def10dfbe47de9",
+      "raw_sha256": "sha256:c26fcb8d92fa3f32936c684215bf10d9f05d89753c1ff6fc60def10dfbe47de9",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第13章美国/d257f7191d4985999188db70ef9149a88a9767ee457356c8215c4e6296f811ee.jpg",
+      "sha256": "sha256:15ab68e149264609016ac3e6f7122395b0c68aba06c56ff1f39ee9e7056cfd2c",
+      "raw_sha256": "sha256:52dd59178d16ab760662a31fdfdc4c5758af44127c83f4e912422aec0bb0ce80",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第13章美国/d274cdd54bfe83d80dfb16d67b9f8a9d084ebac6899fa3dad83118623b12f2d0.jpg",
+      "sha256": "sha256:4cafafdfe2093b1165f89afe67396bce8524833256867c991adb66a88f9b41a5",
+      "raw_sha256": "sha256:8826673b9541f7cda126ca2d552002ca8535a4529db706cda26861e5c6bbf8f3",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第13章美国/d2dc1dd48ae8060895a22a7f96659c3071e20768729f348b0f93c7798718c1b9.jpg",
+      "sha256": "sha256:c38db91310b7122a43f0690e60c16dafd7733f8c60bfac5485a946aa211afade",
+      "raw_sha256": "sha256:c38db91310b7122a43f0690e60c16dafd7733f8c60bfac5485a946aa211afade",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第13章美国/dd66f91f833e8634d69906ed493f8fc40b19743c79e037df2c512b59f72684c8.jpg",
+      "sha256": "sha256:bb3bac990463da1bbcc10dc119d1c4dfdaf4fa049eb09e3ca92918b588b36ff8",
+      "raw_sha256": "sha256:bb3bac990463da1bbcc10dc119d1c4dfdaf4fa049eb09e3ca92918b588b36ff8",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第13章美国/e0ee36e3bc664a93947a9c4edf9125cbfc2160a212ad92182ac302308515221b.jpg",
+      "sha256": "sha256:6ec74ffb3ca85328fdefb099f593e78306771ace2f566a773ae0330d7f0d3efc",
+      "raw_sha256": "sha256:6ec74ffb3ca85328fdefb099f593e78306771ace2f566a773ae0330d7f0d3efc",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第13章美国/e1ffbba42362f199ef619c55e5ee35a511f2720783d4014bc9d0a28bc2c90dc2.jpg",
+      "sha256": "sha256:b05b2268a90d74bc8d21c4faebaf739c3794438cd507701256edf339189e8eef",
+      "raw_sha256": "sha256:b05b2268a90d74bc8d21c4faebaf739c3794438cd507701256edf339189e8eef",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第13章美国/ec2cce3c28d6f3d4136472bfa43973d0869df962b605037148fd70ae1c95fccb.jpg",
+      "sha256": "sha256:231eeed537f26c820d527bb19f3c60482c94decb2cea6a5a12b152390448cc55",
+      "raw_sha256": "sha256:231eeed537f26c820d527bb19f3c60482c94decb2cea6a5a12b152390448cc55",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第13章美国/ed1f8ebe367bccac06bc3398dde175c5d2bfc9e4fab3e675dc01ccfa79a332ca.jpg",
+      "sha256": "sha256:907fb5e705999eaeecdb8b3549092d05397a44b10f702bb348d06db9dd2f4d70",
+      "raw_sha256": "sha256:907fb5e705999eaeecdb8b3549092d05397a44b10f702bb348d06db9dd2f4d70",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第13章美国/ed763d268a22f90b40da0a5def8c4e1757beb3149fc84e8ff575796b790e57c0.jpg",
+      "sha256": "sha256:e84806db27de19c7a3596394e61a3ffe52303d653d5ffbedb66677400201b62f",
+      "raw_sha256": "sha256:e84806db27de19c7a3596394e61a3ffe52303d653d5ffbedb66677400201b62f",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第13章美国/f43daf11354d7665c778ae87cd4260fe7b387a61d000a0300ae157f5a5faa357.jpg",
+      "sha256": "sha256:c05f0c1760e1319c3b95c13122676c9d1eb9f9d5b3f3d05664b9d0a3953b7330",
+      "raw_sha256": "sha256:c05f0c1760e1319c3b95c13122676c9d1eb9f9d5b3f3d05664b9d0a3953b7330",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第13章美国/f45cf897f4df35946856483f9d49c41e6136b11ba7be1c2a3c0556f57092be05.jpg",
+      "sha256": "sha256:ba254ec70085df137c5a42f20be92ee1c7dd2877fd408573b4b2416f4e823b57",
+      "raw_sha256": "sha256:ba254ec70085df137c5a42f20be92ee1c7dd2877fd408573b4b2416f4e823b57",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第13章美国/f5cad1af7854db1f21fa65bd69de46927a893bb3d5690fbcc63c5ebfe95a8dd7.jpg",
+      "sha256": "sha256:734dce96c361243f8138f49f0b59e55d42265638a08a5df388a79474481b6c96",
+      "raw_sha256": "sha256:734dce96c361243f8138f49f0b59e55d42265638a08a5df388a79474481b6c96",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第14章 加拿大、澳大利亚和新西兰/12d204e200391f7d5fc3333e625d2a30f46ee33dcc8570306f64d3124689f99b.jpg",
+      "sha256": "sha256:7be5e91ac10e592f59bd25d0adf06674b5de63d6f4d325109599e74b77e2a5b4",
+      "raw_sha256": "sha256:7be5e91ac10e592f59bd25d0adf06674b5de63d6f4d325109599e74b77e2a5b4",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第14章 加拿大、澳大利亚和新西兰/215a5d5b076585c5e98c4cbd577b3cd229306aa5f147ff8866ab0265c8d8d032.jpg",
+      "sha256": "sha256:965de7cfe981ad16bf772819cea6b362787433f909d985fbd52e34cccd86a26a",
+      "raw_sha256": "sha256:a04b4fd3246da4b9fa91e4301ea9bd20900b8332e698dba953f16e9eac4d8673",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第14章 加拿大、澳大利亚和新西兰/238a9c2ec6715fc97c4720d3f16ec4f8e63f11f65d71fe24084ecf073dd6aef9.jpg",
+      "sha256": "sha256:164537d780784b75c0cdadfb4a50b4423bc4cd84c74e2a9b494e555fce3aaae1",
+      "raw_sha256": "sha256:91e51fe7a054a9f039b29e351d1ec0ece49114167db5d4e6973e624695d0ce7f",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第14章 加拿大、澳大利亚和新西兰/2580986aa72e8e692d87f9541650da46e5ca7e506e1f4958c8714384667824fe.jpg",
+      "sha256": "sha256:e960239214bc00505a1ec6ce40bff0c4f546bca5330a35fc3b515ac85a81a603",
+      "raw_sha256": "sha256:e960239214bc00505a1ec6ce40bff0c4f546bca5330a35fc3b515ac85a81a603",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第14章 加拿大、澳大利亚和新西兰/2e5f9118e0e3639edf8c65845c5f86a6a7118c08d274e95a29a8a299eb3acc7f.jpg",
+      "sha256": "sha256:4b30775bbeb47e23c86dcd41caf24ec78ad00dfc4728f5350d36d26a405a8ac3",
+      "raw_sha256": "sha256:19c031f7487e293bf67f81bc799d23fae59e7c41fc427a15e7554b5b6c796b79",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第14章 加拿大、澳大利亚和新西兰/3e17f1136da8d411b2a5167067429fc9eb4a6a9757f5ab936f3b54ecdbf39a77.jpg",
+      "sha256": "sha256:ce8426eba4ac042b40e61b2118f4e22cc3199d994da4d944310369ceee3ffc10",
+      "raw_sha256": "sha256:ce8426eba4ac042b40e61b2118f4e22cc3199d994da4d944310369ceee3ffc10",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第14章 加拿大、澳大利亚和新西兰/432409288d2b3303dc68b37b29c8bad63e186d22ad1480cbdffe4a8f0dbf6822.jpg",
+      "sha256": "sha256:a1d3d284030911b6244151842f8c5f1058ba1c62ec419fb4c28d74ba3e99a594",
+      "raw_sha256": "sha256:a1d3d284030911b6244151842f8c5f1058ba1c62ec419fb4c28d74ba3e99a594",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第14章 加拿大、澳大利亚和新西兰/456430be1aa457d563e54049e0976af9202b673419f302a78a807df1e3aae8f5.jpg",
+      "sha256": "sha256:19b92d8b2c742ab868ed89bb164d75cd700f154f819a5d07610ba34ed586ec11",
+      "raw_sha256": "sha256:9bde038ab846434a994b1a69ed9034bfc89efb3a7d3f33e2213a51285fa40387",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第14章 加拿大、澳大利亚和新西兰/49962f326b3486df1695e5b0f7c3236164db3130d48a5d4053144ad87ad5981a.jpg",
+      "sha256": "sha256:588e95de900e30235055f0abf1630692199ea1b2b27ff5a8473437697978eac7",
+      "raw_sha256": "sha256:dd3d7eee72de53d37abb9ae1a2df2c2d071b261872937444a6043bfaecb8ac55",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第14章 加拿大、澳大利亚和新西兰/7d00f4589e3789a9549f16236f1992dfdd745be80c75b61f20a4623404cbea1f.jpg",
+      "sha256": "sha256:750d1d0a6c96d81ca989b83343791466b576aa61d687d5912b6225afb7e40826",
+      "raw_sha256": "sha256:49c226872b3d31ff17308ae7109460d8157f7b6e18f9d1e517798abc68bf1c7a",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第14章 加拿大、澳大利亚和新西兰/950bec647e3a39eefda5d7a5e30dd9b30fdbb12900e66156b17390edc05d9019.jpg",
+      "sha256": "sha256:dce75a6052585c4775830be474ff3523c7036d4fb86b5633f65aa53f148eb358",
+      "raw_sha256": "sha256:f36dacd490c2f0bbee0fd5d6b3b7200da1bca928a169a90bea6249012974e238",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第14章 加拿大、澳大利亚和新西兰/98ca2c8bda3052f568ef5c4aedb13a436c30c3f8819b577c4f60a91553624921.jpg",
+      "sha256": "sha256:7508af74d3c06a707c4a1ca335254f32f95c51fb07384c3639b734c77bdfee1b",
+      "raw_sha256": "sha256:7508af74d3c06a707c4a1ca335254f32f95c51fb07384c3639b734c77bdfee1b",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第14章 加拿大、澳大利亚和新西兰/a1eb6037f5d3a3a434832d332ff0f3fcb74d0aba7e4bff644741eff75ede8fbe.jpg",
+      "sha256": "sha256:d54fc826ff2803533f228d76da9a10273fba86278497077235b65261ae95380e",
+      "raw_sha256": "sha256:d54fc826ff2803533f228d76da9a10273fba86278497077235b65261ae95380e",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第14章 加拿大、澳大利亚和新西兰/dd82cc48f9ec15f9483ce779d376b265f1659d19e13462e39e78462b924d9a78.jpg",
+      "sha256": "sha256:53251128031ab17aebcc86f7633597e6a632f007c72be370e256198ff31558ea",
+      "raw_sha256": "sha256:53251128031ab17aebcc86f7633597e6a632f007c72be370e256198ff31558ea",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第14章 加拿大、澳大利亚和新西兰/e4ecf8f47233973a42c559ef4bdb19e29ec7865a99e1a11366210c9c8b9dce08.jpg",
+      "sha256": "sha256:a8cdf94b45b1a652807b33c8f1dfba6a5fa0625c52ada93abc31ba908aba111a",
+      "raw_sha256": "sha256:a8cdf94b45b1a652807b33c8f1dfba6a5fa0625c52ada93abc31ba908aba111a",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第14章 加拿大、澳大利亚和新西兰/f7b836f9eb6db958d422910cc9d73cbdfeb3dfb4318e1195947e7371999cd397.jpg",
+      "sha256": "sha256:7017a5ae09dc815a736d85a81c3fbaf72312bd97de472e8a4c0060a5008132d1",
+      "raw_sha256": "sha256:7017a5ae09dc815a736d85a81c3fbaf72312bd97de472e8a4c0060a5008132d1",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第14章 加拿大、澳大利亚和新西兰/f8a87ae843ea203d14d7446893b52cbad2207680aa20b3930ea4b6afb1aee95b.jpg",
+      "sha256": "sha256:4717a4c6bf43fc666dd1613294679447e7f088a4fcb723ef2ac2727a046fbc38",
+      "raw_sha256": "sha256:4717a4c6bf43fc666dd1613294679447e7f088a4fcb723ef2ac2727a046fbc38",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第14章 加拿大、澳大利亚和新西兰/ff3f984fdf6857e8c981dc77ba69332b3fe88a12780138f8853643f6e538fa8c.jpg",
+      "sha256": "sha256:c62c22e1d8c77300c5b85430d8cf5a41a5124ce7d51a87b2603e5f51e9d98989",
+      "raw_sha256": "sha256:7359a29d740f5a11734a85fb58dcc58be604900627c702983f3bf74c7f8318be",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第15章其他各个地区的初步工业化/0670a6ef2723485d17e30b52bffd845cf88f1d483b302f094c0c61893c8fdcd4.jpg",
+      "sha256": "sha256:e701cfec0e41eed1d0bbf47d5a5adb5bcb451430168c5844a3139e1f5e5e4941",
+      "raw_sha256": "sha256:9ac9739ff185432415f1b75eebd1f04b8812e62487cce07dc2400d5798927d50",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第15章其他各个地区的初步工业化/06a6361f175bf95661daa75b7b1ff43986f16e30017102abc51b62c9ef6300d5.jpg",
+      "sha256": "sha256:14f52fcfa1a5f6f68edeadeb95176f31b76b2df8e6bf341175d3464bcc673d6a",
+      "raw_sha256": "sha256:38f112a161ce0e8b7f8cd92494a7b03adeacf8a3ec9923cf10999e3d3366232f",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第15章其他各个地区的初步工业化/18c66d64e8dbad6de4b4188037f973c108df0ab9f255b1b1c143a855586aca03.jpg",
+      "sha256": "sha256:8e28fabcf80cb5ae6c1d48a4b76ee1c99bf0952db91ba886098c39fe2a12e78c",
+      "raw_sha256": "sha256:8e28fabcf80cb5ae6c1d48a4b76ee1c99bf0952db91ba886098c39fe2a12e78c",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第15章其他各个地区的初步工业化/1c9cfe957b107de73cb8b9c0a845d2ea3681b8b88c0e5a9d6db0a224c00e6062.jpg",
+      "sha256": "sha256:25a751838139cf65591b99f7f52b1999e4a166272f3ca6f8f731e905485f04ee",
+      "raw_sha256": "sha256:25a751838139cf65591b99f7f52b1999e4a166272f3ca6f8f731e905485f04ee",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第15章其他各个地区的初步工业化/319b856bb4ca32c863afa5417c54f221795bc2e09d747193e564a32bbe97ac39.jpg",
+      "sha256": "sha256:2cb00a0d8d1e9b91e4a960336b13444901b96e82498187365a3788bb3faa37b8",
+      "raw_sha256": "sha256:2cb00a0d8d1e9b91e4a960336b13444901b96e82498187365a3788bb3faa37b8",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第15章其他各个地区的初步工业化/3573e030ebcf64f8482a361af71e4f186dd705c64d7c23c454b85be91d2f73f7.jpg",
+      "sha256": "sha256:7b238f25af39936d145ce311641853989871fba0b5d61acb695e79634c49cbe6",
+      "raw_sha256": "sha256:7b238f25af39936d145ce311641853989871fba0b5d61acb695e79634c49cbe6",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第15章其他各个地区的初步工业化/4a9b9711a830bdecc6289976c8fbd7c76d1d808f3755d6ce5fdd7a58bee2c49d.jpg",
+      "sha256": "sha256:4efa7a7efdf5a0741b3786f32affacba64728de85f7548cad1b0442c549e6afb",
+      "raw_sha256": "sha256:4c48e04e19a32f81ef6df2988dde3aad0689718c72e2c6c49b7753712e066d59",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第15章其他各个地区的初步工业化/4e82e0f659c48dfe94fbf291835b9b0dceef0770276d7d496110c329d030433f.jpg",
+      "sha256": "sha256:600c0c3400671a3a8fbc5a8df36e8ff6ea87c07eaf565a24b948d063ba24e69c",
+      "raw_sha256": "sha256:600c0c3400671a3a8fbc5a8df36e8ff6ea87c07eaf565a24b948d063ba24e69c",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第15章其他各个地区的初步工业化/6f2e2e82acd273d9fa10bbfdbd1d83769c3fab8739848417206996808548d9be.jpg",
+      "sha256": "sha256:e1aaa06845584565d31c2385a81be2ed0f085c7cd5839c14bd9666783ff0360f",
+      "raw_sha256": "sha256:e1aaa06845584565d31c2385a81be2ed0f085c7cd5839c14bd9666783ff0360f",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第15章其他各个地区的初步工业化/732c02289fbe6b6062a5eee9a5bf114151c8e6d542dce753dfd04f0c1658a776.jpg",
+      "sha256": "sha256:24fd0e92cc00c2026d9e4ba3b7aec21dbf9726f2d2f4f2c9e1a5898ef13f5837",
+      "raw_sha256": "sha256:24fd0e92cc00c2026d9e4ba3b7aec21dbf9726f2d2f4f2c9e1a5898ef13f5837",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第15章其他各个地区的初步工业化/9e0813f76d4f3db4f52db470dc6a5f6f58e8a94a60b02f7b0b7942a0def19208.jpg",
+      "sha256": "sha256:bcc8ef74978ca9cc862861d988f4be67339b28280b1bdba529d87912d2b36ae5",
+      "raw_sha256": "sha256:bcc8ef74978ca9cc862861d988f4be67339b28280b1bdba529d87912d2b36ae5",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第15章其他各个地区的初步工业化/b8ebb8dc53612022b1ac65919a913199a9c6ea5486f3357c5747472acac5ee4d.jpg",
+      "sha256": "sha256:6e614ed46746175d1e4c9a380dbdf14a9d9be7c493a7fa734557455ff8d6982b",
+      "raw_sha256": "sha256:6e614ed46746175d1e4c9a380dbdf14a9d9be7c493a7fa734557455ff8d6982b",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第15章其他各个地区的初步工业化/ba9e62b5a407067b3fb91b187ffc631061e9c7638a03493c4fba53e480443d4c.jpg",
+      "sha256": "sha256:9a4837744284c83dec0cc2a80be1927e48c69541c2893128f06325540cb883eb",
+      "raw_sha256": "sha256:9a4837744284c83dec0cc2a80be1927e48c69541c2893128f06325540cb883eb",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第15章其他各个地区的初步工业化/bd2dbcb30727c476f31a14459feab9f68bb87e268adb10964304566e872ee911.jpg",
+      "sha256": "sha256:cb91d134f4aa0b0cab9748399bdb898f13c543ad3ef6c2d7dba577b0b3e9618c",
+      "raw_sha256": "sha256:cb91d134f4aa0b0cab9748399bdb898f13c543ad3ef6c2d7dba577b0b3e9618c",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第15章其他各个地区的初步工业化/d19cc1c84315ca48366df41cc5da4990a1fdc16d05f23051990316d8da13667f.jpg",
+      "sha256": "sha256:558feff8ff1441f9ffbf6cf1774489ce398285c86ae68d0e12db49b74dfd0017",
+      "raw_sha256": "sha256:e8b87f7608e3ee6753a01688e4fa1d0b8b8495326f2ef110c2c74bccd5c1a570",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第15章其他各个地区的初步工业化/d88a1ed8800294f7c75091ba6e6dc0a5caea3d4a54a2e8cd43320adae2253c52.jpg",
+      "sha256": "sha256:6d8ac646763bd6264cd4b0ae3dee899a6aa586c4f26c6e076e4f67ead8d5b23f",
+      "raw_sha256": "sha256:6d8ac646763bd6264cd4b0ae3dee899a6aa586c4f26c6e076e4f67ead8d5b23f",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第15章其他各个地区的初步工业化/e42c02de584e725af5c27990ca8cbb31c9bab94fadc80f7f5aaa5219be118940.jpg",
+      "sha256": "sha256:5bfb1e22c3aed0a4a700377eaca1eea359f21e916add3e3a73d7808e9754e0eb",
+      "raw_sha256": "sha256:5bfb1e22c3aed0a4a700377eaca1eea359f21e916add3e3a73d7808e9754e0eb",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第15章其他各个地区的初步工业化/f7694f2d8357f76ba1156ad750fc093bf48f40b2f8d331964a23261855efc1ca.jpg",
+      "sha256": "sha256:61d810c50391b5a8fedf39b62311574dd4e1a37fe099c97992755b677c6f5aef",
+      "raw_sha256": "sha256:61d810c50391b5a8fedf39b62311574dd4e1a37fe099c97992755b677c6f5aef",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第16章亚非地区及前工业化国家/06b7f02b3daf1c2680db1a553eeb431454c2400ae92c0936f8e1e5bbcf9b6a8a.jpg",
+      "sha256": "sha256:a60518d5bb8c404c466df192a686593564a6672ad5b1cd6edf7ecc2900e92b4d",
+      "raw_sha256": "sha256:1d267316c1b809b74088fd30911af445c33bf4eb3910569583ed49ffdde937e3",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第16章亚非地区及前工业化国家/0e501a61721bee36d5a7acb7336e8c3f245c12f203e8ff70dc332c1f3d442d9a.jpg",
+      "sha256": "sha256:3b2f6e6249e62e2a80b38b30c2c79fcdc40c3989cc3f0a5fc8b53eb6affee73c",
+      "raw_sha256": "sha256:3b2f6e6249e62e2a80b38b30c2c79fcdc40c3989cc3f0a5fc8b53eb6affee73c",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第16章亚非地区及前工业化国家/12781cc922c1907a62d6cc4f6ace0d581e5074f4f6bbdb438d06199af370c260.jpg",
+      "sha256": "sha256:44f23270fbbcc87ec06dec2448bc61e6847abf94f44021d19ba44de1debca882",
+      "raw_sha256": "sha256:6f0f454a756a796f9fa99b1bb838e60287f538803f200d522c710a9cdf937e87",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第16章亚非地区及前工业化国家/1df99aec75a5fb0555c2f3297945f9f8f973bc2af5e427c2e4b00236a7fdac7a.jpg",
+      "sha256": "sha256:1672a81cb2ae2da58616b369cb2815139475b4a2d517dbf015956261bd9c22f6",
+      "raw_sha256": "sha256:deb494de56632e07c1a7d438ee676b244391055ff3a7de9c425cef444ed8eb21",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第16章亚非地区及前工业化国家/50fa02b6a169c423b1bad26acee538b2047fe6bd16f3e957bd3879c4a4c733cd.jpg",
+      "sha256": "sha256:d89d23611cf5f908fbb82133648f13992727cfb56dde4094823b70cf01cc03ff",
+      "raw_sha256": "sha256:d8a38c1a47477b98d042c9f8641377de0ed982a176b08fbd73fb9287e12fb091",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第16章亚非地区及前工业化国家/8a5f4942ba99135192b64b3468326d586fefe8efe2b4f631a114bf97f53f112a.jpg",
+      "sha256": "sha256:49b0376f676360abed4337d63b384884796394c6388f3badfe7fdf6b9d7b92cc",
+      "raw_sha256": "sha256:f95ea4a18c47b5c211e1a888524728f3919876f600ec3453a20f56111cab3d64",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第16章亚非地区及前工业化国家/8febf75beacb896b0610296e9b14576cd4921a360272dc3cd63aa5c5ca9c010c.jpg",
+      "sha256": "sha256:e7882861e1efb27a37e515f1ade38db04f1ed8b8f3652b8881368f49dd283dc2",
+      "raw_sha256": "sha256:e7882861e1efb27a37e515f1ade38db04f1ed8b8f3652b8881368f49dd283dc2",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第16章亚非地区及前工业化国家/9e3a5c4f7d6dc8c91b74e0f89da537f37c4cc81b92a5a792e56a31f746ee209b.jpg",
+      "sha256": "sha256:2c79558fb6975e695fbcdb0149e6b9d1b2175b20e5b96f234c6d3d2c5f816abf",
+      "raw_sha256": "sha256:4276a2c0a6177f194e4f102638b3c9515ff7173e73feab326aefa5522a142c3d",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第16章亚非地区及前工业化国家/9e4a175d51f48857d55865a43d6c7bc1bd9839fdf63be3324ac4e13c9a8ac231.jpg",
+      "sha256": "sha256:260eb113e02e871320650ca9af308b5ee248b858527db59a3a4a71a3dcfc681b",
+      "raw_sha256": "sha256:fb7657f5eb4ae042b09f81e28f7a25b1484acbdbe76db0b92cb702f0bdb59fe8",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第16章亚非地区及前工业化国家/c09b77e4818f9e3d4034b06cd72f7a7d2b59659f52b97b7f22b418a3334ab245.jpg",
+      "sha256": "sha256:8723dad50cf153a09bdf093e77270cfad2788a810c92ba4567831ad169d2dabb",
+      "raw_sha256": "sha256:5ec0ca1ba1047911de9b1c5c845d2846f179f2f7b9167f149ef11ff9d534b1ec",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第16章亚非地区及前工业化国家/c3f6428c503ea680fc33eaba0965aef3e8202f3d37cab1bca0b3902fceb6ffb7.jpg",
+      "sha256": "sha256:0859fa9f093a3499a77a81b695bf140e58e68e34275c2cfd54e126415fbb6e3d",
+      "raw_sha256": "sha256:0859fa9f093a3499a77a81b695bf140e58e68e34275c2cfd54e126415fbb6e3d",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第16章亚非地区及前工业化国家/cf5e040d856d45e14266b54b418ce42376992739d9d062401592643141b8027c.jpg",
+      "sha256": "sha256:903c7f1ffcc6144b1a7bc181c782b5e105a70b7876fbb65137a3fa016afa48cf",
+      "raw_sha256": "sha256:903c7f1ffcc6144b1a7bc181c782b5e105a70b7876fbb65137a3fa016afa48cf",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第16章亚非地区及前工业化国家/e10debd854090c1fe9d42f395050d8e20c3ddf795d146eb2f0f177293dfe0565.jpg",
+      "sha256": "sha256:2e027cfd6d929fd9179d5a78707eafffe7c0481423b5226b8e80e441fd503eea",
+      "raw_sha256": "sha256:2e027cfd6d929fd9179d5a78707eafffe7c0481423b5226b8e80e441fd503eea",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第16章亚非地区及前工业化国家/efe274b5ce2e027a21ddf37d67000f91597df6dbc1fce89cca7cfc465a63020a.jpg",
+      "sha256": "sha256:fba9fbb81170176f6ad0effd424cbcf98196fb6976b090e3409ff02d35c6e718",
+      "raw_sha256": "sha256:85a9876d0c8f150e1fddfd34e20583c6b373a7f8c023bf325f2738424752291a",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第17章 欧美现代设计/09269ab3d4a68d09a052dbba08b339a485bc611d168445d5ce2fc318cf88c642.jpg",
+      "sha256": "sha256:b59f28e58ea4519f9769a80d4afb2950233551b1d4e126d4b264eb6afdd15c09",
+      "raw_sha256": "sha256:b59f28e58ea4519f9769a80d4afb2950233551b1d4e126d4b264eb6afdd15c09",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第17章 欧美现代设计/0b551abbeba3b272af90ccc9abdfe472ace6cf60a96b2e3ea19fbced5e5011d6.jpg",
+      "sha256": "sha256:795abaa3bf346b1d9ab6a5c2c344dc5334b942bac3e6ab564361ed893c9488d2",
+      "raw_sha256": "sha256:795abaa3bf346b1d9ab6a5c2c344dc5334b942bac3e6ab564361ed893c9488d2",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第17章 欧美现代设计/1f5f89b6addde85cf093dbdbba6a575818b15c299c91322ee763d0192b58dffa.jpg",
+      "sha256": "sha256:6a2e0012b41f3812e991cc0f86f3a9ce2247418cf7dca7ff8e189970dbb14499",
+      "raw_sha256": "sha256:6a2e0012b41f3812e991cc0f86f3a9ce2247418cf7dca7ff8e189970dbb14499",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第17章 欧美现代设计/302975e8056e5f5e62d627a1b43df18540c7076087f45dd9425bd712a0596352.jpg",
+      "sha256": "sha256:2bdbff5512e623be88076488725ac3839c5a36cfd1033aff18fff3f1dd76d7e6",
+      "raw_sha256": "sha256:2bdbff5512e623be88076488725ac3839c5a36cfd1033aff18fff3f1dd76d7e6",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第17章 欧美现代设计/363c0edce0dfca98ed24d8ab79ab87b7a01904292c6b7bdaf7cbb44cf8d0e11e.jpg",
+      "sha256": "sha256:ae9a614c566357a04cec0870467fa8e51fb4a0e35b2d81b8f5f4af0d041d67cb",
+      "raw_sha256": "sha256:3c48b492df1507c9a682c1f31a10a7c28bac87cec1b92779527707085e352813",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第17章 欧美现代设计/3eb42217a021e628e48c751a91665d824d517f0ace524a76a9783b7264039148.jpg",
+      "sha256": "sha256:0873efffb542b17dbe64ad3a945979bf83b4f85dcf4e953bef7d6a7539ad4091",
+      "raw_sha256": "sha256:0873efffb542b17dbe64ad3a945979bf83b4f85dcf4e953bef7d6a7539ad4091",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第17章 欧美现代设计/506c29bf698b8d5e1857494bb44be67cd0f18c58bb0592caa7ffedc4776ffa23.jpg",
+      "sha256": "sha256:1c00fa11d63bdde410d74143f3d2dce3fb919b81d6abb6c72d299e0db586a134",
+      "raw_sha256": "sha256:1c00fa11d63bdde410d74143f3d2dce3fb919b81d6abb6c72d299e0db586a134",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第17章 欧美现代设计/5e1e94c452b15b84f8248e51760642873a848c51640082ca12bdff505fd46a4f.jpg",
+      "sha256": "sha256:be6f9eb5a09232e6203e2885109f0b9020f198e1a0723287e7c1eba19a8b2c04",
+      "raw_sha256": "sha256:3e36e89e210fd1855dc6611fbbfe603148f970e61318cf128dc6321a220abc98",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第17章 欧美现代设计/633e10136054363354206721f9f38ebd2a4b31e1c0f544db074da6cae0f4b9da.jpg",
+      "sha256": "sha256:a3eb1dda9b5739096da83cc4471a45f430585f3af95eaba2bb1f1c8668317fc9",
+      "raw_sha256": "sha256:a3eb1dda9b5739096da83cc4471a45f430585f3af95eaba2bb1f1c8668317fc9",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第17章 欧美现代设计/72c52cd87da73d0a865b4ccf06cfee8bf619cbc196d0b7963c431b701b3bb241.jpg",
+      "sha256": "sha256:760fde0be73f84dea4cf8657f9a25da1315b1442e045edcf436752a3f13db43e",
+      "raw_sha256": "sha256:760fde0be73f84dea4cf8657f9a25da1315b1442e045edcf436752a3f13db43e",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第17章 欧美现代设计/7b7149143b65d040f89497943ee957d55d1934f3e810f880708c9d5fa468158f.jpg",
+      "sha256": "sha256:c2f3433f5089416e0fbf41d2a96fe3ebff12c0c9fc0c49e3fd6e419ef0a9abe8",
+      "raw_sha256": "sha256:c2f3433f5089416e0fbf41d2a96fe3ebff12c0c9fc0c49e3fd6e419ef0a9abe8",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第17章 欧美现代设计/7d0fd37d474c3ec1ce1e484ce95bf4356c598980bcd3abf9aad9b1f186980527.jpg",
+      "sha256": "sha256:d07c388d343b9a0143eb1b1b568624e2e9cf43b3262d791b25bf83ac2019f5b9",
+      "raw_sha256": "sha256:d07c388d343b9a0143eb1b1b568624e2e9cf43b3262d791b25bf83ac2019f5b9",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第17章 欧美现代设计/804c15eb3b936c16001af19e32c20f143497d69dbeaac7dcc84ae7262fae18a0.jpg",
+      "sha256": "sha256:dce6529820e4e37ef8902ae708cfe46ed50ecd449da084dc29b5fe398527ec80",
+      "raw_sha256": "sha256:30f747d3610c4bbafa72ef0f0c46838df815dc48e2ae6d4e1c08bd5e5c751e06",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第17章 欧美现代设计/88bf933aee2c7a1c812b76572b78290803b7b6d68f6c81c77f244c737aabe091.jpg",
+      "sha256": "sha256:801dbe1ac1b072cc65274fa0c8f5f3d285964cbbdf5273ed8c8422b8ca173daa",
+      "raw_sha256": "sha256:e20826a235998ac78858d3f3c3e73651843b3d3987209be30fda235bde73f7c3",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第17章 欧美现代设计/8a7ed5829a0b2607bc035655f5385a04b06d42932a917a1b8e2bc1af89a3a1d4.jpg",
+      "sha256": "sha256:b052fbbe5fbfad28542320bb71adac2c1f3f5744da4704bb41427a9dde9f921c",
+      "raw_sha256": "sha256:b052fbbe5fbfad28542320bb71adac2c1f3f5744da4704bb41427a9dde9f921c",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第17章 欧美现代设计/8c75babd784d8cb76aceaa7c5fec4d5b68e957ec2bb12990bd710fdce6180a38.jpg",
+      "sha256": "sha256:f41bac171d745ddca468bd3ea36c5226e1838b92aa62bffd7aa3614f1f0e3fae",
+      "raw_sha256": "sha256:f41bac171d745ddca468bd3ea36c5226e1838b92aa62bffd7aa3614f1f0e3fae",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第17章 欧美现代设计/9794dca8eaee92a7795292a4459801d5d01b13b42631d8bf0ba56f8cc817cb8d.jpg",
+      "sha256": "sha256:8cec0b9d0c17bc4515968851e694e7ce1d7bcb8497b0cbe3ee291bb8fd1792b7",
+      "raw_sha256": "sha256:6bd299056f91cbe7de9b42fbaa0fea544e23b11c194f556042b6e242d0982531",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第17章 欧美现代设计/99a06c6e7655dca5a5f08db7d67c159d1843627b6ba313605c1b06d0eabb0004.jpg",
+      "sha256": "sha256:3442ead7a88cc2c682b14d71310c2118b780aeb44bae546b0ce1a44f366f3d99",
+      "raw_sha256": "sha256:3442ead7a88cc2c682b14d71310c2118b780aeb44bae546b0ce1a44f366f3d99",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第17章 欧美现代设计/b45cff639c34ee809414e8bc4288eece9f055aef49ff878893647b07bcad23eb.jpg",
+      "sha256": "sha256:757fdab3d5b19552beab5a207b8dea2ff66a0691cbe139433a5a7e86b1272122",
+      "raw_sha256": "sha256:11ffa6ac199089ae0b11cbdfe1f5ecf44a352c084ee9592cb62292dccca5f3d6",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第17章 欧美现代设计/c354516b96c7f68503715e529eb0024de773645f7d6e4af95284c0ffaaf8a3a9.jpg",
+      "sha256": "sha256:ea624d86a84df30f0b584730d7403f058bce7e114da70a8cdf7c941d5569f722",
+      "raw_sha256": "sha256:b5ccfe86e6cad9b5391e9588215634574105f301d7521acb26ae22fcdc1e86ed",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第17章 欧美现代设计/c5b79e102be5e7b7906d86ee1b484c4938d9dd6386b164edc2c9e41b1a1ac3f7.jpg",
+      "sha256": "sha256:72ffcaf4680d1003e859eb5d2f5cf562e3e6a0a27d9ddec9dc464de179ef13b3",
+      "raw_sha256": "sha256:d5b78a40912234e7e9da50b2683e535f0182faeb208f00d6c5eaac65273fccc9",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第17章 欧美现代设计/c7d852f185ac3797dda543e8f588e05d7c4837b979dbc71452ebcc6e0482ec4a.jpg",
+      "sha256": "sha256:0c5b08bc74ee575f051bc7c1aee67e7475d7e314efc8edea8a44baffe3420ec7",
+      "raw_sha256": "sha256:0c5b08bc74ee575f051bc7c1aee67e7475d7e314efc8edea8a44baffe3420ec7",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第17章 欧美现代设计/c9914ca18cf78bdbac04cec37f32deb14f2e2ca54451380bc78d9e068d27e1c6.jpg",
+      "sha256": "sha256:4597d433a36b592f8c97b65c47e0a4a5db888d88139bf5d264bd174e6e3be88e",
+      "raw_sha256": "sha256:4597d433a36b592f8c97b65c47e0a4a5db888d88139bf5d264bd174e6e3be88e",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第17章 欧美现代设计/d05c7e07c24f7ab6202d4fb67adfaff76f7a1eeba25ee7f720db7220b704916a.jpg",
+      "sha256": "sha256:a08a88b1cde3552486cdcd389d3c222739a952f74b9d4489cdad3e6f5582eb26",
+      "raw_sha256": "sha256:ba64e73e6dc8d05622bcbbd04ad239c15c1d80696d88b81f81e4592b5c41fa4a",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第17章 欧美现代设计/db64e70cac57d59a3789d9e3393bc512e1c36a33269ba9d3b65e9f6771b9abb2.jpg",
+      "sha256": "sha256:03366eded0fd44e2941bf1f827c3c28d264cb47626155e10cbfba00112a58005",
+      "raw_sha256": "sha256:03366eded0fd44e2941bf1f827c3c28d264cb47626155e10cbfba00112a58005",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第17章 欧美现代设计/e2d40091f8152a6298b81033e328c51eee8ff186a2cf93a47dbb363367560c54.jpg",
+      "sha256": "sha256:5148cf551b67bed3e0f2e0f7ce65c73548caf100f0c3ce2e1d80ec256f82f604",
+      "raw_sha256": "sha256:5148cf551b67bed3e0f2e0f7ce65c73548caf100f0c3ce2e1d80ec256f82f604",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第17章 欧美现代设计/f825cd3f33c173acc67826a8ae88da232a989051b96eb2d180abfcb79e6cb6a9.jpg",
+      "sha256": "sha256:78693f231cfdfc89669264a3d878b28816da2760a2b984fbc11acff42f45a136",
+      "raw_sha256": "sha256:71e0a99cfbe6972104b0b6b7195153ca2156c4b6180857af7576ce6273984a41",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第18章 先锋派的艺术与文学/178affd17990829b068c1cf4a2069811b9f629e51331427e0e5aabf2cec18fd7.jpg",
+      "sha256": "sha256:de1101454ccc1fb7f2a658b4592db41b9a86b8ab76f44185b2201a105e4c3120",
+      "raw_sha256": "sha256:de1101454ccc1fb7f2a658b4592db41b9a86b8ab76f44185b2201a105e4c3120",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第18章 先锋派的艺术与文学/1b5d98890e7e65feed9996da0ce3e79cdc0a946e45b3960a695b7c57a6a4b393.jpg",
+      "sha256": "sha256:fbb515832750ac5d212719cb34bde4bdaa2316577f24eeb687c0ad640a1d4767",
+      "raw_sha256": "sha256:492b02e18dbdaf52d6dbffaea3dd6b8548d9e86ebcac7a94f25407f1b19dfedb",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第18章 先锋派的艺术与文学/2a113dfb0bdb47c382427d69b3a28b9f6a352698fd6e1fefdcf257f87ff96ba7.jpg",
+      "sha256": "sha256:374ba82deef2f99bc0fa690e6d9dc8e6da44796428992943718aa83c1e5d7812",
+      "raw_sha256": "sha256:9bec4f6141e07b7220a49943b7ec86e9adc12c82cec1f46634b6988afcea3343",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第18章 先锋派的艺术与文学/2b89084b233089b28b9984107cb9ba44c624c43a26e9344ea96427d0c86b2603.jpg",
+      "sha256": "sha256:dddd1b32ce489c9676db5d739443e4f67d81e671eb3083b2b40cacf7fe2d5ca4",
+      "raw_sha256": "sha256:0ac0395fea6ffc76f0119abf5d3bfe910a44d275462c2bd1aca16a177320eb9c",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第18章 先锋派的艺术与文学/3a31d6b64c07277ed89f1a2d8903ca239c854f829e19d8ce0a522ad0d23d603a.jpg",
+      "sha256": "sha256:9c1d807b7f7554e3b2a91a29191bc02410eb4662e3ed091633acfae391936b57",
+      "raw_sha256": "sha256:1cefcd49f15ba0af65019030922c45ebba39bbbdc4d54b2224d17782d7d489bc",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第18章 先锋派的艺术与文学/451dcb03b0583fce1e2b43886b24730a2aa166451d5b6ff8ba21651989218a24.jpg",
+      "sha256": "sha256:dd21814b6dbf03830c31e10a2ccd5378b9cbebc1ba4016b06fd952f49ef2bc58",
+      "raw_sha256": "sha256:d0315e323f48f93cd226e32b64accb9d1c0b52eeed9343c5affd0721d69e0bc6",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第18章 先锋派的艺术与文学/6fdf4d2a7e003cee735331515b4c32f78a87f46f747e46c34ff13135a60fc1ba.jpg",
+      "sha256": "sha256:b9c01564f73a7ed76711151ab66bb7c11c3336a89f82bda14d938b0c024cecf6",
+      "raw_sha256": "sha256:1542421492e1bcb80a6e0bed5fa31ac87fe8e3831410fb92e83335e5ce0530c2",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第18章 先锋派的艺术与文学/746f4dcbd127a7add65501e0aff8b7747c057317e6fe9d78719025a524b16b11.jpg",
+      "sha256": "sha256:ccb958f23bdad20fa2f356f6ac009ecd396130bad59eb69609bd80d17e697bc7",
+      "raw_sha256": "sha256:ccb958f23bdad20fa2f356f6ac009ecd396130bad59eb69609bd80d17e697bc7",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第18章 先锋派的艺术与文学/75f0ecc999eb26318f2fd4373a31d7ad5dfdc2cd80194d094d00014048b3cc2f.jpg",
+      "sha256": "sha256:cfbf1796d21f0641caa405a2285d3e9615da5d0af17eb0df001ccbe9e425e4c3",
+      "raw_sha256": "sha256:cfbf1796d21f0641caa405a2285d3e9615da5d0af17eb0df001ccbe9e425e4c3",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第18章 先锋派的艺术与文学/7f7fc002dfba9a4c60d9b8dfb7b6a2845c3635eb87fa67a5c4ec0ac0b24b9fc3.jpg",
+      "sha256": "sha256:03228dbf2e791cbf0b8d3a762025746359cc7197a55e55143873c205fc1f454e",
+      "raw_sha256": "sha256:e51d115e183bcccbaf76e1d87e4852b2c22782b3609e76fd4c38dedf61352563",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第18章 先锋派的艺术与文学/894fd2223f05cdae59af5295d6d1ac172c092a4c7b2e331b911ba908ea9d5a38.jpg",
+      "sha256": "sha256:22aa5931a8748024e8be769741d3ce6dd38cf06c332d02860fe18ed8ae1751f0",
+      "raw_sha256": "sha256:22aa5931a8748024e8be769741d3ce6dd38cf06c332d02860fe18ed8ae1751f0",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第18章 先锋派的艺术与文学/9197046fafe86cbb3e9f67ebca97a0dfe57da38f0f94bdf7cfb0c0c2326ee4cc.jpg",
+      "sha256": "sha256:d6217a21fdbd1a8c2f3634952fb075ff9da69f1462a00ad41a8a880e42b00799",
+      "raw_sha256": "sha256:d6217a21fdbd1a8c2f3634952fb075ff9da69f1462a00ad41a8a880e42b00799",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第18章 先锋派的艺术与文学/92850eb5dd88d2b62608a89cbb75625802965eae24e974e4d3201897d6d8b074.jpg",
+      "sha256": "sha256:c5aa163722ef0cbe2d40e71844638a6b16bd2926bdedde47b72e3917e73a74f6",
+      "raw_sha256": "sha256:c5aa163722ef0cbe2d40e71844638a6b16bd2926bdedde47b72e3917e73a74f6",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第18章 先锋派的艺术与文学/937fab3b0c500386fcd9357e4eb13495dd306765f67d4b9c22134ec1f31d138d.jpg",
+      "sha256": "sha256:5f7ed1a070a054fb837c9dfc975a0df8c98701012ee7b9f25d2a005d6a8ffa2e",
+      "raw_sha256": "sha256:67689de9be0f0ba5212036e52b6e1da3437d77e3323778f961d8aed6130b0916",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第18章 先锋派的艺术与文学/c709b70aabe126c74dd0eaa807cd72616823979cd8bd8b6137c337135c2e86f2.jpg",
+      "sha256": "sha256:f7676dff5e8a488ad6b6066e5181772b4f157e946de180971222e487d0ee04e4",
+      "raw_sha256": "sha256:78f693567958aaacfe7cf91501e2b2a813fb2619f1939855bb5ce6fd9242b437",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第18章 先锋派的艺术与文学/d8919756bdac00abf57ebea5b4b674a9bab1c0740304d052c375f32783e38a1a.jpg",
+      "sha256": "sha256:fbce5b8e1d322e6bc3ae3f545d834ff8d29b63df1a5ea45ee89e850c604592d8",
+      "raw_sha256": "sha256:fbce5b8e1d322e6bc3ae3f545d834ff8d29b63df1a5ea45ee89e850c604592d8",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第18章 先锋派的艺术与文学/dbc609b64bed08e30524f3f2283bd5cd9966099721b55b30c6cbdd02ede37180.jpg",
+      "sha256": "sha256:48316aa32786986ce215bbd828a3a8e34b02b3f82d2690eaa37c8b56f601e2f0",
+      "raw_sha256": "sha256:db09ae93e512c00846af068b49883a90c1e03c20d83a6ec1db3037d38c41c355",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第18章 先锋派的艺术与文学/f111523f61256e8b744ac51b05158c3dc693e46a7dcb0c75859f4963292455a8.jpg",
+      "sha256": "sha256:7c7fd6197b82de30356776d3971a6b44263e6a4778bff3d9a64067782f9a67db",
+      "raw_sha256": "sha256:6393f7e1daf03afaf530e72ed37c636882994e594d7c7bcb9a17681de7aa0f3b",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第18章 先锋派的艺术与文学/ff1fb2dfebee2a3b130eecde3ce8b31e8bdc0c942ea2dd96658ba3dd02f50c70.jpg",
+      "sha256": "sha256:dba627d163b5c5ab267878494eecca08fd5b353df78567e3b0436d74a51900a1",
+      "raw_sha256": "sha256:dba627d163b5c5ab267878494eecca08fd5b353df78567e3b0436d74a51900a1",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第18章 先锋派的艺术与文学/ff47bc5e657f5e75e18242eccc49e64d43d967275a198e05177c7884c8d3a576.jpg",
+      "sha256": "sha256:885ff14d5a25f92185855d0380feb849b74279f3d6f5b19225360439cec06789",
+      "raw_sha256": "sha256:885ff14d5a25f92185855d0380feb849b74279f3d6f5b19225360439cec06789",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第19章第一次世界大战/0050394c03db68e3bd786465e93ef4dfca1e7ae79c049984a2ddf8f6176c9609.jpg",
+      "sha256": "sha256:1c1de42cb73a57036448317648e2b0fdf100c423c1b08c8f9519b90d0368320b",
+      "raw_sha256": "sha256:e6c0e0d4f01aea8ab7930a19642539ddf809f1fe995a6e01e30c363f566cd921",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第19章第一次世界大战/4f4dc0c99e8391bdd44ea807a1a9cc076565cc1d32b8087e37fbb525b283f586.jpg",
+      "sha256": "sha256:1f42f57fa3875252230665fe04cdc73f70ec5609004c16ad2ac24b96d905cf58",
+      "raw_sha256": "sha256:d4b31ca87fcad7888d1c4f856f50263d05564d004bea83ecad134a41fd1281ce",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第19章第一次世界大战/7f39bf7fbd0a24b8b58fcfdf4402adce5b44ad21baa1dccaf4d30d66c68230db.jpg",
+      "sha256": "sha256:ff9c4041647446ffa768697cb486703a800a7c014ca61f88697787cb45c87f40",
+      "raw_sha256": "sha256:ff9c4041647446ffa768697cb486703a800a7c014ca61f88697787cb45c87f40",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第19章第一次世界大战/999ac63360d7d68c551946069d3413fa9514d36d78f3adc5bc89c99206d4d322.jpg",
+      "sha256": "sha256:84de5eca7275d299a1bd16b5668fff71f1c77e21da2f22974141392585185539",
+      "raw_sha256": "sha256:ee059149c1bf10ac7986e25321bac221df971178de986dfd930d2660b534bd1a",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第19章第一次世界大战/f47988b6c272bb0061884e921aa45449f155178282193f75a575811732a6d4c4.jpg",
+      "sha256": "sha256:a957316836b196520876e3abd9aa04f98382887b3fc82ce0aaff1ff557322ed6",
+      "raw_sha256": "sha256:a957316836b196520876e3abd9aa04f98382887b3fc82ce0aaff1ff557322ed6",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第19章第一次世界大战/fe26770f3e90784c88f92d878c3fa4799195ed1995ba8a721e6493c6d6c31166.jpg",
+      "sha256": "sha256:48c09b7cd2587765a2837a928bdc6024e1e44242b318255692264375f68fa3fc",
+      "raw_sha256": "sha256:85d7a9b12920369af2ba78878aebd950e09d32860f52f9948fb26bc392d1b279",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第3章 古典时期和早期拜占庭/32879f69903f2069e9e77ccd80f452efe362fb022d1a308c778af33333b325e1.jpg",
+      "sha256": "sha256:77ededf546bf730aea031428b975f1d1eef5752afac73b8df83a591cf8b03d7f",
+      "raw_sha256": "sha256:77ededf546bf730aea031428b975f1d1eef5752afac73b8df83a591cf8b03d7f",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第3章 古典时期和早期拜占庭/32cd2762c787c9fae552db6b87c6eaf738a9f52debe3b09b680f32c30ee28900.jpg",
+      "sha256": "sha256:eb276a94d8e2457bc1244cc7a645492cdecaae51f05357abbf69fb95d13170f0",
+      "raw_sha256": "sha256:eb276a94d8e2457bc1244cc7a645492cdecaae51f05357abbf69fb95d13170f0",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第3章 古典时期和早期拜占庭/39f11f88af88b501c0790b90b38299678fd66dfe871c0106ee0bc8811a29ee44.jpg",
+      "sha256": "sha256:d6fc87e54b6c2675ff7e9595b1b6f816d36b04eb69d029abfd047edd20a07fc1",
+      "raw_sha256": "sha256:57d3cd653677a395839a6b0fa08c11bbe640292e78c4199d518be7da93f60413",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第3章 古典时期和早期拜占庭/4e18de8022d193c38f0351cbd61a2aec91031c25f25c3be0dc1257097d9f7519.jpg",
+      "sha256": "sha256:8a36d0d6cb1d740ce577a21adcfdd241b7c9ca5f6dcf6acee6ff3e3d5db49190",
+      "raw_sha256": "sha256:40b689ef15ad924cbd4892d4739b0d763fb1576e3bb9803ca005c56a35a944ec",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第3章 古典时期和早期拜占庭/7d284365ba8a088afee9bda9848c0d21f996a71f69fc3c49991b0e17862044d9.jpg",
+      "sha256": "sha256:b42ae9faa8a29d226211a8e854b6744749fad474f527d1baf595a4b8a2948c1f",
+      "raw_sha256": "sha256:face224096d5dad2bcbf89b5ff1e50f708b6e684798cccc078f28273d528209a",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第3章 古典时期和早期拜占庭/b780373894fab52c70cc6ceb4ec241e16ee15e85760ce9fdab3e5fa19fb9d56b.jpg",
+      "sha256": "sha256:172cea1751c5fc9894cb3c6b9803dac399670c5106d3cfdf51a2fc4ea3763c74",
+      "raw_sha256": "sha256:172cea1751c5fc9894cb3c6b9803dac399670c5106d3cfdf51a2fc4ea3763c74",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第3章 古典时期和早期拜占庭/fa4afa7a724a94f63ade057ce9f7b6b0008b1fb942925b7711728ff9f2a85d36.jpg",
+      "sha256": "sha256:abcd2f6c9e32961191c5c9599e1b1ca7c2133888a1576288b9259d30ffcd4be3",
+      "raw_sha256": "sha256:abcd2f6c9e32961191c5c9599e1b1ca7c2133888a1576288b9259d30ffcd4be3",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第4章 中世纪欧洲和伊斯兰世界/25185705adcc21c99555489ada4cc29d20c3b5e8555ae2f0d878eef307d33c8c.jpg",
+      "sha256": "sha256:31f85c595a95d4fef846c30eacd2dc40cb67c51eec8f3501656aef51751e80b8",
+      "raw_sha256": "sha256:34ab145ce69d65e5969f2379a401942d41db3b80875f82cde352a8801cc185e6",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第4章 中世纪欧洲和伊斯兰世界/2aa4fb831f9007c130f9281525b0228493f42186f70add16762979fb8abba96a.jpg",
+      "sha256": "sha256:b9a879146ccfc311f605090571e8509441588db0f96a98dc73246736b058410c",
+      "raw_sha256": "sha256:23b90db382a7b322f6b4102be71ae4bb25da04c3b0b367df9b097a6190920472",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第4章 中世纪欧洲和伊斯兰世界/4106ce1061dc02112f07068df182eed464be1d88926e5465da2a3fc132c2f62c.jpg",
+      "sha256": "sha256:fe74f52b0ad580ec604187802670364bd2c75b2e644b48d2c455a8b7adeee10e",
+      "raw_sha256": "sha256:fe74f52b0ad580ec604187802670364bd2c75b2e644b48d2c455a8b7adeee10e",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第4章 中世纪欧洲和伊斯兰世界/4398d6a000df317839f5a3c3a97c66feba28ff79b15ef53e54bb63b1a2cb2b1d.jpg",
+      "sha256": "sha256:7e5acaf335fe2b9f97701d49429b3156b2fb24135a8c74375f2a3fa3e6ccfb55",
+      "raw_sha256": "sha256:b0a34523bfb9ba57df7e5512b8a0b9b6cb459e0321749b6db89f1ad3e354acfa",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第4章 中世纪欧洲和伊斯兰世界/6b1e881575485ef034b25915bce1bf0fe943f522447dd3ee83e4ac8abd1e94fe.jpg",
+      "sha256": "sha256:37c583488ef98817b3f6246126487879f44a925a23d927a4b2b2796b34fec14a",
+      "raw_sha256": "sha256:ea7880a03f06c142fb4006e1376c5e4cfa683da9c2db123dd3a00872dd3387ba",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第4章 中世纪欧洲和伊斯兰世界/765c505addb272398a6cccdd3b2070d0c8a2ff3e519bfce466a12a38a82c313e.jpg",
+      "sha256": "sha256:e1bfd51954e625620a2dc0092e1689446d33fb688b2259d2cdbbef6a54dbfa90",
+      "raw_sha256": "sha256:534740a50c11a544907893560051561ff2592ff434e645f8ef32c513f3127242",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第4章 中世纪欧洲和伊斯兰世界/91a3b7edf49eb08e67a4e49f37011ca638787a244d6357994e71ce93d91fc6f0.jpg",
+      "sha256": "sha256:28bfd971ec1f752f15005c2462c97983225fea072bdd966f843c99331aff55c4",
+      "raw_sha256": "sha256:478e454d85359d0f0c30bb2861f3b4688b4ea9cf3f880b4110850031e7fac166",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第4章 中世纪欧洲和伊斯兰世界/b6ee3523178b8dd63f831087e9387efa7a5bf5cadfd680b530eda38f8bbe23f6.jpg",
+      "sha256": "sha256:77473ed10cb3751d07ae186285fa2efcde7f812ba878bfb038a98183d3b1c97f",
+      "raw_sha256": "sha256:77473ed10cb3751d07ae186285fa2efcde7f812ba878bfb038a98183d3b1c97f",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第4章 中世纪欧洲和伊斯兰世界/b9700bb08f95b6c8777e984a3037f2fcc48a67516d4a96c34247a98846107914.jpg",
+      "sha256": "sha256:9fd1e5c752f3ddf14091951f21ae9153325c8d8a17967fe8dc0a2cafc2f0b3ac",
+      "raw_sha256": "sha256:9fd1e5c752f3ddf14091951f21ae9153325c8d8a17967fe8dc0a2cafc2f0b3ac",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第5章亚洲、非洲和美洲/0c1c3a88bfc258ced8ab1f1ef39372a49a8e970a630c3c38acbf6ad12f13156a.jpg",
+      "sha256": "sha256:81efc4ddb9025647d2f4689de7f1aeb99279ceb594e48bc36d1fb00f8de6fc6f",
+      "raw_sha256": "sha256:2311681fbcaf321bfae58c7b65dfb213cfd5f448f0c4cc9437cefce5d7f9e35a",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第5章亚洲、非洲和美洲/3461e32c37bd2f361eaf70d07e593e2c191a664ab1e52ed6c3d8b30ada88d680.jpg",
+      "sha256": "sha256:9e5707d8bb6e53472c0199a75afff7c240aa58fda52c77bb8fcaed0076682b1c",
+      "raw_sha256": "sha256:642e5ee51780844715dc9613020abbaf740633122973d4c7756aae87f087a641",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第5章亚洲、非洲和美洲/3de5f45627009f8bc877fc89436e3e8a64db06800af8f1ab05df4e2aaad09d6d.jpg",
+      "sha256": "sha256:61cb57df4fc59f875791ad167d0bdb4b73e2fbf215e2c87fa09e77cc53b0e42b",
+      "raw_sha256": "sha256:61cb57df4fc59f875791ad167d0bdb4b73e2fbf215e2c87fa09e77cc53b0e42b",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第5章亚洲、非洲和美洲/4b9e48f7bc55b36ccda25abc90ceb586bc8272451fb2876e56e6adbe971512b2.jpg",
+      "sha256": "sha256:c9f56b7e961bdcd0c7a76bd4ce6524b90c7ffb9261623dacd866cd3adf8094f7",
+      "raw_sha256": "sha256:52bd3207372191709d6987a6d6b3111f474d2b7c00dd52692a2efbfee639bc2e",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第5章亚洲、非洲和美洲/4c8e32737d18e6bfe12dda23a813a0cd2fc4cccfb5749bb6f2691cf48d973d89.jpg",
+      "sha256": "sha256:5c679edb53c3c860b579ff621799d1eff472a2678128a493b3ea9a18d4e848b6",
+      "raw_sha256": "sha256:5c679edb53c3c860b579ff621799d1eff472a2678128a493b3ea9a18d4e848b6",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第5章亚洲、非洲和美洲/501a620fe2ce031c4aeccc3e706a7dfb7c365673aa553411175c061e748d0bc4.jpg",
+      "sha256": "sha256:d9bfd4f9b9d3a44b5bc96afe71c49decbb3cc6771f9d63367d7e56e259adf182",
+      "raw_sha256": "sha256:d9bfd4f9b9d3a44b5bc96afe71c49decbb3cc6771f9d63367d7e56e259adf182",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第5章亚洲、非洲和美洲/5d36800c9fd04b449b2628aec8cb5fba99fc6e00169cf8d98a3f7e1713e28835.jpg",
+      "sha256": "sha256:9c8bcdf96043812087173fae80e17a79e0f645fa729f4906a8da8e508b14c338",
+      "raw_sha256": "sha256:9c8bcdf96043812087173fae80e17a79e0f645fa729f4906a8da8e508b14c338",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第5章亚洲、非洲和美洲/72187fff33a644a49674733bd1ab0ffd03196a106fbf5e27024aa09a700ed1c2.jpg",
+      "sha256": "sha256:e002e5999212e6d7dfa7c2c0301d4cef19ed2065e9a14f038520d03fcf01382a",
+      "raw_sha256": "sha256:b2b6a79110d030a8abe096f780f923e6e6f319e692a01468a74b3fb9ed14bf5d",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第5章亚洲、非洲和美洲/aedaa882516081bf0200b4385ee10521391e18de04aec7bf71e7bd8ac2bb4f53.jpg",
+      "sha256": "sha256:dbb85fc8f250a138bf3ef324e172bea08363a4f709448fbdbfea4755578964e9",
+      "raw_sha256": "sha256:c190f24bca037d5082dfca61cec1db1781c2ff3e831d2e837df0776c80c4e063",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第5章亚洲、非洲和美洲/dcd59f91b34eac9b10e0cc2a06b980add57904ee393b33cf40bee0e8ae8a1db6.jpg",
+      "sha256": "sha256:365c2627ae9455b57ea25272fbfef4afc1803513c03ae80dcc87ac21b44da23a",
+      "raw_sha256": "sha256:e38584659df65326f0ef2dcd4bfd790a23f8f95861185c693b9c2b4e3056dd5c",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第5章亚洲、非洲和美洲/ff5cc477f0edd77e0004d741355288bb7b2b64231150ff35152924144fb71e92.jpg",
+      "sha256": "sha256:cd27372ceeb52a93df14eed39cddfa309a27acefff6567554d3a42d193707480",
+      "raw_sha256": "sha256:38eb523965aff29168d488971c4c5f631b6e66a1fbea0beb609f31b50b4e5000",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第6章 欧洲文艺复兴与奥斯曼帝国/0c3c091800d563b52f49de302dc05b97fe7206e65edbda1b3bc00de2979fc50d.jpg",
+      "sha256": "sha256:cc763a924c9bb5723e1a380ae92a79f34382cb42100ae0ffe8838846662584c5",
+      "raw_sha256": "sha256:cc763a924c9bb5723e1a380ae92a79f34382cb42100ae0ffe8838846662584c5",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第6章 欧洲文艺复兴与奥斯曼帝国/13d69f1c4b96827f5a7b66e95b68592871748bece53b46595cf771bd339cf815.jpg",
+      "sha256": "sha256:cf201edd1691e96c25e37eca7c75584234293f281d95cc77b26f0bebe03854f8",
+      "raw_sha256": "sha256:268eb02bba24f83cb91348cdb04605b64cd42996386b55e4907ef890b2891b1e",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第6章 欧洲文艺复兴与奥斯曼帝国/18edb732934b9ac6e86e0b76a3a9315d0a7fd44aac61342087e08c9d72b47f78.jpg",
+      "sha256": "sha256:36844d37803145ecc4bdaf5af64d19a96c42da91ae12dc7d3ac397b1ec347e85",
+      "raw_sha256": "sha256:36844d37803145ecc4bdaf5af64d19a96c42da91ae12dc7d3ac397b1ec347e85",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第6章 欧洲文艺复兴与奥斯曼帝国/2c227e5a3553a7b862ca7f5aabf426827c63a7e790a87f15bee86c089e4172d0.jpg",
+      "sha256": "sha256:97ca6e4dd4e71455dbeb5b2593aba263375591b26f53819c48a3aa931d230189",
+      "raw_sha256": "sha256:97ca6e4dd4e71455dbeb5b2593aba263375591b26f53819c48a3aa931d230189",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第6章 欧洲文艺复兴与奥斯曼帝国/3193ccb88b0a4fdf53b08b5d02c3b17a89bca46269b8c2f992449af071bb35f5.jpg",
+      "sha256": "sha256:7f4ae74863f57564ca4d1b39c3b2af69ad9ca45c8cfdae147a737f1dc9451c32",
+      "raw_sha256": "sha256:7f4ae74863f57564ca4d1b39c3b2af69ad9ca45c8cfdae147a737f1dc9451c32",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第6章 欧洲文艺复兴与奥斯曼帝国/3e1b223e3cbb9f2ed468d47ac84ec675e3cd5937460e48f275406af1a25f28a9.jpg",
+      "sha256": "sha256:f8d18251d276e64ffce69d2755e52cf797063d7398090a6a7393852a2d0b0ecb",
+      "raw_sha256": "sha256:f8d18251d276e64ffce69d2755e52cf797063d7398090a6a7393852a2d0b0ecb",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第6章 欧洲文艺复兴与奥斯曼帝国/4a351d72eeb84f3e29fb19986d19bef16789dab27974f8c79b74ddba5dd29454.jpg",
+      "sha256": "sha256:0925694c73ab0ce2593044022e9388e058f2d4ea8d2adc2ca257ae1ba5f8c8a0",
+      "raw_sha256": "sha256:2a557b79805a42a3d6b9163add3377dfaa18c191422f542779cb3155fa0f5438",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第6章 欧洲文艺复兴与奥斯曼帝国/4c65fb77f447475b5e9bc628ce01f2dce5f10cc33a0b63db9808a87ed4ece3af.jpg",
+      "sha256": "sha256:6590cdcd45eb3f7d9bbed9a488e041ed522a73b5ac0d6b22396c4ed3b465c58d",
+      "raw_sha256": "sha256:6590cdcd45eb3f7d9bbed9a488e041ed522a73b5ac0d6b22396c4ed3b465c58d",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第6章 欧洲文艺复兴与奥斯曼帝国/4d27174afb089503218c5b51e5b997ee21d4406ae886e635c5b5d857c42e5ca6.jpg",
+      "sha256": "sha256:3cd71b8609d4b11d19f50b51682e30e42777421b98a96a75fabee1261f2af786",
+      "raw_sha256": "sha256:428c74b270a6895523ec9dfc6e54000fcd9f4ee9f8b7d523a8b8e5a566655381",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第6章 欧洲文艺复兴与奥斯曼帝国/5233663c7a4f9b9116f86b3b81b80ec05d59c32bf2ac58d06c7948298d319e20.jpg",
+      "sha256": "sha256:e471b921afbf473bbf7a216375962b953f582e92e7a5c730aaaf4ac6ef63a22d",
+      "raw_sha256": "sha256:e471b921afbf473bbf7a216375962b953f582e92e7a5c730aaaf4ac6ef63a22d",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第6章 欧洲文艺复兴与奥斯曼帝国/5a41b4ddb926b9d53a05f186f4d984fb73169b44fedca54a6949ce47040b046f.jpg",
+      "sha256": "sha256:b6556c8187061b5f82443ca138667e6a5d11208b38d241a18c1dbd70f3653a42",
+      "raw_sha256": "sha256:b6556c8187061b5f82443ca138667e6a5d11208b38d241a18c1dbd70f3653a42",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第6章 欧洲文艺复兴与奥斯曼帝国/665310809d5221b60cf49a575dd235e9bcfac76f4850acbb7fb8c3392c0791a8.jpg",
+      "sha256": "sha256:7ef8b37d6282b1db09e1ee754bada79c6f0d4e7572a78238a88ec4a1759c2976",
+      "raw_sha256": "sha256:7ef8b37d6282b1db09e1ee754bada79c6f0d4e7572a78238a88ec4a1759c2976",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第6章 欧洲文艺复兴与奥斯曼帝国/66e21d5c27b325ba7b5f9861f6dcfc43a136c3585cb7f3a75402b2c82207b9b5.jpg",
+      "sha256": "sha256:669ce635f931ddd0891683d1496c014c93d3e6f28c6b5d4aeaaea66780e28423",
+      "raw_sha256": "sha256:669ce635f931ddd0891683d1496c014c93d3e6f28c6b5d4aeaaea66780e28423",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第6章 欧洲文艺复兴与奥斯曼帝国/6772a7ee09e9fc84db3e2512d36fd5618d0dc9b0279e2358508dd59f60fd5f28.jpg",
+      "sha256": "sha256:a0a844bd5e199b88a1ac73af80e7c37506ae9c508fbcdfd41e0d40cda88731b9",
+      "raw_sha256": "sha256:b5988ad79f02ac740d6b42b47550bcd5bd3394c51e51fab28dab17a7bc711dd0",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第6章 欧洲文艺复兴与奥斯曼帝国/7508b56c6cec55b39ea0d13b59ee8b1ed317aea2f5b4d52a4a91871e2dc011a6.jpg",
+      "sha256": "sha256:35589166c30a8034391ed8928fb1890f97cbf1d57c580fd330787ae08020c482",
+      "raw_sha256": "sha256:35589166c30a8034391ed8928fb1890f97cbf1d57c580fd330787ae08020c482",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第6章 欧洲文艺复兴与奥斯曼帝国/79e715ec9243d1b360c4c42f42e84ae62f09a1c51907a92f8029f5ec6065a5d3.jpg",
+      "sha256": "sha256:8180162769561296dac09dc0ee8f1a454690e4484db5fd03ad23beec399e160c",
+      "raw_sha256": "sha256:8180162769561296dac09dc0ee8f1a454690e4484db5fd03ad23beec399e160c",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第6章 欧洲文艺复兴与奥斯曼帝国/87ba7c41cab1175030abbaa0da660d505dea693c47b0b18141d2c758fe5ce27c.jpg",
+      "sha256": "sha256:7c25d26a84c50b6052ef85defc37c7722d21de927cf18a5ed1ea7cff4e655fd1",
+      "raw_sha256": "sha256:518ba38da89d0ab553271f1d333e532d34504b56f66210d47099107509412696",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第6章 欧洲文艺复兴与奥斯曼帝国/88294fb26bfef19f5abfab8547691a71c0dfc60849d40cba6230763856088f2c.jpg",
+      "sha256": "sha256:c6f7bcff24b1126d983d3fae3b9af56bb7cdd32f649b909586c22acc4ecca5d5",
+      "raw_sha256": "sha256:c6f7bcff24b1126d983d3fae3b9af56bb7cdd32f649b909586c22acc4ecca5d5",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第6章 欧洲文艺复兴与奥斯曼帝国/8ca867963804529a889f367f7687817037b9b85b1ff1a87b40234546b716710a.jpg",
+      "sha256": "sha256:8e8d359099f5b4b6c0f2c1c4a301b5705f841a3ded4a8e0c87a34fd01a52fdfd",
+      "raw_sha256": "sha256:8e8d359099f5b4b6c0f2c1c4a301b5705f841a3ded4a8e0c87a34fd01a52fdfd",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第6章 欧洲文艺复兴与奥斯曼帝国/95f6b45737e7741eb14c55b2a2bda1193f2451e1868df8f154d8c85f96f52a9f.jpg",
+      "sha256": "sha256:b16eb86ad27882bc756eccfbfde0ab331abfbbd6bb438778a6434e7d9de2a27c",
+      "raw_sha256": "sha256:b16eb86ad27882bc756eccfbfde0ab331abfbbd6bb438778a6434e7d9de2a27c",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第6章 欧洲文艺复兴与奥斯曼帝国/975491eeda8e21332a4e50668b9ff526bb91d823a4846f0bbde3d89d7f7dac25.jpg",
+      "sha256": "sha256:7645107817d47794dec6f1494487a14f6547379d0751d077af6d3cdb90b1024a",
+      "raw_sha256": "sha256:7645107817d47794dec6f1494487a14f6547379d0751d077af6d3cdb90b1024a",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第6章 欧洲文艺复兴与奥斯曼帝国/ab836204eb89684a59f2044a04ad4648eb66ce5ed989947d2208321211e9adc7.jpg",
+      "sha256": "sha256:e91609d894e3dcb8e621374750506fbd57748937aa67c30215e6eff428a49e46",
+      "raw_sha256": "sha256:e91609d894e3dcb8e621374750506fbd57748937aa67c30215e6eff428a49e46",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第6章 欧洲文艺复兴与奥斯曼帝国/aedbe13cf16bdd9895efca4b17a77e4c79686b65d5c7ca40cd40dee2f515c1fc.jpg",
+      "sha256": "sha256:d5fddc28a1b7a4e728ec43bfe3f35a986cf72fab1a627742359c597a2834180f",
+      "raw_sha256": "sha256:d5fddc28a1b7a4e728ec43bfe3f35a986cf72fab1a627742359c597a2834180f",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第6章 欧洲文艺复兴与奥斯曼帝国/b7e6105a86bb887977eaa94e0bc45198500c530e0412e553bc3378efe5ed1769.jpg",
+      "sha256": "sha256:98295beb2f50d6fcf640f22e7977bd8401e8badf2a3d12aeaaa0c342ec3cc5d4",
+      "raw_sha256": "sha256:ee99a1ef63cf24e1a7b14e483002bf337fdf4de6c110a126c61f09a2bf8f2cf5",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第6章 欧洲文艺复兴与奥斯曼帝国/be17fe030f92c4106e2018f97dd3c4ae2e0e8eed4ec5de844f046bd92583c3f4.jpg",
+      "sha256": "sha256:5df7c71c13d49a6709f0d5635d6a1d84987a77c857f77a04edb3d3bf2d3be4dc",
+      "raw_sha256": "sha256:d0f060a22b1241a1ef483bb79dacb39199ef1d183a77ea1bb1cd792313befa95",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第6章 欧洲文艺复兴与奥斯曼帝国/be9aef7e970ec19f77dd356ac016c2394a7dc0cc55311232bab3122b6f2d6024.jpg",
+      "sha256": "sha256:3c61efd67b80154be8a820bdd8915f6aa434df27ea1f9d77d388ecb48b025910",
+      "raw_sha256": "sha256:3c61efd67b80154be8a820bdd8915f6aa434df27ea1f9d77d388ecb48b025910",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第6章 欧洲文艺复兴与奥斯曼帝国/beb825358865e52559350ea35b8f08b38854f65c6c9648773233de10224a5097.jpg",
+      "sha256": "sha256:814df44ff1cd0233c0c150be538fdb65a0fb3c047c8ac18f73d7480230ca2ab5",
+      "raw_sha256": "sha256:6b0b1d96115981cf4ab9f27358c52f5c2c98f2d1498e8faa97d4c58add755ccc",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第6章 欧洲文艺复兴与奥斯曼帝国/c5a284460e3b8fc85432cc04326f6e849ce4990fbfcdb9880a23c0f89a1b9968.jpg",
+      "sha256": "sha256:dbeedd1e75eeaa566d002c175221ca590614b7cd7087454538525254b7d61844",
+      "raw_sha256": "sha256:dbeedd1e75eeaa566d002c175221ca590614b7cd7087454538525254b7d61844",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第6章 欧洲文艺复兴与奥斯曼帝国/c79ddb0e1469f95020d0734109b2273b053537f7bdd7e0e7088b0155a0d27c3f.jpg",
+      "sha256": "sha256:94b75a4d0d04f86c2885f7fb682b1d7e7c05c9ff1b15240256a0758ea2c1d0e0",
+      "raw_sha256": "sha256:94b75a4d0d04f86c2885f7fb682b1d7e7c05c9ff1b15240256a0758ea2c1d0e0",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第6章 欧洲文艺复兴与奥斯曼帝国/d651850197358c1a64d752aec79b652f59e0c24a909b1188a016c7c88f5ab1b6.jpg",
+      "sha256": "sha256:6fcf4c76fb9726599f674d99e8bb98077fedfc3bc30c1e42e6cc83fba71531b5",
+      "raw_sha256": "sha256:6231796c3c1ee2ebd7bb6918e55da44482cd2eea1322b1f92da91aedd095311c",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第6章 欧洲文艺复兴与奥斯曼帝国/e132cb62a64b05ce43a701ba33c403f4926c55e65d0aab2664468f43f2807cc7.jpg",
+      "sha256": "sha256:a36c1325456c950aee420b92765a10de77c33c66b2bd32ccf8fbbf18b069dd30",
+      "raw_sha256": "sha256:a36c1325456c950aee420b92765a10de77c33c66b2bd32ccf8fbbf18b069dd30",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第6章 欧洲文艺复兴与奥斯曼帝国/e7354d2cfff3d026d58a7faecc2326aa1c2e497c9b6a94f5281c7b4fd4d62845.jpg",
+      "sha256": "sha256:2b2f8dfe4461dd2060f95ecc483cd0e0a80da55d477eecbfc6d8cbc414e5b855",
+      "raw_sha256": "sha256:2b2f8dfe4461dd2060f95ecc483cd0e0a80da55d477eecbfc6d8cbc414e5b855",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第6章 欧洲文艺复兴与奥斯曼帝国/e90d244744397d58e167eccbf2124c370debb1c742f3a387bbc3bd784afaf678.jpg",
+      "sha256": "sha256:117d2687d0dec694ab1f812bd6e7143415849776ef2c731f6edc895fe18f659c",
+      "raw_sha256": "sha256:117d2687d0dec694ab1f812bd6e7143415849776ef2c731f6edc895fe18f659c",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第6章 欧洲文艺复兴与奥斯曼帝国/eeaa6b7b49be9d72651ac38205e1a19d2fce33135cb9ce2dbe8c12d00298946c.jpg",
+      "sha256": "sha256:4b64fa5ebe59c992a6fe8b441c6e64e5e58752cbc43ed685f5e0c61894f3c45c",
+      "raw_sha256": "sha256:4b64fa5ebe59c992a6fe8b441c6e64e5e58752cbc43ed685f5e0c61894f3c45c",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第6章 欧洲文艺复兴与奥斯曼帝国/f5170b3eadcfa414dde464a38bea5817808ae5950d4d13e4009198e2ea15495a.jpg",
+      "sha256": "sha256:a9ba6f5d5c441327711f49a8460c0c3239b631da1115cc5042571cf3ca080a98",
+      "raw_sha256": "sha256:a9ba6f5d5c441327711f49a8460c0c3239b631da1115cc5042571cf3ca080a98",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第6章 欧洲文艺复兴与奥斯曼帝国/f9f7c27d657ade76aad2e35f7079f67b25e41b6d60a3dfacf40b8010d31a64e0.jpg",
+      "sha256": "sha256:1888eed9baaa5232e6b2b8eccdc611cd6aa8e1a40df4f5aa1538e4163693c129",
+      "raw_sha256": "sha256:1888eed9baaa5232e6b2b8eccdc611cd6aa8e1a40df4f5aa1538e4163693c129",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第6章 欧洲文艺复兴与奥斯曼帝国/fbb4ce77e090fb3ab462f15221faa5529358eeac7a69bc29bc7467238109e4cb.jpg",
+      "sha256": "sha256:3a47724eb35cee0eebe02e75285e4e9269f29757f1f1097ca056edd1cda7f6eb",
+      "raw_sha256": "sha256:4ce3485cd50ca19099856462f5519648fe3127b80e56bc480430746c8d910607",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第7章文化的交汇/00d48d5ce1be8f9af0d05c0335a480d75ac4a780d03824cda324f3c47edf3d0b.jpg",
+      "sha256": "sha256:15f77e8a8a4f10aa712a9e088cfbde87b57ca64c9c71ba414b8a3a14c9ca0b1a",
+      "raw_sha256": "sha256:15f77e8a8a4f10aa712a9e088cfbde87b57ca64c9c71ba414b8a3a14c9ca0b1a",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第7章文化的交汇/099ad7c34d9cc73f672853079c891a3239fe200c9fd9cc6ddb1f7bf251b4f6f8.jpg",
+      "sha256": "sha256:7392d965eee6cafe9842bceee0d7d99221cb4fb6c055aa2f28b5e4a0ef2c365a",
+      "raw_sha256": "sha256:7392d965eee6cafe9842bceee0d7d99221cb4fb6c055aa2f28b5e4a0ef2c365a",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第7章文化的交汇/21e80942f46d519e0ac8c92a89c60520d6cdaf19190a1245310f83d8a05580ae.jpg",
+      "sha256": "sha256:c39f132617818468597e7705aa5d594d2624d9d36e66aedb46f4db54bc7a4783",
+      "raw_sha256": "sha256:11f737377739480bc4f35cde0d257bff9ec89ea071ee8cc2e251538a845c3846",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第7章文化的交汇/58f0f59feed062a707bbe5b58641ef3e1bb6db144ed55b431c4c7bbb52a1e5fb.jpg",
+      "sha256": "sha256:c33d593852568d375dfa483010655462ec8784727e292e7ab8a7f75756e1a184",
+      "raw_sha256": "sha256:037ae1d2b81e22f9aa9c68ad92734ed4899e0fd83612b2d2846061e44ba5e84a",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第7章文化的交汇/7b92f512c976d4f2a0f4cb6e3f544d8e9c26ad20864105025f853e1c9c7fb07b.jpg",
+      "sha256": "sha256:38b471891333161f39804c8ac0c9675167c12dd36bd641a0984a9670640069ff",
+      "raw_sha256": "sha256:209b71a2ffe59b3787a9d3d32e51bd26f71606c3abb920172216c9cecd28f228",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第7章文化的交汇/814a3693998b763037df1f876d3b17f66b121622744d0a9b847bee94b1db4344.jpg",
+      "sha256": "sha256:19c0b92b863680303400eb702c8d224b1b91bb20bff7b73f574fd862730e3579",
+      "raw_sha256": "sha256:19c0b92b863680303400eb702c8d224b1b91bb20bff7b73f574fd862730e3579",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第7章文化的交汇/95be00cdfff77d4d3cb6355fa8897b016ef28b240413350209a8191df68bc728.jpg",
+      "sha256": "sha256:d9a839297b5f408d190d99d0613bf5f5b3ea352df5210a7a465ca34127d72568",
+      "raw_sha256": "sha256:916549f82299dc401dbe896811e88ecb522967f7160cbbba71dd9f0cd7fdaa0f",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第7章文化的交汇/963a9e2ccff2b8bacf8148de5fe99adc7194f4c6745a2687726d45dd77d75307.jpg",
+      "sha256": "sha256:921ca5fd43595204f869a1a628d22d0c2404e1ce1ffcb2a5e81a2e5d482459ef",
+      "raw_sha256": "sha256:ef42dd12f32f06f09fef82ea81bf6426b3cd59e211901ed1bd49b72e44f0717d",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第7章文化的交汇/a136533de9a66b70543d1fabcb64571e577bfbd9af7f5f3c2bfab53f61e612e6.jpg",
+      "sha256": "sha256:bafd28f5e40b770b3727da78b9d277d7d07f0920fba454f7dfa9e7469855d82b",
+      "raw_sha256": "sha256:bafd28f5e40b770b3727da78b9d277d7d07f0920fba454f7dfa9e7469855d82b",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第7章文化的交汇/a42a5f71745b4b8b7c58e0be0a29784218ef65f4e5ad6e272c7da274503a21c9.jpg",
+      "sha256": "sha256:4d1ecb5e962a41b0bb69eb8d66cddbedacb489ff853e7d1bbafae16528a82f12",
+      "raw_sha256": "sha256:4d1ecb5e962a41b0bb69eb8d66cddbedacb489ff853e7d1bbafae16528a82f12",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第7章文化的交汇/b85c72af0db3944647622c0f77f76f4d32985fc989f52aa132331ddbda7b35d3.jpg",
+      "sha256": "sha256:48012b19274cbbf1341e003c646043e3165a9fc4003bc73acca9c0c1d02bc4c3",
+      "raw_sha256": "sha256:48012b19274cbbf1341e003c646043e3165a9fc4003bc73acca9c0c1d02bc4c3",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第7章文化的交汇/bbfdf614b189e347a4cdc424603848647ec21169b68e5b46f10efa1759325195.jpg",
+      "sha256": "sha256:e00d148f01c611379ccccdd39c5f534143024c06c9cb645819f374ecd4f57a3b",
+      "raw_sha256": "sha256:e00d148f01c611379ccccdd39c5f534143024c06c9cb645819f374ecd4f57a3b",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第7章文化的交汇/d873c574dac19a9b18662a29417c70807f029705df304baf3d4308b29b58604e.jpg",
+      "sha256": "sha256:08951b0fec03d41001f7a6181acc261459dc939631077839a7929f05fdf3c74e",
+      "raw_sha256": "sha256:08951b0fec03d41001f7a6181acc261459dc939631077839a7929f05fdf3c74e",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第7章文化的交汇/dc527878478c15fb7d8232967b86b38aafc70e94c21c5493f4d5499111ba62cb.jpg",
+      "sha256": "sha256:415f5012fafa0b0ef4a9391bac55d029308f4f22b77b0e668b2d4665ea4741fd",
+      "raw_sha256": "sha256:ffcd6c0b99ab3416ce8589fb5f4a85ac85cbacd5d4d50b9d010764f342239f94",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第7章文化的交汇/dfc0843b6a2e8477ed3c35b29aec9583dd8717f692614500fb74139470138b84.jpg",
+      "sha256": "sha256:40d35e8f6224e716fb1846338aacec9744b5e31af259d669e52f08f969e8a316",
+      "raw_sha256": "sha256:57dda4a2949dbcaca0b6a178ce0b992a9ed3305d30fe96ce06a20a24a39e27b7",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第7章文化的交汇/f80bbe00c64b7236f5e72b9485f6d5f74aca1d952afaffa780bd4c8a2a916930.jpg",
+      "sha256": "sha256:edc3cb839102348581645a473f6295e43050df5ec4018e66eb42290d01c080df",
+      "raw_sha256": "sha256:edc3cb839102348581645a473f6295e43050df5ec4018e66eb42290d01c080df",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第7章文化的交汇/f969fe62a69e5712925237764192df0244327f215d2def612175a28295514765.jpg",
+      "sha256": "sha256:199ee4284f3422c293b72b0273fbdf3c94571db06d7be25731c3dac4b2fce273",
+      "raw_sha256": "sha256:c6097407b5f1ed40a9e9db5a453de258594a564fc2c1d5e785c3bacc477aaece",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第7章文化的交汇/fd7d08a11608020d79599cf5742c8134382c2adcf0f8efa8893678e6c35175b5.jpg",
+      "sha256": "sha256:c066f6eb251606cc92a900763ea16085d4d89380f8627cba8b08d8758577a4f3",
+      "raw_sha256": "sha256:c066f6eb251606cc92a900763ea16085d4d89380f8627cba8b08d8758577a4f3",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第7章文化的交汇/ff3aae3aa0f7cf5e6dd2a0c90a0632ffe2232904f4e5d7b47edd43d381913950.jpg",
+      "sha256": "sha256:76127e3be9866f4bf61bc5b7b5fd8bcde4a220dc6b43fe4d225ca9c1ecebdf55",
+      "raw_sha256": "sha256:76127e3be9866f4bf61bc5b7b5fd8bcde4a220dc6b43fe4d225ca9c1ecebdf55",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第8章 欧洲与美国的工业革命/059c218015d85039d64c891f5bc3724e0ed91cd6a6f74b1e40d1f90a693498bc.jpg",
+      "sha256": "sha256:4d9bb51f7e852e49c3507483b1b4e765449de91850a76a506a5dc92b2e6d2f1b",
+      "raw_sha256": "sha256:9efe71bcf4bdc46b0003a334fbb4c18458a64049f343252cca14111830ba1c97",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第8章 欧洲与美国的工业革命/0fa0bfb4cc48c67e1fb9c87ebbc5723860546aa9a41aaacd44cf8496171e3856.jpg",
+      "sha256": "sha256:c5fde7946c6f4ce8942b0409bba46a7c685eae627c69801614f1054d88984f0e",
+      "raw_sha256": "sha256:c5fde7946c6f4ce8942b0409bba46a7c685eae627c69801614f1054d88984f0e",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第8章 欧洲与美国的工业革命/1213198e5caab4755275d4e496e05399cc1f680f217cb1f54151a85e9c6e8ee4.jpg",
+      "sha256": "sha256:fd43daff5e48ccb14a88ce50bf1e82aaeb4a58f0293ac52376546f328ac70960",
+      "raw_sha256": "sha256:10005ef1dba19c8e5555c87d166a2b3829d1eaeb5f5334b3b345b2835ed81bd2",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第8章 欧洲与美国的工业革命/21f4f97d8326ed3f3975c4f85ce064856e7d71d5b1054d353af6cd01b9aae10b.jpg",
+      "sha256": "sha256:9b70b507949522deeaaf0c12fa58ce65557a600057763760ced9585234f8444c",
+      "raw_sha256": "sha256:9b70b507949522deeaaf0c12fa58ce65557a600057763760ced9585234f8444c",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第8章 欧洲与美国的工业革命/4ff638d986b20d6fc400f726d93f2a44bdaa819453773481127d9d0b9ad7f47d.jpg",
+      "sha256": "sha256:71a6086da24e86bec482985ac97fc9817a7efc28b6b050675626fc73abaf33a6",
+      "raw_sha256": "sha256:71a6086da24e86bec482985ac97fc9817a7efc28b6b050675626fc73abaf33a6",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第8章 欧洲与美国的工业革命/5ce53fa6169ce89989fbd038cc7839e0279f2b2db0d5e54ef4795e5033f36f90.jpg",
+      "sha256": "sha256:14c57043cbaabd67f98d75fa221fdc72dc0e82359755889095046f8a0e5f93ce",
+      "raw_sha256": "sha256:5e08db524f1a8d52df730983689cd1634f34eacea2c85dde35f6372c4f3fff2a",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第8章 欧洲与美国的工业革命/61db0f19cd318c03b4d46ebde4a7fa1f2a7af965ef79ac3184a316b1b26a2be1.jpg",
+      "sha256": "sha256:648ac691c4a3405f1739cbe973585a7983f175c82844fbbb711ebb4da757364d",
+      "raw_sha256": "sha256:648ac691c4a3405f1739cbe973585a7983f175c82844fbbb711ebb4da757364d",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第8章 欧洲与美国的工业革命/6301ce2f20d767da35005cd10c3989a7540c806494fc590d804aa4a0717e5934.jpg",
+      "sha256": "sha256:55c0a49984103c897d68372452738432c3dd7b32d405168da6ce02ed7b3c69fb",
+      "raw_sha256": "sha256:55c0a49984103c897d68372452738432c3dd7b32d405168da6ce02ed7b3c69fb",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第8章 欧洲与美国的工业革命/65e1f4df83e1ec05fe1059378ffa5b9631d6d3b3148c3cd86b2e1c1f7db54001.jpg",
+      "sha256": "sha256:fdc81488c7043452f722c7b14773ffd127569673a8bb8bab8926a1c5f7767acc",
+      "raw_sha256": "sha256:fdc81488c7043452f722c7b14773ffd127569673a8bb8bab8926a1c5f7767acc",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第8章 欧洲与美国的工业革命/770919657dce278d87c724eb3653036d29d16a00e53c81f07fac9050be3baf34.jpg",
+      "sha256": "sha256:69b3633cc3d544dd10b89b8438cb3e8d95d6720e35ff6123f2b367cdc20d28fa",
+      "raw_sha256": "sha256:381ba671abdfd70e7c444c493e6e5a1bbea483e519c1e70b1b90189434fb2a01",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第8章 欧洲与美国的工业革命/776b2baed77c9b1247ce333f94e86688b75bb4756f94223fa99ea12c7768fdf3.jpg",
+      "sha256": "sha256:6859ff1d4705923d84d3b9515607292339d92fbdd337494c081ed21c91ed93df",
+      "raw_sha256": "sha256:301b006e42c4d9e9468b0fd34511cd86d31a943fc88742efc69d33f919e34bc0",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第8章 欧洲与美国的工业革命/7ac24a22195fac454f2856981d5c78e1f25da0ff97c60ca8763828b137cc03d4.jpg",
+      "sha256": "sha256:aa48a10a98577b34228ab84fc6d56a135c98fd6f9d8795e9c97e4c1486daad05",
+      "raw_sha256": "sha256:aa48a10a98577b34228ab84fc6d56a135c98fd6f9d8795e9c97e4c1486daad05",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第8章 欧洲与美国的工业革命/90f2f58ed2b80529a2605559386d47abca69b2792425a67dedfe523cc2dd8127.jpg",
+      "sha256": "sha256:d286d878cf739c57b9440d4814bec74190454ad5814a7ae3f87583222de6ac09",
+      "raw_sha256": "sha256:d286d878cf739c57b9440d4814bec74190454ad5814a7ae3f87583222de6ac09",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第8章 欧洲与美国的工业革命/910ba355a2bc3c5fef74ac55d64b7ac0c7ce08ac1a0a19c2dc8b6cda64f4f084.jpg",
+      "sha256": "sha256:ea5b92007c7ee98d124c089882e1edfcf2c117fa5f429ca15625c0e41216210f",
+      "raw_sha256": "sha256:ea5b92007c7ee98d124c089882e1edfcf2c117fa5f429ca15625c0e41216210f",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第8章 欧洲与美国的工业革命/956a64bd8b484199406200ad09a2e5f36acc8fba3befa7f31cdba8e0b355dcf1.jpg",
+      "sha256": "sha256:510eaa17972c98c8afb208fc3ae3db329ef9da3609347137397c1769b90919c4",
+      "raw_sha256": "sha256:510eaa17972c98c8afb208fc3ae3db329ef9da3609347137397c1769b90919c4",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第8章 欧洲与美国的工业革命/a551a6ef50ea0e9d9f3666e036902807c9cede259191c45fa574f36bffd6aa71.jpg",
+      "sha256": "sha256:2c0a7bab2e7536f5baa26cdcf5fdf4d2d53c3b242c8855efa9458206572a4253",
+      "raw_sha256": "sha256:2c0a7bab2e7536f5baa26cdcf5fdf4d2d53c3b242c8855efa9458206572a4253",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第8章 欧洲与美国的工业革命/b90cd9c718a9c0389fb61bf1663e4d1fdb78e5a5e6983b59e8b0bbaab2ad73bf.jpg",
+      "sha256": "sha256:1fd3abc4771fa0e23b2c6f5c2548f201ee92176a49fb559995cc6e1a351cdf16",
+      "raw_sha256": "sha256:1fd3abc4771fa0e23b2c6f5c2548f201ee92176a49fb559995cc6e1a351cdf16",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第8章 欧洲与美国的工业革命/bf14eb84c51723b2bae13856fd7acbba5b43bccb133f43a54ace76bc52b48eee.jpg",
+      "sha256": "sha256:22105031aafa32a0cb3e4a0e774ef632860175878032de8f529e4003d6b98306",
+      "raw_sha256": "sha256:84b57dcedf7db94815a5dbd2514522daa9585add65dbc02c13b74c9e6624b046",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第8章 欧洲与美国的工业革命/caf3aa2cbdb0fe3b942c74c90cd4aeb5cfb9f86fb5672c0c3d6df3d5cf4b2a09.jpg",
+      "sha256": "sha256:5029abc7a28496ae09998c15ee193550c303fa16af8aaf503a0aecd23d01443b",
+      "raw_sha256": "sha256:96225059663d177736807adbd8b539aa85d6377357fd4ceab906829ec60cbaed",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第8章 欧洲与美国的工业革命/f6d34e763e42926c1878be014ec448548d2ca770e84b8f0f2e74c82aa5028d28.jpg",
+      "sha256": "sha256:6c6e0c7f065427cac0ae9c3dab795ff6483f123af004a46032c148d63569c838",
+      "raw_sha256": "sha256:6c6e0c7f065427cac0ae9c3dab795ff6483f123af004a46032c148d63569c838",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第9章博览会时代：英国/014ec7068db32251e98e2aa4d8229495be120cd18c98f25e4a9e8e74248d5f54.jpg",
+      "sha256": "sha256:fb4adad546353ab54a0671c44aab8d260b997d850903595dabbf077c4fb92117",
+      "raw_sha256": "sha256:46b58f27d129f1c4f7f55de11ba7eb63ecbb4ec245345a9545022d6a5f0979cb",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第9章博览会时代：英国/03334a2edae4496321edb9fa0507f3bf9b0ee65864cbf16d5885e6ab5c4efda5.jpg",
+      "sha256": "sha256:5ea42af7b0f903e77c4360aa6123138f1291c8d86be7c3f38ca7990d96fc68d9",
+      "raw_sha256": "sha256:5ea42af7b0f903e77c4360aa6123138f1291c8d86be7c3f38ca7990d96fc68d9",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第9章博览会时代：英国/0aa5585f6af7ed21fe4f05e104ac69570af37760acaa906430452b85f3fbd3c7.jpg",
+      "sha256": "sha256:54500ede7bd74cd07923f3fe09ece0d59d91a42d1abab083aaba607ccc699b14",
+      "raw_sha256": "sha256:54500ede7bd74cd07923f3fe09ece0d59d91a42d1abab083aaba607ccc699b14",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第9章博览会时代：英国/296b0b927559129e8c0876f2d2f8a089f1eb5d323c42168ddc8d65be14dcdaa4.jpg",
+      "sha256": "sha256:2926f818e0885bf6a5f5debcec1813c897e9116b4ba7023b6ba4d7705bcd7e73",
+      "raw_sha256": "sha256:2926f818e0885bf6a5f5debcec1813c897e9116b4ba7023b6ba4d7705bcd7e73",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第9章博览会时代：英国/2d4789de059508b9c9e29023ec60457ea565953f868e965998abbe19afb5deb3.jpg",
+      "sha256": "sha256:2bfac1de211ac9ba50f11672cdb8bf014146763520c2ae2c7203998709a9bfa4",
+      "raw_sha256": "sha256:2bfac1de211ac9ba50f11672cdb8bf014146763520c2ae2c7203998709a9bfa4",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第9章博览会时代：英国/471800da043af2eaaef9eb65ed8ac18582d9352d8dd31b1f8dfc159ba59dd017.jpg",
+      "sha256": "sha256:78aa95dccaaec0b6af83476d6887e2b27a51272370c47b419d1cb501bc920fbf",
+      "raw_sha256": "sha256:dc70ef481f922ea1ad2efc98140aa896569784641e0904e3db3383ec8e8f9a4d",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第9章博览会时代：英国/5b4808baf8c03438e31f1a66790fe5161d76782fb55f547e6061200606ddeee4.jpg",
+      "sha256": "sha256:9cf1f02899d1471c5860462bc46dbd042f62868f796814e024eedc05ad84be99",
+      "raw_sha256": "sha256:a3fa0ebdfb972c564c0d97e72f643031a0177d30d8d9e2040577dc5f488478fa",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第9章博览会时代：英国/cf2025bdadc9dbf321172ae86ef68a33150303632100d472676ade32ef48e05a.jpg",
+      "sha256": "sha256:8d9a4c00d44f8879a05924a9d93b98151a688566f256c9d03fd2a8bafe9b6614",
+      "raw_sha256": "sha256:8d9a4c00d44f8879a05924a9d93b98151a688566f256c9d03fd2a8bafe9b6614",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第9章博览会时代：英国/e82618d752af090704b93b6cd8e233690397fd101a33d7aa43ab52b80247d7db.jpg",
+      "sha256": "sha256:6674b242af795b21f2b2dd3161ec1d32177ed606773258990691beca0483f276",
+      "raw_sha256": "sha256:6674b242af795b21f2b2dd3161ec1d32177ed606773258990691beca0483f276",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第9章博览会时代：英国/fd09fb5a85da811a263335e8310837fb2a8df188baa49a09edebde1efcf2c84f.jpg",
+      "sha256": "sha256:79309dc8284805bc8f0547ae9f2c6f90290b14e642a74f1383c447702b348050",
+      "raw_sha256": "sha256:79309dc8284805bc8f0547ae9f2c6f90290b14e642a74f1383c447702b348050",
+      "role": "illustration",
+      "language": "und"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch03-ch19/images/第9章博览会时代：英国/ff19610bfd552cabc0207e6fb902b5e7effd75b2cd38dd7aa22bc1cbadcb0f2b.jpg",
+      "sha256": "sha256:782cf458f8201136467b9423fe678dd755593222f8b43e7aff206d8bc34525fa",
+      "raw_sha256": "sha256:782cf458f8201136467b9423fe678dd755593222f8b43e7aff206d8bc34525fa",
+      "role": "illustration",
+      "language": "und"
+    }
+  ],
+  "input_fingerprint": "sha256:837c6af24a927ba4b02e1d1a46be7a69390df53ad5cbeb763aeb5a81f4ecfa7f",
+  "processing_scope": {
+    "mode": "full_asset",
+    "assets": [
+      "02-sources/2026-unknown-world-design-history-ch03-ch19/第3章 古典时期和早期拜占庭.md",
+      "02-sources/2026-unknown-world-design-history-ch03-ch19/第4章 中世纪欧洲和伊斯兰世界.md",
+      "02-sources/2026-unknown-world-design-history-ch03-ch19/第5章亚洲、非洲和美洲.md",
+      "02-sources/2026-unknown-world-design-history-ch03-ch19/第6章 欧洲文艺复兴与奥斯曼帝国.md",
+      "02-sources/2026-unknown-world-design-history-ch03-ch19/第7章文化的交汇.md",
+      "02-sources/2026-unknown-world-design-history-ch03-ch19/第8章 欧洲与美国的工业革命.md",
+      "02-sources/2026-unknown-world-design-history-ch03-ch19/第9章博览会时代：英国.md",
+      "02-sources/2026-unknown-world-design-history-ch03-ch19/第10章手工艺理想与艺术运动：英国及其他地区.md",
+      "02-sources/2026-unknown-world-design-history-ch03-ch19/第11章 博览会时代：英国之外的欧洲.md",
+      "02-sources/2026-unknown-world-design-history-ch03-ch19/第12章 新艺术和装饰的冲动.md",
+      "02-sources/2026-unknown-world-design-history-ch03-ch19/第13章美国.md",
+      "02-sources/2026-unknown-world-design-history-ch03-ch19/第14章 加拿大、澳大利亚和新西兰.md",
+      "02-sources/2026-unknown-world-design-history-ch03-ch19/第15章其他各个地区的初步工业化.md",
+      "02-sources/2026-unknown-world-design-history-ch03-ch19/第16章亚非地区及前工业化国家.md",
+      "02-sources/2026-unknown-world-design-history-ch03-ch19/第17章 欧美现代设计.md",
+      "02-sources/2026-unknown-world-design-history-ch03-ch19/第18章 先锋派的艺术与文学.md",
+      "02-sources/2026-unknown-world-design-history-ch03-ch19/第19章第一次世界大战.md"
+    ]
+  },
+  "coverage": {
+    "source_blocks_total": 221,
+    "source_blocks_reviewed": 221,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 17,
+    "scope_assets_reviewed": 17,
+    "scope_lines_total": 8817,
+    "scope_lines_reviewed": 8817
+  },
+  "candidate_counts": {
+    "deferred": 1076,
+    "approved": 36
+  },
+  "candidate_type_counts": {
+    "unit": 934,
+    "evidence": 178
+  },
+  "effective_candidate_counts": {
+    "applied": 36,
+    "deferred": 1076
+  },
+  "status": "completed",
+  "knowledge_writeback_status": "completed_selected_candidates_with_deferred_inventory",
+  "semantic_acceptance": {
+    "reread_status": "accepted_with_findings",
+    "reviewer_kind": "agent",
+    "reviewer_id": "agent:codex",
+    "reviewed_at": "2026-12-04T19:20:30.141461+08:00",
+    "source_version": "sha256:837c6af24a927ba4b02e1d1a46be7a69390df53ad5cbeb763aeb5a81f4ecfa7f",
+    "omission_count": 0,
+    "acceptance_boundary": "17MD全部8817行、图注、书目、样页附文与跨页续接均由Agent读取并形成221语义块和候选召回；来源疑点保留。必要图片的整体核看见工作包visual-review-result.json，未接受全部323图的细小字样、色彩或未看图像专有细节。单一来源集，不含外部事实验证或被引原著阅读。36对象已单独审批写回，其余候选明确延期。"
+  },
+  "baseline": {
+    "total_units": 25,
+    "hierarchy_version": "0.1.0",
+    "preserve_existing_changes": true
+  },
+  "writeback_provenance": {
+    "work_package": "06-runtime/automation/2026-12-04-design-history-md-intake",
+    "unit_creates": 36,
+    "new_dimension_codes": [
+      "B",
+      "C"
+    ],
+    "new_theme_codes": [
+      "B.1",
+      "B.2",
+      "C.1",
+      "C.2"
+    ],
+    "new_topics": 4,
+    "new_claims": 0,
+    "new_semantic_ku_relations": 0
+  },
+  "output_hashes": {
+    "source-map.jsonl": "sha256:a0a98fcce6ba9b979cd5d3ed757f8d24292a90894bda275e237555d962ba274b",
+    "semantic-units.jsonl": "sha256:8aae541eaead1dba032a027d2e4c95eb085d94b52b371facf01591f989da37cc",
+    "candidate-ledger.jsonl": "sha256:489c2288c043aecc651d2154c090fb2730cec764e4160b5400d3768290695b4a",
+    "summary.md": "sha256:7bcdbca6892668fcb96072dea1edaa26875e26395d7359bc8e30b3636d1b2a77"
+  },
+  "audit_contract_exceptions": [
+    "8 work KU omit sub_type per taxonomy-registry.md 8.3; current auditor requires it unconditionally"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "runs": 1,
+  "exit_code": 1,
+  "status": "failed",
+  "failed_step": "audit rule drift",
+  "finding": "[script_not_in_settings] scripts/render_unit_plan.py",
+  "completed_steps": 14,
+  "total_steps": 19,
+  "content_quality_findings": 134,
+  "content_quality_breakdown": {
+    "empty_sub_type": 131,
+    "title_format": 3
+  },
+  "not_run": [
+    "validate skill registry",
+    "check whitespace",
+    "check generated snapshots",
+    "audit system upgrade chain",
+    "run tests"
+  ],
+  "log_ref": "06-runtime/automation/2026-12-07-thin-context-upgrade/single-thread-full-closure.log#L467-L484"
+}

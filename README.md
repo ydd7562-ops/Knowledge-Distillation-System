@@ -2,7 +2,7 @@
 
 My-Agent 是一个领域无关的知识蒸馏框架：用结构节点、知识元、断言与证据三层架构，把只读来源转化为可追溯的知识候选，再经语义裁决与受控写回形成知识库。
 
-> 当前版本：v1.1.0（2026-11-17） | 派生自 `COPYS/knowledge-distillation-workflow` v5.3.0 | 完整 18 个 Skill | 领域层为未实例化模板
+> 当前版本：v1.1.0（2026-11-17） | 派生自 `COPYS/knowledge-distillation-workflow` v5.3.0 | 完整 18 个 Skill | 领域实例为设计史（pilot）
 
 ---
 
@@ -173,5 +173,5 @@ Git 只保留 `main`。Codex、VS Code 和命令行均不得创建功能分支�
 ## 版本与边界
 
 - 本仓库是**系统骨架**，不是已验收知识库；空目录与空账本不表示摄入、语义验收或发布完成。
-- 领域层未实例化：请先填写 `01-domain/domain-profile.md`（见 `01-domain/index.md`），再建立 structure 节点。
+- 当前领域为设计史，已建立试运行层级；范围与成熟边界见 `01-domain/domain-profile.md` 和 `01-domain/index.md`。
 - `ADAPTATION.md` 记录与 COPYS v5.3.0 的差异、reference 单一副本的跨 Skill 引用规则、脚本特征检测与验收基线。

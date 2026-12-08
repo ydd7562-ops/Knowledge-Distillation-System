@@ -1,0 +1,100 @@
+{
+  "doc_id": "web-2026-design-history-continuation-2",
+  "registered_at": "2026-12-05T12:41:26.947328+08:00",
+  "source_assets": [
+    {
+      "path": "02-sources/web-2026-design-history-continuation-2/al-jazari-chronology.md",
+      "sha256": "sha256:c5f32670341be9b26cf679f50398ce758693a5731004c109e550ae26d5392cb8",
+      "raw_sha256": "sha256:0097076e2f6d1aa77722ceb5fbbc8f8209d6d7dafab7935665d5b01044bedc59",
+      "role": "agent_evidence_digest",
+      "language": "zh-Hans"
+    },
+    {
+      "path": "02-sources/web-2026-design-history-continuation-2/linotype-1866.md",
+      "sha256": "sha256:866a749137aa8ec7c6dd862223188d09b4ab0de3584326617a1e7928173d2bc7",
+      "raw_sha256": "sha256:12a318766119884040c7fa832000410f43068faaeb46a6f98e5230da76308517",
+      "role": "agent_evidence_digest",
+      "language": "zh-Hans"
+    },
+    {
+      "path": "02-sources/web-2026-design-history-continuation-2/linotype-monotype-distinction.md",
+      "sha256": "sha256:bcb7b6e57d05151c950492238dcf0d6df35527fdfdd1350b55e834b3c3c83d2b",
+      "raw_sha256": "sha256:36a069bbf2211ba9d9fd43b1a6968fd3eb7739f6bc5395a9d8b6a3fc18f5df2c",
+      "role": "agent_evidence_digest",
+      "language": "zh-Hans"
+    },
+    {
+      "path": "02-sources/web-2026-design-history-continuation-2/balla-life-dates.md",
+      "sha256": "sha256:bd22c10a1c11a5d0c138b69f632a00e2e4232972695099ceb135711ca8ef97fa",
+      "raw_sha256": "sha256:8acf282d782aa6af285853ca21bb988f0d92aa4af1263478af2f9d1c41b2408c",
+      "role": "agent_evidence_digest",
+      "language": "zh-Hans"
+    },
+    {
+      "path": "02-sources/web-2026-design-history-continuation-2/sirjj-founded-1857.md",
+      "sha256": "sha256:9dedc6e01912476811bbde78f6d3ef7815eecdd59411a14a532a7c5779694453",
+      "raw_sha256": "sha256:b88719f25b2b0bc0a515b4d70ce51676b88c2db5946f439b0b9742913e27d8d6",
+      "role": "agent_evidence_digest",
+      "language": "zh-Hans"
+    },
+    {
+      "path": "02-sources/web-2026-design-history-continuation-2/osborne-durbar-wing-dates.md",
+      "sha256": "sha256:bbe5bc35b1e5ee341909e2f38a7c4619f6125a6df2d568919cc159450e749d0c",
+      "raw_sha256": "sha256:f1ff96ccc143686df16d73928b795806c935a61f3bc221e62809fbee31f22259",
+      "role": "agent_evidence_digest",
+      "language": "zh-Hans"
+    },
+    {
+      "path": "02-sources/web-2026-design-history-continuation-2/osborne-durbar-authorship.md",
+      "sha256": "sha256:08644b799a98a3bac5d8b082a1a638937f6b847176598092b5fb89c3952a9d12",
+      "raw_sha256": "sha256:ee2301991544dfc7a9eaeb111ca0f3a92ddea9a8080e5a7e178c6e87933ebda2",
+      "role": "agent_evidence_digest",
+      "language": "zh-Hans"
+    },
+    {
+      "path": "02-sources/web-2026-design-history-continuation-2/chinese-publication-existence.md",
+      "sha256": "sha256:9a1000ed97eca596213a25a96833547a1bb75651345d99cde4f1ebb580c3804f",
+      "raw_sha256": "sha256:7f2c4c25e763eae1f868fa0574aec8b4413f6e82e57d1e247cf4a1daaa5e20ca",
+      "role": "agent_evidence_digest",
+      "language": "zh-Hans"
+    },
+    {
+      "path": "02-sources/web-2026-design-history-continuation-2/user-md-edition-match.md",
+      "sha256": "sha256:e95ac2e9587fce7f37256f4f372142c634608ac478cd51422362861fd97c8c22",
+      "raw_sha256": "sha256:982421c6847e245fbee7b1043eb340cb500770c7a9bac647d35987ded703014f",
+      "role": "agent_evidence_digest",
+      "language": "zh-Hans"
+    },
+    {
+      "path": "02-sources/web-2026-design-history-continuation-2/edward-johnston.md",
+      "sha256": "sha256:707d6cb815274c4736290cc8713ad512aae9485631f306169478089d2642e47f",
+      "raw_sha256": "sha256:1e3eefa31eb4ba4546e5702296298ea8e962c36ea647aef4f27b8d2ebc2ff939",
+      "role": "agent_evidence_digest",
+      "language": "zh-Hans"
+    },
+    {
+      "path": "02-sources/web-2026-design-history-continuation-2/notomi-kaijiro.md",
+      "sha256": "sha256:31c60caad89b53b92a178e33730973805bfed08137997b9ce765408491bed639",
+      "raw_sha256": "sha256:ec08ff12a3d23c8bb7bb33c2b78691ce5ae3471a4b71740879ab874ffd998fd7",
+      "role": "agent_evidence_digest",
+      "language": "zh-Hans"
+    },
+    {
+      "path": "02-sources/web-2026-design-history-continuation-2/raja-ravi-varma.md",
+      "sha256": "sha256:5af53b3d098376d8cb7af6e02a561b0eaa7535d4d8141f14071702479a1ab65a",
+      "raw_sha256": "sha256:b7f0d95aa6ecc230ea6ee725e69d6080b05e156db1525ad3b2dcc5b9033e13cb",
+      "role": "agent_evidence_digest",
+      "language": "zh-Hans"
+    },
+    {
+      "path": "02-sources/web-2026-design-history-continuation-2/robert-coupland-harding.md",
+      "sha256": "sha256:346d7ec93c28e82fefe7f532b23139bc7c44d566b9d926304f5b33315ea330f7",
+      "raw_sha256": "sha256:8522c21a95d5010cf34fbc2a716c0de0af42d278f75776ac352b10813643f9a6",
+      "role": "agent_evidence_digest",
+      "language": "zh-Hans"
+    }
+  ],
+  "input_fingerprint": "sha256:bf5f777db8dffd7a66ee1ca901290e27976bec4dd0eea6baf9ad30eb660775f4",
+  "capture_kind": "agent_digest_not_full_page_archive",
+  "work_package": "06-runtime/automation/2026-12-04-design-history-md-intake"
+}

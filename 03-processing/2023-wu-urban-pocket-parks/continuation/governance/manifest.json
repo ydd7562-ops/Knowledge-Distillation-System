@@ -1,0 +1,35 @@
+{
+  "status": "completed",
+  "checkpoint_of": "03-processing/2023-wu-urban-pocket-parks",
+  "scope": "29项全库规则/配置漂移续办",
+  "knowledge_and_sources_unchanged": true,
+  "targeted_tests_passed": 38,
+  "browser_acceptance": "passed_for_current_and_frozen_file_urls",
+  "git_history_backup": "publish-20261203.bundle",
+  "git_archive_ref": "refs/archive/publish-20261203",
+  "external_git_actions": false,
+  "evidence_files": {
+    "baseline.json": "sha256:9481d18cebdd3577ea42ba673842b395165be77815ce53ba2f8664ba988b8ef5",
+    "closure.log": "sha256:6e367eced885494ddcaa446168661ce4232e51a594858277e99f161d57f661ed",
+    "d3-provenance.json": "sha256:a15c0c98cbce24bf2b536ce171946f9cf635cac9530595aa8ed56fd6b9b79e35",
+    "git-before.json": "sha256:4149c774c46ba029d575a925ed7c1ef5ee85ac1c38e9ea72b5270b72041f54b8",
+    "git-result.json": "sha256:f0a8dd84b7e9520f42084ddcb1be8c8df2a35c69b318117cef75cd52fc72d968",
+    "graph-archive-browser-results.json": "sha256:ebd95337d6bc5434366121a3bd2076288da9f4fd8f89e746e151e9deb44f3178",
+    "graph-final-browser-results.json": "sha256:29caf5b4b0b4b6b08da514db77c9df483b613239b337eb77b819ec7045112e47",
+    "graph-main-browser-results.json": "sha256:ebd95337d6bc5434366121a3bd2076288da9f4fd8f89e746e151e9deb44f3178",
+    "publish-20261203.bundle": "sha256:ac2a470c1b92cae8c3f071b017e81f895497053fda3e5890ac86c1ba70206f8b",
+    "summary.md": "sha256:9f51bc26f95bba5a71715a22c88c037d5d743eb648a52993f5f36502f72b9c9c"
+  },
+  "closed_at": "2026-12-03T19:19:16+08:00",
+  "validation": {
+    "full_closure": "passed",
+    "tests_passed": 279,
+    "subtests_passed": 16,
+    "rule_drift_findings": 0,
+    "content_findings": 0,
+    "knowledge_and_sources_unchanged": true,
+    "browser_current": "passed",
+    "browser_frozen": "passed",
+    "git_commit_or_push": false
+  }
+}

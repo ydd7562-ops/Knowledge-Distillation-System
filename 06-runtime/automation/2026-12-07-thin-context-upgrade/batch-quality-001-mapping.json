@@ -1,0 +1,227 @@
+{
+  "1": {
+    "candidate_id": "DH20261204-Q-C03-B01",
+    "findings": [
+      "副题年代OCR损坏；关于文明高低和工匠身份的概括属于本章作者叙述，不是经独立验证的普遍结论。"
+    ],
+    "refs": [
+      {
+        "source_file": "02-sources/2026-unknown-world-design-history-ch03-ch19/第3章 古典时期和早期拜占庭.md",
+        "line_start": 1,
+        "line_end": 21,
+        "block_id": "DH-C03-B01"
+      }
+    ],
+    "origin_ref": "03-processing/2026-unknown-world-design-history-ch03-ch19/source-map.jsonl#DH-C03-B01"
+  },
+  "2": {
+    "candidate_id": "DH20261204-Q-C03-B04",
+    "findings": [
+      "第48行热水顺管道进入球体的机制措辞不精确；不据此生成可执行制造规程。"
+    ],
+    "refs": [
+      {
+        "source_file": "02-sources/2026-unknown-world-design-history-ch03-ch19/第3章 古典时期和早期拜占庭.md",
+        "line_start": 47,
+        "line_end": 55,
+        "block_id": "DH-C03-B04"
+      }
+    ],
+    "origin_ref": "03-processing/2026-unknown-world-design-history-ch03-ch19/source-map.jsonl#DH-C03-B04"
+  },
+  "3": {
+    "candidate_id": "DH20261204-Q-C03-B05",
+    "findings": [
+      "奴隶制是否抑制发明是讨论性解释，不能转成单向因果事实。"
+    ],
+    "refs": [
+      {
+        "source_file": "02-sources/2026-unknown-world-design-history-ch03-ch19/第3章 古典时期和早期拜占庭.md",
+        "line_start": 56,
+        "line_end": 61,
+        "block_id": "DH-C03-B05"
+      }
+    ],
+    "origin_ref": "03-processing/2026-unknown-world-design-history-ch03-ch19/source-map.jsonl#DH-C03-B05"
+  },
+  "4": {
+    "candidate_id": "DH20261204-Q-C03-B06",
+    "findings": [
+      "图3.04称公元前538年，与查士丁尼的身份年代明显不相容；正文关于率先使用拉丁字母的措辞需复核。"
+    ],
+    "refs": [
+      {
+        "source_file": "02-sources/2026-unknown-world-design-history-ch03-ch19/第3章 古典时期和早期拜占庭.md",
+        "line_start": 62,
+        "line_end": 71,
+        "block_id": "DH-C03-B06"
+      }
+    ],
+    "origin_ref": "03-processing/2026-unknown-world-design-history-ch03-ch19/source-map.jsonl#DH-C03-B06"
+  },
+  "5": {
+    "candidate_id": "DH20261204-Q-C03-B07",
+    "findings": [
+      "罗马人最先认识铁价值的排他性说法不接受为已核实事实；关于洛可可的预示是作者类比。"
+    ],
+    "refs": [
+      {
+        "source_file": "02-sources/2026-unknown-world-design-history-ch03-ch19/第3章 古典时期和早期拜占庭.md",
+        "line_start": 72,
+        "line_end": 83,
+        "block_id": "DH-C03-B07"
+      }
+    ],
+    "origin_ref": "03-processing/2026-unknown-world-design-history-ch03-ch19/source-map.jsonl#DH-C03-B07"
+  },
+  "6": {
+    "candidate_id": "DH20261204-Q-C03-B08",
+    "findings": [
+      "正文将波特兰花瓶置于公元前1世纪，图注却标5—25年；不得合并为确定年代。第90行版权与正文粘连。"
+    ],
+    "refs": [
+      {
+        "source_file": "02-sources/2026-unknown-world-design-history-ch03-ch19/第3章 古典时期和早期拜占庭.md",
+        "line_start": 84,
+        "line_end": 91,
+        "block_id": "DH-C03-B08"
+      }
+    ],
+    "origin_ref": "03-processing/2026-unknown-world-design-history-ch03-ch19/source-map.jsonl#DH-C03-B08"
+  },
+  "7": {
+    "candidate_id": "DH20261204-Q-C03-B10",
+    "findings": [
+      "字母增减数量及字体用途的概括有待独立古文字学证据。"
+    ],
+    "refs": [
+      {
+        "source_file": "02-sources/2026-unknown-world-design-history-ch03-ch19/第3章 古典时期和早期拜占庭.md",
+        "line_start": 102,
+        "line_end": 117,
+        "block_id": "DH-C03-B10"
+      }
+    ],
+    "origin_ref": "03-processing/2026-unknown-world-design-history-ch03-ch19/source-map.jsonl#DH-C03-B10"
+  },
+  "8": {
+    "candidate_id": "DH20261204-Q-C03-B11",
+    "findings": [
+      "Gundestrip为来源拼写；不静默当作标准英文名。把多族群统称东来游牧民族及缺乏哲学的判断带有概括偏向。"
+    ],
+    "refs": [
+      {
+        "source_file": "02-sources/2026-unknown-world-design-history-ch03-ch19/第3章 古典时期和早期拜占庭.md",
+        "line_start": 118,
+        "line_end": 129,
+        "block_id": "DH-C03-B11"
+      }
+    ],
+    "origin_ref": "03-processing/2026-unknown-world-design-history-ch03-ch19/source-map.jsonl#DH-C03-B11"
+  },
+  "9": {
+    "candidate_id": "DH20261204-Q-C03-B12",
+    "findings": [
+      "第132行末在它矗处发生缺文，不能由后文复原；菲隆是古代人物，不因本节标题而归入中世纪拜占庭工程师。"
+    ],
+    "refs": [
+      {
+        "source_file": "02-sources/2026-unknown-world-design-history-ch03-ch19/第3章 古典时期和早期拜占庭.md",
+        "line_start": 130,
+        "line_end": 139,
+        "block_id": "DH-C03-B12"
+      }
+    ],
+    "origin_ref": "03-processing/2026-unknown-world-design-history-ch03-ch19/source-map.jsonl#DH-C03-B12"
+  },
+  "10": {
+    "candidate_id": "DH20261204-Q-C03-B13",
+    "findings": [
+      "Stokstad条目在New York处截断；综述中Hopper书名与Alison Burford姓名粘连。"
+    ],
+    "refs": [
+      {
+        "source_file": "02-sources/2026-unknown-world-design-history-ch03-ch19/第3章 古典时期和早期拜占庭.md",
+        "line_start": 140,
+        "line_end": 182,
+        "block_id": "DH-C03-B13"
+      }
+    ],
+    "origin_ref": "03-processing/2026-unknown-world-design-history-ch03-ch19/source-map.jsonl#DH-C03-B13"
+  },
+  "11": {
+    "candidate_id": "DH20261204-Q-C04-B01",
+    "findings": [
+      "导言公元前800可能误写；本章实际讨论延伸至15世纪，副题不作为内容的硬性年代边界。"
+    ],
+    "refs": [
+      {
+        "source_file": "02-sources/2026-unknown-world-design-history-ch03-ch19/第4章 中世纪欧洲和伊斯兰世界.md",
+        "line_start": 1,
+        "line_end": 12,
+        "block_id": "DH-C04-B01"
+      }
+    ],
+    "origin_ref": "03-processing/2026-unknown-world-design-history-ch03-ch19/source-map.jsonl#DH-C04-B01"
+  },
+  "12": {
+    "candidate_id": "DH20261204-Q-C04-B02",
+    "findings": [
+      "第13行末残缺；维京征服而非贸易等二分叙述仅记录作者观点。"
+    ],
+    "refs": [
+      {
+        "source_file": "02-sources/2026-unknown-world-design-history-ch03-ch19/第4章 中世纪欧洲和伊斯兰世界.md",
+        "line_start": 13,
+        "line_end": 20,
+        "block_id": "DH-C04-B02"
+      }
+    ],
+    "origin_ref": "03-processing/2026-unknown-world-design-history-ch03-ch19/source-map.jsonl#DH-C04-B02"
+  },
+  "13": {
+    "candidate_id": "DH20261204-Q-C04-B04",
+    "findings": [
+      "首发年代、锁子甲起源及1540年系统与慕黎斯的关系需复核；不由描述推导可执行武器制造规程。"
+    ],
+    "refs": [
+      {
+        "source_file": "02-sources/2026-unknown-world-design-history-ch03-ch19/第4章 中世纪欧洲和伊斯兰世界.md",
+        "line_start": 25,
+        "line_end": 34,
+        "block_id": "DH-C04-B04"
+      }
+    ],
+    "origin_ref": "03-processing/2026-unknown-world-design-history-ch03-ch19/source-map.jsonl#DH-C04-B04"
+  },
+  "14": {
+    "candidate_id": "DH20261204-Q-C04-B05",
+    "findings": [
+      "图4.01图注缺失，仅由第55行定位达戈贝特椅；行会导致停滞为作者解释。"
+    ],
+    "refs": [
+      {
+        "source_file": "02-sources/2026-unknown-world-design-history-ch03-ch19/第4章 中世纪欧洲和伊斯兰世界.md",
+        "line_start": 35,
+        "line_end": 50,
+        "block_id": "DH-C04-B05"
+      }
+    ],
+    "origin_ref": "03-processing/2026-unknown-world-design-history-ch03-ch19/source-map.jsonl#DH-C04-B05"
+  },
+  "15": {
+    "candidate_id": "DH20261204-Q-C04-B07",
+    "findings": [
+      "来源将chest类对象多译床头柜，需在名称裁决中保留；第65—66行混入抛石机图注和版权。"
+    ],
+    "refs": [
+      {
+        "source_file": "02-sources/2026-unknown-world-design-history-ch03-ch19/第4章 中世纪欧洲和伊斯兰世界.md",
+        "line_start": 55,
+        "line_end": 67,
+        "block_id": "DH-C04-B07"
+      }
+    ],
+    "origin_ref": "03-processing/2026-unknown-world-design-history-ch03-ch19/source-map.jsonl#DH-C04-B07"
+  }
+}

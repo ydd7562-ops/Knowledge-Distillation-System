@@ -1,0 +1,72 @@
+{
+  "doc_id": "web-2026-design-history-recheck",
+  "registered_at": "2026-12-05T12:29:53.905871+08:00",
+  "source_assets": [
+    {
+      "path": "02-sources/web-2026-design-history-recheck/sonia-cendrars.md",
+      "sha256": "sha256:151b111ede4e5be07ea705babd2136e8797c31a5be100b6a7ce267f705f1d26a",
+      "raw_sha256": "sha256:5b3b98fa8a34fac0dde134fe817c7597d1bd802fc8682711db5de91d1113c46e",
+      "role": "web_evidence_agent_digest",
+      "language": "zh-Hans"
+    },
+    {
+      "path": "02-sources/web-2026-design-history-recheck/mallarme-1914.md",
+      "sha256": "sha256:006cf826ab4234d8592be81b13e9431c97d7a4c482fea8e318d53b0907ddbf14",
+      "raw_sha256": "sha256:8c8360d199436536e76080f513577d8543d997f155c4defa218d320b9c90ae0c",
+      "role": "web_evidence_agent_digest",
+      "language": "zh-Hans"
+    },
+    {
+      "path": "02-sources/web-2026-design-history-recheck/thonet-no14.md",
+      "sha256": "sha256:63803651967b1d9e821887c6e8fccde3b4c2a441a2f0874f256ed03fe8b681f8",
+      "raw_sha256": "sha256:a4cdc75eb7cf012bda6ba78432fcbbcddb5e20c6ac184eb54ab4289fb69578df",
+      "role": "web_evidence_agent_digest",
+      "language": "zh-Hans"
+    },
+    {
+      "path": "02-sources/web-2026-design-history-recheck/leete-kitchener.md",
+      "sha256": "sha256:aaad18bacd6df07613c98a6e4f76226b62be5eaabc3b6cd8ed1e9fc27384bd01",
+      "raw_sha256": "sha256:c3446a83e26860a2794e428a78a94fcd16bd6c3d90da89a652c7b5ecdb8b7e77",
+      "role": "web_evidence_agent_digest",
+      "language": "zh-Hans"
+    },
+    {
+      "path": "02-sources/web-2026-design-history-recheck/sirjj-durbar.md",
+      "sha256": "sha256:aae9d6fe8e7c05f591b1d381ce036a5b5bcd3c3c42ef3a52371e78c3a97df8bc",
+      "raw_sha256": "sha256:7c4897e664e1a08078a80dd903ccef731b5362518a8225d11a0cf658736b3c93",
+      "role": "web_evidence_agent_digest",
+      "language": "zh-Hans"
+    },
+    {
+      "path": "02-sources/web-2026-design-history-recheck/die-bruecke.md",
+      "sha256": "sha256:81e924dfaae0dc45ff3acf56d6a4a29be1f005379fef9db48b981b45fc5f9fe0",
+      "raw_sha256": "sha256:582a98b01ca3bad009bd3f660710d7a7f40bcabedf1f98c3221b80dbef98b681",
+      "role": "web_evidence_agent_digest",
+      "language": "zh-Hans"
+    },
+    {
+      "path": "02-sources/web-2026-design-history-recheck/gutenberg-system.md",
+      "sha256": "sha256:33b72325e542b39d6d41a653f3c1f9860474611c934872642ac60c3877fabd98",
+      "raw_sha256": "sha256:857fc56a4d176ab80eebd8a1980382016bbb5d0c3b7c3b77b3a56dd25f4f6f61",
+      "role": "web_evidence_agent_digest",
+      "language": "zh-Hans"
+    },
+    {
+      "path": "02-sources/web-2026-design-history-recheck/clara-driscoll.md",
+      "sha256": "sha256:9949945781d918e15c92978cc491564293bf8f6d8732aea3dbe17c439d47b8e8",
+      "raw_sha256": "sha256:769a597fcdd0e0df9b089b0fd39723dce9f741b212d90d36c8ce32091ca41b3d",
+      "role": "web_evidence_agent_digest",
+      "language": "zh-Hans"
+    },
+    {
+      "path": "02-sources/web-2026-design-history-recheck/publisher-bibliographic-match.md",
+      "sha256": "sha256:d6de676576fc4e4a3f2b4688f75bf311d317f912dd7e62d2ec52bf2b7821686e",
+      "raw_sha256": "sha256:0de40be0eed2e893e4ca446a28faefdc31fbcd2d2572e6e5c51e5c92948e030e",
+      "role": "web_evidence_agent_digest",
+      "language": "zh-Hans"
+    }
+  ],
+  "input_fingerprint": "sha256:434533eb3790b3ed9d4e9b6b6129560856682b106998a473b1206458b457ffeb",
+  "capture_kind": "agent_digest_not_full_page_archive",
+  "work_package": "06-runtime/automation/2026-12-04-design-history-md-intake"
+}

@@ -1,0 +1,10 @@
+{"id":"1","verdict":"deferred","reason":"机器原名/早期日期和电线译法仍需原版及对象技术史证据；不由术语猜测。","refs":["03-processing/2026-unknown-world-design-history-ch03-ch19/source-map.jsonl#DH-C04-B08"]}
+{"id":"2","verdict":"deferred","reason":"世界第一城市/国家法律优先权均缺比较历史法规证据；不按常识关闭。","refs":["03-processing/2026-unknown-world-design-history-ch03-ch19/source-map.jsonl#DH-C04-B09"]}
+{"id":"3","verdict":"deferred","reason":"林堡创作与后续完成阶段待精确手稿编目分别绑定；不同日期不能直接合并。","refs":["03-processing/2026-unknown-world-design-history-ch03-ch19/source-map.jsonl#DH-C04-B11"]}
+{"id":"4","verdict":"no_delta","reason":"当前Carolingian卡L61明确不将750—900视为查理曼个人统治期，原finding全部被已有范围限定覆盖；无新增写回。","refs":["03-processing/2026-unknown-world-design-history-ch03-ch19/source-map.jsonl#DH-C04-B12","04-knowledge/units/terms/carolingian-minuscule.md#L61","batch-quality-002-current-card-proof.json"]}
+{"id":"5","verdict":"deferred","reason":"现有概括范围仍需具体图像与文化史依据；不从宗教禁忌推及全艺术。","refs":["03-processing/2026-unknown-world-design-history-ch03-ch19/source-map.jsonl#DH-C04-B14"]}
+{"id":"6","verdict":"deferred","reason":"图4.07错配待原版图注；雅古特师承时间链仍无分别对象证据，复合缺口未解。","refs":["03-processing/2026-unknown-world-design-history-ch03-ch19/source-map.jsonl#DH-C04-B15"]}
+{"id":"7","verdict":"deferred","reason":"首位署名者的排他优先权及釉/白胎翻译未证，需专业陶瓷记录和原版词语。","refs":["03-processing/2026-unknown-world-design-history-ch03-ch19/source-map.jsonl#DH-C04-B16"]}
+{"id":"8","verdict":"deferred","reason":"兄弟生卒重复和两项机械首创均缺对象级证据，不能用单一人物介绍覆盖。","refs":["03-processing/2026-unknown-world-design-history-ch03-ch19/source-map.jsonl#DH-C04-B17"]}
+{"id":"9","verdict":"deferred","reason":"1198/28年/1206时间链相互冲突；尚缺作者原文或权威版本编目，不能任选其一。","refs":["03-processing/2026-unknown-world-design-history-ch03-ch19/source-map.jsonl#DH-C04-B18"]}
+{"id":"10","verdict":"deferred","reason":"中国唯一记录技术及种姓停滞属过度概括；仍需限定地域时代与反例，不可普遍化。","refs":["03-processing/2026-unknown-world-design-history-ch03-ch19/source-map.jsonl#DH-C05-B01"]}

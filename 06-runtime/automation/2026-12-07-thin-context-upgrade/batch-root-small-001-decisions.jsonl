@@ -1,0 +1,5 @@
+{"id": "DH20261204-U-modular-terracotta-production", "verdict": "no_delta", "reason": "现有兵马俑卡已完整容纳此子议题并补原始研究；不凭聚合标签再建重复卡。", "refs": ["resolve-inventory-early.json", "04-knowledge/units/works/terracotta-army.md"]}
+{"id": "DH20261204-U-song-commercial-production", "verdict": "rejected", "reason": "没有独立稳定对象定义；保留为章节语义材料，不将复合历史背景实体化成单卡。", "refs": ["resolve-inventory-early.json"]}
+{"id": "DH20261204-U-colonial-tool-adaptation", "verdict": "rejected", "reason": "现有材料只有多例结果，未建立有边界的通用流程；应作为相关工具或劳动史的claim，不独立物化聚合标签。", "refs": ["resolve-inventory-early.json"]}
+{"id": "DH20261204-U-wedgwood-order-system", "verdict": "no_delta", "reason": "已有Josiah Wedgwood卡核心与限制完整包含相同接单流程；没有新增独立流程节点证据，作为重复知识裁决。", "refs": ["resolve-inventory-early.json", "04-knowledge/units/persons/josiah-wedgwood.md"]}
+{"id": "DH20261204-Q-C03-B04", "verdict": "no_delta", "reason": "当前汽转球卡已局部验证并以蒸汽机制表达；原热水表述未写入，具体处理证明见质量批证据。", "refs": ["batch-quality-001-evidence.jsonl", "04-knowledge/units/works/aeolipile.md"]}

@@ -14,7 +14,7 @@
 - `.agents/skills/**/references/*.md`：跨 Skill 共享、篇幅较长或条件分支的契约与模板；不是短规则的默认存放处。每个 reference 由唯一的 Skill 持有，其他 Skill 用显式跨 Skill 路径引用。
 - `.agents/pipeline.md`：18 Skill 的事件路由与全局不变量；`.agents/guards/`：apply gates、状态诚实、自动化风险。
 - `.codex/hooks.json`、`.claude/settings.json`、`CLAUDE.md`、`.claude/skills/`：客户端薄适配；只调用共享门禁或链接权威 Skill，不另存语义规则。
-- `01-domain/*.md`：领域模板、taxonomy、命名与 workflow override；当前为未实例化的通用模板。`01-domain/taxonomy-registry.yml` 是类型与 `sub_type` 的唯一机读源。
+- `01-domain/*.md`：领域模板、taxonomy、命名与 workflow override；当前实例为设计史，已建立单源 pilot 层级；实时状态以领域注册表和 health 为准。`01-domain/taxonomy-registry.yml` 是类型与 `sub_type` 的唯一机读源。
 - `06-runtime/automation/index.md`：自动生成的运行批次索引；`06-runtime/governance/system-upgrade-log.md`：系统变更与治理记录。
 
 ### 按需披露规则
@@ -64,6 +64,7 @@ Layer 2b Assertion & Evidence: claim / source / citation / evidence -> 04-knowle
 17. candidate index 同时保留完整 inventory 与派生 `lifecycle_class`；backlog 只统计 active，不把 terminal 或 historical non-replay 伪装为待办。
 18. Markdown guard 只解释治理边界；Codex 与 Claude Code 的硬阻断统一由 `scripts/agent_guard.py` 执行，只有客户端识别并信任 Hook 后才算生效。
 19. commit、push 等外部状态变更必须由用户明确授权；Skill、历史惯例和自动记忆不能替代当次授权。
+21. 薄上下文：活跃上下文只保留指令、状态条与当前批片段；结论即时落盘。压缩后仅从当前工作包 `handoff.md` 恢复，事实以当前 checkout 为准，不重读原文或全量账本。
 20. 18 个 Skill 全部活跃；新增或停用必须同步 `SKILL.md`、`pipeline.md` 路由、注册表与测试，停用不得只删目录或留 `SKILL.md.disabled`。
 
 ---

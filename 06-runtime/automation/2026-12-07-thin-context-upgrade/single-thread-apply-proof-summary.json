@@ -1,0 +1,25 @@
+{
+  "proof_records_checked": 623,
+  "proof_status_counts": {
+    "no_delta_verified": 6,
+    "deferred_retained": 76,
+    "applied_verified": 532,
+    "rejected_verified": 9
+  },
+  "historical_conflicted_ids": 10,
+  "conflicts_resolved": 10,
+  "unresolved_conflicts": 0,
+  "unbound_blocked_records": 8,
+  "new_cards_this_run": 0,
+  "remaining_deferred_counter": 361,
+  "difference_candidate_count": 516,
+  "unexplained_counter_difference": 155,
+  "full_closure_runs": 0,
+  "extra_ledger_ids_verified": 3,
+  "closed_ledger_ids_proof_verified": 560,
+  "closed_ledger_proof_counts": {
+    "applied": 545,
+    "rejected": 9,
+    "no_delta": 6
+  }
+}

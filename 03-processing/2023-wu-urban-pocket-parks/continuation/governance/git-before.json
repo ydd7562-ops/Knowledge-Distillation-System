@@ -1,0 +1,8 @@
+{
+  "publish_oid": "2550176b7e2c3f141a05e30c65ee7fd0e1575443",
+  "main_oid": "8bab7edcf4e0605042e300ba9b0ea5319fe0310b",
+  "origin_url": "https://github.com/ydd7562-ops/Knowledge-Distillation-System.git",
+  "origin_fetch": "+refs/heads/*:refs/remotes/origin/*",
+  "unmerged_commits": "2550176b7e2c3f141a05e30c65ee7fd0e1575443 feat: 发布系统本体（第 1 步至第 4 步完成态）\n6a9760fcb701f63c416978ce6666ebe515eacbac Initial commit",
+  "archive_ref": "refs/archive/publish-20261203"
+}

@@ -1,0 +1,25 @@
+{
+  "status": "approved",
+  "reviewer": "agent:codex",
+  "date": "2026-12-04",
+  "existing_hierarchy_policy": "merge",
+  "baseline_version": "0.1.0",
+  "new_version": "0.2.0",
+  "boundary_test": "现有A仅组织小型城市游憩空间，不能容纳工艺生产、工匠制度、印刷或大众图像。先组织四个Topic和四个Theme，再把它们分为制作组织与符号传播两个分析轴。",
+  "dimension_unit_counts": {
+    "B": 20,
+    "C": 16
+  },
+  "theoretical_material_and_literature_support": "各Topic记录三类支撑，均为同书转述，独立来源数1；只批准pilot，不晋升core。",
+  "impact": "新增2Dimension、4Theme、4Topic及36新卡；归档v0.1.0；注册表只增量B/C，现有A、25KU与关系不改。",
+  "migration_mapping": {
+    "A": "unchanged",
+    "A.1": "unchanged",
+    "A.2": "unchanged"
+  },
+  "unresolved": [
+    "旧20KU仍未挂载",
+    "898个对象候选与178组证据疑点延期",
+    "来源书目信息及独立证据不足"
+  ]
+}

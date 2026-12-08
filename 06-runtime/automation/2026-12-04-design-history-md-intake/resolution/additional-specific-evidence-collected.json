@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-07",
+  "reviewer": "agent:codex",
+  "mode": "collect_only",
+  "items": [
+    {
+      "candidate_ids": [
+        "DH20261204-U-waka-hourua"
+      ],
+      "url": "https://www.tepapa.govt.nz/digital-museum/explore-digital-museum/waka-hourua",
+      "opened": true,
+      "locator": "78、96、101行",
+      "finding": "Te Papa将waka hourua明确为double-hulled canoes，并说明Te Aurere为1991年复兴实践；由此可解原译空心独木舟的类型混乱。",
+      "boundary": "现代复兴实例不是1774年图注原船；不得用1991当船型起源，不新增图像核验。"
+    },
+    {
+      "candidate_ids": [
+        "DH20261204-U-yellow-book",
+        "DH20261204-U-savoy-magazine"
+      ],
+      "url": "https://1890s.ca/yb-v8-introduction/",
+      "opened": true,
+      "locator": "24—28行",
+      "finding": "大学数字人文原始期刊研究将1896年1月Yellow Book第8卷与同月新创Savoy明确区分；Savoy由Beardsley与Arthur Symons编辑，不是同刊异名。",
+      "boundary": "同研究项目多页面不等于独立多来源；未通读两刊所有卷期，不能把每期艺术职务全部定为相同。",
+      "corroborating_url": "https://1890s.ca/savoy-general-introduction/",
+      "corroborating_locator": "24—34行",
+      "corroboration": "同项目总论说明Beardsley此前为Yellow Book艺术编辑，后被免职；Smithers另筹Savoy并邀请Symons。原刊全部任职细节仍需按期核验。"
+    }
+  ],
+  "not_applied": true,
+  "failed_leads": [
+    "V&A collections robots阻断，未据摘要确认Fanny McIan。"
+  ]
+}

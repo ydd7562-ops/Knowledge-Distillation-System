@@ -1,0 +1,18 @@
+{
+  "checks": [
+    "archive pan",
+    "archive keyboard selection",
+    "main final layout and all-local runtime"
+  ],
+  "state": {
+    "nodes": 25,
+    "details": "口袋公园",
+    "viewBox": "-24 -20 559.6000061035156 517.2000122070312",
+    "transform": "translate(0,0) scale(1)",
+    "scripts": [
+      "file:///F:/%E7%9F%A5%E8%AF%86%E8%92%B8%E9%A6%8F%E7%B3%BB%E7%BB%9F/my-agent/05-outputs/vendor/d3.v7.9.0.min.js",
+      "file:///F:/%E7%9F%A5%E8%AF%86%E8%92%B8%E9%A6%8F%E7%B3%BB%E7%BB%9F/my-agent/05-outputs/knowledge-graph-data.js"
+    ]
+  },
+  "accepted": true
+}

@@ -1,0 +1,15 @@
+{
+  "reviewer": "agent:/root/review_intake_writeback",
+  "status": "findings_corrected",
+  "findings": [
+    "Lillian原证据错位→B16",
+    "Werkbund补1914争论B07",
+    "CraftGuild改术语并迁至terms",
+    "Wedgwood和Karmakar细分改other",
+    "ZangTumbTumb标题加中文描述以满足双语格式"
+  ],
+  "correction_plan": "correction-apply-plan.jsonl",
+  "corrected_files": 7,
+  "review_boundary": "只读复核36张新卡及计划，不重读全书。",
+  "auditor_contract_exception": "work.sub_types为空，taxonomy-registry.md 8.3明确不写sub_type；现audit_repo仍无条件要求，8张work的该项报告是已知契约冲突。按高优先级taxonomy不填造假值，不在摄入任务中改审计器。"
+}

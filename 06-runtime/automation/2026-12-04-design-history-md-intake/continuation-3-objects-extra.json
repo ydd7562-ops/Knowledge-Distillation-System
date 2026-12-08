@@ -1,0 +1,187 @@
+{
+  "schema_version": 1,
+  "mode": "collect_only",
+  "reviewer": "agent:/root/objects_round3",
+  "checked_at": "2026-12-05T12:52:40.390908+08:00",
+  "items_count": 4,
+  "method": "逐卡完整阅读现卡和引用MD跨度；实际打开第一方馆藏/策展/大学原始研究正文并按子命题限定。未以搜索结果代正文，没有通读诗集或画报。",
+  "items": [
+    {
+      "id": "aeg-electric-kettle",
+      "ku_path": "04-knowledge/units/works/aeg-electric-kettle.md",
+      "source_block_refs": [
+        "DH-C17-B06"
+      ],
+      "original_claim": "来源将AEG电水壶作为系列，讨论三种基本形状、不同金属/表面肌理、把手底座组合及目录价格；手工与机器肌理保留可能性。",
+      "source_spans": [
+        {
+          "source_file": "02-sources/2026-unknown-world-design-history-ch03-ch19/第17章 欧美现代设计.md",
+          "line_start": 150,
+          "line_end": 183,
+          "fully_read": true
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://new.artsmia.org/exhibition/engineered-for-domestic-bliss",
+          "title": "Minneapolis Institute of Art: Engineered for Domestic Bliss",
+          "opened": true,
+          "locator": "Selected Artworks，Behrens electric tea kettle条，第41—42行；馆藏98.276.41.a,b",
+          "evidence_summary": "机构自有现代主义收藏展记Behrens为AEG艺术顾问；电水壶有椭圆、球形及八边形三种版本，每种可有三种表面处理，加热元件藏在壶体中。支持系列变化，不只是单个物件身份。",
+          "direct_quote": "produced in three versions",
+          "source_independence_group": "minneapolis-institute-of-art",
+          "source_authority": "第一方馆藏展览说明"
+        },
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/484577",
+          "title": "The Metropolitan Museum of Art: Peter Behrens, Tea Kettle",
+          "opened": true,
+          "locator": "Artwork Details第50—58行；1986.412.18a,b",
+          "evidence_summary": "该具体藏品列Peter Behrens设计、约1908年、镀镍黄铜、木及藤；为系列对象的一个具体材质实例。不能把该单件全部细节推广为整个系列，也不能将其日期直接替代书图1909。",
+          "direct_quote": "Nickle-plated brass, wood, wicker",
+          "source_independence_group": "metropolitan-museum-of-art",
+          "source_authority": "第一方馆藏对象记录"
+        }
+      ],
+      "conclusion": "可局部核验Behrens/AEG电水壶的三类基本形状及表面处理变化；Met记录提供一个镀镍黄铜等材质的具体实例。",
+      "scope_limitations": "尚未通过本轮第一方正文核验全部材料/把手/底座组合数量、产品目录中的价格与二维展示，也未解决机器/手工肌理。单件约1908与展览1908—09并不证明书中图17.08同一性。不会将镀镍黄铜改写为所有版本均纯镍制。无新增图片视觉覆盖。",
+      "failed_leads": [],
+      "card_fully_read": true,
+      "ku_sha256": "sha256:3194845c7ee68be1094966eaa172b815f59f1602248f194d9923905ebbc06339",
+      "recommended_status": "partially_verified/L3 after root review and verify writer; retain medium/tentative"
+    },
+    {
+      "id": "i-want-you-for-us-army",
+      "ku_path": "04-knowledge/units/works/i-want-you-for-us-army.md",
+      "source_block_refs": [
+        "DH-C19-B04"
+      ],
+      "original_claim": "James Montgomery Flagg的1917招募海报以山姆大叔面对观者伸指和I WANT YOU文字召募；来源称其承接英国Kitchener招募图式。",
+      "source_spans": [
+        {
+          "source_file": "02-sources/2026-unknown-world-design-history-ch03-ch19/第19章第一次世界大战.md",
+          "line_start": 61,
+          "line_end": 78,
+          "fully_read": true
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://www.loc.gov/exhibits/american-artists-view-the-great-war/online-exhibition.html",
+          "title": "Library of Congress: World War I—American Artists View the Great War, Online Exhibition",
+          "opened": true,
+          "locator": "James Montgomery Flagg’s Iconic Uncle Sam，第55—57行",
+          "evidence_summary": "馆藏展说明1916年7月6日Leslie’s杂志封面先出现该形象，1917年复用为I Want You for U.S. Army招募海报，二战又复用。页面紧接所展图为另一海军版本，不能把海军图对象编号当本书陆军图。",
+          "direct_quote": "1917 I Want You for U.S. Army recruitment poster",
+          "source_independence_group": "library-of-congress",
+          "source_authority": "第一方馆藏展览研究"
+        },
+        {
+          "url": "https://blogs.loc.gov/folklife/2026/11/origins-of-uncle-sam-part-4-recruitment-and-patriotism/",
+          "title": "Library of Congress Folklife Today: Origins of Uncle Sam Part 4—Recruitment and Patriotism",
+          "opened": true,
+          "locator": "第577—579行首刊；605—607行一战/1941改版；628—629行年代核对",
+          "evidence_summary": "LOC自身档案研究明确1916杂志形象、1917加I Want You招募文字，并分别说明一战与1941改版：面向观者伸指，文字对YOU特别强调。可支持图像/口号描述及版本边界，不是本轮原始委托档案审阅。",
+          "direct_quote": "finger pointing at you",
+          "source_independence_group": "library-of-congress",
+          "source_authority": "第一方档案研究文章"
+        }
+      ],
+      "conclusion": "支持Flagg作者、1917陆军招募海报及伸指/I WANT YOU视觉文字安排，需区分1916形象首现与1917海报、后来的二战版本。",
+      "scope_limitations": "本轮两页均LOC同源，不能计两个独立机构。未取得可读第一方正文证明Leete/Kitchener对Flagg的直接影响，因此该关联仍仅按章节叙述保留；未核原始委托/发行档案，也未把网页中海军替代版本的对象编号移给本书图19.05。",
+      "failed_leads": [
+        {
+          "url": "https://www.loc.gov/item/93509735/",
+          "result": "实际open失败，未把搜索结果当作馆藏正文。"
+        },
+        {
+          "url": "https://www.loc.gov/exhibitions/world-war-i-american-experiences/about-this-exhibition/over-here/raising-an-army/i-want-you/",
+          "result": "实际open失败，改用可读LOC其他展览及机构研究正文。"
+        }
+      ],
+      "card_fully_read": true,
+      "ku_sha256": "sha256:4dfaebbe4f72c00ce962395e3c3a6c563337570d2304f918a9eac14c85d08b85",
+      "recommended_status": "partially_verified/L3 after root review and verify writer; retain medium/tentative"
+    },
+    {
+      "id": "zang-tumb-tumb",
+      "ku_path": "04-knowledge/units/publications/zang-tumb-tumb.md",
+      "source_block_refs": [
+        "DH-C18-B08"
+      ],
+      "original_claim": "来源称Marinetti于1914年出版Zang Tumb Tumb，将多字体字号、重复、粗体、留白与声音和战争运动结合。",
+      "source_spans": [
+        {
+          "source_file": "02-sources/2026-unknown-world-design-history-ch03-ch19/第18章 先锋派的艺术与文学.md",
+          "line_start": 372,
+          "line_end": 427,
+          "fully_read": true
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://www.moma.org/collection/works/31450",
+          "title": "MoMA: Filippo Tommaso Marinetti, Zang Tumb Tumb—Adrianopoli Ottobre 1912—Parole in Libertà",
+          "opened": true,
+          "locator": "馆藏1089.2001，第63—83行作者/出版/媒材/排字设计；95行展签",
+          "evidence_summary": "馆藏列1914、作者Marinetti、米兰Edizioni Futuriste di Poesia、凸版印刷书；排字设计另列Cesare Cavanna。展签区分1912开始与1914出版，并说明其为兼具语言和视觉的parole in libertà，题名模拟战争声音。edition栏unknown，不能把馆藏描述冒作版次已确认。",
+          "direct_quote": "Designer typography by Cesare Cavanna",
+          "source_independence_group": "museum-of-modern-art",
+          "source_authority": "第一方馆藏及策展说明"
+        },
+        {
+          "url": "https://artmuseum.princeton.edu/art/collections/objects/81265",
+          "title": "Princeton University Art Museum: Zang tumb tuuum—Adrianopoli ottobre 1912—parole in libertà",
+          "opened": true,
+          "locator": "L.2013.6.14，95—108行及Information字段",
+          "evidence_summary": "大学艺术博物馆列米兰1914，说明为自由诗与声音诗，以不同字体、字号、颜色及不寻常布局实验来破除语法标点惯例；非手工精制艺书而是批量平装本的格式。",
+          "direct_quote": "different typefaces in various sizes and colors",
+          "source_independence_group": "princeton-university-art-museum",
+          "source_authority": "第一方馆藏及研究展览"
+        }
+      ],
+      "conclusion": "支持1914出版、视觉/语言并存及字体字号和布局的声音表达；MoMA明确列排字设计者Cesare Cavanna，应保留作者与排字制作协作，不全归Marinetti独作。",
+      "scope_limitations": "未通读意大利文诗集或逐页比对所有字体、重复和留白，未确认书图18.12等同馆藏1089.2001或Princeton本。MoMA edition unknown，不能据此补具体印次；历史形式讨论不认可其战争政治主张。",
+      "failed_leads": [],
+      "card_fully_read": true,
+      "ku_sha256": "sha256:d97e23054d733a9b74efba5c8fc53ec3b729014ac3eba42e44f35460c3c04b3a",
+      "recommended_status": "partially_verified/L3 after root review and verify writer; retain medium/tentative"
+    },
+    {
+      "id": "dianshizhai-pictorial",
+      "ku_path": "04-knowledge/units/publications/dianshizhai-pictorial.md",
+      "source_block_refs": [
+        "DH-C15-B09"
+      ],
+      "original_claim": "来源叙述上海点石斋画报1884—1898、每月三期，吴友如等以混合中西经验描画时事日常；未确认第一优先权及月份牌影响因果。",
+      "source_spans": [
+        {
+          "source_file": "02-sources/2026-unknown-world-design-history-ch03-ch19/第15章其他各个地区的初步工业化.md",
+          "line_start": 374,
+          "line_end": 402,
+          "fully_read": true
+        }
+      ],
+      "evidence": [
+        {
+          "url": "https://visualizingcultures.mit.edu/dianshizhai/dsz_essay01.html",
+          "title": "MIT Visualizing Cultures: Dianshizhai Pictorial (essay 1)",
+          "opened": true,
+          "locator": "开篇第1行年代/地点/频率；79—111行图像印刷与吴友如；201—208行出版和受众限制",
+          "evidence_summary": "MIT基于图像的原始研究教学单元明确1884—1898、上海每月三期；分析石印媒介如何结合木版/绘画传统和海外图像，举吴友如实际图例。亦指出图与文政治/道德语气未必一致，受众流转难精确计算，并未把它概括为无差别客观新闻。",
+          "direct_quote": "Published three times a month in Shanghai",
+          "source_independence_group": "mit-visualizing-cultures",
+          "source_authority": "第一方大学图像原始研究单元"
+        }
+      ],
+      "conclusion": "支持出版年代、上海地点及每月三期，并对吴友如等的混合图像实践与时事/日常题材提供语义支持。",
+      "scope_limitations": "本轮仅阅读研究单元的相关正文及标注，不是通读画报原刊，也未新增封面或内页视觉核看。未核吴友如完整生卒、第一画报优先权或对月份牌影响因果。MIT第202行称每期九幅插图，而原MD385行称八幅，本轮未逐期校勘，不据此统一每期数量；现卡核心未写每期幅数，保持不补该争议数字。",
+      "failed_leads": [],
+      "card_fully_read": true,
+      "ku_sha256": "sha256:3551e964d08af9208c0ab7aad4543c197c10e4ed2dfbc14b00033725197fbccd",
+      "recommended_status": "partially_verified/L3 after root review and verify writer; retain medium/tentative"
+    }
+  ],
+  "knowledge_mutations": 0,
+  "new_visual_coverage": false
+}

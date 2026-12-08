@@ -1,0 +1,109 @@
+{
+  "mode": "collect_only",
+  "reviewer": "agent:codex",
+  "checked_at": "2026-12-05T12:48:45.513700+08:00",
+  "items": [
+    {
+      "id": "terracotta-army",
+      "ku_path": "04-knowledge/units/works/terracotta-army.md",
+      "source_block_refs": [
+        "DH-C05-B02"
+      ],
+      "original_claim": "来源描述有限基本部件、工人小组与手工细部形成多样性，并明确不等同现代装配线。",
+      "evidence": [
+        {
+          "url": "https://www.cambridge.org/core/journals/antiquity/article/building-the-terracotta-army-ceramic-craft-technology-and-organisation-of-production-at-qin-shihuangs-mausoleum-complex/5A47E970740549E6EA31D957EB014AD1",
+          "title": "Quinn et al. (2017), Building the Terracotta Army, Antiquity 91:966–979",
+          "opened": true,
+          "locator": "Study materials and analytical methods，531—541行；Craft organisation，581—593行；Conclusions，610—623行相关段落",
+          "evidence_summary": "原始薄片岩相研究比较陶俑、砖和铸芯等材料。配土技术的一致与差异用于讨论作坊组织：多技能小组与集中配土分发均为可能解释；论及预制模具与组合模块时转引先前研究，并非本次实测部件数量。",
+          "direct_quote": "may provide tentative evidence",
+          "source_independence_group": "quinn-qin-mausoleum-research",
+          "source_authority": "原创考古材料研究及结果讨论"
+        }
+      ],
+      "conclusion": "外证支持从标准化材料与不同工艺对象讨论生产组织，保留多技能小组和集中原料处理等备选解释；不能据此证明章节的七大部件、两类腿脚及八类头躯干计数，也不能把模型当作已发现完整作坊或现代装配线。",
+      "scope_limitations": "实际阅读原始论文方法、组织讨论与结论相关段落，未通读所有文献或重算数据。论文部分模块叙述转引既有文献，不当作本轮独立测量证据；非武器性能或制造操作核验。",
+      "ku_sha256": "sha256:bd840ad2d9ced42a22406cfc7b2aeaf7dc0a84cd258fb14607273905297d3288"
+    },
+    {
+      "id": "woodblock-printing",
+      "ku_path": "04-knowledge/units/procedures/woodblock-printing.md",
+      "source_block_refs": [
+        "DH-C05-B05"
+      ],
+      "original_claim": "雕版图文着墨转印，章节以868年《金刚经》和日历说明传播，并讨论纸张条件。",
+      "evidence": [
+        {
+          "url": "https://idp.bl.uk/collection/51FDAEAFB4A24E2E9981692A98130BC8/",
+          "title": "International Dunhuang Programme / British Library: Or.8210/P.2",
+          "opened": true,
+          "locator": "Title、Date、Material、Institution字段，27—68行",
+          "evidence_summary": "馆藏记录将《金刚经》Or.8210/P.2列为868年、woodblock print、ink on paper，藏于British Library，出土地为敦煌莫高窟。",
+          "direct_quote": "woodblock print, ink on paper",
+          "source_independence_group": "british-library-idp",
+          "source_authority": "藏有原物的图书馆馆藏编目"
+        }
+      ],
+      "conclusion": "868年《金刚经》作为纸上木版印刷实例获馆藏实证；不把最早有纪年的该件藏品等同全部印刷技术的最初发明，也不由此核实蔡伦唯一发明人说或约770年日历时间。",
+      "scope_limitations": "只核验对象日期、媒材及作为工艺实例的身份；未直接校勘经文全文、日历史、纸张起源或特定刻版操作。",
+      "ku_sha256": "sha256:6e81ddedb1751c5b45042c430f57280d1d5821be4fd0db56dc1817c26fa1bcf8"
+    },
+    {
+      "id": "disegno",
+      "ku_path": "04-knowledge/units/terms/disegno.md",
+      "source_block_refs": [
+        "DH-C06-B02"
+      ],
+      "original_claim": "disegno联系构思、判断、比例知识和绘图，不限于表面草图，章节还讨论赞助沟通和制造。",
+      "evidence": [
+        {
+          "url": "https://www.nationalgallery.org.uk/paintings/glossary/disegno",
+          "title": "National Gallery London: Disegno",
+          "opened": true,
+          "locator": "Disegno词条正文，123—127行",
+          "evidence_summary": "博物馆词条区分实际绘图能力与创造设计的智性能力，并将其置于文艺复兴艺术地位讨论中。",
+          "direct_quote": "intellectual capacity to invent the design",
+          "source_independence_group": "national-gallery-london",
+          "source_authority": "博物馆第一方术语解释"
+        },
+        {
+          "url": "https://www.metmuseum.org/essays/venetian-color-and-florentine-design",
+          "title": "Jean Sorabella, Venetian Color and Florentine Design (The Met, 2002)",
+          "opened": true,
+          "locator": "正文122—128行",
+          "evidence_summary": "作者讨论佛罗伦萨disegno与威尼斯colorito之辩，将绘图联系内在构思及绘画前的详细构图。是馆方发表的学术阐释，不是本轮直接阅读瓦萨里原著。",
+          "direct_quote": "express his inner vision",
+          "source_independence_group": "metmuseum",
+          "source_authority": "博物馆发表的第一方学术论述"
+        }
+      ],
+      "conclusion": "两机构材料支持disegno兼含绘图与智性构思；Met的具体论述还将其联系绘画前构图，并提示佛罗伦萨与威尼斯实践差异，不能化为全意大利一致规范。",
+      "scope_limitations": "该词条未逐项证明工坊委托、赞助者修改、模型制造及Hollanda全部理论；不能将这一含义视作所有时期、作者的唯一固定定义。 本轮没有直接阅读瓦萨里等原著。",
+      "ku_sha256": "sha256:428f499f13fb6f6e2bdb22ea685fe426e65418015402d05b4e7bee3b9a31880b"
+    },
+    {
+      "id": "carolingian-minuscule",
+      "ku_path": "04-knowledge/units/terms/carolingian-minuscule.md",
+      "source_block_refs": [
+        "DH-C04-B12"
+      ],
+      "original_claim": "卡洛林小写体与字母分离、可读性和古代书写比较有关；章节把750—900宽时间段赋给查理曼个人。",
+      "evidence": [
+        {
+          "url": "https://hmmlschool.org/latin-caroline/",
+          "title": "HMML School: Latin Scripts – Carolingian Manuscripts",
+          "opened": true,
+          "locator": "Historical Orientation及Aspect and Letterforms，19—23、40—46行；Hierarchy of Scripts，81—83行",
+          "evidence_summary": "手稿研究机构教学材料记8世纪末在改革语境中发展，清晰一致字形、单词和字母间距及页面书体层级帮助阅读；仍有一定连字，不等于一律无连写。",
+          "direct_quote": "careful word-spacing and regular letter-spacing",
+          "source_independence_group": "hill-museum-manuscript-library",
+          "source_authority": "手稿研究机构第一方古文字学教学"
+        }
+      ],
+      "conclusion": "外证支持晚8世纪起发展的清晰一致书体及字母/词间距、正文与标题书体层级；不将750—900当作查理曼本人统治期或将所有字母绝对描述为从不相连。",
+      "scope_limitations": "未独立鉴定本书图4.06年代及图4.07图注错配，也未量化书写效率。该材料对一般形制的说明不代表所有抄本完全一致。",
+      "ku_sha256": "sha256:5d002d30d784e110cd97b18a70b7c94c6deb1c1b35e16f2f830b33422b9378e2"
+    }
+  ]
+}

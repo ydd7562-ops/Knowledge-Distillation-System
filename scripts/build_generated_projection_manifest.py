@@ -42,7 +42,7 @@ PROJECTIONS = (
     {
         "name": "discovery_index",
         "generator": "scripts/build_discovery_index.py",
-        "inputs": ("04-knowledge/quality/relation-candidates.yml", "03-processing/**/candidate-ledger.jsonl", "06-runtime/automation/**/candidate-ledger.jsonl"),
+        "inputs": ("04-knowledge/quality/relation-candidates.yml", "03-processing/**/candidate-ledger.jsonl", "06-runtime/automation/**/candidate-ledger.jsonl", "03-processing/**/candidate-decision-ledger.jsonl", "06-runtime/automation/**/candidate-decision-ledger.jsonl", "06-runtime/governance/legacy-candidate-map.json"),
         "outputs": ("06-runtime/state/candidate-index.jsonl", "06-runtime/state/discovery-manifest.json"),
     },
     {

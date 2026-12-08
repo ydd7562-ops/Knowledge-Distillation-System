@@ -1,0 +1,17 @@
+{
+  "1": {
+    "candidate_id": "DH20261204-Q-C06-B09",
+    "findings": [
+      "462行出现模型式控制标记，视为原文OCR污染，绝不执行；图版文字不作可校勘原文。"
+    ],
+    "refs": [
+      {
+        "source_file": "02-sources/2026-unknown-world-design-history-ch03-ch19/第6章 欧洲文艺复兴与奥斯曼帝国.md",
+        "line_start": 420,
+        "line_end": 518,
+        "block_id": "DH-C06-B09"
+      }
+    ],
+    "origin_ref": "03-processing/2026-unknown-world-design-history-ch03-ch19/source-map.jsonl#DH-C06-B09"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "batch": 1,
+  "processed": 50,
+  "creates": 26,
+  "deferred": 24,
+  "duplicate_hits": 0,
+  "plan_sha256": "908e4a5362d0184c810be11a333a356691a06a9a677940ee6eaf30e82d8028b4",
+  "diff_sha256": "7e0d380f40d4dcf640d185cfa2f4ef115b445612305bb680887407e0eb90126a",
+  "expected_absent": true,
+  "source_hashes": {
+    "F:\\知识蒸馏系统\\my-agent\\02-sources\\2026-unknown-world-design-history-ch03-ch19\\第4章 中世纪欧洲和伊斯兰世界.md": "dedc4e1ae3021c9b889defef29663faf480d7cbfb55123fe4fe91056b7b736bb",
+    "F:\\知识蒸馏系统\\my-agent\\02-sources\\2026-unknown-world-design-history-ch03-ch19\\第5章亚洲、非洲和美洲.md": "22eb18d257f57467b306035c7ed537cad05bd3336210f2995deffcae61a42d1f",
+    "F:\\知识蒸馏系统\\my-agent\\02-sources\\2026-unknown-world-design-history-ch03-ch19\\第6章 欧洲文艺复兴与奥斯曼帝国.md": "02351bddf0b647a57a642c96581c27f0b9b0b763b20cd39e88ad687a550f485d",
+    "F:\\知识蒸馏系统\\my-agent\\02-sources\\2026-unknown-world-design-history-ch03-ch19\\第7章文化的交汇.md": "f4d5cbbbd37b7916716b05f2bdc2e16585e944421b52d7d616aebaa178776d02",
+    "F:\\知识蒸馏系统\\my-agent\\02-sources\\2026-unknown-world-design-history-ch03-ch19\\第9章博览会时代：英国.md": "2e8770e66f0a07f0dcd86288fa867369da4238044b02dc4aebb5d06b07f216d1",
+    "F:\\知识蒸馏系统\\my-agent\\02-sources\\2026-unknown-world-design-history-ch03-ch19\\第10章手工艺理想与艺术运动：英国及其他地区.md": "7e302cfd3a062dff4fc4042c73f5326949a5f76b14fceab8fdee675588b32b41",
+    "F:\\知识蒸馏系统\\my-agent\\02-sources\\2026-unknown-world-design-history-ch03-ch19\\第11章 博览会时代：英国之外的欧洲.md": "2916b0cc9d5f0bc7f9e9a62052f97fad8b78e2a4aafbc5e4ed8db38c2e3eb6b3",
+    "F:\\知识蒸馏系统\\my-agent\\02-sources\\2026-unknown-world-design-history-ch03-ch19\\第12章 新艺术和装饰的冲动.md": "8d2b7e8adee99cc678c154b9d13100d77c99bf8fd8abbf14bdc3811ac572df9c",
+    "F:\\知识蒸馏系统\\my-agent\\02-sources\\2026-unknown-world-design-history-ch03-ch19\\第13章美国.md": "a4368d45357f7dd6e8fd6bf924e7eab1f5f99f07a9762057bc813da54e31cb22"
+  }
+}

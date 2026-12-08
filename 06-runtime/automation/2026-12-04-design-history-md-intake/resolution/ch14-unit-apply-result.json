@@ -1,0 +1,10 @@
+{
+  "status": "applied_pending_validation",
+  "created_units": 38,
+  "rejected": 1,
+  "retained_specific_review": [
+    "waka-hourua",
+    "canadian-national-exhibition"
+  ],
+  "why_exhibition_retained": "连续展览项目与单届event边界需进一步裁决，不机械接受报告提案。"
+}

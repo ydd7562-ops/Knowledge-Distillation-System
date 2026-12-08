@@ -1,0 +1,49 @@
+[
+  {
+    "check": "overview-fit",
+    "nodes": 868,
+    "outside": 0,
+    "transform": "translate(228.22108542389597,214.57044153145273) scale(0.10900928251058471)"
+  },
+  {
+    "check": "type",
+    "nodes": 315
+  },
+  {
+    "check": "search-detail",
+    "nodes": 1,
+    "title": "艾伦·盖茨·斯塔尔",
+    "detail": "英文名Ellen Gates Starr组织状态待组织验证状态source_backed共识状态tentative主题材料尚未挂载议题"
+  },
+  {
+    "check": "zoom-and-fit",
+    "changed": true,
+    "restored": true
+  },
+  {
+    "check": "unassigned",
+    "nodes": 171
+  },
+  {
+    "check": "archive-initial",
+    "nodes": 25,
+    "total": "25",
+    "subtitle": "2026-12-03 冻结快照 · 不随当前数据刷新"
+  },
+  {
+    "check": "node-drag",
+    "before": "translate(255.8000030517578,241)",
+    "after": "translate(288.6147155761719,259.2303771972656)"
+  },
+  {
+    "check": "pan",
+    "changed": true
+  },
+  {
+    "check": "archive-interaction",
+    "nodes": 1,
+    "selected": 1,
+    "title": "微绿地",
+    "transform": "translate(-76.74000549316406,-72.30000000000001) scale(1.3)"
+  }
+]

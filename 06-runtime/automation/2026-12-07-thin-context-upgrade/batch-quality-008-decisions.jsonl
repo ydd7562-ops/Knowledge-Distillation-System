@@ -1,0 +1,2 @@
+{"id":"1","verdict":"deferred","reason":"已视觉核对PDF p26图6.10为Tory历史书页，文本层p25–28未见模型标记；但未视觉检查整个对应范围，不能宣称462标记及全块图版已完全校勘。","refs":["batch-quality-008-locator.json","batch-quality-008-c6-p26.png"]}
+{"id":"2","verdict":"approved","reason":"已回看PDF p12/印刷200图8.07：确为Caslon1734多字号历史样张；破损OCR不作转录，命令式词语仅惰性来源图像，所要求的原样张核对已完成。","refs":["batch-quality-008-evidence.json","batch-quality-008-c8-p12.png"]}

@@ -1,0 +1,252 @@
+{
+  "201": {
+    "verdict": "deferred",
+    "status": "blocked",
+    "reason": "摘要仅提Tzara杂志与封面，Dada具体刊名、期次和独立出版物边界未绑定。 第一轮核候选ID及投影，第二轮核绑定语义摘要；仍不足完整身份、对象边界或重复筛查证明，转defer待定向补证。"
+  },
+  "202": {
+    "verdict": "deferred",
+    "status": "blocked",
+    "reason": "王座已有文字召回，但缺图4.01图注，椅、王座与现存器物身份尚未精确消歧。 第一轮核候选ID及投影，第二轮核绑定语义摘要；仍不足完整身份、对象边界或重复筛查证明，转defer待定向补证。"
+  },
+  "203": {
+    "verdict": "deferred",
+    "status": "blocked",
+    "reason": "大马士革钢与印度钢类别关系正属未核点，不能凭贸易摘要定材料分类。 第一轮核候选ID及投影，第二轮核绑定语义摘要；仍不足完整身份、对象边界或重复筛查证明，转defer待定向补证。"
+  },
+  "204": {
+    "verdict": "deferred",
+    "status": "blocked",
+    "reason": "摘要Updike只给姓及排印研究，完整人物身份与个体贡献需精确绑定。 第一轮核候选ID及投影，第二轮核绑定语义摘要；仍不足完整身份、对象边界或重复筛查证明，转defer待定向补证。"
+  },
+  "205": {
+    "verdict": "deferred",
+    "status": "blocked",
+    "reason": "Amir Kabir学校未给教育层级，school/university与机构正式名称仍不足。 第一轮核候选ID及投影，第二轮核绑定语义摘要；仍不足完整身份、对象边界或重复筛查证明，转defer待定向补证。"
+  },
+  "206": {
+    "verdict": "deferred",
+    "status": "blocked",
+    "reason": "DH4在多机型摘要中并列，de Havilland型号及改型的精确对象绑定不足。 第一轮核候选ID及投影，第二轮核绑定语义摘要；仍不足完整身份、对象边界或重复筛查证明，转defer待定向补证。"
+  },
+  "207": {
+    "verdict": "deferred",
+    "status": "blocked",
+    "reason": "Debschitz课程可识别，但教育层级、非学位训练与机构类型仍未定。 第一轮核候选ID及投影，第二轮核绑定语义摘要；仍不足完整身份、对象边界或重复筛查证明，转defer待定向补证。"
+  },
+  "208": {
+    "verdict": "deferred",
+    "status": "blocked",
+    "reason": "BlaueReiter出版实践未明确almanac题名或版本，不能由slug补书目。 第一轮核候选ID及投影，第二轮核绑定语义摘要；仍不足完整身份、对象边界或重复筛查证明，转defer待定向补证。"
+  },
+  "209": {
+    "verdict": "deferred",
+    "status": "blocked",
+    "reason": "Brücke在木版运动摘要出现，注册组织、艺术家组合与movement范围尚待分。 第一轮核候选ID及投影，第二轮核绑定语义摘要；仍不足完整身份、对象边界或重复筛查证明，转defer待定向补证。"
+  },
+  "210": {
+    "verdict": "deferred",
+    "status": "blocked",
+    "reason": "Gibson绘画部与CPI层级的范围及独立机构身份不足，不由功能描述补正式部门全称。 第一轮核候选ID及投影，第二轮核绑定语义摘要；仍不足完整身份、对象边界或重复筛查证明，转defer待定向补证。"
+  },
+  "211": {
+    "verdict": "deferred",
+    "status": "blocked",
+    "reason": "Penfield姓氏及职业群组不补Edward完整身份，1881任职疑点仍待核。 第一轮核候选ID及投影，第二轮核绑定语义摘要；仍不足完整身份、对象边界或重复筛查证明，转defer待定向补证。"
+  },
+  "212": {
+    "verdict": "deferred",
+    "status": "blocked",
+    "reason": "Roycroft社区企业不等于Hubbard自然人贡献，摘要未点本人。 第一轮核候选ID及投影，第二轮核绑定语义摘要；仍不足完整身份、对象边界或重复筛查证明，转defer待定向补证。"
+  },
+  "213": {
+    "verdict": "deferred",
+    "status": "blocked",
+    "reason": "摘要Hull House未点Ellen Gates Starr，不从机构材料推定个人贡献。 第一轮核候选ID及投影，第二轮核绑定语义摘要；仍不足完整身份、对象边界或重复筛查证明，转defer待定向补证。"
+  },
+  "214": {
+    "verdict": "deferred",
+    "status": "blocked",
+    "reason": "女性发明馆操作员未点Emma Allison，群组不得代替人物识别。 第一轮核候选ID及投影，第二轮核绑定语义摘要；仍不足完整身份、对象边界或重复筛查证明，转defer待定向补证。"
+  },
+  "215": {
+    "verdict": "deferred",
+    "status": "blocked",
+    "reason": "CabaretVoltaire摘要未点Emmy Hennings，不能从场所活动生成传记。 第一轮核候选ID及投影，第二轮核绑定语义摘要；仍不足完整身份、对象边界或重复筛查证明，转defer待定向补证。"
+  },
+  "216": {
+    "verdict": "deferred",
+    "status": "blocked",
+    "reason": "Brücke木版摘要未点Kirchner，不能从艺术群体反推个人角色。 第一轮核候选ID及投影，第二轮核绑定语义摘要；仍不足完整身份、对象边界或重复筛查证明，转defer待定向补证。"
+  },
+  "217": {
+    "verdict": "deferred",
+    "status": "blocked",
+    "reason": "表现主义跨团体实践明确，但term/movement及库存重复边界尚未完成身份筛查。 第一轮核候选ID及投影，第二轮核绑定语义摘要；仍不足完整身份、对象边界或重复筛查证明，转defer待定向补证。"
+  },
+  "218": {
+    "verdict": "deferred",
+    "status": "blocked",
+    "reason": "Pound和Blast可召回，但Ezra完整人物身份、具体贡献及排印作者关系未精确绑定。 第一轮核候选ID及投影，第二轮核绑定语义摘要；仍不足完整身份、对象边界或重复筛查证明，转defer待定向补证。"
+  },
+  "219": {
+    "verdict": "deferred",
+    "status": "blocked",
+    "reason": "摘要仅女子设计教育，Fanny Mcian姓名字形及校史身份仍缺锚点。 第一轮核候选ID及投影，第二轮核绑定语义摘要；仍不足完整身份、对象边界或重复筛查证明，转defer待定向补证。"
+  },
+  "220": {
+    "verdict": "deferred",
+    "status": "blocked",
+    "reason": "Fanny Palmer具名但个人媒介、作品与其他印刷劳动者的贡献未精确分配。 第一轮核候选ID及投影，第二轮核绑定语义摘要；仍不足完整身份、对象边界或重复筛查证明，转defer待定向补证。"
+  },
+  "221": {
+    "verdict": "deferred",
+    "status": "blocked",
+    "reason": "摘要Leger书籍实践不能补Fernand完整身份及具体作品归属。 第一轮核候选ID及投影，第二轮核绑定语义摘要；仍不足完整身份、对象边界或重复筛查证明，转defer待定向补证。"
+  },
+  "222": {
+    "verdict": "deferred",
+    "status": "blocked",
+    "reason": "Marinetti宣言与Poesia可召回，完整人物姓名与声明作者范围尚未绑定到精确记录。 第一轮核候选ID及投影，第二轮核绑定语义摘要；仍不足完整身份、对象边界或重复筛查证明，转defer待定向补证。"
+  },
+  "223": {
+    "verdict": "deferred",
+    "status": "blocked",
+    "reason": "双语萨哈贡著作摘要与Florentine Codex题名、版本同一性未明；不能将OCR当原作。 第一轮核候选ID及投影，第二轮核绑定语义摘要；仍不足完整身份、对象边界或重复筛查证明，转defer待定向补证。"
+  },
+  "224": {
+    "verdict": "deferred",
+    "status": "blocked",
+    "reason": "形式与功能为Greenough论述主题，独立概念定义及与作者卡/著作卡的重合未核。 第一轮核候选ID及投影，第二轮核绑定语义摘要；仍不足完整身份、对象边界或重复筛查证明，转defer待定向补证。"
+  },
+  "225": {
+    "verdict": "deferred",
+    "status": "blocked",
+    "reason": "Fountain签名明确损坏，现成品泛论不足识别具体原作或后续版本。 第一轮核候选ID及投影，第二轮核绑定语义摘要；仍不足完整身份、对象边界或重复筛查证明，转defer待定向补证。"
+  },
+  "226": {
+    "verdict": "deferred",
+    "status": "blocked",
+    "reason": "Cangiullo字母图像仅姓氏与实践，Francesco全名及个人贡献边界未核。 第一轮核候选ID及投影，第二轮核绑定语义摘要；仍不足完整身份、对象边界或重复筛查证明，转defer待定向补证。"
+  },
+  "227": {
+    "verdict": "deferred",
+    "status": "blocked",
+    "reason": "摘要Picabia机械肖像与刊物网络不能补Francis完整人物身份及各刊编辑职责。 第一轮核候选ID及投影，第二轮核绑定语义摘要；仍不足完整身份、对象边界或重复筛查证明，转defer待定向补证。"
+  },
+  "228": {
+    "verdict": "deferred",
+    "status": "blocked",
+    "reason": "Frederic与Bertha Goudy需要分别角色归属；群组摘要未给各自具体字体和排版贡献。 第一轮核候选ID及投影，第二轮核绑定语义摘要；仍不足完整身份、对象边界或重复筛查证明，转defer待定向补证。"
+  },
+  "229": {
+    "verdict": "deferred",
+    "status": "blocked",
+    "reason": "Douglass出版实践尚未完整绑定Frederick及其具体刊物，不能把黑人杂志全归个人。 第一轮核候选ID及投影，第二轮核绑定语义摘要；仍不足完整身份、对象边界或重复筛查证明，转defer待定向补证。"
+  },
+  "230": {
+    "verdict": "deferred",
+    "status": "blocked",
+    "reason": "摘要未点Fruit Dish and Glass题名，拼贴总论不证明单件作品身份。 第一轮核候选ID及投影，第二轮核绑定语义摘要；仍不足完整身份、对象边界或重复筛查证明，转defer待定向补证。"
+  },
+  "231": {
+    "verdict": "deferred",
+    "status": "blocked",
+    "reason": "未来主义有纲领线索，但意俄、文学与视觉实践的独立运动边界及重复归并尚未核。 第一轮核候选ID及投影，第二轮核绑定语义摘要；仍不足完整身份、对象边界或重复筛查证明，转defer待定向补证。"
+  },
+  "232": {
+    "verdict": "deferred",
+    "status": "blocked",
+    "reason": "摘要仅宣言发布行为，没有1909题名版本锚点，不补日期或报纸出版项。 第一轮核候选ID及投影，第二轮核绑定语义摘要；仍不足完整身份、对象边界或重复筛查证明，转defer待定向补证。"
+  },
+  "233": {
+    "verdict": "deferred",
+    "status": "blocked",
+    "reason": "甘美兰可能指乐团、器物组合或音乐传统，摘要未分对象类型。 第一轮核候选ID及投影，第二轮核绑定语义摘要；仍不足完整身份、对象边界或重复筛查证明，转defer待定向补证。"
+  },
+  "234": {
+    "verdict": "deferred",
+    "status": "blocked",
+    "reason": "Creel与CPI并列，George完整自然人身份及与机构行为的归属边界未精确核。 第一轮核候选ID及投影，第二轮核绑定语义摘要；仍不足完整身份、对象边界或重复筛查证明，转defer待定向补证。"
+  },
+  "235": {
+    "verdict": "deferred",
+    "status": "blocked",
+    "reason": "Kodak摘要未点Eastman本人，不把企业研究与所有发明归个人。 第一轮核候选ID及投影，第二轮核绑定语义摘要；仍不足完整身份、对象边界或重复筛查证明，转defer待定向补证。"
+  },
+  "236": {
+    "verdict": "deferred",
+    "status": "blocked",
+    "reason": "Balla异常生卒与1912创作冲突未核，摘要也未完整锚定Giacomo身份。 第一轮核候选ID及投影，第二轮核绑定语义摘要；仍不足完整身份、对象边界或重复筛查证明，转defer待定向补证。"
+  },
+  "237": {
+    "verdict": "deferred",
+    "status": "blocked",
+    "reason": "四人展览合作不自动证明组织实体，合作称号与各人物卡需分层。 第一轮核候选ID及投影，第二轮核绑定语义摘要；仍不足完整身份、对象边界或重复筛查证明，转defer待定向补证。"
+  },
+  "238": {
+    "verdict": "deferred",
+    "status": "blocked",
+    "reason": "学院与建筑同时出现，学校教育层级、机构和建筑类型尚未精确区分。 第一轮核候选ID及投影，第二轮核绑定语义摘要；仍不足完整身份、对象边界或重复筛查证明，转defer待定向补证。"
+  },
+  "239": {
+    "verdict": "deferred",
+    "status": "blocked",
+    "reason": "果阿传教印刷是地域活动集合，且与哈雷时空混述；独立流程或机构对象未定。 第一轮核候选ID及投影，第二轮核绑定语义摘要；仍不足完整身份、对象边界或重复筛查证明，转defer待定向补证。"
+  },
+  "240": {
+    "verdict": "deferred",
+    "status": "blocked",
+    "reason": "Grafton Tyler Brown具名，但只写被遮蔽劳动，不能补具体职业、作品和生平。 第一轮核候选ID及投影，第二轮核绑定语义摘要；仍不足完整身份、对象边界或重复筛查证明，转defer待定向补证。"
+  },
+  "241": {
+    "verdict": "deferred",
+    "status": "blocked",
+    "reason": "Apollinaire视觉诗与Calligrammes版本混淆尚在，完整姓名与贡献需单独绑定。 第一轮核候选ID及投影，第二轮核绑定语义摘要；仍不足完整身份、对象边界或重复筛查证明，转defer待定向补证。"
+  },
+  "242": {
+    "verdict": "deferred",
+    "status": "blocked",
+    "reason": "Stickley只给姓与机器家具实践，Gustav人物、企业和产品线不可默认同一。 第一轮核候选ID及投影，第二轮核绑定语义摘要；仍不足完整身份、对象边界或重复筛查证明，转defer待定向补证。"
+  },
+  "243": {
+    "verdict": "deferred",
+    "status": "blocked",
+    "reason": "半色调仅与多工艺并列，未给独立过程边界；优先权和技术类别不足，不编造操作参数。 第一轮核候选ID及投影，第二轮核绑定语义摘要；仍不足完整身份、对象边界或重复筛查证明，转defer待定向补证。"
+  },
+  "244": {
+    "verdict": "deferred",
+    "status": "blocked",
+    "reason": "Harper刊群不能精确确认Harper’s Weekly这一刊物的独立身份与版本。 第一轮核候选ID及投影，第二轮核绑定语义摘要；仍不足完整身份、对象边界或重复筛查证明，转defer待定向补证。"
+  },
+  "245": {
+    "verdict": "deferred",
+    "status": "blocked",
+    "reason": "Herter整体内饰未分兄弟自然人与设计企业，不由集合姓氏强建机构。 第一轮核候选ID及投影，第二轮核绑定语义摘要；仍不足完整身份、对象边界或重复筛查证明，转defer待定向补证。"
+  },
+  "246": {
+    "verdict": "deferred",
+    "status": "blocked",
+    "reason": "Nipper人物商标不等同特定画作、品牌标志与录音商标的全系列，版本归属仍缺。 第一轮核候选ID及投影，第二轮核绑定语义摘要；仍不足完整身份、对象边界或重复筛查证明，转defer待定向补证。"
+  },
+  "247": {
+    "verdict": "deferred",
+    "status": "blocked",
+    "reason": "Greenough自然功能论不能补Horatio完整身份或混同1852著作与后期汇编。 第一轮核候选ID及投影，第二轮核绑定语义摘要；仍不足完整身份、对象边界或重复筛查证明，转defer待定向补证。"
+  },
+  "248": {
+    "verdict": "deferred",
+    "status": "blocked",
+    "reason": "苏黎世Dada摘要未点Hugo Ball，场所材料不推导人物角色。 第一轮核候选ID及投影，第二轮核绑定语义摘要；仍不足完整身份、对象边界或重复筛查证明，转defer待定向补证。"
+  },
+  "249": {
+    "verdict": "deferred",
+    "status": "blocked",
+    "reason": "Junkers在航空材料摘要中未分自然人Hugo、企业与机型，暂不归为人物贡献。 第一轮核候选ID及投影，第二轮核绑定语义摘要；仍不足完整身份、对象边界或重复筛查证明，转defer待定向补证。"
+  },
+  "250": {
+    "verdict": "deferred",
+    "status": "blocked",
+    "reason": "Hull House在社团出版背景中并列，机构功能与工作室、社区/教育边界及重复库存未核。 第一轮核候选ID及投影，第二轮核绑定语义摘要；仍不足完整身份、对象边界或重复筛查证明，转defer待定向补证。"
+  }
+}

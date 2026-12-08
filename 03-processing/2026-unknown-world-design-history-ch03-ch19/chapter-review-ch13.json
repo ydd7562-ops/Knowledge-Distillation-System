@@ -1,0 +1,341 @@
+{
+  "chapter": 13,
+  "reviewer": "agent:codex",
+  "source_file": "02-sources/2026-unknown-world-design-history-ch03-ch19/第13章美国.md",
+  "read_lines": [
+    1,
+    1059
+  ],
+  "blocks": [
+    {
+      "span": [
+        1,
+        23
+      ],
+      "kind": "body_argument",
+      "summary": "北方工业化、南方奴隶制与全国铁路市场背景；Greenough从自然与功能讨论形式，机械创新和装饰品味并不同步。",
+      "candidates": [
+        "horatio-greenough",
+        "form-and-function"
+      ],
+      "uncertainty": [
+        "12行缺文；1852著作与后来的汇编题名应区分。"
+      ]
+    },
+    {
+      "span": [
+        24,
+        47
+      ],
+      "kind": "body_and_caption",
+      "summary": "震颤派以宗教劳动、共同生活和简朴家具组织日常，同时选择性采用机械和专利发明；梯背椅及生产细节并非简单反工业。",
+      "candidates": [
+        "shaker-design",
+        "ann-lee",
+        "shaker-ladderback-chair"
+      ],
+      "uncertainty": [
+        "Tabitha Babbitt圆锯优先权未核。"
+      ]
+    },
+    {
+      "span": [
+        48,
+        116
+      ],
+      "kind": "body_and_caption",
+      "summary": "英美展览体现机械系统与装饰艺术评价分歧；1876科利斯引擎集中供能，女性发明馆与操作员、Wooton储物书桌、义肢牙科制造和Pullman铁路服务体现系统设计。",
+      "candidates": [
+        "centennial-exhibition-1876",
+        "corliss-engine",
+        "emma-allison",
+        "margaret-colvin",
+        "mary-florence-potts",
+        "martha-coston",
+        "wooton-desk",
+        "pullman-sleeping-car"
+      ],
+      "uncertainty": [
+        "不把群组中的Robert Shields直接认作女性。"
+      ]
+    },
+    {
+      "span": [
+        117,
+        150
+      ],
+      "kind": "body_argument",
+      "summary": "女性设计学校兼顾就业与消费品味，Walter Smith绘画教学推动工业教育；非裔工匠受排斥，DuBois调查与Washington职业教育呈现不同政治教育路径。",
+      "candidates": [
+        "walter-smith",
+        "the-negro-artisan",
+        "tuskegee-institute",
+        "sarah-worthington-king-peter"
+      ],
+      "uncertainty": [
+        "费城学校1844年待核；保留性别与种族结构的批判语境。"
+      ]
+    },
+    {
+      "span": [
+        151,
+        192
+      ],
+      "kind": "body_and_caption",
+      "summary": "Davis、Belter和Thomas Day家具、Herter整体内饰与Grand Rapids工厂说明手工雕刻、机械加工和市场并行；Andrews扩展学校、剧院和办公座椅。",
+      "candidates": [
+        "john-henry-belter",
+        "thomas-day",
+        "herter-brothers",
+        "ah-andrews-company"
+      ],
+      "uncertainty": [
+        "Eastlake英美出版先后与第10章冲突；Edgar Somes加入1990年明显异常。"
+      ]
+    },
+    {
+      "span": [
+        193,
+        214
+      ],
+      "kind": "body_and_caption",
+      "summary": "Rookwood由Nichols创业、McLaughlin釉下实验和女性设计者贡献推动；Wheeler从慈善销售组织转向Associated Artists商业织物，女性工作与企业权力并非一致。",
+      "candidates": [
+        "rookwood-pottery",
+        "maria-longworth-nichols",
+        "mary-louise-mclaughlin",
+        "candace-wheeler",
+        "associated-artists"
+      ]
+    },
+    {
+      "span": [
+        215,
+        342
+      ],
+      "kind": "body_and_caption",
+      "summary": "美国工艺美术经社团、Hull House和出版传播；Stickley用机器生产使命家具及Craftsman生活方案；Roycroft兼社区与企业，Bok推广室内品味，Wright演讲和Robie住宅展示机器与整体空间的结合。",
+      "candidates": [
+        "hull-house",
+        "ellen-gates-starr",
+        "gustav-stickley",
+        "the-craftsman",
+        "roycroft",
+        "elbert-hubbard",
+        "the-art-and-craft-of-the-machine",
+        "robie-house"
+      ],
+      "uncertainty": [
+        "239—314目录尺寸价格为历史图样文本；Cobden-Sanderson年代及Morris反机器概括与第10章冲突。"
+      ]
+    },
+    {
+      "span": [
+        343,
+        382
+      ],
+      "kind": "body_and_caption",
+      "summary": "垂直整合企业将生产、销售、信用维修和研究连为系统；电报电话网络、Edison灯及供电、Kodak相机与邮寄冲印、GE研究和Westinghouse交流电说明设计超过单一外形。",
+      "candidates": [
+        "vertical-integration",
+        "kodak-camera-1888",
+        "brownie-camera",
+        "thomas-edison",
+        "george-eastman",
+        "telephone-network"
+      ],
+      "uncertainty": [
+        "Mees姓名出现Mess变体；专利数等统计仅为来源陈述。"
+      ]
+    },
+    {
+      "span": [
+        383,
+        396
+      ],
+      "kind": "body_argument",
+      "summary": "农业机械整合耕作收割动力与维修，钢铁蒸汽造船使图纸、管理和专业设计替代部分经验手艺。",
+      "candidates": [
+        "international-harvester",
+        "agricultural-mechanization"
+      ],
+      "uncertainty": [
+        "气动力拖拉机术语异常，不照抄为技术分类。"
+      ]
+    },
+    {
+      "span": [
+        397,
+        443
+      ],
+      "kind": "body_and_caption",
+      "summary": "炉具和家务效率伴随劳动期待增长；Beecher姐妹组织厨房，Singer将缝纫机形态、信用、服务与消费结合；办公家具和打字机改变工作组织。",
+      "candidates": [
+        "the-american-womans-home",
+        "singer-sewing-machine",
+        "remington-no2-typewriter"
+      ],
+      "uncertainty": [
+        "历史卫生与医疗内容不转为当代建议；QWERTY防卡键起源故事未外核。"
+      ]
+    },
+    {
+      "span": [
+        444,
+        459
+      ],
+      "kind": "body_and_caption",
+      "summary": "1893芝加哥白城以古典建筑和电照明并置；女性馆及殖民展示反映展览中的性别和族群秩序。",
+      "candidates": [
+        "worlds-columbian-exposition-1893",
+        "white-city"
+      ],
+      "uncertainty": [
+        "454行称1876缺少技术女性展品，与109—113行矛盾。"
+      ]
+    },
+    {
+      "span": [
+        460,
+        500
+      ],
+      "kind": "body_and_caption",
+      "summary": "机械排字、木刻、平版与半色调扩展大众图像；Reason、Fanny Palmer和Grafton Tyler Brown体现被遮蔽的劳动贡献。",
+      "candidates": [
+        "linotype",
+        "monotype",
+        "patrick-henry-reason",
+        "fanny-palmer",
+        "grafton-tyler-brown",
+        "halftone-printing"
+      ],
+      "uncertainty": [
+        "Linotype发明1866年代异常；Lanston英国身份待核。"
+      ]
+    },
+    {
+      "span": [
+        501,
+        557
+      ],
+      "kind": "body_and_caption",
+      "summary": "Harper刊群分工、Homer战地画与照片限制、Nast政治图像、Leslie报道、Century美术指导和词典设计形成大众信息系统；少数族裔报刊面临字体供应约束。",
+      "candidates": [
+        "harpers-weekly",
+        "thomas-nast",
+        "century-dictionary",
+        "the-golden-hills-news",
+        "kawkab-amrika"
+      ],
+      "uncertainty": [
+        "556行阿拉伯报纸续至732行；党派动物符号优先权待核。"
+      ]
+    },
+    {
+      "span": [
+        558,
+        731
+      ],
+      "kind": "reproduced_specimen",
+      "summary": "世纪词典样页的hare词条、交叉参照、发音和插图是书页组织证据，不是本次应独立摄入的动植物或医疗知识。",
+      "candidates": [],
+      "uncertainty": [
+        "OCR含拼写乱码、无意义语句和过时医学用语，不当作可靠词典转录。"
+      ],
+      "no_candidate_reason": "仅作版面及来源质量证据，不扩展为字典条目的学科知识。"
+    },
+    {
+      "span": [
+        732,
+        735
+      ],
+      "kind": "body_argument",
+      "summary": "跨页续接阿拉伯字体禁运、民族报刊；Douglass及黑人杂志以出版和插图抵抗刻板形象。",
+      "candidates": [
+        "frederick-douglass",
+        "north-star-newspaper",
+        "the-colored-american-magazine",
+        "john-henry-adams-jr"
+      ],
+      "uncertainty": [
+        "波多黎各语与应属圭亚那表述疑误，不据以建立语言或地缘分类。"
+      ]
+    },
+    {
+      "span": [
+        736,
+        789
+      ],
+      "kind": "body_and_caption",
+      "summary": "美国出版社和小型印刷所传播工艺美术；Rogers把纸、字、行距、版面与装订作为整体，Centaur源自Jenson而非固定样式；Updike由装饰转向可读性与历史字体研究。",
+      "candidates": [
+        "stone-and-kimball",
+        "bruce-rogers",
+        "centaur-type",
+        "daniel-berkeley-updike",
+        "merrymount-press",
+        "the-altar-book",
+        "printing-types"
+      ],
+      "uncertainty": [
+        "738和742句尾缺失；772接778，780接782；比尔博姆英文错为Bragdon；圣坛之书归凯姆斯科特印刷与乐山叙述冲突。"
+      ]
+    },
+    {
+      "span": [
+        790,
+        850
+      ],
+      "kind": "body_and_caption",
+      "summary": "广告代理从媒介中介扩展为协调创作；叙事海报及杂志招贴出现不同尺度和生产形式。Penfield、Bradley、Frederic与Bertha Goudy跨字体插图版面构成职业实践，女性排版合作应有独立归属。",
+      "candidates": [
+        "nw-ayer-and-son",
+        "edward-penfield",
+        "will-bradley",
+        "frederic-goudy",
+        "bertha-goudy",
+        "village-press",
+        "bradley-type"
+      ],
+      "uncertainty": [
+        "Ayer由本人及儿子创立的1869说法与生年不合；Penfield1881任职待核；834句接841。"
+      ]
+    },
+    {
+      "span": [
+        851,
+        878
+      ],
+      "kind": "body_and_caption",
+      "summary": "全国包装商品把容器变成广告面，书写标志、两马牛仔裤、Nipper与人物商标叙事强化识别；族群商标同时体现白人消费文化的歧视。",
+      "candidates": [
+        "coca-cola-logotype",
+        "levi-strauss-two-horse-mark",
+        "his-masters-voice",
+        "uneeda-biscuit-boy",
+        "racial-stereotypes-in-advertising"
+      ],
+      "uncertainty": [
+        "857接869；1889图注与正文1901购画需区分创作及购入，均未核。"
+      ]
+    },
+    {
+      "span": [
+        879,
+        1059
+      ],
+      "kind": "bibliography_and_caption",
+      "summary": "研究综述与书目覆盖制造、家务、工艺教育、工艺美术、平面设计和非裔艺术劳动；13.30灭鼠广告图注插入书目，构成前述种族刻板图像案例。",
+      "candidates": [
+        "rough-on-rats-poster"
+      ],
+      "uncertainty": [
+        "883书目题名续889；书目不是已读独立证据。"
+      ]
+    }
+  ],
+  "image_review": {
+    "method": "全部图注及样页OCR已读；独立视觉审查待进行。"
+  },
+  "acceptance_boundary": "1059行全部读取；首轮截断90—113、389—395、816—828已补读。未经外部验证，未正式写回。"
+}

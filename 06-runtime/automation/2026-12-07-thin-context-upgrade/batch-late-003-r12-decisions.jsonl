@@ -1,0 +1,3 @@
+{"id":"34","verdict":"approved","reason":"手工书法与字体实践支持designer；区分铸字企业与一般出版社，不外补日期","refs":["batch-late-003-r12-input.json#34","DH-C17-B09"]}
+{"id":"35","verdict":"approved","reason":"具名私人印刷出版机构支持publisher；成立年限来源，排除首家和强因果断言","refs":["batch-late-003-r12-input.json#35","DH-C17-B09"]}
+{"id":"36","verdict":"approved","reason":"具名私人出版机构可独立，publisher匹配；当前跨度无日期书目字体即不补","refs":["batch-late-003-r12-input.json#36","DH-C17-B09"]}

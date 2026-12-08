@@ -1,0 +1,32 @@
+{
+  "1": {
+    "candidate_id": "DH20261204-U-stanislaw-wyspianski",
+    "expected_state": "deferred",
+    "review_ref": "06-runtime/automation/2026-12-04-design-history-md-intake/resolve-inventory-middle.json",
+    "record_key": "DH20261204-U-stanislaw-wyspianski"
+  },
+  "2": {
+    "candidate_id": "DH20261204-U-elena-polenova",
+    "expected_state": "deferred",
+    "review_ref": "06-runtime/automation/2026-12-04-design-history-md-intake/resolve-inventory-middle.json",
+    "record_key": "DH20261204-U-elena-polenova"
+  },
+  "3": {
+    "candidate_id": "DH20261204-U-abramtsevo",
+    "expected_state": "deferred",
+    "review_ref": "06-runtime/automation/2026-12-04-design-history-md-intake/resolve-inventory-middle.json",
+    "record_key": "DH20261204-U-abramtsevo"
+  },
+  "4": {
+    "candidate_id": "DH20261204-U-talashkino",
+    "expected_state": "deferred",
+    "review_ref": "06-runtime/automation/2026-12-04-design-history-md-intake/resolve-inventory-middle.json",
+    "record_key": "DH20261204-U-talashkino"
+  },
+  "5": {
+    "candidate_id": "DH20261204-U-mir-iskusstva",
+    "expected_state": "deferred",
+    "review_ref": "06-runtime/automation/2026-12-04-design-history-md-intake/resolve-inventory-middle.json",
+    "record_key": "DH20261204-U-mir-iskusstva"
+  }
+}

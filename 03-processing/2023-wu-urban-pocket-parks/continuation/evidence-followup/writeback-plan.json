@@ -1,0 +1,21 @@
+{
+  "created_at": "2026-12-03T19:35:43+08:00",
+  "reviewer": "agent:codex",
+  "changes": [
+    {
+      "target": "04-knowledge/units/publications/urban-pocket-parks-review-2023.md",
+      "expected_sha256": "sha256:89f9f2647bea4058b79cd149138dba22b879a17fdb3a8fb06e31f0f33e3e0f7b",
+      "planned_file": "03-processing/2023-wu-urban-pocket-parks/continuation/evidence-followup/planned/04-knowledge/units/publications/urban-pocket-parks-review-2023.md",
+      "planned_sha256": "sha256:6019df91234d561ad003406555b5bb7a839d375fe4d34d1699e355e17436b228",
+      "action": "enrich_semantic_content_and_source_bindings"
+    },
+    {
+      "target": "04-knowledge/units/terms/pocket-park.md",
+      "expected_sha256": "sha256:bdeeff1375e4c08efebe325dc475fe1139328777e082f891c6f8d7c189356a51",
+      "planned_file": "03-processing/2023-wu-urban-pocket-parks/continuation/evidence-followup/planned/04-knowledge/units/terms/pocket-park.md",
+      "planned_sha256": "sha256:c418593b65588f63efecad1f529111942cfe0a323c3049b19263892accbf76c1",
+      "action": "enrich_semantic_content_and_source_bindings"
+    }
+  ],
+  "boundary": "仅两卡定向补写；verification字段只经verify_apply_evidence.py写回；不改综述原文或历史账本。"
+}

@@ -1,0 +1,19 @@
+{
+ "chapter":7,"reviewer":"agent:codex","source_file":"02-sources/2026-unknown-world-design-history-ch03-ch19/第7章文化的交汇.md","read_lines":[1,572],
+ "blocks":[
+ {"span":[1,41],"kind":"body_and_caption","summary":"殖民、贸易和奴隶贩运改变生产人口与消费；贝宁奥巴统辖专业工匠，刚果铁木工协作及亲属学徒传承，阿桑特砝码兼贸易计量与谚语图像，头枕和asipim座椅兼具实用、礼仪和权威。","uncertainty":["贝宁与刚果地理被混述；全非洲性别和不创新的概括不接受为普遍事实。"],"candidates":["benin-court-craft","asante-goldweights","african-headrest","asipim"]},
+ {"span":[42,63],"kind":"body_and_caption","summary":"殖民征服破坏美洲人口与制作环境，太阳石用途仍有争论；Urpu与Paccha联系运输、饮料和农业礼仪，quipu以彩绳结记录数量及可能的非数值信息，结绳官承担管理。殖民工坊中土著、非洲和混血工匠学习并受晋升限制。","uncertainty":["太阳石神像和用途均按作者可能性保留；Chicba/Paccba为OCR疑点；结绳图是后世手稿描绘。"],"candidates":["aztec-sun-stone","urpu","paccha","quipu"]},
+ {"span":[64,139],"kind":"body_and_image_reproduction","summary":"折叠古抄本以图文保存土著社会记录，征服者曾大量销毁。萨哈贡《新西班牙风物通志》结合双语和本地绘图，古阿曼波马《新历史与好政府》通过编年、密集文字和全页图像批判殖民暴行。中间为复制品的纳瓦特尔和拉丁OCR。","continuity":"74行Felipe接138行Guamán Poma姓名。","uncertainty":["原版版画与手绘插图术语混用；OCR不作为可引原作转录。"],"candidates":["florentine-codex","bernardino-de-sahagun","guaman-poma","nueva-coronica-buen-gobierno"]},
+ {"span":[140,153],"kind":"body_argument","summary":"美洲早期印刷联系殖民传教：克伦伯格与帕布洛墨西哥企业、埃斯皮诺萨字模、欧恰特家族及利马里卡多；瓜拉尼工匠参与耶稣会设备制作，巴西、古巴、危地马拉和各地报刊接续发展。","uncertainty":["Manual de Adultos译为成人手艺指南疑误，应按宗教语境；多个第一及人物生卒需核。"],"candidates":["juan-pablos","antonio-de-espinosa","antonio-ricardo","guarani-jesuit-printing"]},
+ {"span":[154,212],"kind":"body_and_caption","summary":"桦皮独木舟和tipi以材料、结构和迁移需求组织设计；南部奴隶工匠与新英格兰家庭生产处境不同，斧与长镰改良关注效率。富裕殖民家庭采用威廉玛丽、安妮女王和温莎椅，普通与精英市场形成差别。","uncertainty":["179行缺句首；1607年前无英国人抵达的表述被本段Roanoke前史限定。"],"candidates":["birchbark-canoe","tipi","windsor-chair","colonial-tool-adaptation"]},
+ {"span":[213,335],"kind":"body_and_image_reproduction","summary":"《海湾圣诗》、表单、传教圣经和报纸支撑殖民印刷，卡斯隆字体、许可证和政治议题影响版面。《国内外公共事件》与《波士顿新闻通报》代表不同持续性；《独立宣言》图版及其英语OCR穿插正文。","continuity":"252行采用接334行双侧分栏；声明图版不可混作报纸文字。","uncertainty":["OCR中的United Nations等明显污染不能引用为独立宣言原文。"],"candidates":["bay-psalm-book","publick-occurrences","boston-news-letter","dunlap-declaration-broadside"]},
+ {"span":[336,348],"kind":"body_and_caption","summary":"富兰克林在《宾夕法尼亚公报》中改善字号、行距、油墨和广告分隔、图片与版幅，1754年《加入或灭亡》以断蛇象征殖民地联合。","continuity":"340行并接347行扩展至三栏。","candidates":["benjamin-franklin","join-or-die","pennsylvania-gazette"]},
+ {"span":[349,380],"kind":"body_and_caption","summary":"莫卧儿宫廷工坊、Hamzanama和书法结合波斯与印度传统；泰姬陵需多专业协作。印欧家具服务跨文化客户，苏拉特造船与calico贸易联系英国保护政策，果阿传教印刷处理葡文和泰米尔文本。","uncertainty":["泰姬陵正文1648与图注1653可涉及不同完工范围，不擅自统一；果阿及哈雷印刷的时间空间存在混述。"],"candidates":["hamzanama","taj-mahal","indo-european-furniture","calico","goa-printing"]},
+ {"span":[381,408],"kind":"body_and_caption","summary":"明清景德镇通过细分工和装饰模块响应宫廷与外销，图案及素瓷跨境再加工；家具区分宫廷、文人和地方生产，官帽椅呈简约线面。李渔《闲情偶寄》主张陈设实用、变换和普通物品的审美，暖椅整合多功能。","candidates":["blue-and-white-porcelain","jingdezhen-production","officials-hat-chair","li-yu","xianqing-ouji","li-yu-warming-chair"]},
+ {"span":[409,440],"kind":"body_argument","summary":"日本座组织、战国与统一、海船与刀枪制作改变专业生产；濑户窑复兴并转向民用。千利休将茶室、庭院和非对称简器整合，朝次郎乐烧手碗服务茶道；家纹由贵族扩至商业组织。","uncertainty":["座多处误成上标2；信长首用火器与首艘铁甲船是待核优先权；乐烧具体材料和烧成机制不作工艺定论。"],"candidates":["za","sen-no-rikyu","raku-ware","kamon","red-seal-ship"]},
+ {"span":[441,486],"kind":"body_and_caption","summary":"日本并行欧洲耶稣会印刷、朝鲜活字及皇家版本；光悦素庵嵯峨本以书法、纸和插图形成鉴赏书，木刻适应多字形并发展浮世绘，锁国仍留中荷贸易。朝鲜金属活字、《直指》相关1377书及世宗1446训民正音体现书写与识字政策。","continuity":"451与453行合读Honami Koetsu，457与471行正文跨日语OCR。","uncertainty":["本章将光悦素庵联合书业称报刊疑译；不将锁国等同完全没有国际交流。"],"candidates":["honami-koetsu","saga-bon","ukiyo-e","jikji","hangul"]},
+ {"span":[487,572],"kind":"bibliography","summary":"分区书目和综述覆盖非洲家具、殖民美洲图像与印刷、印度科技与出版、中国家具和日本书籍；Bermúdez书目城市名被页眉截开，Kornicki标题跨行，网页标2011访问。","no_candidate_reason":"只保存本章引用导航，不冒充已阅读原作或当前网页核验。"}
+ ],
+ "image_review":{"method":"图注和复制图外语OCR均读取，独立视觉审查待进行。"},
+ "acceptance_boundary":"572行全部读取，首轮截断144—146已补读；正文与图版复制文本分开，不含外部验证与正式写回。"
+}

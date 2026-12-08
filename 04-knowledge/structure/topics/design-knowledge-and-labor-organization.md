@@ -1,0 +1,321 @@
+---
+title: 设计知识与劳动权力如何通过组织、教育和改革被分配？
+node_type: topic
+primary_domain: design-history
+primary_dimension: B
+parent_theme: B.2
+status: pilot
+created: '2026-12-04'
+supporting_sources:
+- 2026-unknown-world-design-history-ch03-ch19
+source_independence_count: 1
+supporting_units:
+- terms/craft-guild.md
+- terms/disegno.md
+- events/great-exhibition-1851.md
+- publications/grammar-of-ornament.md
+- events/arts-and-crafts-movement.md
+- persons/william-morris.md
+- events/art-nouveau.md
+- persons/candace-wheeler.md
+- persons/notomi-kaijiro.md
+- institutions/deutscher-werkbund.md
+- persons/lillian-gilbreth.md
+- terms/banausoi.md
+- persons/philon-of-byzantium.md
+- persons/ctesibius.md
+- persons/archimedes.md
+- persons/hero-of-alexandria.md
+- institutions/government-school-design.md
+- persons/henry-cole.md
+- institutions/summerly-art-manufactures.md
+- persons/aw-n-pugin.md
+- publications/contrasts-pugin.md
+- publications/true-principles-pugin.md
+- architectures/palace-of-westminster.md
+- publications/journal-design-manufactures.md
+- institutions/south-kensington-museum.md
+- persons/gottfried-semper.md
+- publications/science-industry-art-semper.md
+- persons/owen-jones.md
+- terms/art-direction.md
+- institutions/canadian-pacific-railway.md
+- persons/william-cornelius-van-horne.md
+- institutions/kosmic-company.md
+- persons/lucien-henry.md
+- persons/james-wr-linton.md
+- institutions/melbourne-industrial-and-technological-museum.md
+- persons/arthur-dewhurst-riley.md
+- persons/john-ruskin.md
+- persons/thomas-carlyle.md
+- publications/seven-lamps-architecture.md
+- publications/stones-of-venice.md
+- publications/unto-this-last.md
+- institutions/working-mens-college.md
+- persons/philip-webb.md
+- architectures/red-house.md
+- architectures/morris-green-dining-room.md
+- persons/may-morris.md
+- publications/news-from-nowhere.md
+- persons/arthur-mackmurdo.md
+- institutions/century-guild.md
+- events/aesthetic-movement.md
+- persons/lewis-foreman-day.md
+- publications/hints-household-taste.md
+- institutions/art-workers-guild.md
+- institutions/arts-crafts-exhibition-society.md
+- institutions/home-arts-industries-association.md
+- persons/charles-robert-ashbee.md
+- institutions/guild-school-handicraft.md
+- persons/william-richard-lethaby.md
+- institutions/central-school-arts-crafts.md
+- persons/hermann-muthesius.md
+- publications/das-englische-haus.md
+- persons/lewis-mumford.md
+- persons/henri-pirenne.md
+- persons/villard-de-honnecourt.md
+- persons/roger-bacon.md
+- procedures/cathedral-template-workflow.md
+- publications/banu-musa-ingenious-devices.md
+- publications/al-jazari-mechanical-devices.md
+- procedures/han-lacquer-workshop.md
+- terms/vishwakarma-crafts.md
+- persons/francis-bacon.md
+- persons/galileo-galilei.md
+- persons/william-petty.md
+- persons/andrea-del-verrocchio.md
+- persons/leonardo-da-vinci.md
+- institutions/venetian-arsenal.md
+- persons/benvenuto-cellini.md
+- institutions/gobelins-manufactory.md
+- persons/andre-charles-boulle.md
+- persons/gerrit-jensen.md
+- institutions/ehl-i-hiref.md
+- architectures/topkapi-palace.md
+- procedures/benin-court-craft.md
+- procedures/guarani-jesuit-printing.md
+- architectures/taj-mahal.md
+- procedures/jingdezhen-production.md
+- persons/li-yu.md
+- publications/xianqing-ouji.md
+- terms/za.md
+- persons/sen-no-rikyu.md
+- persons/james-watt.md
+- persons/matthew-boulton.md
+- persons/richard-arkwright.md
+- persons/richard-trevithick.md
+- persons/george-stephenson.md
+- persons/isambard-kingdom-brunel.md
+- institutions/society-of-arts.md
+- persons/robert-adam.md
+- persons/thomas-chippendale.md
+- persons/thomas-sheraton.md
+- institutions/etruria-factory.md
+- persons/john-flaxman.md
+- institutions/sevres-manufactory.md
+- persons/nicolas-joseph-cugnot.md
+- persons/joseph-danhauser.md
+- persons/eli-whitney.md
+- terms/interchangeable-parts.md
+- terms/american-system-manufacture.md
+- persons/eli-terry.md
+- persons/cyrus-mccormick.md
+- persons/robert-fulton.md
+- persons/leon-de-laborde.md
+- events/paris-exhibition-1867.md
+- institutions/schneider-and-cie.md
+- terms/kunstgewerbe.md
+- persons/julius-lessing.md
+- persons/werner-von-siemens.md
+- institutions/krupp.md
+- persons/johann-poppe.md
+- persons/michael-thonet.md
+- institutions/gebruder-thonet.md
+- persons/rudolf-eitelberger.md
+- persons/karoly-zipernowsky.md
+- institutions/skoda-works.md
+- persons/hans-ledwinka.md
+- persons/edmund-rumpler.md
+- institutions/politecnico-di-milano.md
+- persons/lars-magnus-ericsson.md
+- institutions/athens-school-arts.md
+- terms/obraje.md
+- terms/bijutsu.md
+- terms/kogei.md
+- institutions/kanazawa-industrial-school.md
+- events/self-strengthening-movement.md
+- institutions/jiangnan-arsenal.md
+- institutions/fuzhou-arsenal-school.md
+- events/nanyang-industrial-exposition-1910.md
+- events/hong-kong-industrial-art-exhibition-1906.md
+- institutions/oriental-carpet-manufacturers.md
+- events/ottoman-exhibition-1863.md
+- persons/rifaa-al-tahtawi.md
+- terms/cultural-modernity.md
+- institutions/les-xx.md
+- institutions/libre-esthetique.md
+- persons/gustave-serrurier-bovy.md
+- persons/victor-horta.md
+- architectures/hotel-tassel.md
+- persons/henry-van-de-velde.md
+- architectures/bloemenwerf.md
+- persons/siegfried-bing.md
+- institutions/maison-art-nouveau.md
+- institutions/maison-moderne.md
+- persons/hector-guimard.md
+- institutions/ecole-de-nancy.md
+- persons/hendrik-petrus-berlage.md
+- architectures/beurs-van-berlage.md
+- persons/charles-rennie-mackintosh.md
+- persons/margaret-macdonald.md
+- persons/frances-macdonald.md
+- architectures/hill-house.md
+- persons/amir-kabir.md
+- persons/alexander-hunter.md
+- institutions/sir-jj-school-of-art.md
+- persons/john-lockwood-kipling.md
+- persons/bhai-ram-singh.md
+- persons/george-birdwood.md
+- institutions/jaipur-school-of-art.md
+- events/jaipur-exhibition-1883.md
+- terms/swadeshi.md
+- persons/mahadev-govind-ranade.md
+- persons/pramathanath-bose.md
+- persons/dadabhai-naoroji.md
+- institutions/de-beers-consolidated-mines.md
+- persons/peter-behrens.md
+- persons/hermann-obrist.md
+- persons/august-endell.md
+- institutions/vereinigte-werkstatten.md
+- institutions/darmstadt-artists-colony.md
+- institutions/vienna-secession.md
+- persons/otto-wagner.md
+- persons/joseph-maria-olbrich.md
+- persons/josef-hoffmann.md
+- persons/koloman-moser.md
+- institutions/wiener-werkstatte.md
+- architectures/purkersdorf-sanatorium.md
+- architectures/palais-stoclet.md
+- persons/adolf-loos.md
+- institutions/godollo-art-colony.md
+- institutions/artel-cooperative.md
+- persons/jan-kotera.md
+- persons/elena-polenova.md
+- institutions/abramtsevo.md
+- institutions/talashkino.md
+- persons/al-jazari.md
+- persons/joseph-galamb.md
+- persons/charles-kettering.md
+- persons/otto-lilienthal.md
+- persons/alberto-santos-dumont.md
+- persons/johannes-lauweriks.md
+- persons/friedrich-naumann.md
+- persons/bruno-paul.md
+- events/werkbund-exhibition-cologne-1914.md
+- events/werkbund-typification-debate.md
+- persons/hans-sachs.md
+- institutions/die-sechs.md
+- institutions/societe-des-artistes-decorateurs.md
+- institutions/atelier-martine.md
+- persons/francis-jourdain.md
+- persons/harry-peach.md
+- institutions/omega-workshops.md
+- persons/roger-fry.md
+- persons/vanessa-bell.md
+- institutions/design-and-industries-association.md
+- terms/fitness-for-purpose.md
+- persons/maria-montessori.md
+- persons/camillo-olivetti.md
+- institutions/putilov-company.md
+- terms/scientific-management.md
+- persons/frederick-winslow-taylor.md
+- persons/frank-gilbreth.md
+- persons/herman-hollerith.md
+- persons/christine-frederick.md
+- publications/household-engineering.md
+- institutions/national-cash-register.md
+- institutions/horn-and-hardart-automat.md
+- persons/john-cotton-dana.md
+- events/modern-german-applied-arts-1912.md
+- publications/bellifortis.md
+---
+
+# 设计知识与劳动权力如何通过组织、教育和改革被分配？
+
+由行会、disegno、1851博览会、琼斯、莫里斯、惠勒、纳富、制造联盟与吉尔布雷斯比较工艺自主、教学和企业组织。
+
+## 支撑与缺口
+
+理论支撑为来源对设计原则、历史解释和制度关系的讨论；材料支撑为已定位的造物、人物、出版和事件；文献支撑为第3—19章章节集本身。三类支撑均只来自同一个来源组，不将书目所引原著或17个文件数当作独立来源数。尚缺直接原著、原始档案及跨来源反例，故保持pilot。
+
+## 边界
+
+关注角色、价值与制度；不以器物外形或生产效率单项指标裁决设计质量。 与既有A城市小型公共游憩空间的命名规划议题不同；不迁移旧卡。
+
+## 材料
+
+- [工匠行会](../../units/terms/craft-guild.md)
+- [构思与绘图（disegno）](../../units/terms/disegno.md)
+- [1851年伦敦万国工业博览会](../../units/events/great-exhibition-1851.md)
+- [《装饰法则》](../../units/publications/grammar-of-ornament.md)
+- [工艺美术运动](../../units/events/arts-and-crafts-movement.md)
+- [威廉·莫里斯](../../units/persons/william-morris.md)
+- [新艺术运动](../../units/events/art-nouveau.md)
+- [坎迪斯·惠勒](../../units/persons/candace-wheeler.md)
+- [纳富介次郎](../../units/persons/notomi-kaijiro.md)
+- [德意志制造联盟](../../units/institutions/deutscher-werkbund.md)
+- [莉莲·吉尔布雷斯](../../units/persons/lillian-gilbreth.md)
+
+- [手工匠人（banausoi）](../../units/terms/banausoi.md)
+- [拜占庭的菲隆（Philon of Byzantium）](../../units/persons/philon-of-byzantium.md)
+- [亚历山大的特西比乌斯（Ctesibius）](../../units/persons/ctesibius.md)
+- [阿基米德（Archimedes）](../../units/persons/archimedes.md)
+- [亚历山大的希罗（Hero of Alexandria）](../../units/persons/hero-of-alexandria.md)
+
+- [英国政府设计学校（Government School of Design）](../../units/institutions/government-school-design.md)
+- [亨利·科尔（Henry Cole）](../../units/persons/henry-cole.md)
+- [萨默利艺术产品公司（Summerly's Art Manufactures）](../../units/institutions/summerly-art-manufactures.md)
+- [奥古斯塔斯·威尔比·诺斯摩尔·普金（Augustus Welby Northmore Pugin）](../../units/persons/aw-n-pugin.md)
+- [《对照》（Contrasts）](../../units/publications/contrasts-pugin.md)
+- [《尖顶或基督教建筑的真正原理》（The True Principles of Pointed or Christian Architecture）](../../units/publications/true-principles-pugin.md)
+- [英国议会大厦（Houses of Parliament）](../../units/architectures/palace-of-westminster.md)
+- [《设计与制造学报》（Journal of Design and Manufactures）](../../units/publications/journal-design-manufactures.md)
+- [南肯辛顿博物馆（South Kensington Museum）](../../units/institutions/south-kensington-museum.md)
+- [戈特弗里德·森佩尔（Gottfried Semper）](../../units/persons/gottfried-semper.md)
+- [《科学、工业与艺术》（Wissenschaft, Industrie und Kunst）](../../units/publications/science-industry-art-semper.md)
+- [欧文·琼斯（Owen Jones）](../../units/persons/owen-jones.md)
+- [艺术总监与出版流程统筹（Art Direction）](../../units/terms/art-direction.md)
+
+- [加拿大太平洋铁路公司（Canadian Pacific Railway Company）](../../units/institutions/canadian-pacific-railway.md)
+- [威廉·科尼利厄斯·范·霍恩（William Cornelius Van Horne）](../../units/persons/william-cornelius-van-horne.md)
+- [考斯梅克公司（Kosmic Co.）](../../units/institutions/kosmic-company.md)
+- [吕西安·亨利（Lucien Henry）](../../units/persons/lucien-henry.md)
+- [詹姆斯·W.R.林顿（James W. R. Linton）](../../units/persons/james-wr-linton.md)
+- [墨尔本工业和技术博物馆（Melbourne Industrial and Technological Museum）](../../units/institutions/melbourne-industrial-and-technological-museum.md)
+- [亚瑟·杜赫斯特·赖利（Arthur Dewhurst Riley）](../../units/persons/arthur-dewhurst-riley.md)
+
+- [约翰·拉斯金（John Ruskin）](../../units/persons/john-ruskin.md)
+- [托马斯·卡莱尔（Thomas Carlyle）](../../units/persons/thomas-carlyle.md)
+- [《建筑的七盏灯》（The Seven Lamps of Architecture）](../../units/publications/seven-lamps-architecture.md)
+- [《威尼斯之石》（The Stones of Venice）](../../units/publications/stones-of-venice.md)
+- [《给未来者言》（Unto This Last）](../../units/publications/unto-this-last.md)
+- [伦敦工人学院（Working Men's College）](../../units/institutions/working-mens-college.md)
+- [菲利普·韦伯（Philip Webb）](../../units/persons/philip-webb.md)
+- [红屋（Red House (Bexleyheath)）](../../units/architectures/red-house.md)
+- [绿色餐厅（莫里斯房间）（Green Dining Room）](../../units/architectures/morris-green-dining-room.md)
+- [梅·莫里斯（May Morris）](../../units/persons/may-morris.md)
+- [《乌有乡消息》（News from Nowhere）](../../units/publications/news-from-nowhere.md)
+- [阿瑟·赫吉特·马克穆多（Arthur Heygate Mackmurdo）](../../units/persons/arthur-mackmurdo.md)
+- [世纪行会（Century Guild）](../../units/institutions/century-guild.md)
+- [唯美主义运动（Aesthetic Movement）](../../units/events/aesthetic-movement.md)
+- [路易斯·福尔曼·戴依（Lewis Foreman Day）](../../units/persons/lewis-foreman-day.md)
+- [《家居品位指导》（Hints on Household Taste）](../../units/publications/hints-household-taste.md)
+- [艺术工作者协会（Art Workers' Guild）](../../units/institutions/art-workers-guild.md)
+- [工艺美术展览协会（Arts and Crafts Exhibition Society）](../../units/institutions/arts-crafts-exhibition-society.md)
+- [家庭艺术与工业协会（Home Arts and Industries Association）](../../units/institutions/home-arts-industries-association.md)
+- [查尔斯·罗伯特·阿什比（Charles Robert Ashbee）](../../units/persons/charles-robert-ashbee.md)
+- [手工艺行会与学校（Guild and School of Handicraft）](../../units/institutions/guild-school-handicraft.md)
+- [威廉·理查德·莱斯比（William Richard Lethaby）](../../units/persons/william-richard-lethaby.md)
+- [中央工艺美术学校（Central School of Arts and Crafts）](../../units/institutions/central-school-arts-crafts.md)
+- [赫尔曼·穆特修斯（Hermann Muthesius）](../../units/persons/hermann-muthesius.md)
+- [《英国之家》（Das Englische Haus）](../../units/publications/das-englische-haus.md)

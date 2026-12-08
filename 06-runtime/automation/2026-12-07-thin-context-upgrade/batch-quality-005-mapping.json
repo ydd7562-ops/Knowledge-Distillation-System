@@ -1,0 +1,152 @@
+{
+  "1": {
+    "candidate_id": "DH20261204-Q-C07-B02",
+    "findings": [
+      "太阳石神像和用途均按作者可能性保留；Chicba/Paccba为OCR疑点；结绳图是后世手稿描绘。"
+    ],
+    "refs": [
+      {
+        "source_file": "02-sources/2026-unknown-world-design-history-ch03-ch19/第7章文化的交汇.md",
+        "line_start": 42,
+        "line_end": 63,
+        "block_id": "DH-C07-B02"
+      }
+    ],
+    "origin_ref": "03-processing/2026-unknown-world-design-history-ch03-ch19/source-map.jsonl#DH-C07-B02"
+  },
+  "2": {
+    "candidate_id": "DH20261204-Q-C07-B03",
+    "findings": [
+      "原版版画与手绘插图术语混用；OCR不作为可引原作转录。"
+    ],
+    "refs": [
+      {
+        "source_file": "02-sources/2026-unknown-world-design-history-ch03-ch19/第7章文化的交汇.md",
+        "line_start": 64,
+        "line_end": 139,
+        "block_id": "DH-C07-B03"
+      }
+    ],
+    "origin_ref": "03-processing/2026-unknown-world-design-history-ch03-ch19/source-map.jsonl#DH-C07-B03"
+  },
+  "3": {
+    "candidate_id": "DH20261204-Q-C07-B04",
+    "findings": [
+      "Manual de Adultos译为成人手艺指南疑误，应按宗教语境；多个第一及人物生卒需核。"
+    ],
+    "refs": [
+      {
+        "source_file": "02-sources/2026-unknown-world-design-history-ch03-ch19/第7章文化的交汇.md",
+        "line_start": 140,
+        "line_end": 153,
+        "block_id": "DH-C07-B04"
+      }
+    ],
+    "origin_ref": "03-processing/2026-unknown-world-design-history-ch03-ch19/source-map.jsonl#DH-C07-B04"
+  },
+  "4": {
+    "candidate_id": "DH20261204-Q-C07-B05",
+    "findings": [
+      "179行缺句首；1607年前无英国人抵达的表述被本段Roanoke前史限定。"
+    ],
+    "refs": [
+      {
+        "source_file": "02-sources/2026-unknown-world-design-history-ch03-ch19/第7章文化的交汇.md",
+        "line_start": 154,
+        "line_end": 212,
+        "block_id": "DH-C07-B05"
+      }
+    ],
+    "origin_ref": "03-processing/2026-unknown-world-design-history-ch03-ch19/source-map.jsonl#DH-C07-B05"
+  },
+  "5": {
+    "candidate_id": "DH20261204-Q-C07-B06",
+    "findings": [
+      "OCR中的United Nations等明显污染不能引用为独立宣言原文。"
+    ],
+    "refs": [
+      {
+        "source_file": "02-sources/2026-unknown-world-design-history-ch03-ch19/第7章文化的交汇.md",
+        "line_start": 213,
+        "line_end": 335,
+        "block_id": "DH-C07-B06"
+      }
+    ],
+    "origin_ref": "03-processing/2026-unknown-world-design-history-ch03-ch19/source-map.jsonl#DH-C07-B06"
+  },
+  "6": {
+    "candidate_id": "DH20261204-Q-C07-B08",
+    "findings": [
+      "泰姬陵正文1648与图注1653可涉及不同完工范围，不擅自统一；果阿及哈雷印刷的时间空间存在混述。"
+    ],
+    "refs": [
+      {
+        "source_file": "02-sources/2026-unknown-world-design-history-ch03-ch19/第7章文化的交汇.md",
+        "line_start": 349,
+        "line_end": 380,
+        "block_id": "DH-C07-B08"
+      }
+    ],
+    "origin_ref": "03-processing/2026-unknown-world-design-history-ch03-ch19/source-map.jsonl#DH-C07-B08"
+  },
+  "7": {
+    "candidate_id": "DH20261204-Q-C07-B10",
+    "findings": [
+      "座多处误成上标2；信长首用火器与首艘铁甲船是待核优先权；乐烧具体材料和烧成机制不作工艺定论。"
+    ],
+    "refs": [
+      {
+        "source_file": "02-sources/2026-unknown-world-design-history-ch03-ch19/第7章文化的交汇.md",
+        "line_start": 409,
+        "line_end": 440,
+        "block_id": "DH-C07-B10"
+      }
+    ],
+    "origin_ref": "03-processing/2026-unknown-world-design-history-ch03-ch19/source-map.jsonl#DH-C07-B10"
+  },
+  "8": {
+    "candidate_id": "DH20261204-Q-C07-B11",
+    "findings": [
+      "本章将光悦素庵联合书业称报刊疑译；不将锁国等同完全没有国际交流。"
+    ],
+    "refs": [
+      {
+        "source_file": "02-sources/2026-unknown-world-design-history-ch03-ch19/第7章文化的交汇.md",
+        "line_start": 441,
+        "line_end": 486,
+        "block_id": "DH-C07-B11"
+      }
+    ],
+    "origin_ref": "03-processing/2026-unknown-world-design-history-ch03-ch19/source-map.jsonl#DH-C07-B11"
+  },
+  "9": {
+    "candidate_id": "DH20261204-Q-C08-B01",
+    "findings": [
+      "第7行从烧处缺文；潘尼达伦正文与煤溪谷图注不同；宽轨最终胜出不作已核实结论。"
+    ],
+    "refs": [
+      {
+        "source_file": "02-sources/2026-unknown-world-design-history-ch03-ch19/第8章 欧洲与美国的工业革命.md",
+        "line_start": 1,
+        "line_end": 44,
+        "block_id": "DH-C08-B01"
+      }
+    ],
+    "origin_ref": "03-processing/2026-unknown-world-design-history-ch03-ch19/source-map.jsonl#DH-C08-B01"
+  },
+  "10": {
+    "candidate_id": "DH20261204-Q-C08-B04",
+    "findings": [
+      "105和109行末缺文；本段字体家族不应与不同时代的同名数字字库等同。"
+    ],
+    "refs": [
+      {
+        "source_file": "02-sources/2026-unknown-world-design-history-ch03-ch19/第8章 欧洲与美国的工业革命.md",
+        "line_start": 103,
+        "line_end": 116,
+        "block_id": "DH-C08-B04"
+      }
+    ],
+    "origin_ref": "03-processing/2026-unknown-world-design-history-ch03-ch19/source-map.jsonl#DH-C08-B04"
+  }
+}

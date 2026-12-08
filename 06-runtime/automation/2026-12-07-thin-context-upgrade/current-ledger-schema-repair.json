@@ -1,0 +1,10 @@
+{
+  "reason": "本工作包尚未验收的追加记录decision.status误用no_delta；改为approved符合现有schema，语义状态不变；未改历史账本",
+  "before_sha256": "f78f8d8842d32f508e78b8de69973631a663ae0f8688846c6afb9a991339d220",
+  "after_sha256": "ff47fd4e9432250dcf2fefb179933c424565ba9ccd00785deb2d2ddff1a5b5a7",
+  "fixed": [
+    "DH20261204-U-modular-terracotta-production",
+    "DH20261204-U-wedgwood-order-system",
+    "DH20261204-Q-C03-B04"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "1": {
+    "candidate_id": "DH20261204-Q-C08-B04",
+    "findings": [
+      "105和109行末缺文；本段字体家族不应与不同时代的同名数字字库等同。"
+    ],
+    "refs": [
+      {
+        "source_file": "02-sources/2026-unknown-world-design-history-ch03-ch19/第8章 欧洲与美国的工业革命.md",
+        "line_start": 103,
+        "line_end": 116,
+        "block_id": "DH-C08-B04"
+      }
+    ],
+    "origin_ref": "03-processing/2026-unknown-world-design-history-ch03-ch19/source-map.jsonl#DH-C08-B04"
+  }
+}

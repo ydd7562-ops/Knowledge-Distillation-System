@@ -1,0 +1,32 @@
+{
+  "1": {
+    "candidate_id": "DH20261204-U-otto-wagner",
+    "expected_state": "deferred",
+    "review_ref": "06-runtime/automation/2026-12-04-design-history-md-intake/resolve-inventory-middle.json",
+    "record_key": "DH20261204-U-otto-wagner"
+  },
+  "2": {
+    "candidate_id": "DH20261204-U-joseph-maria-olbrich",
+    "expected_state": "deferred",
+    "review_ref": "06-runtime/automation/2026-12-04-design-history-md-intake/resolve-inventory-middle.json",
+    "record_key": "DH20261204-U-joseph-maria-olbrich"
+  },
+  "3": {
+    "candidate_id": "DH20261204-U-josef-hoffmann",
+    "expected_state": "deferred",
+    "review_ref": "06-runtime/automation/2026-12-04-design-history-md-intake/resolve-inventory-middle.json",
+    "record_key": "DH20261204-U-josef-hoffmann"
+  },
+  "4": {
+    "candidate_id": "DH20261204-U-koloman-moser",
+    "expected_state": "deferred",
+    "review_ref": "06-runtime/automation/2026-12-04-design-history-md-intake/resolve-inventory-middle.json",
+    "record_key": "DH20261204-U-koloman-moser"
+  },
+  "5": {
+    "candidate_id": "DH20261204-U-wiener-werkstatte",
+    "expected_state": "deferred",
+    "review_ref": "06-runtime/automation/2026-12-04-design-history-md-intake/resolve-inventory-middle.json",
+    "record_key": "DH20261204-U-wiener-werkstatte"
+  }
+}

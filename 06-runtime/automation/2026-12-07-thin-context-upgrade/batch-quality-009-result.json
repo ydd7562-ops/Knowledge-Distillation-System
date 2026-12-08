@@ -1,0 +1,11 @@
+{
+  "decision_count": 1,
+  "verdicts": {
+    "approved": 1
+  },
+  "image_inputs": 1,
+  "image_budget_separate": true,
+  "actual_total_input_le_3kb_including_images": false,
+  "text_semantic_bytes": 1868,
+  "boundary": "纯文本证据片段受限，图像另计；只校所需栏间断句及人物年代可见行。"
+}

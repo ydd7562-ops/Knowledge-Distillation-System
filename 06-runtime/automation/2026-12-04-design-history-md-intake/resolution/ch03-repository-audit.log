@@ -1,0 +1,268 @@
+{
+  "structural_health": {
+    "score_kind": "structural_contract_health",
+    "max_score": 130,
+    "total": 115,
+    "rule_authority": 20,
+    "frontmatter": 7,
+    "verification_semantics": 20,
+    "traceability": 15,
+    "dataflow": 8,
+    "report_freshness": 10,
+    "engineering_safety": 5,
+    "recall_quality": 15,
+    "semantic_artifact_integrity": 15
+  },
+  "knowledge_maturity": {
+    "metric_kind": "unscored_semantic_maturity",
+    "total_units": 81,
+    "source_count_distribution": {
+      "missing_or_invalid": 25,
+      "multi_source": 36,
+      "single_source": 20
+    },
+    "confidence_distribution": {
+      "medium": 57,
+      "missing": 24
+    },
+    "consensus_distribution": {
+      "missing": 24,
+      "tentative": 57
+    },
+    "evidence_status_distribution": {
+      "externally_verified": 1,
+      "missing": 22,
+      "partially_verified": 38,
+      "source_backed": 20
+    },
+    "isolated_units": {
+      "count": 27,
+      "sample": [
+        "architectures/neolithic-dwelling.md",
+        "archives/book-of-the-dead.md",
+        "archives/cuneiform-tablet.md",
+        "archives/oracle-bone-inscriptions.md",
+        "persons/archimedes.md",
+        "persons/ctesibius.md",
+        "persons/hero-of-alexandria.md",
+        "persons/philon-of-byzantium.md",
+        "polities/egyptian-dynasties.md",
+        "polities/persian-empire.md",
+        "polities/sumerian-city-states.md",
+        "procedures/glassblowing.md",
+        "procedures/greek-slip-painting.md",
+        "procedures/mould-based-batch-production.md",
+        "procedures/roman-lettering-workflow.md",
+        "terms/banausoi.md",
+        "terms/capitalis-rustica.md",
+        "terms/greek-alphabet.md",
+        "terms/hallstatt-culture.md",
+        "terms/la-tene-culture.md",
+        "terms/libelli.md",
+        "terms/roman-shop-sign.md",
+        "works/crosby-garrett-helmet.md",
+        "works/folding-chair-type.md",
+        "works/kylix.md"
+      ]
+    },
+    "candidate_debt": {
+      "total": 1100,
+      "by_origin_type": {
+        "source": 1100
+      },
+      "by_candidate_type": {
+        "evidence": 197,
+        "unit": 903
+      },
+      "by_state": {
+        "candidate": 5,
+        "deferred": 1090,
+        "needs_evidence": 5
+      }
+    },
+    "candidate_inventory": {
+      "total": 1222,
+      "by_origin_type": {
+        "source": 1222
+      },
+      "by_candidate_type": {
+        "claim": 17,
+        "evidence": 233,
+        "hierarchy_change": 2,
+        "topic": 5,
+        "unit": 965
+      },
+      "by_state": {
+        "applied": 120,
+        "candidate": 5,
+        "deferred": 1090,
+        "needs_evidence": 5,
+        "no_delta": 1,
+        "rejected": 1
+      },
+      "by_lifecycle_class": {
+        "active": 1100,
+        "terminal": 122
+      }
+    },
+    "research_debt": {
+      "single_source_units": 20,
+      "tentative_units": 57,
+      "low_confidence_units": 0,
+      "candidates_needing_evidence": 5,
+      "units_missing_hierarchy_assignment": 20
+    }
+  },
+  "summary": {
+    "total_units": 81,
+    "type_coverage": "11/12",
+    "base_type_coverage": "11/12",
+    "structure_node_coverage": "4/4",
+    "deprecated_type_drift": 0,
+    "hierarchy_version": "v0.2.0"
+  },
+  "rule_authority": {
+    "agents_dir_exists": true,
+    "agents_settings_exists": true,
+    "codex_hooks_exists": true,
+    "claude_entry_exists": true,
+    "claude_settings_exists": true,
+    "claude_skill_adapters_exist": true,
+    "agent_guard_exists": true,
+    "adapter_issues": [],
+    "legacy_references": 0
+  },
+  "verification_semantic_issues": {
+    "l7_high_confidence": [],
+    "source_count_1_high_confidence": [],
+    "confirmed_without_external_or_multisource": [],
+    "body_status_frontmatter_conflict": [],
+    "identity_only_external_overreach": []
+  },
+  "written_back_field_missing": {
+    "confidence": [
+      "04-knowledge/units/persons/daniel-wilson.md",
+      "04-knowledge/units/persons/jurgensen-thomsen.md",
+      "04-knowledge/units/persons/tutankhamen.md",
+      "04-knowledge/units/places/mohenjo-daro.md",
+      "04-knowledge/units/polities/egyptian-dynasties.md",
+      "04-knowledge/units/polities/persian-empire.md",
+      "04-knowledge/units/polities/sumerian-city-states.md",
+      "04-knowledge/units/architectures/neolithic-dwelling.md",
+      "04-knowledge/units/publications/artificers-record.md",
+      "04-knowledge/units/publications/urban-pocket-parks-review-2023.md",
+      "04-knowledge/units/archives/book-of-the-dead.md",
+      "04-knowledge/units/archives/cuneiform-tablet.md",
+      "04-knowledge/units/archives/oracle-bone-inscriptions.md",
+      "04-knowledge/units/terms/micro-green-space.md",
+      "04-knowledge/units/terms/oldowan-culture.md",
+      "04-knowledge/units/terms/pocket-park.md",
+      "04-knowledge/units/terms/small-urban-garden.md",
+      "04-knowledge/units/terms/streetside-green-space.md",
+      "04-knowledge/units/terms/three-age-system.md",
+      "04-knowledge/units/procedures/faience-glazing-process.md",
+      "04-knowledge/units/procedures/levallois-technique.md",
+      "04-knowledge/units/procedures/phoenician-shipbuilding-method.md",
+      "04-knowledge/units/procedures/piece-mold-casting.md",
+      "04-knowledge/units/events/discovery-of-tutankhamen-tomb.md"
+    ],
+    "consensus": [
+      "04-knowledge/units/persons/daniel-wilson.md",
+      "04-knowledge/units/persons/jurgensen-thomsen.md",
+      "04-knowledge/units/persons/tutankhamen.md",
+      "04-knowledge/units/places/mohenjo-daro.md",
+      "04-knowledge/units/polities/egyptian-dynasties.md",
+      "04-knowledge/units/polities/persian-empire.md",
+      "04-knowledge/units/polities/sumerian-city-states.md",
+      "04-knowledge/units/architectures/neolithic-dwelling.md",
+      "04-knowledge/units/publications/artificers-record.md",
+      "04-knowledge/units/publications/urban-pocket-parks-review-2023.md",
+      "04-knowledge/units/archives/book-of-the-dead.md",
+      "04-knowledge/units/archives/cuneiform-tablet.md",
+      "04-knowledge/units/archives/oracle-bone-inscriptions.md",
+      "04-knowledge/units/terms/micro-green-space.md",
+      "04-knowledge/units/terms/oldowan-culture.md",
+      "04-knowledge/units/terms/pocket-park.md",
+      "04-knowledge/units/terms/small-urban-garden.md",
+      "04-knowledge/units/terms/streetside-green-space.md",
+      "04-knowledge/units/terms/three-age-system.md",
+      "04-knowledge/units/procedures/faience-glazing-process.md",
+      "04-knowledge/units/procedures/levallois-technique.md",
+      "04-knowledge/units/procedures/phoenician-shipbuilding-method.md",
+      "04-knowledge/units/procedures/piece-mold-casting.md",
+      "04-knowledge/units/events/discovery-of-tutankhamen-tomb.md"
+    ],
+    "updated": [
+      "04-knowledge/units/persons/daniel-wilson.md",
+      "04-knowledge/units/persons/jurgensen-thomsen.md",
+      "04-knowledge/units/persons/tutankhamen.md",
+      "04-knowledge/units/places/mohenjo-daro.md",
+      "04-knowledge/units/polities/egyptian-dynasties.md",
+      "04-knowledge/units/polities/persian-empire.md",
+      "04-knowledge/units/polities/sumerian-city-states.md",
+      "04-knowledge/units/architectures/neolithic-dwelling.md",
+      "04-knowledge/units/publications/artificers-record.md",
+      "04-knowledge/units/archives/book-of-the-dead.md",
+      "04-knowledge/units/archives/cuneiform-tablet.md",
+      "04-knowledge/units/archives/oracle-bone-inscriptions.md",
+      "04-knowledge/units/terms/micro-green-space.md",
+      "04-knowledge/units/terms/oldowan-culture.md",
+      "04-knowledge/units/terms/small-urban-garden.md",
+      "04-knowledge/units/terms/streetside-green-space.md",
+      "04-knowledge/units/terms/three-age-system.md",
+      "04-knowledge/units/procedures/faience-glazing-process.md",
+      "04-knowledge/units/procedures/levallois-technique.md",
+      "04-knowledge/units/procedures/phoenician-shipbuilding-method.md",
+      "04-knowledge/units/procedures/piece-mold-casting.md",
+      "04-knowledge/units/events/discovery-of-tutankhamen-tomb.md"
+    ],
+    "last_verified": [
+      "04-knowledge/units/persons/daniel-wilson.md",
+      "04-knowledge/units/persons/jurgensen-thomsen.md",
+      "04-knowledge/units/persons/tutankhamen.md",
+      "04-knowledge/units/places/mohenjo-daro.md",
+      "04-knowledge/units/polities/egyptian-dynasties.md",
+      "04-knowledge/units/polities/persian-empire.md",
+      "04-knowledge/units/polities/sumerian-city-states.md",
+      "04-knowledge/units/architectures/neolithic-dwelling.md",
+      "04-knowledge/units/publications/artificers-record.md",
+      "04-knowledge/units/archives/book-of-the-dead.md",
+      "04-knowledge/units/archives/cuneiform-tablet.md",
+      "04-knowledge/units/archives/oracle-bone-inscriptions.md",
+      "04-knowledge/units/terms/micro-green-space.md",
+      "04-knowledge/units/terms/oldowan-culture.md",
+      "04-knowledge/units/terms/small-urban-garden.md",
+      "04-knowledge/units/terms/streetside-green-space.md",
+      "04-knowledge/units/terms/three-age-system.md",
+      "04-knowledge/units/procedures/faience-glazing-process.md",
+      "04-knowledge/units/procedures/levallois-technique.md",
+      "04-knowledge/units/procedures/phoenician-shipbuilding-method.md",
+      "04-knowledge/units/procedures/piece-mold-casting.md",
+      "04-knowledge/units/events/discovery-of-tutankhamen-tomb.md"
+    ],
+    "version": [
+      "04-knowledge/units/persons/daniel-wilson.md",
+      "04-knowledge/units/persons/jurgensen-thomsen.md",
+      "04-knowledge/units/persons/tutankhamen.md",
+      "04-knowledge/units/places/mohenjo-daro.md",
+      "04-knowledge/units/polities/egyptian-dynasties.md",
+      "04-knowledge/units/polities/persian-empire.md",
+      "04-knowledge/units/polities/sumerian-city-states.md",
+      "04-knowledge/units/architectures/neolithic-dwelling.md",
+      "04-knowledge/units/publications/artificers-record.md",
+      "04-knowledge/units/archives/book-of-the-dead.md",
+      "04-knowledge/units/archives/cuneiform-tablet.md",
+      "04-knowledge/units/archives/oracle-bone-inscriptions.md",
+      "04-knowledge/units/terms/micro-green-space.md",
+      "04-knowledge/units/terms/oldowan-culture.md",
+      "04-knowledge/units/terms/small-urban-garden.md",
+      "04-knowledge/units/terms/streetside-green-space.md",
+      "04-knowledge/units/terms/three-age-system.md",
+      "04-knowledge/units/procedures/faience-glazing-process.md",
+      "04-knowledge/units/procedures/levallois-technique.md",
+      "04-knowledge/units/procedures/phoenician-shipbuilding-method.md",
+      "04-knowledge/units/procedures/piece-mold-casting.md",
+      "04-knowledge/units/events/discovery-of-tutankhamen-tomb.md"
+    ]
+  }
+}

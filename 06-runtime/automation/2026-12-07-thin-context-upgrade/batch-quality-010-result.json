@@ -1,0 +1,10 @@
+{
+  "decision_count": 1,
+  "verdicts": {
+    "approved": 1
+  },
+  "image_inputs": 1,
+  "image_budget_separate": true,
+  "actual_total_input_le_3kb_including_images": false,
+  "text_input": "仅原题目完整finding、页1文本bbox元数据，未复读正文。"
+}

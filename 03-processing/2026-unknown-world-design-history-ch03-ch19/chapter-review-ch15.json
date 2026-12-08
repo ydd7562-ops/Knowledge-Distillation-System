@@ -1,0 +1,253 @@
+{
+  "chapter": 15,
+  "reviewer": "agent:codex",
+  "source_file": "02-sources/2026-unknown-world-design-history-ch03-ch19/第15章其他各个地区的初步工业化.md",
+  "read_lines": [
+    1,
+    610
+  ],
+  "blocks": [
+    {
+      "span": [
+        1,
+        23
+      ],
+      "kind": "body_and_caption",
+      "summary": "中心—外围为作者解释框架，拉美独立后原料出口、外资交通和城市消费使工厂与工坊并行；obraje的强迫劳动历史不可略。",
+      "candidates": [
+        "obraje",
+        "proto-industrialization"
+      ],
+      "uncertainty": [
+        "12行1870年代电话直连欧洲疑混电报；工业层级框架只归于本书。"
+      ]
+    },
+    {
+      "span": [
+        24,
+        47
+      ],
+      "kind": "body_and_caption",
+      "summary": "拉美商业印刷需求增长；Cumplido兼编辑印刷出版并组织进口活字装饰，Posada与Manilla及Arroyo合作通俗图像，Ruelas发展象征主义插画。",
+      "candidates": [
+        "ignacio-cumplido",
+        "el-album-mexicano",
+        "jose-guadalupe-posada",
+        "manuel-manilla",
+        "antonio-vanegas-arroyo",
+        "julio-ruelas"
+      ],
+      "uncertainty": [
+        "骷髅形象最先使用的绝对优先权不采信；Ruelas句续210。"
+      ]
+    },
+    {
+      "span": [
+        48,
+        211
+      ],
+      "kind": "body_and_caption",
+      "summary": "Calaveras del montón样页以韵文和骷髅讽刺跨社会阶层与政治死亡，西文OCR有大量错拼，结尾出版项与图注1910年。",
+      "candidates": [
+        "calaveras-del-monton"
+      ],
+      "uncertainty": [
+        "涉及Madero死亡的诗文与1910日期疑冲突；不把OCR当作可靠引文，210续接46。"
+      ]
+    },
+    {
+      "span": [
+        212,
+        237
+      ],
+      "kind": "body_and_caption",
+      "summary": "巴西宫廷印刷、Paula Brito工坊、Fleiuss与Agostini图画杂志及Recife商标平版企业联系文学、政治讽刺与商业。",
+      "candidates": [
+        "francisco-de-paula-brito",
+        "henrique-fleiuss",
+        "angelo-agostini",
+        "revista-ilustrada",
+        "friedrich-heinrich-carls"
+      ],
+      "uncertainty": [
+        "Tipografia非铸字厂，原译应慎用；234接236。"
+      ]
+    },
+    {
+      "span": [
+        238,
+        263
+      ],
+      "kind": "body_and_caption",
+      "summary": "阿根廷移民和巴黎牌香烟竞赛传播新艺术，Caras y Caretas汇合照片漫画与新闻；古巴雪茄木盒、彩色标签及环带把西方艺术图像转为品牌。",
+      "candidates": [
+        "cigarrillos-paris-poster-competition",
+        "caras-y-caretas",
+        "cuban-cigar-labels"
+      ],
+      "uncertainty": [
+        "Collivadino1869生与80年代出生冲突；250句首缺失；1830Upmann包装优先权待核。"
+      ]
+    },
+    {
+      "span": [
+        264,
+        301
+      ],
+      "kind": "body_and_caption",
+      "summary": "明治工业化结合既有市场、进口模仿、外国技术员、博览会调查与国家战略；人力车发明存在多种归属；bijutsu/kogei概念与Notomi课程显示艺术工艺设计边界重划。",
+      "candidates": [
+        "jinrikisha",
+        "bijutsu",
+        "kogei",
+        "notomi-kaijiro",
+        "kanazawa-industrial-school"
+      ],
+      "uncertainty": [
+        "1867维新与322的1868不一致；神户美术学校疑工部美术学校音译误；不是唯一快速工业化国家的无条件定论。"
+      ]
+    },
+    {
+      "span": [
+        302,
+        343
+      ],
+      "kind": "body_and_caption",
+      "summary": "浮世绘生产分工及构图、瓦版和横滨版画、西洋事情与衣食住插图传递西方生活；家纹转商标、暖帘看板引札番付及平版广告与Taiyo改变阅读。",
+      "candidates": [
+        "ukiyo-e",
+        "yokohama-e",
+        "fukuzawa-yukichi",
+        "seiyo-shokuju",
+        "mon",
+        "kanban",
+        "hikifuda",
+        "banzuke",
+        "taiyo-magazine"
+      ],
+      "uncertainty": [
+        "Yoshikazu中文作芳虎疑身份误；三菱百货恐三越；家纹与羽饰概念翻译异常；不把所有浮世绘概括为艺伎题材。"
+      ]
+    },
+    {
+      "span": [
+        344,
+        373
+      ],
+      "kind": "body_and_caption",
+      "summary": "中国手工生产贸易网络与通商口岸、洋务制造翻译教育、铁路和南洋劝业会构成选择性工业化；帝国政策和民间消费的作者判断需与史实分开。",
+      "candidates": [
+        "self-strengthening-movement",
+        "jiangnan-arsenal",
+        "fuzhou-arsenal-school",
+        "nanyang-industrial-exposition-1910"
+      ],
+      "uncertainty": [
+        "清始1664错误；362宽泛武器生产疑非军用误译；首届世博会不是当代国际展览分类；政权转换时间简化。"
+      ]
+    },
+    {
+      "span": [
+        374,
+        402
+      ],
+      "kind": "body_and_caption",
+      "summary": "上海传教及商业印刷、申报与点石斋画报、吴友如和周幕桥及本地图像广告，促成面向城市消费者的图像媒介；月份牌关联灶君年画但不等同唯一源头。",
+      "candidates": [
+        "shen-bao",
+        "dianshizhai-pictorial",
+        "wu-youru",
+        "zhou-muqiao",
+        "yuefenpai"
+      ],
+      "uncertainty": [
+        "平版立即取代木版过度概括；媒体第一优先权及归属需核；389影响为作者推断。"
+      ]
+    },
+    {
+      "span": [
+        403,
+        412
+      ],
+      "kind": "body_and_caption",
+      "summary": "香港外销工艺与制造业、工业展及关伟农中西绘画和多种印刷影响，连接包装标签和月份牌职业。",
+      "candidates": [
+        "kwan-wai-nung",
+        "hong-kong-industrial-art-exhibition-1906"
+      ],
+      "uncertainty": [
+        "首幅五色石印等优先权待核。"
+      ]
+    },
+    {
+      "span": [
+        413,
+        443
+      ],
+      "kind": "body_and_caption",
+      "summary": "奥斯曼和埃及现代化依赖进口设备、技术、铁路电信，水烟器等本地工艺与Singer销售并行；地毯出口的分包、机器纱、染料及低薪女性劳动改变手工真实性；国际东方主义展示与国内展览目标相反。",
+      "candidates": [
+        "nargile",
+        "oriental-carpet-manufacturers",
+        "ottoman-exhibition-1863",
+        "orientalist-exhibition-display"
+      ],
+      "uncertainty": [
+        "1808—39苏丹姓名穆罕默德二世疑Mahmud II，423混电报电话；436公司1897成立年待核。"
+      ]
+    },
+    {
+      "span": [
+        444,
+        492
+      ],
+      "kind": "body_and_caption",
+      "summary": "Description de lEgypte、Bulaq印刷、Tahtawi翻译与Yaqub Sanu讽刺杂志推动印刷领域；奥斯曼文字改革、妇女画报本地商品与书法铭文延续显示传统和新媒介共存。",
+      "candidates": [
+        "description-de-legypte",
+        "bulaq-press",
+        "rifaa-al-tahtawi",
+        "yaqub-sanu",
+        "abou-naddara",
+        "hanimlara-mahsus-gazete",
+        "levha"
+      ],
+      "uncertainty": [
+        "462—487阿拉伯样页OCR重复且中外文拼接，不能作准确原文；460接487末尾波斯语。"
+      ]
+    },
+    {
+      "span": [
+        493,
+        503
+      ],
+      "kind": "body_and_caption",
+      "summary": "波斯Amir Kabir学校、Sani-al-Molk及Mosaver-al-Molk石印肖像，把教育、政府新闻与书籍图像联系起来；文献综述与正文在503混入。",
+      "candidates": [
+        "amir-kabir",
+        "dar-al-fonoun",
+        "sani-al-molk"
+      ],
+      "uncertainty": [
+        "497积极作用接503用后正文；Qajar终止年待核；503书目与正文严格分开。"
+      ]
+    },
+    {
+      "span": [
+        504,
+        610
+      ],
+      "kind": "bibliography",
+      "summary": "分地区研究综述和参考书目对初步工业化定义保留争议，为后续事实核查导航。",
+      "candidates": [],
+      "uncertainty": [
+        "566出版年1884异常；书目数量不作独立证据数。"
+      ],
+      "no_candidate_reason": "仅作后续检索导航，未阅读书目原著。"
+    }
+  ],
+  "image_review": {
+    "method": "图注、样页及正文全部阅读；图像独立视觉审查待进行。"
+  },
+  "acceptance_boundary": "610行已完整读取，不含外部史实验证或正式写回。"
+}

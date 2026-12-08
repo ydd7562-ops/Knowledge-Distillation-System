@@ -1,0 +1,17 @@
+{
+  "1": {
+    "candidate_id": "DH20261204-Q-C03-B13",
+    "findings": [
+      "Stokstad条目在New York处截断；综述中Hopper书名与Alison Burford姓名粘连。"
+    ],
+    "refs": [
+      {
+        "source_file": "02-sources/2026-unknown-world-design-history-ch03-ch19/第3章 古典时期和早期拜占庭.md",
+        "line_start": 140,
+        "line_end": 182,
+        "block_id": "DH-C03-B13"
+      }
+    ],
+    "origin_ref": "03-processing/2026-unknown-world-design-history-ch03-ch19/source-map.jsonl#DH-C03-B13"
+  }
+}

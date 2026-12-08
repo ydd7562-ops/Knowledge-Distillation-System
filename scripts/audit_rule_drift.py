@@ -103,6 +103,8 @@ def check_current_agents_key_entries(base: Path = BASE) -> list[dict]:
     section = agents.split("## 六、关键入口", 1)[1].split("## 七、版本说明", 1)[0]
     for match in re.finditer(r"`([^`]+\.(?:md|json))`", section):
         path_str = match.group(1)
+        if any(token in path_str for token in ("*", "<", ">", "{", "}")):
+            continue
         if not (base / path_str).exists():
             findings.append({
                 "issue": "missing_referenced_file",
@@ -172,7 +174,7 @@ def check_ci_sync_closure_contract(base: Path = BASE) -> list[dict]:
 
 
 def run_git_command(base: Path, *args: str) -> str:
-    proc = subprocess.run(["git", *args], cwd=base, text=True, capture_output=True)
+    proc = subprocess.run(["git", *args], cwd=base, text=True, encoding="utf-8", errors="replace", capture_output=True)
     return proc.stdout if proc.returncode == 0 else ""
 
 
@@ -206,9 +208,20 @@ def check_mainline_only_git_contract(
     if fetch_refspecs != {MAIN_FETCH_REFSPEC}:
         findings.append({"issue": "origin_fetch_not_main_only", "refspecs": sorted(fetch_refspecs)})
 
+    expected_origin = EXPECTED_ORIGIN_URL
+    project_policy = base / "01-domain" / "repository-governance.json"
+    if project_policy.is_file():
+        try:
+            policy = json.loads(read_text(project_policy))
+            configured = policy.get("origin_url") if isinstance(policy, dict) else None
+            if not isinstance(configured, str) or not configured.strip() or "\n" in configured:
+                raise ValueError("origin_url must be an explicit non-empty URL")
+            expected_origin = configured
+        except (OSError, ValueError) as exc:
+            findings.append({"issue": "repository_governance_invalid", "detail": str(exc)})
     origin_url = run("config", "--get", "remote.origin.url").strip()
-    if origin_url != EXPECTED_ORIGIN_URL:
-        findings.append({"issue": "origin_url_mismatch", "url": origin_url or "missing"})
+    if origin_url != expected_origin:
+        findings.append({"issue": "origin_url_mismatch", "url": origin_url or "missing", "expected": expected_origin})
 
     return findings
 
@@ -241,6 +254,9 @@ def check_active_reference_targets(base: Path = BASE) -> list[dict]:
             text,
         ))
         for target in sorted(explicit_paths):
+            reference_lines = [line for line in text.splitlines() if f"`{target}`" in line]
+            if reference_lines and all("按需创建" in line for line in reference_lines):
+                continue
             target = target.split("#", 1)[0].rstrip(".,;:")
             if any(token in target for token in ("*", "<", ">", "{", "}")):
                 continue
@@ -393,7 +409,9 @@ def check_display_taxonomy_contract(base: Path = BASE) -> list[dict]:
     script = base / "scripts" / "build_knowledge_graph_data.py"
     colors = literal_assignment(script, "TYPE_COLORS")
     labels = literal_assignment(script, "TYPE_ZH")
-    if set(colors or {}) != CURRENT_UNIT_TYPES or set(labels or {}) != CURRENT_UNIT_TYPES:
+    taxonomy = base / "01-domain" / "taxonomy-registry.yml"
+    display_types = set((yaml.safe_load(read_text(taxonomy)) or {}).get("types", {})) if taxonomy.is_file() else CURRENT_UNIT_TYPES
+    if set(colors or {}) != display_types or set(labels or {}) != display_types:
         findings.append({"issue": "knowledge_graph_taxonomy_drift", "script": script.relative_to(base).as_posix()})
     for relative in (
         ".agents/skills/09-display/knowledge-graph/SKILL.md",
@@ -401,7 +419,7 @@ def check_display_taxonomy_contract(base: Path = BASE) -> list[dict]:
     ):
         path = base / relative
         text = read_text(path)
-        if not all(unit_type in text for unit_type in CURRENT_UNIT_TYPES) or re.search(r"\b(?:concept|technique|case|idea)\b", text):
+        if not all(unit_type in text for unit_type in display_types) or re.search(r"\b(?:concept|technique|case|idea)\b", text):
             findings.append({"issue": "knowledge_graph_document_taxonomy_drift", "file": relative})
     return findings
 

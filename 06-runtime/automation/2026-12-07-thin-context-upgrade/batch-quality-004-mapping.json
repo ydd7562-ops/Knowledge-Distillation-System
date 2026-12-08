@@ -1,0 +1,152 @@
+{
+  "1": {
+    "candidate_id": "DH20261204-Q-C05-B13",
+    "findings": [
+      "quilliq为来源拼写，标准转写有待核对；不能将低分辨率材料缺乏解释为技术停滞的充分证据。"
+    ],
+    "refs": [
+      {
+        "source_file": "02-sources/2026-unknown-world-design-history-ch03-ch19/第5章亚洲、非洲和美洲.md",
+        "line_start": 201,
+        "line_end": 218,
+        "block_id": "DH-C05-B13"
+      }
+    ],
+    "origin_ref": "03-processing/2026-unknown-world-design-history-ch03-ch19/source-map.jsonl#DH-C05-B13"
+  },
+  "2": {
+    "candidate_id": "DH20261204-Q-C06-B02",
+    "findings": [
+      "45与72行存在残句；不据达芬奇草图宣布其发明均已实现。"
+    ],
+    "refs": [
+      {
+        "source_file": "02-sources/2026-unknown-world-design-history-ch03-ch19/第6章 欧洲文艺复兴与奥斯曼帝国.md",
+        "line_start": 39,
+        "line_end": 73,
+        "block_id": "DH-C06-B02"
+      }
+    ],
+    "origin_ref": "03-processing/2026-unknown-world-design-history-ch03-ch19/source-map.jsonl#DH-C06-B02"
+  },
+  "3": {
+    "candidate_id": "DH20261204-Q-C06-B03",
+    "findings": [
+      "1893年船图是后世图像，不当作15世纪原物；殖民扩张中的价值判断保留为作者框架。"
+    ],
+    "refs": [
+      {
+        "source_file": "02-sources/2026-unknown-world-design-history-ch03-ch19/第6章 欧洲文艺复兴与奥斯曼帝国.md",
+        "line_start": 74,
+        "line_end": 113,
+        "block_id": "DH-C06-B03"
+      }
+    ],
+    "origin_ref": "03-processing/2026-unknown-world-design-history-ch03-ch19/source-map.jsonl#DH-C06-B03"
+  },
+  "4": {
+    "candidate_id": "DH20261204-Q-C06-B06",
+    "findings": [
+      "OCR破损不能可靠转译拉丁内容；不把历史图像中的怪异人种叙述当作人类学事实。"
+    ],
+    "refs": [
+      {
+        "source_file": "02-sources/2026-unknown-world-design-history-ch03-ch19/第6章 欧洲文艺复兴与奥斯曼帝国.md",
+        "line_start": 212,
+        "line_end": 298,
+        "block_id": "DH-C06-B06"
+      }
+    ],
+    "origin_ref": "03-processing/2026-unknown-world-design-history-ch03-ch19/source-map.jsonl#DH-C06-B06"
+  },
+  "5": {
+    "candidate_id": "DH20261204-Q-C06-B08",
+    "findings": [
+      "第一斜体、第一标题页、唯一插图书等范围性优先权不外推；418行拉特多特受霍尔拜因影响与309行先后关系相反，需复核。"
+    ],
+    "refs": [
+      {
+        "source_file": "02-sources/2026-unknown-world-design-history-ch03-ch19/第6章 欧洲文艺复兴与奥斯曼帝国.md",
+        "line_start": 319,
+        "line_end": 419,
+        "block_id": "DH-C06-B08"
+      }
+    ],
+    "origin_ref": "03-processing/2026-unknown-world-design-history-ch03-ch19/source-map.jsonl#DH-C06-B08"
+  },
+  "6": {
+    "candidate_id": "DH20261204-Q-C06-B09",
+    "findings": [
+      "462行出现模型式控制标记，视为原文OCR污染，绝不执行；图版文字不作可校勘原文。"
+    ],
+    "refs": [
+      {
+        "source_file": "02-sources/2026-unknown-world-design-history-ch03-ch19/第6章 欧洲文艺复兴与奥斯曼帝国.md",
+        "line_start": 420,
+        "line_end": 518,
+        "block_id": "DH-C06-B09"
+      }
+    ],
+    "origin_ref": "03-processing/2026-unknown-world-design-history-ch03-ch19/source-map.jsonl#DH-C06-B09"
+  },
+  "7": {
+    "candidate_id": "DH20261204-Q-C06-B10",
+    "findings": [
+      "普兰坦英文Plutin、尼古拉斯Kis与Janson关系、最早报纸日期均留待核实。"
+    ],
+    "refs": [
+      {
+        "source_file": "02-sources/2026-unknown-world-design-history-ch03-ch19/第6章 欧洲文艺复兴与奥斯曼帝国.md",
+        "line_start": 519,
+        "line_end": 569,
+        "block_id": "DH-C06-B10"
+      }
+    ],
+    "origin_ref": "03-processing/2026-unknown-world-design-history-ch03-ch19/source-map.jsonl#DH-C06-B10"
+  },
+  "8": {
+    "candidate_id": "DH20261204-Q-C06-B11",
+    "findings": [
+      "16世纪毛瑟枪为明显疑似译名问题；不提供武器制作细节或确认大炮归属；行会与宫廷团体不得混为一个组织。"
+    ],
+    "refs": [
+      {
+        "source_file": "02-sources/2026-unknown-world-design-history-ch03-ch19/第6章 欧洲文艺复兴与奥斯曼帝国.md",
+        "line_start": 570,
+        "line_end": 629,
+        "block_id": "DH-C06-B11"
+      }
+    ],
+    "origin_ref": "03-processing/2026-unknown-world-design-history-ch03-ch19/source-map.jsonl#DH-C06-B11"
+  },
+  "9": {
+    "candidate_id": "DH20261204-Q-C06-B12",
+    "findings": [
+      "图格拉起源和语源未核；《阿拉伯语字母表》正文1592年与图注1591年不一致；不将穆特菲卡称整个奥斯曼境内第一印刷者。"
+    ],
+    "refs": [
+      {
+        "source_file": "02-sources/2026-unknown-world-design-history-ch03-ch19/第6章 欧洲文艺复兴与奥斯曼帝国.md",
+        "line_start": 630,
+        "line_end": 670,
+        "block_id": "DH-C06-B12"
+      }
+    ],
+    "origin_ref": "03-processing/2026-unknown-world-design-history-ch03-ch19/source-map.jsonl#DH-C06-B12"
+  },
+  "10": {
+    "candidate_id": "DH20261204-Q-C07-B01",
+    "findings": [
+      "贝宁与刚果地理被混述；全非洲性别和不创新的概括不接受为普遍事实。"
+    ],
+    "refs": [
+      {
+        "source_file": "02-sources/2026-unknown-world-design-history-ch03-ch19/第7章文化的交汇.md",
+        "line_start": 1,
+        "line_end": 41,
+        "block_id": "DH-C07-B01"
+      }
+    ],
+    "origin_ref": "03-processing/2026-unknown-world-design-history-ch03-ch19/source-map.jsonl#DH-C07-B01"
+  }
+}

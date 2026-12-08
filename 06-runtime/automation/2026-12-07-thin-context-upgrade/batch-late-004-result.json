@@ -1,0 +1,17 @@
+{
+  "small_batches": 13,
+  "covered_items": 39,
+  "counts": {
+    "approved": 36,
+    "deferred": 3
+  },
+  "template_plans": 36,
+  "input_bytes_min": 1739,
+  "input_bytes_max": 1911,
+  "total_semantic_input_bytes": 23401,
+  "additional_semantic_input_bytes": 0,
+  "all_small_batches_within_3KB": true,
+  "title_hash_issues": [],
+  "KU_writes": 0,
+  "next": "此前未审的晚期候选；按当前candidate.source_ref定向复读，不回读全章或全账本"
+}

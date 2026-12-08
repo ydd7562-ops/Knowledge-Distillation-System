@@ -1,0 +1,187 @@
+{
+  "batch": 4,
+  "processed": 47,
+  "created": 35,
+  "deferred": 12,
+  "duplicate_hits": 0,
+  "merged": 0,
+  "applied": [
+    {
+      "candidate_id": "DH20261204-U-parole-in-liberta",
+      "path": "F:\\知识蒸馏系统\\my-agent\\04-knowledge\\units\\terms\\parole-in-liberta.md",
+      "sha256": "8de5b9df944fc516c7360a060b876a480566391394ae1e5b085c30e4c34e4ff6"
+    },
+    {
+      "candidate_id": "DH20261204-U-alexei-kruchenykh",
+      "path": "F:\\知识蒸馏系统\\my-agent\\04-knowledge\\units\\persons\\alexei-kruchenykh.md",
+      "sha256": "aa25a92a648ea795673417d87a392b7cf38f239a641dd6ca022565b712e331e9"
+    },
+    {
+      "candidate_id": "DH20261204-U-natalia-goncharova",
+      "path": "F:\\知识蒸馏系统\\my-agent\\04-knowledge\\units\\persons\\natalia-goncharova.md",
+      "sha256": "42f1dde02077563d31dfbb22894adc239ab5c4240cb64fdb60489f6a1cb62a05"
+    },
+    {
+      "candidate_id": "DH20261204-U-olga-rozanova",
+      "path": "F:\\知识蒸馏系统\\my-agent\\04-knowledge\\units\\persons\\olga-rozanova.md",
+      "sha256": "43514bb17a4a33302d957883147c720a2dd6508906b155406ff7cc225eaef976"
+    },
+    {
+      "candidate_id": "DH20261204-U-tango-with-cows",
+      "path": "F:\\知识蒸馏系统\\my-agent\\04-knowledge\\units\\publications\\tango-with-cows.md",
+      "sha256": "63664d22c9be446625c21183d23aed42234fc995ee339d439cf08f9e5ee57b12"
+    },
+    {
+      "candidate_id": "DH20261204-U-universal-war",
+      "path": "F:\\知识蒸馏系统\\my-agent\\04-knowledge\\units\\publications\\universal-war.md",
+      "sha256": "838d6fe5e3b5bf3920703094310779a946d54dc59bc69320c8c49894904979d7"
+    },
+    {
+      "candidate_id": "DH20261204-U-vasily-kamensky",
+      "path": "F:\\知识蒸馏系统\\my-agent\\04-knowledge\\units\\persons\\vasily-kamensky.md",
+      "sha256": "1e5a2ed9d5a8a22834257829b41a3c7317a4141af751b1c1d04ef3e0d0894775"
+    },
+    {
+      "candidate_id": "DH20261204-U-velimir-khlebnikov",
+      "path": "F:\\知识蒸馏系统\\my-agent\\04-knowledge\\units\\persons\\velimir-khlebnikov.md",
+      "sha256": "eb594dac371c26d83012d898142421e68a10b826a815ca3f3a47dc03b489ab2e"
+    },
+    {
+      "candidate_id": "DH20261204-U-zaum",
+      "path": "F:\\知识蒸馏系统\\my-agent\\04-knowledge\\units\\terms\\zaum.md",
+      "sha256": "22e7dc7599d221e7149f777b148a7d372b35f4d23e3999363fdedf17f1ce84ef"
+    },
+    {
+      "candidate_id": "DH20261204-U-blast-magazine",
+      "path": "F:\\知识蒸馏系统\\my-agent\\04-knowledge\\units\\publications\\blast-magazine.md",
+      "sha256": "b7143caa3dfb78d52cc0a94aa1a3ceb0cf1200ea91565312a72e2d96061b7b15"
+    },
+    {
+      "candidate_id": "DH20261204-U-ezra-pound",
+      "path": "F:\\知识蒸馏系统\\my-agent\\04-knowledge\\units\\persons\\ezra-pound.md",
+      "sha256": "13091d81db3b37f238121daa0debb038734022b8f6660f9f9309acc9a22cf8f5"
+    },
+    {
+      "candidate_id": "DH20261204-U-vorticism",
+      "path": "F:\\知识蒸馏系统\\my-agent\\04-knowledge\\units\\terms\\vorticism.md",
+      "sha256": "3a5d616791bfce2113dde4cd1122b8df2be788202b75e82ad744c5d2c32ddd22"
+    },
+    {
+      "candidate_id": "DH20261204-U-wyndham-lewis",
+      "path": "F:\\知识蒸馏系统\\my-agent\\04-knowledge\\units\\persons\\wyndham-lewis.md",
+      "sha256": "8e6c3241443b69694fa4dbb21572d069e051bb8deff46a4b8af310757334a0fb"
+    },
+    {
+      "candidate_id": "DH20261204-U-cabaret-voltaire",
+      "path": "F:\\知识蒸馏系统\\my-agent\\04-knowledge\\units\\institutions\\cabaret-voltaire.md",
+      "sha256": "96471c5cbc2431c1f3b9cb1fdad554591c95cac14a1963bda31cb1a48e1c3e8d"
+    },
+    {
+      "candidate_id": "DH20261204-U-dada",
+      "path": "F:\\知识蒸馏系统\\my-agent\\04-knowledge\\units\\terms\\dada.md",
+      "sha256": "581cf122a4ab57b42586df0fb9ef547aa9338074051cac47ee970017911efa24"
+    },
+    {
+      "candidate_id": "DH20261204-U-emmy-hennings",
+      "path": "F:\\知识蒸馏系统\\my-agent\\04-knowledge\\units\\persons\\emmy-hennings.md",
+      "sha256": "4b10d8b25d0940a583383cfb7ef8aad385a9020d47fa1872da74bb9495855067"
+    },
+    {
+      "candidate_id": "DH20261204-U-hugo-ball",
+      "path": "F:\\知识蒸馏系统\\my-agent\\04-knowledge\\units\\persons\\hugo-ball.md",
+      "sha256": "28ace3eaede7e570f555004dfe06ffb7b53389153f4fa668b688fc8ade353b0e"
+    },
+    {
+      "candidate_id": "DH20261204-U-la-premiere-aventure-celeste",
+      "path": "F:\\知识蒸馏系统\\my-agent\\04-knowledge\\units\\publications\\la-premiere-aventure-celeste.md",
+      "sha256": "7d605c818280ced1c6983e144edc4b3e76c6a2789bcf9b13489d149627b293d3"
+    },
+    {
+      "candidate_id": "DH20261204-U-marcel-janco",
+      "path": "F:\\知识蒸馏系统\\my-agent\\04-knowledge\\units\\persons\\marcel-janco.md",
+      "sha256": "23b3adeb41921e5e8505feebe8e2864864f2e9722ef5d29b86ad91e3eee172e4"
+    },
+    {
+      "candidate_id": "DH20261204-U-tristan-tzara",
+      "path": "F:\\知识蒸馏系统\\my-agent\\04-knowledge\\units\\persons\\tristan-tzara.md",
+      "sha256": "55df24aeae2e7e1d87f9fb7b19bb497b0b1f20cee4bab688fba2537fd0459cda"
+    },
+    {
+      "candidate_id": "DH20261204-U-francis-picabia",
+      "path": "F:\\知识蒸馏系统\\my-agent\\04-knowledge\\units\\persons\\francis-picabia.md",
+      "sha256": "c671e2c928690ea9ada6f0bf768dea595b3c95e0ad74710dc0f69a00d7690cb6"
+    },
+    {
+      "candidate_id": "DH20261204-U-lhooq",
+      "path": "F:\\知识蒸馏系统\\my-agent\\04-knowledge\\units\\works\\lhooq.md",
+      "sha256": "fa3c89bf33ec357c0bd16f1aaba6b660b15019778226b459488f0168e62d2e93"
+    },
+    {
+      "candidate_id": "DH20261204-U-marcel-duchamp",
+      "path": "F:\\知识蒸馏系统\\my-agent\\04-knowledge\\units\\persons\\marcel-duchamp.md",
+      "sha256": "1d22ce091cb6f9cca30f981f83f51d270339335150a8b1265c3daf672c675303"
+    },
+    {
+      "candidate_id": "DH20261204-U-readymade",
+      "path": "F:\\知识蒸馏系统\\my-agent\\04-knowledge\\units\\terms\\readymade.md",
+      "sha256": "f34811bf4c2411e2611569cf4e5d6c60289186b219dccd6ac3fb196ec1946b21"
+    },
+    {
+      "candidate_id": "DH20261204-U-mark-i-tank",
+      "path": "F:\\知识蒸馏系统\\my-agent\\04-knowledge\\units\\works\\mark-i-tank.md",
+      "sha256": "07ff711c52b75c0063e8e4d2161a5885a9d1fe5e0365dfc1b310dce656a23964"
+    },
+    {
+      "candidate_id": "DH20261204-U-barnes-wallis",
+      "path": "F:\\知识蒸馏系统\\my-agent\\04-knowledge\\units\\persons\\barnes-wallis.md",
+      "sha256": "07ac373f37de2ba4ce2799a22d9cb21f6a0d6d687612b7c35a9247d470d8500f"
+    },
+    {
+      "candidate_id": "DH20261204-U-breguet-14",
+      "path": "F:\\知识蒸馏系统\\my-agent\\04-knowledge\\units\\works\\breguet-14.md",
+      "sha256": "c2696ebbfbd7da07780ab66a86e9db30c0d35962d2ca531b171baf52a23a3724"
+    },
+    {
+      "candidate_id": "DH20261204-U-de-havilland-dh4",
+      "path": "F:\\知识蒸馏系统\\my-agent\\04-knowledge\\units\\works\\de-havilland-dh4.md",
+      "sha256": "2f8659450332d45dd57d954992247f136ec0ce9efa06143f8010097949d71d83"
+    },
+    {
+      "candidate_id": "DH20261204-U-r80-airship",
+      "path": "F:\\知识蒸馏系统\\my-agent\\04-knowledge\\units\\works\\r80-airship.md",
+      "sha256": "b6c1796e7303ef8ef169df2b4c0c8c3c4f12dc6209f0b7ae1f16e6e092551c60"
+    },
+    {
+      "candidate_id": "DH20261204-U-alfred-leete",
+      "path": "F:\\知识蒸馏系统\\my-agent\\04-knowledge\\units\\persons\\alfred-leete.md",
+      "sha256": "c7c2c90ab11e3e7e2c41eb053434dd85c87da6cd85e737333e824a420bd60677"
+    },
+    {
+      "candidate_id": "DH20261204-U-charles-masterman",
+      "path": "F:\\知识蒸馏系统\\my-agent\\04-knowledge\\units\\persons\\charles-masterman.md",
+      "sha256": "751718b88b555fd1b783fe668665dd30e7f7b9d6b8adb40e05ca93d36a797a9c"
+    },
+    {
+      "candidate_id": "DH20261204-U-committee-on-public-information",
+      "path": "F:\\知识蒸馏系统\\my-agent\\04-knowledge\\units\\institutions\\committee-on-public-information.md",
+      "sha256": "14c9ffa71fe2ee81f807da902b0713cf47a56261715893cd111c711583ff3318"
+    },
+    {
+      "candidate_id": "DH20261204-U-division-of-pictorial-publicity",
+      "path": "F:\\知识蒸馏系统\\my-agent\\04-knowledge\\units\\institutions\\division-of-pictorial-publicity.md",
+      "sha256": "17012dec5d243a92e39f54705f43dda0ed1ee4a2db1af2b97fc76f49b8531dea"
+    },
+    {
+      "candidate_id": "DH20261204-U-george-creel",
+      "path": "F:\\知识蒸馏系统\\my-agent\\04-knowledge\\units\\persons\\george-creel.md",
+      "sha256": "f492af37af732fc134b096bc64a87bf0492bd0eeae6e78a3e334b978f5e4f02d"
+    },
+    {
+      "candidate_id": "DH20261204-U-savile-lumley",
+      "path": "F:\\知识蒸馏系统\\my-agent\\04-knowledge\\units\\persons\\savile-lumley.md",
+      "sha256": "f84e21f6245a30b68b314c0e7eb54d8be1ab6df2fa233fdb29508e48f8012162"
+    }
+  ],
+  "transitions": 82,
+  "status": "applied_verified"
+}

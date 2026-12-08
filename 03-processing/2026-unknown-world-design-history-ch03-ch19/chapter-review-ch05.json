@@ -1,0 +1,21 @@
+{
+ "chapter":5,"reviewer":"agent:codex","source_file":"02-sources/2026-unknown-world-design-history-ch03-ch19/第5章亚洲、非洲和美洲.md","read_lines":[1,269],
+ "blocks":[
+  {"span":[1,18],"kind":"introduction","summary":"跨亚洲、非洲与美洲比较制作、贸易和书写发展，导言提出中国模块生产、印度工艺、非洲冶铁、美洲陶器及北极适应。","uncertainty":["导言称只有中国用文字记载手工技术，以及地区落后、种姓导致停滞等概括有明显范围问题，不作为已证实事实。"],"no_candidate_reason":"作为全章比较框架保留，具体对象在后续段落召回。"},
+  {"span":[19,32],"kind":"body_and_caption","summary":"兵马俑采用有限基本部件、工人小组与手工细部形成差异，正文明确不是现代装配线；汉代漆器以漆匠、金工、画工和抛光分工，陶瓷由白陶白瓷发展到薄胎和青花贸易。","uncertainty":["第27行将前206年称秦朝，年代叙述混乱；早期模块生产日期只保留来源陈述。"],"candidates":["terracotta-army","modular-terracotta-production","han-lacquer-workshop","blue-and-white-porcelain"]},
+  {"span":[33,46],"kind":"body_and_caption","summary":"中式帆船以船形及帆的调整适应航海；胸带马具和水轮动力体现跨地域技术问题。五代十国后宋代商贸发展，南北宋迁都背景、商人伙伴和股份经营、行会和全国市场构成工艺生产环境。","continuity":"第37与41行跨图合读五代十国段落。","uncertainty":["junk被译舢板不准确；水轮应用的前1世纪和3—5世纪叙述有内在张力。"],"candidates":["chinese-junk","horse-collar","song-commercial-production"]},
+  {"span":[47,68],"kind":"body_and_caption","summary":"宋窑按釉色、器物和消费群体区分，定窑叠置窑具提高烧制量，磁州瓷枕是实例；农业工具、钢铁、火药文献《武经总要》和海军明轮船说明生产和军事需求。","uncertainty":["建窑被列青瓷、青白瓷颜色等分类可能误译；不由军事器物清单生成武器制造规程。"],"candidates":["ding-ware","cizhou-ceramic-pillow","wujing-zongyao","paddle-wheel-ship"]},
+  {"span":[69,80],"kind":"body_and_caption","summary":"造纸通过纤维浸泡打浆、筛取和干燥形成书写载体，正文将105年与蔡伦相联系；木板刻制与着墨印刷用于868年《金刚经》和日历。","continuity":"第73行日与第79行历合读，剥离图5.04及版权。","uncertainty":["最古老书籍、纸的唯一发明人等优先权表述不提升为外部确认结论。"],"candidates":["papermaking","woodblock-printing","diamond-sutra-868"]},
+  {"span":[81,93],"kind":"body_argument","summary":"张旭、怀素的草书与印刷并存；沈括《梦溪笔谈》记述毕昇泥活字，王祯木活字与旋转字盘组织选字，黄庭坚书法联系自我表达和政治处境。","continuity":"第87—88行跨图注合读选字过程，第90与92行合读南方。","uncertainty":["王祯生年及毕昇具体发明年需核；《古诗四帖》归属仅据传。"],"candidates":["bi-sheng","movable-type-printing","mengxi-bitan","wang-zhen-typecase","huang-tingjian"]},
+  {"span":[94,111],"kind":"body_and_caption","summary":"日本通过朝鲜及移民工匠吸收中国工艺，奈良平安宫廷、木塔经卷、秘传师徒制与刀剑工艺构成生产环境；武士与镰仓幕府改变赞助和政治结构。1887年尾形月耕版画表现传说锻刀，不能当作平安生产现场图。","uncertainty":["孝谦与Shotuku拼写不一致；图5.05旋转字盘图片在排版上靠近日本节，但主题仍属王祯。"],"candidates":["hyakumanto-dharani","japanese-sword-craft"]},
+  {"span":[112,121],"kind":"body_argument","summary":"平假名、片假名由汉字书写发展，男女手的社会用法与混合文字系统并存；《源氏物语》《枕草子》经历手抄和后世雕版传播，小野道风、藤原佐理和藤原行成作为三迹体现和样书法。","candidates":["hiragana","katakana","ono-no-michikaze","tale-of-genji"]},
+  {"span":[122,139],"kind":"body_argument","summary":"印度工艺联系种姓、宫廷寺庙、棉纺贸易和行会，笈多至朱罗及德里苏丹国为背景；维什瓦卡玛包括金、铜、铁、木、石五类工匠，寺庙和城市订单促进专业分工，钢刃产品参与跨区贸易。","uncertainty":["不将种姓与生产缓慢建立单因果；大马士革钢与印度钢的类别关系需复核。"],"candidates":["vishwakarma-crafts","damascus-steel","indian-cotton-textiles"]},
+  {"span":[140,146],"kind":"body_and_caption","summary":"婆罗米、佉卢、笈多及天城文字按传播和字形关系描述，阿育王柱铭展示统治权力的文字表达，天城文字以顶部连贯横线组织词形。","uncertainty":["正文第140行公元前3世纪阿育王与4世纪硬币互相矛盾；将文字与语言混称，起源论不作确定判断。"],"candidates":["brahmi","kharosthi","devanagari","ashokan-pillar-inscriptions"]},
+  {"span":[147,176],"kind":"body_and_caption","summary":"非洲部分包含诺克陶俑和冶铁、伊博乌科渥失蜡青铜、提非纳和吉兹等文字，以及伊斯兰传播、凯鲁万大清真寺、柏柏尔贸易、加纳和加涅姆城市经济、南部班图铁器。","continuity":"第161与163行合读北非传播段落。","uncertainty":["穆罕默德1632年去世是明显年代异常；加涅姆关联前6世纪亚述的陈述需复核；没有机器兴趣等概括不能作为全部非洲社会特征。"],"candidates":["nok-terracotta","igbo-ukwu","lost-wax-casting","tifinagh","great-mosque-of-kairouan"]},
+  {"span":[177,200],"kind":"body_and_caption","summary":"萨巴特克瓮形随葬器联系祖先解释与早期文字；特奥蒂瓦坎以多作坊及陶模应对城市需求；莫希模制肖像器和马镫壶嘴、玛雅花瓶文字和宫廷图景展示批量成形与叙事装饰的不同组合。","uncertainty":["瓮棺译名、海豹雕像等措辞可能误译；祖先而非神是学者解释，非确定身份。"],"candidates":["teotihuacan-pottery-moulding","moche-portrait-vessel","maya-polychrome-vase","zapotec-funerary-urn"]},
+  {"span":[201,218],"kind":"interleaved_body_and_bibliography","summary":"北美林地时期与北极多塞特、图勒文化以贸易、狩猎和寒地器具为线索，冰屋、鱼叉、皂石油灯和犬拉雪橇体现环境适应。此段与文献综述交错：Ledderose论模块生产，中国工艺、印刷、日本、印度、非洲和美洲研究书目各有说明。","continuity":"第205行图勒与第213行proto-Inuits合读；第211行Christensen题名接第215行，Perani与Smith题名接第217行。","uncertainty":["quilliq为来源拼写，标准转写有待核对；不能将低分辨率材料缺乏解释为技术停滞的充分证据。"],"candidates":["igloo","qulliq","thule-culture"]},
+  {"span":[219,269],"kind":"bibliography","summary":"按综合、中国、日本、印度、非洲、拉丁美洲和网络资料列书目；Kornicki书名跨行。Christensen、Met宋代页面及印度字体史网页注明2011年访问。","uncertainty":["Met链接重复粘连，不能视作两个独立证据。"],"no_candidate_reason":"书目作为导航与来源背景保存；未读被引原作，不生成独立来源已验证记录或额外出版物卡。"}
+ ],
+ "image_review":{"method":"图注已全部阅读；当前未对12图作独立视觉判读。","boundary":"仅生成文字支持的候选，不写入额外视觉特征或以图像确认年代、身份、制作方法。"},
+ "acceptance_boundary":"全部269行已阅读，包括错排到参考文献内的北极正文及跨页书目；图像视觉判读待后续。未作外部验证和正式写回。"
+}

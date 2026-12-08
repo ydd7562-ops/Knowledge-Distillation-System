@@ -4,16 +4,16 @@
 
 ## 一、当前领域状态
 
-**已填写领域范围声明，但层级仍未实例化**。本框架不预设学科；`domain-profile.md` 只声明研究范围与核心问题，不等于建立了层级。正式 Dimension / Theme / Domain 仍须经发现层语义审查与 `build-hierarchy` / `evolve-hierarchy` 建立。
+**已填写设计史领域声明并建立 pilot 层级**。本框架不预设学科；`domain-profile.md` 只声明研究范围与核心问题，不等于建立了层级。本次正式物化节点经发现层与层级技能审查；单源pilot不等于成熟，后续演化仍经 `build-hierarchy` / `evolve-hierarchy`。
 
 | 项 | 当前值 |
 |---|---|
 | 领域名称 | 设计史 |
 | `domain_slug` | `design-history` |
 | 核心研究对象 | 人造物的设计、制作与使用，及其在文明史中的演变 |
-| 当前 hierarchy | **未建立正式节点**（仅 3 个 pending Topic 候选，`apply_permitted: false`） |
-| 基础类型覆盖 | 8/8（类型已定义，尚无数据） |
-| Level 2 维度 | 未定义（本轮已审查，未归纳） |
+| 当前 hierarchy | 已建立v0.2.0试运行层级；实时节点与挂载覆盖见current-health.json |
+| 基础类型覆盖 | 12类已定义，实际数据覆盖以current-health.json为准 |
+| Level 2 维度 | A 城市公共空间设计；B 造物生产与设计组织；C 文字图像与视觉传播（均为pilot） |
 
 ## 二、配置文件
 
@@ -24,6 +24,7 @@
 | `domain-registry.md` | Level 1 Domain：实例、候选与演化边界 |
 | `dimension-registry.md` | Level 2 维度体系：候选、拆分/合并/弃用规则 |
 | `workflow-overrides.md` | 当前领域的对象、候选、层级演化与状态诚实覆盖规则 |
+| `repository-governance.json` | 本项目明确的正式Git远端；单主线契约仍由共享规则约束 |
 | `naming-conventions.md` | 目录、文件、Skill、脚本与知识文件命名规范 |
 
 ## 二之一、实例化状态
@@ -32,8 +33,8 @@
 |---|---|
 | 领域名称 | 设计史（`design-history`） |
 | 领域声明 | 已填写 `domain-profile.md`（范围与核心问题），`default_dimensions` 仍为 `[]` |
-| 层级实例化 | **未实例化**：Dimension / Theme / Domain 均无正式节点；Topic 仅 3 个候选，`apply_permitted: false` |
-| `04-knowledge/structure/` 五层 | 只有 `.gitkeep` 与 README，属合规状态 |
+| 层级实例化 | 已实例化design-history、A/B/C、六Theme及十议题；均保留pilot与来源缺口 |
+| `04-knowledge/structure/` 五层 | 正式节点与历史候选并存；旧20卡不冒充完成挂载 |
 
 ## 三、候选观察队列
 

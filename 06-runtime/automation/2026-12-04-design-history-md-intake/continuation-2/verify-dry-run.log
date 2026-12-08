@@ -1,0 +1,5 @@
+[DRY RUN] evidence=4 planned=4 blocked=0
+  APPLIED: 04-knowledge/units/persons/edward-johnston.md: evidence_status:source_backed->partially_verified, verification_level:<missing>->L3
+  APPLIED: 04-knowledge/units/persons/notomi-kaijiro.md: evidence_status:source_backed->partially_verified, verification_level:<missing>->L3
+  APPLIED: 04-knowledge/units/persons/raja-ravi-varma.md: evidence_status:source_backed->partially_verified, verification_level:<missing>->L3
+  APPLIED: 04-knowledge/units/persons/robert-coupland-harding.md: evidence_status:source_backed->partially_verified, verification_level:<missing>->L3

@@ -1,0 +1,57 @@
+{
+  "batch_id": "resolution-ch03-five",
+  "status": "completed",
+  "current_stage": "verify_apply",
+  "updated_at": "2026-12-07T11:30:12+00:00",
+  "events": [
+    {
+      "at": "2026-12-07T11:30:12+00:00",
+      "event": "stage_started",
+      "stage": "verify_apply"
+    },
+    {
+      "at": "2026-12-07T11:30:12+00:00",
+      "event": "item_processed",
+      "item_id": "DH20261207-RES-E-aeolipile"
+    },
+    {
+      "at": "2026-12-07T11:30:12+00:00",
+      "event": "item_processed",
+      "item_id": "DH20261207-RES-E-portland-vase"
+    },
+    {
+      "at": "2026-12-07T11:30:12+00:00",
+      "event": "item_processed",
+      "item_id": "DH20261207-RES-E-gundestrup-cauldron"
+    },
+    {
+      "at": "2026-12-07T11:30:12+00:00",
+      "event": "item_processed",
+      "item_id": "DH20261207-RES-E-uncial"
+    },
+    {
+      "at": "2026-12-07T11:30:12+00:00",
+      "event": "item_processed",
+      "item_id": "DH20261207-RES-E-capitalis-quadrata"
+    },
+    {
+      "at": "2026-12-07T11:30:12+00:00",
+      "event": "checkpoint",
+      "name": "apply_committed"
+    },
+    {
+      "at": "2026-12-07T11:30:12+00:00",
+      "event": "stage_completed",
+      "stage": "verify_apply"
+    }
+  ],
+  "processed_items": [
+    "DH20261207-RES-E-aeolipile",
+    "DH20261207-RES-E-portland-vase",
+    "DH20261207-RES-E-gundestrup-cauldron",
+    "DH20261207-RES-E-uncial",
+    "DH20261207-RES-E-capitalis-quadrata"
+  ],
+  "failed_items": [],
+  "input_fingerprint": "sha256:718c4a03985c7aece3b0ed9d5d2efa5770d0282fa6ec967a84dc0e9a662aabef"
+}

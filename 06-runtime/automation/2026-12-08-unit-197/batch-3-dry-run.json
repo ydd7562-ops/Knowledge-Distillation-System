@@ -1,0 +1,18 @@
+{
+  "batch": 3,
+  "processed": 50,
+  "creates": 32,
+  "deferred": 18,
+  "duplicate_hits": 0,
+  "plan_sha256": "21546d4098503fabc27c05b0a7769b2e2002a463aeedf47853dd532c99dbd1ed",
+  "diff_sha256": "5f109abd2ccc8084e41db9643654303429dd5dc7074ea80f4e4ae3b001e56d25",
+  "expected_absent": true,
+  "source_hashes": {
+    "F:\\知识蒸馏系统\\my-agent\\02-sources\\2026-unknown-world-design-history-ch03-ch19\\第13章美国.md": "a4368d45357f7dd6e8fd6bf924e7eab1f5f99f07a9762057bc813da54e31cb22",
+    "F:\\知识蒸馏系统\\my-agent\\02-sources\\2026-unknown-world-design-history-ch03-ch19\\第14章 加拿大、澳大利亚和新西兰.md": "01377ae2d3af41406330f91b3ddd8e2d8d68623a0f44dc3909b4d9a7f69f2189",
+    "F:\\知识蒸馏系统\\my-agent\\02-sources\\2026-unknown-world-design-history-ch03-ch19\\第15章其他各个地区的初步工业化.md": "963519a3d44f7068c1f2f911f0a08bd595d82311f8ec88b4a4fa9a6c44a6c286",
+    "F:\\知识蒸馏系统\\my-agent\\02-sources\\2026-unknown-world-design-history-ch03-ch19\\第16章亚非地区及前工业化国家.md": "e2e3718b7de5347d874cb5b87d843c3949994b24b645b167d9212ba51679e89a",
+    "F:\\知识蒸馏系统\\my-agent\\02-sources\\2026-unknown-world-design-history-ch03-ch19\\第17章 欧美现代设计.md": "2b877382d88ecc8b298c86a56c4fd602b9502e8e49b9501db45c86871fe402f3",
+    "F:\\知识蒸馏系统\\my-agent\\02-sources\\2026-unknown-world-design-history-ch03-ch19\\第18章 先锋派的艺术与文学.md": "904d517cf03b07d9ad3cec402137dcf6186df7aa565d3a03e55c26d217fd9281"
+  }
+}

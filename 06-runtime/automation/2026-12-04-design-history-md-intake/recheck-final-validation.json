@@ -1,0 +1,111 @@
+{
+  "status": "completed_with_documented_limits",
+  "checked_at": "2026-12-05T12:32:44.350292+08:00",
+  "original_asset_count": 340,
+  "original_raw_hash_mismatches": [],
+  "processing_validation_issues": {
+    "2026-unknown-world-design-history-ch03-ch19": [],
+    "web-2026-design-history-recheck": []
+  },
+  "original_source_state": {
+    "declared_status": "completed",
+    "effective_status": "completed",
+    "fingerprint_mode": "text_crlf_to_lf_v1",
+    "input_fingerprint": "sha256:837c6af24a927ba4b02e1d1a46be7a69390df53ad5cbeb763aeb5a81f4ecfa7f",
+    "current_input_fingerprint": "sha256:837c6af24a927ba4b02e1d1a46be7a69390df53ad5cbeb763aeb5a81f4ecfa7f",
+    "assets_total": 340,
+    "assets_matching": 340,
+    "issues": []
+  },
+  "cards_source_compared": 36,
+  "source_comparison_corrected_cards": 7,
+  "external_questions_reviewed": 8,
+  "external_question_boundary": "均记录有限范围证据；Sir JJ成立年份缺可读官方正文，其他问题也不等于全部子命题解决。",
+  "verification_writeback_cards": [
+    {
+      "ku_path": "04-knowledge/units/persons/sonia-delaunay.md",
+      "sha256": "sha256:5257c42c6693824c8ccbeb58417e1a53ce7c74206e9c70a9bb334529c0956b55",
+      "evidence_status": "partially_verified",
+      "verification_level": "L3",
+      "source_count": 2
+    },
+    {
+      "ku_path": "04-knowledge/units/works/thonet-chair-14.md",
+      "sha256": "sha256:f25aefd202c7e4c4e13e643ce3176479aaddf7160a5d7c3a397fd9450921f82d",
+      "evidence_status": "partially_verified",
+      "verification_level": "L3",
+      "source_count": 2
+    },
+    {
+      "ku_path": "04-knowledge/units/procedures/gutenberg-printing-system.md",
+      "sha256": "sha256:fd189191c92618740cae6ec9c8d020709c292ab05bf8632c350f350dce686591",
+      "evidence_status": "partially_verified",
+      "verification_level": "L3",
+      "source_count": 2
+    },
+    {
+      "ku_path": "04-knowledge/units/persons/clara-driscoll.md",
+      "sha256": "sha256:5e07a43bb8d3ac5ae878905242ac6345aa0bffb0a482cb72cf8fe3622a3a83b8",
+      "evidence_status": "partially_verified",
+      "verification_level": "L3",
+      "source_count": 2
+    }
+  ],
+  "bibliographic_identity": "probable_original_work_match; Chinese edition unconfirmed",
+  "new_visual_coverage": false,
+  "known_audit_contract_conflicts": 8,
+  "unrelated_preexisting_dataflow_issue": "2026-12-03-pocket-park-reference-checks missing processing directory",
+  "completed_at": "2026-12-05T12:34:00.191580+08:00",
+  "sync_closure": {
+    "exit_code": 0,
+    "steps_passed": 16,
+    "log": "recheck-sync-closure.log",
+    "log_sha256": "sha256:a75dc891bea871b09d5fb193b0e59f00eb630d97396f58591a80afd94ee02a24"
+  },
+  "audit_results": {
+    "frontmatter_malformed": [],
+    "type_mismatches": [],
+    "invalid_enums": {
+      "invalid_confidence": [],
+      "invalid_consensus": []
+    },
+    "verification_semantic_issues": {
+      "l7_high_confidence": [],
+      "source_count_1_high_confidence": [],
+      "confirmed_without_external_or_multisource": [],
+      "body_status_frontmatter_conflict": [],
+      "identity_only_external_overreach": []
+    },
+    "verification_state_conflicts": [],
+    "markdown_link_issues": [],
+    "dataflow_issues": [
+      "2026-12-03-pocket-park-reference-checks: missing processing directory"
+    ],
+    "source_hash": {
+      "total_sources": 362,
+      "source_hash_missing": 0,
+      "source_hash_drift": 0,
+      "declared_source_assets": 362,
+      "metadata_files": 0,
+      "reopened_packages": [],
+      "missing_sample": [],
+      "drift_sample": []
+    },
+    "verification_schema": {
+      "missing_evidence_status": {
+        "count": 0,
+        "files": []
+      },
+      "missing_verification_level_when_not_tentative": {
+        "count": 0,
+        "files": []
+      }
+    }
+  },
+  "candidate_projection": {
+    "new_evidence_candidates": 9,
+    "applied": 4,
+    "deferred": 5,
+    "original_deferred_unchanged": 1076
+  }
+}

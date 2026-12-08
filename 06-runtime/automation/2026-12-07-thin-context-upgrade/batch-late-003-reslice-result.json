@@ -1,0 +1,19 @@
+{
+  "replacement_small_batches": 17,
+  "covered_items": 50,
+  "counts": {
+    "approved": 47,
+    "rejected": 1,
+    "deferred": 2
+  },
+  "template_plans": 47,
+  "input_bytes_min": 1150,
+  "input_bytes_max": 1875,
+  "total_semantic_input_bytes": 29749,
+  "additional_semantic_input_bytes": 0,
+  "all_small_batches_within_3KB": true,
+  "title_format_issues": [],
+  "hash_issues": [],
+  "legacy_overbudget_artifacts": "preserved, not accepted for apply",
+  "KU_writes": 0
+}

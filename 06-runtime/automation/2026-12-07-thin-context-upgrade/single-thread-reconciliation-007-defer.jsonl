@@ -1,0 +1,8 @@
+{"candidate_id": null, "local_id": "1", "verdict": "deferred", "file": "batch-late-005-r01-decisions.jsonl", "line": 1, "mtime_ns": 1796650635477562200, "reason": "两轮内未找到明确ID绑定；第3轮不再尝试", "status": "blocked", "rounds": 2}
+{"candidate_id": null, "local_id": "2", "verdict": "deferred", "file": "batch-late-005-r01-decisions.jsonl", "line": 2, "mtime_ns": 1796650635477562200, "reason": "两轮内未找到明确ID绑定；第3轮不再尝试", "status": "blocked", "rounds": 2}
+{"candidate_id": null, "local_id": "3", "verdict": "deferred", "file": "batch-late-005-r01-decisions.jsonl", "line": 3, "mtime_ns": 1796650635477562200, "reason": "两轮内未找到明确ID绑定；第3轮不再尝试", "status": "blocked", "rounds": 2}
+{"candidate_id": null, "local_id": "1", "verdict": "deferred", "file": "batch-late-005-r02-decisions.jsonl", "line": 1, "mtime_ns": 1796650730081526100, "reason": "两轮内未找到明确ID绑定；第3轮不再尝试", "status": "blocked", "rounds": 2}
+{"candidate_id": null, "local_id": "2", "verdict": "deferred", "file": "batch-late-005-r02-decisions.jsonl", "line": 2, "mtime_ns": 1796650730081526100, "reason": "两轮内未找到明确ID绑定；第3轮不再尝试", "status": "blocked", "rounds": 2}
+{"candidate_id": null, "local_id": "3", "verdict": "approved", "file": "batch-late-005-r02-decisions.jsonl", "line": 3, "mtime_ns": 1796650730081526100, "reason": "两轮内未找到明确ID绑定；第3轮不再尝试", "status": "blocked", "rounds": 2}
+{"candidate_id": null, "local_id": "1", "verdict": "approved", "file": "batch-late-005-r03-decisions.jsonl", "line": 1, "mtime_ns": 1796650815581793800, "reason": "两轮内未找到明确ID绑定；第3轮不再尝试", "status": "blocked", "rounds": 2}
+{"candidate_id": null, "local_id": "2", "verdict": "approved", "file": "batch-late-005-r03-decisions.jsonl", "line": 2, "mtime_ns": 1796650815581793800, "reason": "两轮内未找到明确ID绑定；第3轮不再尝试", "status": "blocked", "rounds": 2}

@@ -1,0 +1,1732 @@
+[
+  {
+    "ref_no": 1,
+    "candidate_id": "2023-wu-urban-pocket-parks-C25",
+    "source_file": "02-sources/2023-wu-urban-pocket-parks/full.md",
+    "line_start": 263,
+    "line_end": 264,
+    "citation_raw": "[1] 刘纪平,曹元晖,王勇,等.利用网络泛地图资源评价15 min生活圈医疗服务可达性:以上海市为例[J].武汉大学 学报·信息科学版,2022,47(12):2054-2063. [ Liu J P, Cao Y H, Wang Y, et al. Evaluating the accessibility of medical services in the 15 Min life circle using Internet panmap resources: A case study in Shanghai[J]. Geomatics and Information Science of Wuhan University, 2022,47 (12):2054-2063. ] DOI:10.13203/j.whugis20220565",
+    "lookup_status": "substantive_primary_evidence",
+    "lookup_attempts": [
+      {
+        "ref_no": 1,
+        "doi_from_original": "10.13203/j.whugis20220565",
+        "status": "lookup_error",
+        "request_url": "https://doi.org/10.13203/j.whugis20220565",
+        "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1032)>"
+      }
+    ],
+    "full_text_read": false,
+    "evidence_scope": "publisher_abstract",
+    "evidence_ref": "02-sources/2026-12-03-pocket-park-reference-checks/ref-01.md",
+    "verified_scope": "利用网络泛地图资源改进Huff 2SFCA，并考虑出行能力和人口昼夜分布；实证对象为上海核酸采样点，不是公园。只能提供可达性方法线索，不能直接证明口袋公园布局成效。",
+    "remaining": "学术全文及具体数据/表图未核验；政策保留历史版本与效力边界。"
+  },
+  {
+    "ref_no": 2,
+    "candidate_id": "2023-wu-urban-pocket-parks-C25",
+    "source_file": "02-sources/2023-wu-urban-pocket-parks/full.md",
+    "line_start": 265,
+    "line_end": 266,
+    "citation_raw": "[2] 张浩鹏.美国NRPA关于口袋公园建设导则解读与启示[J].中国城市林业,2019,17(6):25-29. [ Zhang H P. NRPAguidelines on pocket park in USA: Interpretation and en-lightenment[J]. Journal of Chinese Urban Forestry, 2019,17(6):25-29. ] DOI:10.12169/zgcsly.2019.05.13.0001",
+    "lookup_status": "substantive_primary_evidence",
+    "lookup_attempts": [
+      {
+        "ref_no": 2,
+        "doi_from_original": "10.12169/zgcsly.2019.05.13.0001",
+        "status": "fetched",
+        "request_url": "https://doi.org/10.12169/zgcsly.2019.05.13.0001",
+        "http_status": 200,
+        "final_url": "https://journals.caf.ac.cn//article/doi/10.12169/zgcsly.2019.05.13.0001",
+        "content_type": "text/html;charset=UTF-8",
+        "byte_limit": 1000000,
+        "truncated": false
+      }
+    ],
+    "full_text_read": false,
+    "evidence_scope": "publisher_abstract",
+    "evidence_ref": "02-sources/2026-12-03-pocket-park-reference-checks/ref-02.md",
+    "verified_scope": "张浩鹏2019年的论文解读美国NRPA口袋公园建设导则，可支持导则解读这项研究的存在及其论题；本次未读取NRPA原始PDF，不把转述当作美国机构的独立原文。",
+    "remaining": "学术全文及具体数据/表图未核验；政策保留历史版本与效力边界。"
+  },
+  {
+    "ref_no": 3,
+    "candidate_id": "2023-wu-urban-pocket-parks-C25",
+    "source_file": "02-sources/2023-wu-urban-pocket-parks/full.md",
+    "line_start": 267,
+    "line_end": 268,
+    "citation_raw": "[3] 仇保兴.重建城市微循环——一个即将发生的大趋势[J]. 城市发展研究,2011,18(5):1-13. [ Qiu B X. Rebuilding urban micro- cycle—An emerging grand trend[J]. Urban Development Studies, 2011,18(5):1- 13. ] DOI:10.3969/j. issn.1006-3862.2011.05.001",
+    "lookup_status": "no_substantive_primary_evidence",
+    "lookup_attempts": [
+      {
+        "ref_no": 3,
+        "doi_from_original": "10.3969/j.issn.1006-3862.2011.05.001",
+        "status": "fetched",
+        "request_url": "https://doi.org/10.3969/j.issn.1006-3862.2011.05.001",
+        "http_status": 200,
+        "final_url": "https://d.wanfangdata.com.cn/periodical/CiBQZXJpb2RpY2FsQ0hJU29scjkyMDI2MTAxMjE5NTI0NxIPY3NmenlqMjAxMTA1MDAxGghya3pxb3FpeQ%253D%253D",
+        "content_type": "text/html",
+        "byte_limit": 1000000,
+        "truncated": false
+      }
+    ],
+    "full_text_read": false,
+    "remaining": "仍需原始正文或可核对的原始摘要；HTTP 200、DOI落地页壳和综述转引不计为语义核验。"
+  },
+  {
+    "ref_no": 4,
+    "candidate_id": "2023-wu-urban-pocket-parks-C25",
+    "source_file": "02-sources/2023-wu-urban-pocket-parks/full.md",
+    "line_start": 269,
+    "line_end": 272,
+    "citation_raw": "[4] 中华人民共和国住房和城乡建设部.我国“口袋公园”建 设快速发展[OL].(2022-08-23)[2023-10-06].https://www. mohurd.gov.cn/xinwen/gzdt/202208/20220823\\_767673.h tml. [ Ministry of Housing and Urban- Rural Development of the People's Republic of China. Rapid development of pocket parks in China[OL].(2022- 08- 23) [2023- 10- 06]. https://www.mohurd.gov.cn/xinwen/gzdt/202208/ 20220823\\_767673.html. ]",
+    "lookup_status": "not_yet_targeted",
+    "lookup_attempts": [
+      {
+        "ref_no": 4,
+        "doi_from_original": null,
+        "status": "not_attempted_no_doi"
+      }
+    ],
+    "full_text_read": false,
+    "remaining": "仍需原始正文或可核对的原始摘要；HTTP 200、DOI落地页壳和综述转引不计为语义核验。"
+  },
+  {
+    "ref_no": 5,
+    "candidate_id": "2023-wu-urban-pocket-parks-C25",
+    "source_file": "02-sources/2023-wu-urban-pocket-parks/full.md",
+    "line_start": 273,
+    "line_end": 274,
+    "citation_raw": "[5] 周聪惠.城市微绿地的基本属性与规划关键问题[J].国际 城市规划,2022,37(3):105-113. [ Zhou C H. Basic attributes and key planning issues of micro green space[J]. Urban Planning International, 2022,37(3):105- 113. ] DOI: 10.19830/j.upi.2021.378",
+    "lookup_status": "no_substantive_primary_evidence",
+    "lookup_attempts": [
+      {
+        "ref_no": 5,
+        "doi_from_original": "10.19830/j.upi.2021.378",
+        "status": "lookup_error",
+        "request_url": "https://doi.org/10.19830/j.upi.2021.378",
+        "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1032)>"
+      },
+      {
+        "ref_no": 5,
+        "request_url": "https://www.upi-planning.org.cn/Files/hjcsgh/MagazineHtml/202203/gwcg202203014.html",
+        "status": "lookup_error",
+        "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1032)>"
+      }
+    ],
+    "full_text_read": false,
+    "remaining": "仍需原始正文或可核对的原始摘要；HTTP 200、DOI落地页壳和综述转引不计为语义核验。",
+    "discovery_note": "检索发现出版社页面或摘要线索；本次直接页面读取未稳定成功，未纳入正式证据计数。"
+  },
+  {
+    "ref_no": 6,
+    "candidate_id": "2023-wu-urban-pocket-parks-C25",
+    "source_file": "02-sources/2023-wu-urban-pocket-parks/full.md",
+    "line_start": 275,
+    "line_end": 276,
+    "citation_raw": "[6] 张文英.口袋公园——躲避城市喧嚣的绿洲[J].中国园 林,2007,23(4):47-53. [ Zhang W Y. Pocket parks—Oasis away from the bustle of high density midtown[J]. Chinese Landscape Architecture, 2007,23(4):47- 53. ] DOI: 10.3969/j.issn.1000-6664.2007.04.016",
+    "lookup_status": "no_substantive_primary_evidence",
+    "lookup_attempts": [
+      {
+        "ref_no": 6,
+        "doi_from_original": "10.3969/j.issn.1000-6664.2007.04.016",
+        "status": "fetched",
+        "request_url": "https://doi.org/10.3969/j.issn.1000-6664.2007.04.016",
+        "http_status": 200,
+        "final_url": "https://d.wanfangdata.com.cn/periodical/CiBQZXJpb2RpY2FsQ0hJU29scjkyMDI2MTAxMjE5NTI0NxINemd5bDIwMDcwNDAxNhoIZXF6aXE3Y3E%253D",
+        "content_type": "text/html",
+        "byte_limit": 1000000,
+        "truncated": false
+      }
+    ],
+    "full_text_read": false,
+    "remaining": "仍需原始正文或可核对的原始摘要；HTTP 200、DOI落地页壳和综述转引不计为语义核验。"
+  },
+  {
+    "ref_no": 7,
+    "candidate_id": "2023-wu-urban-pocket-parks-C25",
+    "source_file": "02-sources/2023-wu-urban-pocket-parks/full.md",
+    "line_start": 277,
+    "line_end": 278,
+    "citation_raw": "[7] 中华人民共和国住房和城乡建设部.城市人居环境营造 系列手册——口袋公园[S]. 2019. [ Ministry of Housing and Urban- Rural Development of the People's Republic of China. A series of manuals for creating urban living environment—pocket parks[S]. 2019. ]",
+    "lookup_status": "not_yet_targeted",
+    "lookup_attempts": [
+      {
+        "ref_no": 7,
+        "doi_from_original": null,
+        "status": "not_attempted_no_doi"
+      }
+    ],
+    "full_text_read": false,
+    "remaining": "仍需原始正文或可核对的原始摘要；HTTP 200、DOI落地页壳和综述转引不计为语义核验。"
+  },
+  {
+    "ref_no": 8,
+    "candidate_id": "2023-wu-urban-pocket-parks-C25",
+    "source_file": "02-sources/2023-wu-urban-pocket-parks/full.md",
+    "line_start": 279,
+    "line_end": 280,
+    "citation_raw": "[8] 中华人民共和国住房和城乡建设部.住房和城乡建设部 办公厅关于推动“口袋公园”建设的通知[EB/OL]. (2022- 08- 09) [2023- 10- 06]. https://www.mohurd.gov.cn/ gongkai/zhengce/zhengcefilelib/202208/20220808\\_7674 96.html. [ Ministry of Housing and Urban-Rural Development of the People's Republic of China. Notice of the general office of the Ministry of Housing and Urban- Rural Development on promoting the construction of \"pocket parks\"[EB/OL]. (2022-08-09)[2023-10-06]. https://www. mohurd.gov.cn/gongkai/zhengce/zhengcefilelib/202208/ 20220808\\_767496.html. ]",
+    "lookup_status": "substantive_primary_evidence",
+    "lookup_attempts": [
+      {
+        "ref_no": 8,
+        "doi_from_original": null,
+        "status": "not_attempted_no_doi"
+      },
+      {
+        "ref_no": 8,
+        "request_url": "https://www.mohurd.gov.cn/gongkai/zc/wjk/art/2024/art_17339_767496.html",
+        "status": "fetched",
+        "final_url": "https://www.mohurd.gov.cn/gongkai/zc/wjk/art/2024/art_17339_767496.html",
+        "content_type": "text/html",
+        "bytes": 15723,
+        "byte_limit": 1500000,
+        "truncated": false
+      }
+    ],
+    "full_text_read": false,
+    "evidence_scope": "official_policy_text",
+    "evidence_ref": "02-sources/2026-12-03-pocket-park-reference-checks/ref-08.md",
+    "verified_scope": "建办城函〔2022〕276号，发文2022-07-29、公开2022-08-09。通知界定面向公众开放并具有游憩功能的小型场地，面积一般400—10000平方米；要求优先补足服务覆盖、保护原有树木、考虑适老适儿及长效管理。这是2022年通知的范围，不是所有地方统一的强制面积界限。",
+    "remaining": "学术全文及具体数据/表图未核验；政策保留历史版本与效力边界。"
+  },
+  {
+    "ref_no": 9,
+    "candidate_id": "2023-wu-urban-pocket-parks-C25",
+    "source_file": "02-sources/2023-wu-urban-pocket-parks/full.md",
+    "line_start": 281,
+    "line_end": 282,
+    "citation_raw": "[9] 江苏省住房和城乡建设厅.江苏省口袋公园建设指南 （试行·2022）[S].2022. [ Jiangsu Provincial Department of Housing and Urban- Rural Development. Guidelines for the construction of pocket parks in Jiangsu Province ( trial implementation· 2022)[S]. 2022. ]",
+    "lookup_status": "not_yet_targeted",
+    "lookup_attempts": [
+      {
+        "ref_no": 9,
+        "doi_from_original": null,
+        "status": "not_attempted_no_doi"
+      }
+    ],
+    "full_text_read": false,
+    "remaining": "仍需原始正文或可核对的原始摘要；HTTP 200、DOI落地页壳和综述转引不计为语义核验。"
+  },
+  {
+    "ref_no": 10,
+    "candidate_id": "2023-wu-urban-pocket-parks-C25",
+    "source_file": "02-sources/2023-wu-urban-pocket-parks/full.md",
+    "line_start": 283,
+    "line_end": 284,
+    "citation_raw": "[10] 上海市绿化和市容管理局.上海市口袋公园建设技术导 则 [S]. 2022. [ Shanghai Landscaping and City Appearance Administrative Bureau. Technical guidelines for the construction of pocket parks in Shanghai[S]. 2022. ]",
+    "lookup_status": "substantive_primary_evidence",
+    "lookup_attempts": [
+      {
+        "ref_no": 10,
+        "doi_from_original": null,
+        "status": "not_attempted_no_doi"
+      },
+      {
+        "ref_no": 10,
+        "request_url": "https://lhsr.sh.gov.cn/lhgl/20220112/c65e0d89-5105-4523-9156-45c52ee003fd.html",
+        "status": "fetched",
+        "final_url": "https://lhsr.sh.gov.cn/lhgl/20220112/c65e0d89-5105-4523-9156-45c52ee003fd.html",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 35703,
+        "byte_limit": 1500000,
+        "truncated": false
+      }
+    ],
+    "full_text_read": false,
+    "evidence_scope": "official_guideline_text",
+    "evidence_ref": "02-sources/2026-12-03-pocket-park-reference-checks/ref-10.md",
+    "verified_scope": "沪绿容〔2021〕428号于2021-12-31成文，2022-01-12公开；两种年份对应不同日期。导则针对上海，按内环以内、内外环间及五个新城、外环以外分别提出原则上下限，面积上限原则为8000平方米。不可拿全国通知的一般范围替代上海分区条件。",
+    "remaining": "学术全文及具体数据/表图未核验；政策保留历史版本与效力边界。"
+  },
+  {
+    "ref_no": 11,
+    "candidate_id": "2023-wu-urban-pocket-parks-C25",
+    "source_file": "02-sources/2023-wu-urban-pocket-parks/full.md",
+    "line_start": 285,
+    "line_end": 288,
+    "citation_raw": "[11] 中华人民共和国建设部.城市绿地分类标准:CJJ/T 85-2002[S].北京:中国建筑工业出版社,2004. [ Ministry ofConstruction of the People's Republic of China. Stan-dards for classification of urban green space: CJJ/T 85— 2002[S]. Beijing: China Architecture & Building Press, 2004. ]",
+    "lookup_status": "not_yet_targeted",
+    "lookup_attempts": [
+      {
+        "ref_no": 11,
+        "doi_from_original": null,
+        "status": "not_attempted_no_doi"
+      }
+    ],
+    "full_text_read": false,
+    "remaining": "仍需原始正文或可核对的原始摘要；HTTP 200、DOI落地页壳和综述转引不计为语义核验。"
+  },
+  {
+    "ref_no": 12,
+    "candidate_id": "2023-wu-urban-pocket-parks-C25",
+    "source_file": "02-sources/2023-wu-urban-pocket-parks/full.md",
+    "line_start": 289,
+    "line_end": 290,
+    "citation_raw": "[12] 中华人民共和国住房和城乡建设部.城市绿地分类标 准:CJJ/T 85-2017[S].北京:中国建筑工业出版社,2018. [ Ministry of Housing and Urban- Rural Development of the People's Republic of China. Standards for classification of urban green space: CJJ/T 85- 2017[S]. Beijing: China Architecture & Building Press, 2018. ]",
+    "lookup_status": "not_yet_targeted",
+    "lookup_attempts": [
+      {
+        "ref_no": 12,
+        "doi_from_original": null,
+        "status": "not_attempted_no_doi"
+      }
+    ],
+    "full_text_read": false,
+    "remaining": "仍需原始正文或可核对的原始摘要；HTTP 200、DOI落地页壳和综述转引不计为语义核验。"
+  },
+  {
+    "ref_no": 13,
+    "candidate_id": "2023-wu-urban-pocket-parks-C25",
+    "source_file": "02-sources/2023-wu-urban-pocket-parks/full.md",
+    "line_start": 291,
+    "line_end": 292,
+    "citation_raw": "[13] 汪坚强,高学成,李海龙,等.基于科学知识图谱的城市住 区低碳研究热点、演进脉络分析与展望[J].城市发展研 究,2022,29(5):95-104. [ Wang J Q, Gao X C, Li H L, et al. Hotspots, evolution context analysis and prospect of low carbon research in urban settlements based on scientific knowledge map[J], Urban Development Studies, 2022,29(5):95- 104. ] DOI:10.3969/j.issn.1006- 3862.202 2.05.022",
+    "lookup_status": "no_substantive_primary_evidence",
+    "lookup_attempts": [
+      {
+        "ref_no": 13,
+        "doi_from_original": "10.3969/j.issn.1006-3862.2022.05.022",
+        "status": "fetched",
+        "request_url": "https://doi.org/10.3969/j.issn.1006-3862.2022.05.022",
+        "http_status": 200,
+        "final_url": "https://d.wanfangdata.com.cn/periodical/CiBQZXJpb2RpY2FsQ0hJU29scjkyMDI2MTAxMjE5NTI0NxIPY3NmenlqMjAyMjA1MDIyGghhYmdiejNocw%253D%253D",
+        "content_type": "text/html",
+        "byte_limit": 1000000,
+        "truncated": false
+      }
+    ],
+    "full_text_read": false,
+    "remaining": "仍需原始正文或可核对的原始摘要；HTTP 200、DOI落地页壳和综述转引不计为语义核验。"
+  },
+  {
+    "ref_no": 14,
+    "candidate_id": "2023-wu-urban-pocket-parks-C25",
+    "source_file": "02-sources/2023-wu-urban-pocket-parks/full.md",
+    "line_start": 293,
+    "line_end": 294,
+    "citation_raw": "[14] 柴海燕,王璐,任秋颖.国家公园型保护地管理研究述评 ——基于科学计量及知识图谱分析[J].生态经济,2019, 35(12):96-101,146. [ Chai H Y, Wang L, Ren Q Y. A review of National Park type protected area management: Research based on scientific measurement and knowledge map analysis[J]. Ecological Economy, 2019,35(12): 96-101,146. ]",
+    "lookup_status": "not_yet_targeted",
+    "lookup_attempts": [
+      {
+        "ref_no": 14,
+        "doi_from_original": null,
+        "status": "not_attempted_no_doi"
+      }
+    ],
+    "full_text_read": false,
+    "remaining": "仍需原始正文或可核对的原始摘要；HTTP 200、DOI落地页壳和综述转引不计为语义核验。"
+  },
+  {
+    "ref_no": 15,
+    "candidate_id": "2023-wu-urban-pocket-parks-C26",
+    "source_file": "02-sources/2023-wu-urban-pocket-parks/full.md",
+    "line_start": 295,
+    "line_end": 296,
+    "citation_raw": "[15] 李延松.城市口袋公园节约型设计研究[D].南京:南京林业 大 学,2011. [ Li Y S. Research on the economical de-sign of urban pocket park[D]. Nanjing: Nanjing ForestryUniversity, 2011. ]",
+    "lookup_status": "not_yet_targeted",
+    "lookup_attempts": [
+      {
+        "ref_no": 15,
+        "doi_from_original": null,
+        "status": "not_attempted_no_doi"
+      }
+    ],
+    "full_text_read": false,
+    "remaining": "仍需原始正文或可核对的原始摘要；HTTP 200、DOI落地页壳和综述转引不计为语义核验。"
+  },
+  {
+    "ref_no": 16,
+    "candidate_id": "2023-wu-urban-pocket-parks-C26",
+    "source_file": "02-sources/2023-wu-urban-pocket-parks/full.md",
+    "line_start": 297,
+    "line_end": 298,
+    "citation_raw": "[16] 葛舒眉.从观瞻到公平——城市口袋公园规划设计研究 [D].南京:南京大学,2012. [ Ge S M. From visual enjoyment to shared resources—Research on the planning and design of city pocket parks[D]. Nanjing: Nanjing University, 2012. ]",
+    "lookup_status": "not_yet_targeted",
+    "lookup_attempts": [
+      {
+        "ref_no": 16,
+        "doi_from_original": null,
+        "status": "not_attempted_no_doi"
+      }
+    ],
+    "full_text_read": false,
+    "remaining": "仍需原始正文或可核对的原始摘要；HTTP 200、DOI落地页壳和综述转引不计为语义核验。"
+  },
+  {
+    "ref_no": 17,
+    "candidate_id": "2023-wu-urban-pocket-parks-C26",
+    "source_file": "02-sources/2023-wu-urban-pocket-parks/full.md",
+    "line_start": 299,
+    "line_end": 300,
+    "citation_raw": "[17] 李思博娜.基于“三元论”的寒地城市口袋公园规划设计研究[D].哈尔滨:东北农业大学,2013. [ Li S B N. Thestudy on pocket park in winter city with trialism[D]. Har-bin: Northeast Agricultural University, 2013. ]",
+    "lookup_status": "not_yet_targeted",
+    "lookup_attempts": [
+      {
+        "ref_no": 17,
+        "doi_from_original": null,
+        "status": "not_attempted_no_doi"
+      }
+    ],
+    "full_text_read": false,
+    "remaining": "仍需原始正文或可核对的原始摘要；HTTP 200、DOI落地页壳和综述转引不计为语义核验。"
+  },
+  {
+    "ref_no": 18,
+    "candidate_id": "2023-wu-urban-pocket-parks-C26",
+    "source_file": "02-sources/2023-wu-urban-pocket-parks/full.md",
+    "line_start": 301,
+    "line_end": 302,
+    "citation_raw": "[18] 陈婷婷.基于海绵城市理念的城市口袋公园设计研究 ——以南昌市朝阳洲口袋公园为例[D].南昌:南昌大学, 2017. [ Chen T T. Study on the design of urban pocket park based on the theory of sponge city: Taking Chaoyangzhou pocket park in Nanchang as an example[D]. Nanchang: Nanchang University, 2017. ]",
+    "lookup_status": "not_yet_targeted",
+    "lookup_attempts": [
+      {
+        "ref_no": 18,
+        "doi_from_original": null,
+        "status": "not_attempted_no_doi"
+      }
+    ],
+    "full_text_read": false,
+    "remaining": "仍需原始正文或可核对的原始摘要；HTTP 200、DOI落地页壳和综述转引不计为语义核验。"
+  },
+  {
+    "ref_no": 19,
+    "candidate_id": "2023-wu-urban-pocket-parks-C26",
+    "source_file": "02-sources/2023-wu-urban-pocket-parks/full.md",
+    "line_start": 303,
+    "line_end": 306,
+    "citation_raw": "[19] 孙静.城市触媒理论下的交互性口袋公园设计策略研究 [D].青岛:青岛理工大学,2018. [ Sun J. Interactivity under the theory of urban catalyst pocket park design strategy research[D]. Qingdao: Qingdao University of Technol- ogy, 2018. ]",
+    "lookup_status": "not_yet_targeted",
+    "lookup_attempts": [
+      {
+        "ref_no": 19,
+        "doi_from_original": null,
+        "status": "not_attempted_no_doi"
+      }
+    ],
+    "full_text_read": false,
+    "remaining": "仍需原始正文或可核对的原始摘要；HTTP 200、DOI落地页壳和综述转引不计为语义核验。"
+  },
+  {
+    "ref_no": 20,
+    "candidate_id": "2023-wu-urban-pocket-parks-C26",
+    "source_file": "02-sources/2023-wu-urban-pocket-parks/full.md",
+    "line_start": 307,
+    "line_end": 308,
+    "citation_raw": "[20] 刘丹书.基于日常生活的首都功能核心区口袋公园优化 策略研究[D].北京:北京建筑大学,2020. [ Liu D S. Research on the optimal strategy of pocket park in capital functional core area based on daily life[D]. Beijing: Beijing University of Civil Engineering and Architecture, 2020. ]",
+    "lookup_status": "not_yet_targeted",
+    "lookup_attempts": [
+      {
+        "ref_no": 20,
+        "doi_from_original": null,
+        "status": "not_attempted_no_doi"
+      }
+    ],
+    "full_text_read": false,
+    "remaining": "仍需原始正文或可核对的原始摘要；HTTP 200、DOI落地页壳和综述转引不计为语义核验。"
+  },
+  {
+    "ref_no": 21,
+    "candidate_id": "2023-wu-urban-pocket-parks-C26",
+    "source_file": "02-sources/2023-wu-urban-pocket-parks/full.md",
+    "line_start": 309,
+    "line_end": 310,
+    "citation_raw": "[21] 姜保成.城市双修理念下口袋公园设计研究——以天津市 和 平 区 为 例 [D]. 天 津: 天 津 师 范 大 学,2021. DOI:10.27363/d.cnki.gtsfu.2021.000215. [ Jiang B C. Studyon the design of pocket parks under the concept of urbandouble renovaiont: Taking Heping district in Tianjin as anexample[D]. Tianjin: Tianjin Normal University, 2021. ]",
+    "lookup_status": "substantive_primary_evidence",
+    "lookup_attempts": [
+      {
+        "ref_no": 21,
+        "doi_from_original": "10.27363/d.cnki.gtsfu.2021.000215",
+        "status": "fetched",
+        "request_url": "https://doi.org/10.27363/d.cnki.gtsfu.2021.000215",
+        "http_status": 200,
+        "final_url": "https://www.chndoi.org/Resolution/Handler?doi=10.27363/d.cnki.gtsfu.2021.000215",
+        "content_type": "text/html;charset=UTF-8",
+        "byte_limit": 1000000,
+        "truncated": false
+      },
+      {
+        "ref_no": 21,
+        "request_url": "https://link.cnki.net/doi/10.27363/d.cnki.gtsfu.2021.000215",
+        "status": "fetched",
+        "final_url": "https://kns.cnki.net/kcms2/article/abstract?v=UvyXjb1MNoN8Pg1PfVvTuvVqkp-S8Uc6DgykPkMfQZeheNKA8UCvDAEwOIkn8QlxkJ-jQAvlMCsNlJrJA5w1tRyedN_iI6pIY3VKHzTQQr8m0LFn5V0fhnpytwflR5L0LEnQgmzFzrC2TRRLKkGswc8BHsUPorqii-zgJ65mP_o4bNV29ZwSMQ==&uniplatform=NZKPT&language=CHS",
+        "content_type": "text/html;charset=UTF-8",
+        "bytes": 43470,
+        "byte_limit": 1500000,
+        "truncated": false
+      }
+    ],
+    "full_text_read": false,
+    "evidence_scope": "database_abstract",
+    "evidence_ref": "02-sources/2026-12-03-pocket-park-reference-checks/ref-21.md",
+    "verified_scope": "姜保成以天津和平区为对象，从城市双修视角开展访谈和案例分析，提出设计原则；条目支持该理论与设计研究的对应，不等于全国适用或干预效果已验证。",
+    "remaining": "学术全文及具体数据/表图未核验；政策保留历史版本与效力边界。"
+  },
+  {
+    "ref_no": 22,
+    "candidate_id": "2023-wu-urban-pocket-parks-C26",
+    "source_file": "02-sources/2023-wu-urban-pocket-parks/full.md",
+    "line_start": 311,
+    "line_end": 312,
+    "citation_raw": "[22] 广州市住房和城乡建设局.广州市口袋公园设计导则 [S]. 2022. [ Guangzhou Municipal Housing and Urban-Rural Development Bureau. Design guidelines for pocket parks in Guangzhou[S]. 2022. ]",
+    "lookup_status": "not_yet_targeted",
+    "lookup_attempts": [
+      {
+        "ref_no": 22,
+        "doi_from_original": null,
+        "status": "not_attempted_no_doi"
+      }
+    ],
+    "full_text_read": false,
+    "remaining": "仍需原始正文或可核对的原始摘要；HTTP 200、DOI落地页壳和综述转引不计为语义核验。"
+  },
+  {
+    "ref_no": 23,
+    "candidate_id": "2023-wu-urban-pocket-parks-C26",
+    "source_file": "02-sources/2023-wu-urban-pocket-parks/full.md",
+    "line_start": 313,
+    "line_end": 314,
+    "citation_raw": "[23] 张慧敏.关于口袋公园内涵及其景观设计的研究[D].长春:吉林农业大学,2017. [ Zhang H M. Research on theconnotation of pocket park and its landscape design[D].Changchun: Jilin Agricultural University, 2017. ]",
+    "lookup_status": "not_yet_targeted",
+    "lookup_attempts": [
+      {
+        "ref_no": 23,
+        "doi_from_original": null,
+        "status": "not_attempted_no_doi"
+      }
+    ],
+    "full_text_read": false,
+    "remaining": "仍需原始正文或可核对的原始摘要；HTTP 200、DOI落地页壳和综述转引不计为语义核验。"
+  },
+  {
+    "ref_no": 24,
+    "candidate_id": "2023-wu-urban-pocket-parks-C26",
+    "source_file": "02-sources/2023-wu-urban-pocket-parks/full.md",
+    "line_start": 315,
+    "line_end": 316,
+    "citation_raw": "[24] 李丹丹,郑钰旦,邵锋,等.城市口袋公园使用后评价(POE)研究[J].中国城市林业,2018,16(3):41-46. [ Li DD, Zheng Y D, Shao F, et al. Research on urban vest-pocket parks by using POE[J]. Journal of Chinese UrbanForestry, 2018,16(3):41-46. ] DOI:10.3969/j.issn.1672-4925.2018.03.009",
+    "lookup_status": "substantive_primary_evidence",
+    "lookup_attempts": [
+      {
+        "ref_no": 24,
+        "doi_from_original": "10.3969/j.issn.1672-4925.2018.03.009",
+        "status": "fetched",
+        "request_url": "https://doi.org/10.3969/j.issn.1672-4925.2018.03.009",
+        "http_status": 200,
+        "final_url": "https://d.wanfangdata.com.cn/periodical/CiBQZXJpb2RpY2FsQ0hJU29scjkyMDI2MTAxMjE5NTI0NxIPemdjc2x5MjAxODAzMDA5GghucmkzNXhubg%253D%253D",
+        "content_type": "text/html",
+        "byte_limit": 1000000,
+        "truncated": false
+      },
+      {
+        "ref_no": 24,
+        "request_url": "https://cjournal.hep.com.cn/1672-4925/CN/1179775459057296358",
+        "status": "fetched",
+        "final_url": "https://cjournal.hep.com.cn/1672-4925/CN/1179775459057296358",
+        "content_type": "text/html;charset=UTF-8",
+        "bytes": 207269,
+        "byte_limit": 1500000,
+        "truncated": false
+      }
+    ],
+    "full_text_read": false,
+    "evidence_scope": "publisher_abstract",
+    "evidence_ref": "02-sources/2026-12-03-pocket-park-reference-checks/ref-24.md",
+    "verified_scope": "李丹丹、郑钰旦、邵锋、晏海的POE论文题录为2018年、16(3):41—46。摘要研究杭州中大广场花园，采用行为观察与SD问卷，发现设施、安全和卫生与总体评价有关。这足以反驳“评价研究到2020年后才出现”的绝对说法；不能据此裁定整个领域何时兴起。页面另有2025-09-30的Issue Date，与2018年卷期冲突，未采用该显示值作为原始出版年。",
+    "remaining": "学术全文及具体数据/表图未核验；政策保留历史版本与效力边界。"
+  },
+  {
+    "ref_no": 25,
+    "candidate_id": "2023-wu-urban-pocket-parks-C26",
+    "source_file": "02-sources/2023-wu-urban-pocket-parks/full.md",
+    "line_start": 317,
+    "line_end": 318,
+    "citation_raw": "[25] 丁峰.城市口袋公园景观要素设计研究[D].合肥:安徽农 业大学,2016. [ Ding F. Urban pocket park landscape elements integration research[D]. Hefei: Anhui Agricultural University, 2016. ]",
+    "lookup_status": "not_yet_targeted",
+    "lookup_attempts": [
+      {
+        "ref_no": 25,
+        "doi_from_original": null,
+        "status": "not_attempted_no_doi"
+      }
+    ],
+    "full_text_read": false,
+    "remaining": "仍需原始正文或可核对的原始摘要；HTTP 200、DOI落地页壳和综述转引不计为语义核验。"
+  },
+  {
+    "ref_no": 26,
+    "candidate_id": "2023-wu-urban-pocket-parks-C26",
+    "source_file": "02-sources/2023-wu-urban-pocket-parks/full.md",
+    "line_start": 319,
+    "line_end": 320,
+    "citation_raw": "[26] 王进.城市口袋公园规划设计研究[D].南京:南京林业大 学,2009. [ Wang J. Research on the planning and design of city pocket park[D]. Nanjing: Nanjing Forestry University, 2009. ]",
+    "lookup_status": "not_yet_targeted",
+    "lookup_attempts": [
+      {
+        "ref_no": 26,
+        "doi_from_original": null,
+        "status": "not_attempted_no_doi"
+      }
+    ],
+    "full_text_read": false,
+    "remaining": "仍需原始正文或可核对的原始摘要；HTTP 200、DOI落地页壳和综述转引不计为语义核验。"
+  },
+  {
+    "ref_no": 27,
+    "candidate_id": "2023-wu-urban-pocket-parks-C27",
+    "source_file": "02-sources/2023-wu-urban-pocket-parks/full.md",
+    "line_start": 321,
+    "line_end": 322,
+    "citation_raw": "[27] 魏靓,姚雪晗.基于分形理论的口袋公园景观设计[J].合 肥学院学报(综合版),2019,36(3):95-98. [ Wei L, Yao X H. A study of pocket park landscape design based on fractal theory[J]. Journal of Hefei University (Comprehensive Ed), 2019,36(3):95-98. ]",
+    "lookup_status": "not_yet_targeted",
+    "lookup_attempts": [
+      {
+        "ref_no": 27,
+        "doi_from_original": null,
+        "status": "not_attempted_no_doi"
+      }
+    ],
+    "full_text_read": false,
+    "remaining": "仍需原始正文或可核对的原始摘要；HTTP 200、DOI落地页壳和综述转引不计为语义核验。"
+  },
+  {
+    "ref_no": 28,
+    "candidate_id": "2023-wu-urban-pocket-parks-C27",
+    "source_file": "02-sources/2023-wu-urban-pocket-parks/full.md",
+    "line_start": 323,
+    "line_end": 324,
+    "citation_raw": "[28] 郭玉洁.基于交互设计理念下的城市口袋公园设计研究 [D].武汉:湖北工业大学,2019. [ Guo Y J. Research on urban pocket park design based on the theory of interactive design[D]. Wuhan: Hubei University of Technology, 2019. ]",
+    "lookup_status": "not_yet_targeted",
+    "lookup_attempts": [
+      {
+        "ref_no": 28,
+        "doi_from_original": null,
+        "status": "not_attempted_no_doi"
+      }
+    ],
+    "full_text_read": false,
+    "remaining": "仍需原始正文或可核对的原始摘要；HTTP 200、DOI落地页壳和综述转引不计为语义核验。"
+  },
+  {
+    "ref_no": 29,
+    "candidate_id": "2023-wu-urban-pocket-parks-C27",
+    "source_file": "02-sources/2023-wu-urban-pocket-parks/full.md",
+    "line_start": 325,
+    "line_end": 328,
+    "citation_raw": "[29] 赵弼皇,李艳.基于环境行为学的城市口袋公园空间行为 调研与分析——以巢湖市伴园为例[J].现代园艺,2019, 42(23):16-18. [ Zhao B H, Li Y. Investigation and analysis on the spatial behavior of urban pocket parks based on environmental behavior: A case study of the companion park in Chaohu city[J]. Contemporary Horticulture, 2019, 42(23):16-18. ] DOI:10.14051/j.cnki.xdyy.2019.23.006",
+    "lookup_status": "substantive_primary_evidence",
+    "lookup_attempts": [
+      {
+        "ref_no": 29,
+        "doi_from_original": "10.14051/j.cnki.xdyy.2019.23.006",
+        "status": "fetched",
+        "request_url": "https://doi.org/10.14051/j.cnki.xdyy.2019.23.006",
+        "http_status": 200,
+        "final_url": "https://www.chndoi.org/Resolution/Handler?doi=10.14051/j.cnki.xdyy.2019.23.006",
+        "content_type": "text/html;charset=UTF-8",
+        "byte_limit": 1000000,
+        "truncated": false
+      },
+      {
+        "ref_no": 29,
+        "request_url": "https://link.cnki.net/doi/10.14051/j.cnki.xdyy.2019.23.006",
+        "status": "fetched",
+        "final_url": "https://kns.cnki.net/kcms2/article/abstract?v=UvyXjb1MNoN7-KxpEdz0vetYf3hBk_HSEbOpjrxYnzlK1QqBz4cF9vtZt_amszf85xsogKBKcD5W3W1vmZibvcimUqJmDK61dF8h4bJig5_qdAVhWxZEsq_eSlGziFCjsJBkXd1fHXbN7BLJk37RH_1Iru8ARYe8ouwzg_Kk0o4=&uniplatform=NZKPT&language=CHS",
+        "content_type": "text/html;charset=UTF-8",
+        "bytes": 41588,
+        "byte_limit": 1500000,
+        "truncated": false
+      }
+    ],
+    "full_text_read": false,
+    "evidence_scope": "database_abstract",
+    "evidence_ref": "02-sources/2026-12-03-pocket-park-reference-checks/ref-29.md",
+    "verified_scope": "赵弼皇、李艳从环境行为视角研究巢湖伴园，使用现场观察分析活动与空间问题，提出设计对策；摘要支持案例方法与理论对应，不提供普遍因果证据。",
+    "remaining": "学术全文及具体数据/表图未核验；政策保留历史版本与效力边界。"
+  },
+  {
+    "ref_no": 30,
+    "candidate_id": "2023-wu-urban-pocket-parks-C27",
+    "source_file": "02-sources/2023-wu-urban-pocket-parks/full.md",
+    "line_start": 329,
+    "line_end": 330,
+    "citation_raw": "[30] 马陈.基于景观互动性的长沙市城市口袋公园设计研究 [D].长沙:湖南师范大学,2021. DOI:10.27137/d.cnki.ghusu.2021.001880. [ Ma C. Research on the design of urban pocket park in Changsha city based on landscape interaction[D]. Changsha: Hunan Normal University, 2021. ]",
+    "lookup_status": "substantive_primary_evidence",
+    "lookup_attempts": [
+      {
+        "ref_no": 30,
+        "doi_from_original": "10.27137/d.cnki.ghusu.2021.001880",
+        "status": "fetched",
+        "request_url": "https://doi.org/10.27137/d.cnki.ghusu.2021.001880",
+        "http_status": 200,
+        "final_url": "https://www.chndoi.org/Resolution/Handler?doi=10.27137/d.cnki.ghusu.2021.001880",
+        "content_type": "text/html;charset=UTF-8",
+        "byte_limit": 1000000,
+        "truncated": false
+      },
+      {
+        "ref_no": 30,
+        "request_url": "https://link.cnki.net/doi/10.27137/d.cnki.ghusu.2021.001880",
+        "status": "fetched",
+        "final_url": "https://kns.cnki.net/kcms2/article/abstract?v=UvyXjb1MNoP4ivIsa4Xk9AaWrLEh1qTmnM6939KQbWMfawhJq5jPokL64CrdyUQmdFfqdqO_D6b7IIvo-xoi_2mX3Oa3pezci2cS7SLKG_Jr1w3V3U0AnnYxZKN4T4uJ8DxfDWlXvZ31qb3TAx9yFecKlOHD0yuv9PBp76xd5XjvUvu8FEknAA==&uniplatform=NZKPT&language=CHS",
+        "content_type": "text/html;charset=UTF-8",
+        "bytes": 55221,
+        "byte_limit": 1500000,
+        "truncated": false
+      }
+    ],
+    "full_text_read": false,
+    "evidence_scope": "database_metadata_and_abstract",
+    "evidence_ref": "02-sources/2026-12-03-pocket-park-reference-checks/ref-30.md",
+    "verified_scope": "马陈《基于互动性的口袋公园景观设计研究》，湖南师范大学；页面隐藏元数据article-year为2021，硕士论文期刊索引另显示2022年第04期。应区分学位年份2021与数据库索引期。综述表6的2020与文末2021不一致，现有目录证据支持后者，仍待学位论文扉页复核。",
+    "remaining": "学术全文及具体数据/表图未核验；政策保留历史版本与效力边界。"
+  },
+  {
+    "ref_no": 31,
+    "candidate_id": "2023-wu-urban-pocket-parks-C27",
+    "source_file": "02-sources/2023-wu-urban-pocket-parks/full.md",
+    "line_start": 331,
+    "line_end": 332,
+    "citation_raw": "[31] 韩宜臻.基于人性化设计理论的阜新路口袋公园设计分 析 [J]. 安 徽 建 筑,2020,27(11):19- 20. [ Han Y Z. Design analysis of Fuxin Road pocket park based on humanized design theory[J]. Anhui Architecture, 2020,27(11):19- 20. ] DOI:10.16330/j.cnki.1007-7359.2020.11.008",
+    "lookup_status": "substantive_primary_evidence",
+    "lookup_attempts": [
+      {
+        "ref_no": 31,
+        "doi_from_original": "10.16330/j.cnki.1007-7359.2020.11.008",
+        "status": "fetched",
+        "request_url": "https://doi.org/10.16330/j.cnki.1007-7359.2020.11.008",
+        "http_status": 200,
+        "final_url": "https://www.chndoi.org/Resolution/Handler?doi=10.16330/j.cnki.1007-7359.2020.11.008",
+        "content_type": "text/html;charset=UTF-8",
+        "byte_limit": 1000000,
+        "truncated": false
+      },
+      {
+        "ref_no": 31,
+        "request_url": "https://link.cnki.net/doi/10.16330/j.cnki.1007-7359.2020.11.008",
+        "status": "fetched",
+        "final_url": "https://kns.cnki.net/kcms2/article/abstract?v=UvyXjb1MNoM5wwzwsI4ijKFnu6RE4VB6lUbGt4PV6Amtu41W4C_HCYJyOuevZ3K4TuYtFW5tuPxh8qQ4dXZ3AYHG8LgnjngbzS3btZrJ_T5YesFD4G1grvO1RROqCy2XPiMEKjJA-ddOcErWXTxBHFpm1XOd-MQjhdVrespRh18=&uniplatform=NZKPT&language=CHS",
+        "content_type": "text/html;charset=UTF-8",
+        "bytes": 38642,
+        "byte_limit": 1500000,
+        "truncated": false
+      }
+    ],
+    "full_text_read": false,
+    "evidence_scope": "database_abstract",
+    "evidence_ref": "02-sources/2026-12-03-pocket-park-reference-checks/ref-31.md",
+    "verified_scope": "韩宜臻以阜新路改造的街道微空间为案例，从人性化设计分析和测量提出改进；支持案例与研究视角，不扩展为普遍效果。",
+    "remaining": "学术全文及具体数据/表图未核验；政策保留历史版本与效力边界。"
+  },
+  {
+    "ref_no": 32,
+    "candidate_id": "2023-wu-urban-pocket-parks-C27",
+    "source_file": "02-sources/2023-wu-urban-pocket-parks/full.md",
+    "line_start": 333,
+    "line_end": 334,
+    "citation_raw": "[32] 方捷,姚敏峰.海绵城市理念下交通站点周边口袋公园设 计研究[J].中外建筑,2020(8):158-162. [ Fang J, Yao M F. Study on the design of pocket park around the traffic station under the concept of sponge city [J]. Chinese & Overseas Architecture, 2020(8):158-162. ] DOI:10.19940/ j.cnki.1008-0422.2020.08.044",
+    "lookup_status": "substantive_primary_evidence",
+    "lookup_attempts": [
+      {
+        "ref_no": 32,
+        "doi_from_original": "10.19940/j.cnki.1008-0422.2020.08.044",
+        "status": "fetched",
+        "request_url": "https://doi.org/10.19940/j.cnki.1008-0422.2020.08.044",
+        "http_status": 200,
+        "final_url": "https://www.chndoi.org/Resolution/Handler?doi=10.19940/j.cnki.1008-0422.2020.08.044",
+        "content_type": "text/html;charset=UTF-8",
+        "byte_limit": 1000000,
+        "truncated": false
+      },
+      {
+        "ref_no": 32,
+        "request_url": "https://link.cnki.net/doi/10.19940/j.cnki.1008-0422.2020.08.044",
+        "status": "fetched",
+        "final_url": "https://kns.cnki.net/kcms2/article/abstract?v=UvyXjb1MNoOP1WXuCCWxX6T4i-svabAfIdVFrRIKrX4WLTK8Vcfwva2V1MVT_Y-zxkiC5m7r-n2i18sP7wr8etMhm9sOqauin01toJYOJlideafOx3efB5nRgAo5rWDffZlCRwkjHgWRBhgwQWYo7b89riwq1J6Z333Otleqz8w=&uniplatform=NZKPT&language=CHS",
+        "content_type": "text/html;charset=UTF-8",
+        "bytes": 43913,
+        "byte_limit": 1500000,
+        "truncated": false
+      }
+    ],
+    "full_text_read": false,
+    "evidence_scope": "database_abstract",
+    "evidence_ref": "02-sources/2026-12-03-pocket-park-reference-checks/ref-32.md",
+    "verified_scope": "方捷、姚敏峰讨论公交站点与海绵口袋公园的结合设计，提出初步设计策略；本次未取得工程监测数据，不据此确认雨洪削减量。",
+    "remaining": "学术全文及具体数据/表图未核验；政策保留历史版本与效力边界。"
+  },
+  {
+    "ref_no": 33,
+    "candidate_id": "2023-wu-urban-pocket-parks-C27",
+    "source_file": "02-sources/2023-wu-urban-pocket-parks/full.md",
+    "line_start": 335,
+    "line_end": 336,
+    "citation_raw": "[33] 方展.基于海绵城市理念下的口袋公园设计探究[J].现 代园艺,2022,45(23):144-147. [ Fang Z. Design of pocket park based on the concept of sponge city[J]. Contemporary Horticulture, 2022,45(23):144-147. ] DOI:10.14051/ j.cnki.xdyy.2022.23.058",
+    "lookup_status": "substantive_primary_evidence",
+    "lookup_attempts": [
+      {
+        "ref_no": 33,
+        "doi_from_original": "10.14051/j.cnki.xdyy.2022.23.058",
+        "status": "fetched",
+        "request_url": "https://doi.org/10.14051/j.cnki.xdyy.2022.23.058",
+        "http_status": 200,
+        "final_url": "https://www.chndoi.org/Resolution/Handler?doi=10.14051/j.cnki.xdyy.2022.23.058",
+        "content_type": "text/html;charset=UTF-8",
+        "byte_limit": 1000000,
+        "truncated": false
+      },
+      {
+        "ref_no": 33,
+        "request_url": "https://link.cnki.net/doi/10.14051/j.cnki.xdyy.2022.23.058",
+        "status": "fetched",
+        "final_url": "https://kns.cnki.net/kcms2/article/abstract?v=UvyXjb1MNoPGkkDF6rhxBRWPw3cdSi6tnkhF2O07FzEUMmpdkrKTxlc8UWMCgYLBZxGJP8aaHzYXML9l2x7_0oLVfgduBTp7UCOMPpw-FQHChJdyJrgdzLfNmwGpUpSJt3L73d7AmAClk2tK-rjKEo90gxWRIIgSDF_KN3qzXO0=&uniplatform=NZKPT&language=CHS",
+        "content_type": "text/html;charset=UTF-8",
+        "bytes": 41204,
+        "byte_limit": 1500000,
+        "truncated": false
+      }
+    ],
+    "full_text_read": false,
+    "evidence_scope": "database_abstract",
+    "evidence_ref": "02-sources/2026-12-03-pocket-park-reference-checks/ref-33.md",
+    "verified_scope": "方展以海绵城市为视角提出口袋公园案例设计原则；属于设计策略线索，不能当作实际雨洪绩效测量。",
+    "remaining": "学术全文及具体数据/表图未核验；政策保留历史版本与效力边界。"
+  },
+  {
+    "ref_no": 34,
+    "candidate_id": "2023-wu-urban-pocket-parks-C27",
+    "source_file": "02-sources/2023-wu-urban-pocket-parks/full.md",
+    "line_start": 337,
+    "line_end": 338,
+    "citation_raw": "[34] 朱正英.环境偏好及场所依恋与口袋公园活力性影响关 系研究——以北京市西城区为例[D].北京：北京建筑大 学,2020. DOI:10.26943/d.cnki.gbjzc.2020.000130. [ Zhu Z Y. Study on the relationship between environmental preference and place attachment and pocket park vitality—Taking Xicheng district of Beijing as an example[D]. Beijing: Beijing University of Civil Engineering and Architecture, 2020. ]",
+    "lookup_status": "substantive_primary_evidence",
+    "lookup_attempts": [
+      {
+        "ref_no": 34,
+        "doi_from_original": "10.26943/d.cnki.gbjzc.2020.000130",
+        "status": "fetched",
+        "request_url": "https://doi.org/10.26943/d.cnki.gbjzc.2020.000130",
+        "http_status": 200,
+        "final_url": "https://www.chndoi.org/Resolution/Handler?doi=10.26943/d.cnki.gbjzc.2020.000130",
+        "content_type": "text/html;charset=UTF-8",
+        "byte_limit": 1000000,
+        "truncated": false
+      },
+      {
+        "ref_no": 34,
+        "request_url": "https://link.cnki.net/doi/10.26943/d.cnki.gbjzc.2020.000130",
+        "status": "fetched",
+        "final_url": "https://kns.cnki.net/kcms2/article/abstract?v=UvyXjb1MNoMmG4HIvTgvJpUXwk0-NcML5PnmRwbEGgD1DJBUZQaphJ-cX97gi_s0bZMCH2PlliQU3t1RcADChSkc5hUpsoVAz-eaoM1JiAdQwEIkasjLBzIzg7G--gL8X0znAQIabVhFAYeCDMUSuQNuO1moZ6KnLvieC8lDpub4rsS-BXdOKw==&uniplatform=NZKPT&language=CHS",
+        "content_type": "text/html;charset=UTF-8",
+        "bytes": 53466,
+        "byte_limit": 1500000,
+        "truncated": false
+      }
+    ],
+    "full_text_read": false,
+    "evidence_scope": "database_abstract",
+    "evidence_ref": "02-sources/2026-12-03-pocket-park-reference-checks/ref-34.md",
+    "verified_scope": "朱正英调查北京西城区18个口袋公园，通过结构方程模型讨论环境偏好、场所依恋与活力的关系；模型关联不能自动解释为因果效应。",
+    "remaining": "学术全文及具体数据/表图未核验；政策保留历史版本与效力边界。"
+  },
+  {
+    "ref_no": 35,
+    "candidate_id": "2023-wu-urban-pocket-parks-C27",
+    "source_file": "02-sources/2023-wu-urban-pocket-parks/full.md",
+    "line_start": 339,
+    "line_end": 340,
+    "citation_raw": "[35] 郝文杰,耿丽,王锦.城市微更新下口袋公园的设计探索 ——以昆明市呈贡区龙城街道口袋公园为例[J].林业调 查规划,2022,47(6):129-134. [ Hao W J, Geng L, Wang J. Design of pocket park under urban micro renewal: A case study of pocket park in Longcheng sub- district, Chenggong district,Kunming city[J]. Forest Inventory and Planning, 2022,47(6):129-134. ] DOI:10.3969/j.issn.1671-316 8.2022.06.024",
+    "lookup_status": "no_substantive_primary_evidence",
+    "lookup_attempts": [
+      {
+        "ref_no": 35,
+        "doi_from_original": "10.3969/j.issn.1671-3168.2022.06.024",
+        "status": "fetched",
+        "request_url": "https://doi.org/10.3969/j.issn.1671-3168.2022.06.024",
+        "http_status": 200,
+        "final_url": "https://d.wanfangdata.com.cn/periodical/CiBQZXJpb2RpY2FsQ0hJU29scjkyMDI2MTAxMjE5NTI0NxIPbHlkY2doMjAyMjA2MDI0GghjdndubHNzbg%253D%253D",
+        "content_type": "text/html",
+        "byte_limit": 1000000,
+        "truncated": false
+      }
+    ],
+    "full_text_read": false,
+    "remaining": "仍需原始正文或可核对的原始摘要；HTTP 200、DOI落地页壳和综述转引不计为语义核验。"
+  },
+  {
+    "ref_no": 36,
+    "candidate_id": "2023-wu-urban-pocket-parks-C27",
+    "source_file": "02-sources/2023-wu-urban-pocket-parks/full.md",
+    "line_start": 341,
+    "line_end": 344,
+    "citation_raw": "[36] 李雪婷.复愈性环境理论在口袋公园设计中的应用研究[D].上海:东华大学,2021. [ Li X T. Research on the appli-cation of healing environment theory in pocket park de- sign[D]. Shanghai: Donghua University, 2021. ]",
+    "lookup_status": "not_yet_targeted",
+    "lookup_attempts": [
+      {
+        "ref_no": 36,
+        "doi_from_original": null,
+        "status": "not_attempted_no_doi"
+      }
+    ],
+    "full_text_read": false,
+    "remaining": "仍需原始正文或可核对的原始摘要；HTTP 200、DOI落地页壳和综述转引不计为语义核验。"
+  },
+  {
+    "ref_no": 37,
+    "candidate_id": "2023-wu-urban-pocket-parks-C27",
+    "source_file": "02-sources/2023-wu-urban-pocket-parks/full.md",
+    "line_start": 345,
+    "line_end": 346,
+    "citation_raw": "[37] 益西旺姆.基于恢复性环境理论下的口袋公园设计研究 [D].上海:华东师范大学,2022. DOI:10.27149/d.cnki.ghdsu.2022.002120. [ Yi X W M. Research on pocket park design based on restorative environment theory[D]. Shanghai: East China Normal University, 2022. ]",
+    "lookup_status": "substantive_primary_evidence",
+    "lookup_attempts": [
+      {
+        "ref_no": 37,
+        "doi_from_original": "10.27149/d.cnki.ghdsu.2022.002120",
+        "status": "fetched",
+        "request_url": "https://doi.org/10.27149/d.cnki.ghdsu.2022.002120",
+        "http_status": 200,
+        "final_url": "https://www.chndoi.org/Resolution/Handler?doi=10.27149/d.cnki.ghdsu.2022.002120",
+        "content_type": "text/html;charset=UTF-8",
+        "byte_limit": 1000000,
+        "truncated": false
+      },
+      {
+        "ref_no": 37,
+        "request_url": "https://link.cnki.net/doi/10.27149/d.cnki.ghdsu.2022.002120",
+        "status": "fetched",
+        "final_url": "https://kns.cnki.net/kcms2/article/abstract?v=UvyXjb1MNoPIBuuhwTkNaw6lpxVwXLObbuu3PbpBN2yTLP_BPVmXK1CR-tgUiGU2ysabF1xNjX-mRJ8M3rKTmYvy_XU4mX8NlfwRBdmYK2j1ru4VeSHTbeoy26IP_GsSfWVPsSwQBlPMUN20QYR3m7Eqxf4fyP7dTBNm9OvSrJ2KJaonzpJibg==&uniplatform=NZKPT&language=CHS",
+        "content_type": "text/html;charset=UTF-8",
+        "bytes": 47213,
+        "byte_limit": 1500000,
+        "truncated": false
+      }
+    ],
+    "full_text_read": false,
+    "evidence_scope": "database_abstract",
+    "evidence_ref": "02-sources/2026-12-03-pocket-park-reference-checks/ref-37.md",
+    "verified_scope": "益西旺姆从恢复性环境理论结合问卷和案例开展上海管弄公园设计研究；摘要支持该设计理论的应用，不足以确认健康改善的因果效应。",
+    "remaining": "学术全文及具体数据/表图未核验；政策保留历史版本与效力边界。"
+  },
+  {
+    "ref_no": 38,
+    "candidate_id": "2023-wu-urban-pocket-parks-C27",
+    "source_file": "02-sources/2023-wu-urban-pocket-parks/full.md",
+    "line_start": 347,
+    "line_end": 348,
+    "citation_raw": "[38] 任静,王锦锋,方蕾,等.低碳理念在口袋公园设计中的应用 概 述 [J]. 北 方 农 业 学 报,2022,50(2):69- 73. [ Ren J,Wang J F, Fang L, et al. Research on the application oflow-carbon concept in the design of pocket park[J]. Jour-nal of Northern Agriculture, 2022,50(2):69- 73. ] DOI:10.12190/j.issn.2096-1197.2022.02.09",
+    "lookup_status": "substantive_primary_evidence",
+    "lookup_attempts": [
+      {
+        "ref_no": 38,
+        "doi_from_original": "10.12190/j.issn.2096-1197.2022.02.09",
+        "status": "lookup_error",
+        "request_url": "https://doi.org/10.12190/j.issn.2096-1197.2022.02.09",
+        "error": "Remote end closed connection without response"
+      },
+      {
+        "ref_no": 38,
+        "request_url": "https://journal30.magtechjournal.com/bfnyxb/CN/10.12190/j.issn.2096-1197.2022.02.09",
+        "status": "fetched",
+        "final_url": "https://journal30.magtechjournal.com/bfnyxb/CN/10.12190/j.issn.2096-1197.2022.02.09",
+        "content_type": "text/html;charset=UTF-8",
+        "bytes": 67368,
+        "byte_limit": 1500000,
+        "truncated": false
+      }
+    ],
+    "full_text_read": false,
+    "evidence_scope": "publisher_abstract",
+    "evidence_ref": "02-sources/2026-12-03-pocket-park-reference-checks/ref-38.md",
+    "verified_scope": "任静等2022年论文从低碳理念讨论规划、材料等设计层面，为理论与策略概述；摘要没有直接测得的碳减排量，不升级为低碳效果实验证据。",
+    "remaining": "学术全文及具体数据/表图未核验；政策保留历史版本与效力边界。"
+  },
+  {
+    "ref_no": 39,
+    "candidate_id": "2023-wu-urban-pocket-parks-C27",
+    "source_file": "02-sources/2023-wu-urban-pocket-parks/full.md",
+    "line_start": 349,
+    "line_end": 350,
+    "citation_raw": "[39] 岳晓乐,翟付顺,毕磊.基于疗愈景观理念的阿尔卡迪亚 社区口袋公园景观设计[J].绿色科技,2022,24(7):5-9,13. [ Yue X L, Zhai F S, Bi L. Landscape design of pocket parks in alcadia community based on the concept of healing power promotion[J]. Journal of Green Science and Technology, 2022,24(7):5- 9,13. ] DOI:10.16663/j.cnki.ls kj.2022.07.005",
+    "lookup_status": "substantive_primary_evidence",
+    "lookup_attempts": [
+      {
+        "ref_no": 39,
+        "doi_from_original": "10.16663/j.cnki.lskj.2022.07.005",
+        "status": "fetched",
+        "request_url": "https://doi.org/10.16663/j.cnki.lskj.2022.07.005",
+        "http_status": 200,
+        "final_url": "https://www.chndoi.org/Resolution/Handler?doi=10.16663/j.cnki.lskj.2022.07.005",
+        "content_type": "text/html;charset=UTF-8",
+        "byte_limit": 1000000,
+        "truncated": false
+      },
+      {
+        "ref_no": 39,
+        "request_url": "https://link.cnki.net/doi/10.16663/j.cnki.lskj.2022.07.005",
+        "status": "fetched",
+        "final_url": "https://kns.cnki.net/kcms2/article/abstract?v=UvyXjb1MNoNckGOYisTeB0jNkQ6DTmPqqAsA4cqlKo91WNcbtU9_omYMIB612U6Y1kQayiHTAmZ-N6Vx1yn93qb8QukSGiqDey9B909ftkMQ4mfZVw79OjQ3V2F3J9vOCZrhRwlLygpwftFt3MKIeoZHY4XjPDoeCGaM2wfSvWs=&uniplatform=NZKPT&language=CHS",
+        "content_type": "text/html;charset=UTF-8",
+        "bytes": 41433,
+        "byte_limit": 1500000,
+        "truncated": false
+      }
+    ],
+    "full_text_read": false,
+    "evidence_scope": "database_abstract",
+    "evidence_ref": "02-sources/2026-12-03-pocket-park-reference-checks/ref-39.md",
+    "verified_scope": "岳晓乐等以聊城阿尔卡迪亚口袋公园讨论疗愈景观设计；支持案例设计原则，不把设计目标视为已验证的治疗效果。",
+    "remaining": "学术全文及具体数据/表图未核验；政策保留历史版本与效力边界。"
+  },
+  {
+    "ref_no": 40,
+    "candidate_id": "2023-wu-urban-pocket-parks-C27",
+    "source_file": "02-sources/2023-wu-urban-pocket-parks/full.md",
+    "line_start": 351,
+    "line_end": 352,
+    "citation_raw": "[40] 李泓葳.环境可供性视角下城市中心区口袋公园设计研 究[D].无锡:江南大学,2022. [ Li H W. Research on pocket park design in urban central area from the perspective of environmental availability[D]. Wuxi: Jiangnan University, 2022. ]",
+    "lookup_status": "not_yet_targeted",
+    "lookup_attempts": [
+      {
+        "ref_no": 40,
+        "doi_from_original": null,
+        "status": "not_attempted_no_doi"
+      }
+    ],
+    "full_text_read": false,
+    "remaining": "仍需原始正文或可核对的原始摘要；HTTP 200、DOI落地页壳和综述转引不计为语义核验。"
+  },
+  {
+    "ref_no": 41,
+    "candidate_id": "2023-wu-urban-pocket-parks-C27",
+    "source_file": "02-sources/2023-wu-urban-pocket-parks/full.md",
+    "line_start": 353,
+    "line_end": 354,
+    "citation_raw": "[41] 张艺琼.基于场所精神理论下的城市口袋公园设计策略 应用研究[D].沈阳:鲁迅美术学院,2022. DOI:10.27217/ d.cnki.glxmc.2022.000303. [ Zhang Y Q. Research on the application of urban pocket park design strategy based on the spirit of place theory[D]. Shenyang: Luxun Academy of Fine Arts, 2022. ]",
+    "lookup_status": "substantive_primary_evidence",
+    "lookup_attempts": [
+      {
+        "ref_no": 41,
+        "doi_from_original": "10.27217/d.cnki.glxmc.2022.000303",
+        "status": "fetched",
+        "request_url": "https://doi.org/10.27217/d.cnki.glxmc.2022.000303",
+        "http_status": 200,
+        "final_url": "https://www.chndoi.org/Resolution/Handler?doi=10.27217/d.cnki.glxmc.2022.000303",
+        "content_type": "text/html;charset=UTF-8",
+        "byte_limit": 1000000,
+        "truncated": false
+      },
+      {
+        "ref_no": 41,
+        "request_url": "https://link.cnki.net/doi/10.27217/d.cnki.glxmc.2022.000303",
+        "status": "fetched",
+        "final_url": "https://kns.cnki.net/kcms2/article/abstract?v=UvyXjb1MNoOpitFx6fKLqc5sg-MqZDBUYb7qKF4-KMXAswUL6i8y4FlYdpJl86mcnxpkNdISswZNhGYWgneuBp4Sw24jY5l68E5ifP2-9mIPQFJtbNHScKMIbWx7KBOa4g9lBebuMVI9hdDWrwF93Ht9RtK_KCz8olWAF7eLXLfxI-niWsIusQ==&uniplatform=NZKPT&language=CHS",
+        "content_type": "text/html;charset=UTF-8",
+        "bytes": 53715,
+        "byte_limit": 1500000,
+        "truncated": false
+      }
+    ],
+    "full_text_read": false,
+    "evidence_scope": "database_abstract",
+    "evidence_ref": "02-sources/2026-12-03-pocket-park-reference-checks/ref-41.md",
+    "verified_scope": "张艺琼以场所精神为理论开展口袋公园研究与设计；支持理论框架与研究主题对应，完整设计论证仍需原文。",
+    "remaining": "学术全文及具体数据/表图未核验；政策保留历史版本与效力边界。"
+  },
+  {
+    "ref_no": 42,
+    "candidate_id": "2023-wu-urban-pocket-parks-C28",
+    "source_file": "02-sources/2023-wu-urban-pocket-parks/full.md",
+    "line_start": 355,
+    "line_end": 356,
+    "citation_raw": "[42] 方昕,马晓燕.基于GIS的北京市核心区口袋公园分布特 征研究[J].北京农学院学报,2020,35(2):94-99. [ Fang X, Ma X Y. GIS-based pocket park in Beijing core area distribution characteristics research[J]. Journal of Beijing University of Agriculture, 2020,35(2):94- 99. ] DOI:10.1 3473/j.cnki.issn.1002-3186.2020.0220",
+    "lookup_status": "substantive_primary_evidence",
+    "lookup_attempts": [
+      {
+        "ref_no": 42,
+        "doi_from_original": "10.13473/j.cnki.issn.1002-3186.2020.0220",
+        "status": "fetched",
+        "request_url": "https://doi.org/10.13473/j.cnki.issn.1002-3186.2020.0220",
+        "http_status": 200,
+        "final_url": "https://www.chndoi.org/Resolution/Handler?doi=10.13473/j.cnki.issn.1002-3186.2020.0220",
+        "content_type": "text/html;charset=UTF-8",
+        "byte_limit": 1000000,
+        "truncated": false
+      },
+      {
+        "ref_no": 42,
+        "request_url": "https://link.cnki.net/doi/10.13473/j.cnki.issn.1002-3186.2020.0220",
+        "status": "fetched",
+        "final_url": "https://kns.cnki.net/kcms2/article/abstract?v=UvyXjb1MNoNVkkvSxXPyhicAHYEtEiCtKoFe3piCtTOD4wRSvm-fEaKTMYC48Uv-HvC9GBnKeU6y2CH3eETF-SyJsMHK4etYEbTPnW6bIncArq6NVsWzwozn_YvfXr7oqq3bCxdTCgCzVeOFOWqx_OPmOjlGwIgSNFAcqN6Bkjo=&uniplatform=NZKPT&language=CHS",
+        "content_type": "text/html;charset=UTF-8",
+        "bytes": 40886,
+        "byte_limit": 1500000,
+        "truncated": false
+      }
+    ],
+    "full_text_read": false,
+    "evidence_scope": "database_abstract",
+    "evidence_ref": "02-sources/2026-12-03-pocket-park-reference-checks/ref-42.md",
+    "verified_scope": "方昕、马晓燕利用2018年北京影像和GIS分析分布，报告内城集聚等特征；仅适用于其数据时期与研究区，不能作为2026年现状。",
+    "remaining": "学术全文及具体数据/表图未核验；政策保留历史版本与效力边界。"
+  },
+  {
+    "ref_no": 43,
+    "candidate_id": "2023-wu-urban-pocket-parks-C28",
+    "source_file": "02-sources/2023-wu-urban-pocket-parks/full.md",
+    "line_start": 357,
+    "line_end": 358,
+    "citation_raw": "[43] 陈浅予,伍端.城市口袋公园布局的数字化分析研究—— 以广州市越秀区为中心[J].美术学报,2021,128(5):111- 118. [ Chen Q Y, Wu R. A digital analysis and research on the layout of the urban pocket parks - taking Yuexiu district of Guangzhou as the center[J]. Art Journal, 2021,128 (5):111-118. ]",
+    "lookup_status": "not_yet_targeted",
+    "lookup_attempts": [
+      {
+        "ref_no": 43,
+        "doi_from_original": null,
+        "status": "not_attempted_no_doi"
+      }
+    ],
+    "full_text_read": false,
+    "remaining": "仍需原始正文或可核对的原始摘要；HTTP 200、DOI落地页壳和综述转引不计为语义核验。"
+  },
+  {
+    "ref_no": 44,
+    "candidate_id": "2023-wu-urban-pocket-parks-C28",
+    "source_file": "02-sources/2023-wu-urban-pocket-parks/full.md",
+    "line_start": 359,
+    "line_end": 362,
+    "citation_raw": "[44] 周聪惠,张彧.高密度城区小微型公园绿地布局调控方法 [J].中国园林,2021,37(10):60-65. [ Zhou C H, Zhang Y. Mini-park layout formation method in high-density cities [J]. Chinese Landscape Architecture, 2021,37(10):60- 65. ] DOI:10.19775/j.cla.2021.10.0060",
+    "lookup_status": "substantive_primary_evidence",
+    "lookup_attempts": [
+      {
+        "ref_no": 44,
+        "doi_from_original": "10.19775/j.cla.2021.10.0060",
+        "status": "fetched",
+        "request_url": "https://doi.org/10.19775/j.cla.2021.10.0060",
+        "http_status": 200,
+        "final_url": "https://www.chndoi.org/Resolution/Handler?doi=10.19775/j.cla.2021.10.0060",
+        "content_type": "text/html;charset=UTF-8",
+        "byte_limit": 1000000,
+        "truncated": false
+      },
+      {
+        "ref_no": 44,
+        "request_url": "https://link.cnki.net/doi/10.19775/j.cla.2021.10.0060",
+        "status": "fetched",
+        "final_url": "https://kns.cnki.net/kcms2/article/abstract?v=UvyXjb1MNoM887bbVC5Z44kFILhwp_obQSRs-tOjIcYXjkAcGOxXvDS_ueFHuJJv7ezClU0qIYB3IoCcl_eL7BBrlsW8jjiOasWniR8Pj55vwcBWUHqjAZGqhK3nwGkmhAu0SUAuRDPWwAYJ8YV3t6CsJFDOT9BaJ6XjIseerqQ=&uniplatform=NZKPT&language=CHS",
+        "content_type": "text/html;charset=UTF-8",
+        "bytes": 45246,
+        "byte_limit": 1500000,
+        "truncated": false
+      }
+    ],
+    "full_text_read": false,
+    "evidence_scope": "database_abstract",
+    "evidence_ref": "02-sources/2026-12-03-pocket-park-reference-checks/ref-44.md",
+    "verified_scope": "周聪惠、张彧以盐城研究口袋公园供需与布局调控，使用抽样、POI和可达性等资料；支持供需和公平视角，不据此宣称方案已经建成或产生效果。",
+    "remaining": "学术全文及具体数据/表图未核验；政策保留历史版本与效力边界。"
+  },
+  {
+    "ref_no": 45,
+    "candidate_id": "2023-wu-urban-pocket-parks-C28",
+    "source_file": "02-sources/2023-wu-urban-pocket-parks/full.md",
+    "line_start": 363,
+    "line_end": 364,
+    "citation_raw": "[45] 马杰.杭州口袋公园设计研究[D].杭州:浙江大学,2012. [ Ma J. Research on the designing characters of vest-pocket parks in Hangzhou[D]. Hangzhou: Zhejiang University, 2012. ]",
+    "lookup_status": "not_yet_targeted",
+    "lookup_attempts": [
+      {
+        "ref_no": 45,
+        "doi_from_original": null,
+        "status": "not_attempted_no_doi"
+      }
+    ],
+    "full_text_read": false,
+    "remaining": "仍需原始正文或可核对的原始摘要；HTTP 200、DOI落地页壳和综述转引不计为语义核验。"
+  },
+  {
+    "ref_no": 46,
+    "candidate_id": "2023-wu-urban-pocket-parks-C28",
+    "source_file": "02-sources/2023-wu-urban-pocket-parks/full.md",
+    "line_start": 365,
+    "line_end": 366,
+    "citation_raw": "[46] 李思博娜,胡海辉.哈尔滨市口袋公园植物种类构成现状 调查与评析[J].广东农业科学,2013,40(19):156-158. [ Li S B N, Hu H H Survey and analysis on the composition. of plant species of pocket-parks in Harbin[J]. Guangdong Agricultural Sciences, 2013,40(19):156- 158. ] DOI:10.1 6768/j.issn.1004-874x.2013.19.071",
+    "lookup_status": "substantive_primary_evidence",
+    "lookup_attempts": [
+      {
+        "ref_no": 46,
+        "doi_from_original": "10.16768/j.issn.1004-874x.2013.19.071",
+        "status": "fetched",
+        "request_url": "https://doi.org/10.16768/j.issn.1004-874x.2013.19.071",
+        "http_status": 200,
+        "final_url": "https://www.chndoi.org/Resolution/Handler?doi=10.16768/j.issn.1004-874x.2013.19.071",
+        "content_type": "text/html;charset=UTF-8",
+        "byte_limit": 1000000,
+        "truncated": false
+      },
+      {
+        "ref_no": 46,
+        "request_url": "https://link.cnki.net/doi/10.16768/j.issn.1004-874x.2013.19.071",
+        "status": "fetched",
+        "final_url": "https://kns.cnki.net/kcms2/article/abstract?v=UvyXjb1MNoOWud4MxqYhgBu0_T9Y91aUSOu42nMCyxvtILX_oFlWLCpLv1wxhrqiKEur641fyiUvgSDds1aMJmJk_eEYGWt6dnmbrXL7UxiATDkaiOYUlgF5HbIfmEz6cHz3wAFtOy-JIy41CfSywjQtjRL6qJXP_kOs-MmA1T4=&uniplatform=NZKPT&language=CHS",
+        "content_type": "text/html;charset=UTF-8",
+        "bytes": 39096,
+        "byte_limit": 1500000,
+        "truncated": false
+      }
+    ],
+    "full_text_read": false,
+    "evidence_scope": "database_abstract",
+    "evidence_ref": "02-sources/2026-12-03-pocket-park-reference-checks/ref-46.md",
+    "verified_scope": "李思博娜、胡海辉以哈尔滨植物实地调查比较常绿与落叶、乔灌木比例及垂直结构；属于具体城市植物配置线索。",
+    "remaining": "学术全文及具体数据/表图未核验；政策保留历史版本与效力边界。"
+  },
+  {
+    "ref_no": 47,
+    "candidate_id": "2023-wu-urban-pocket-parks-C28",
+    "source_file": "02-sources/2023-wu-urban-pocket-parks/full.md",
+    "line_start": 367,
+    "line_end": 368,
+    "citation_raw": "[47] 杨赟.老旧社区“适老化口袋公园”改造模式探索——以 武汉市新洲区北壕社区为例[J].现代园艺,2021,44(21): 138-140. [ Yang (B/Y). Exploration on the transformation mode of \"aging pocket park\" in old communities—Taking Beihao community in Xinzhou district of Wuhan as an example[J]. Contemporary Horticulture, 2021,44(21): 138-140. ] DOI:10.14051/j.cnki.xdyy.2021.21.059",
+    "lookup_status": "substantive_primary_evidence",
+    "lookup_attempts": [
+      {
+        "ref_no": 47,
+        "doi_from_original": "10.14051/j.cnki.xdyy.2021.21.059",
+        "status": "fetched",
+        "request_url": "https://doi.org/10.14051/j.cnki.xdyy.2021.21.059",
+        "http_status": 200,
+        "final_url": "https://www.chndoi.org/Resolution/Handler?doi=10.14051/j.cnki.xdyy.2021.21.059",
+        "content_type": "text/html;charset=UTF-8",
+        "byte_limit": 1000000,
+        "truncated": false
+      },
+      {
+        "ref_no": 47,
+        "request_url": "https://link.cnki.net/doi/10.14051/j.cnki.xdyy.2021.21.059",
+        "status": "fetched",
+        "final_url": "https://kns.cnki.net/kcms2/article/abstract?v=UvyXjb1MNoOaECOew-HMNZGUH6bdLJJzFAO09XzRessioXCAmNmRjYZ5HKKc79eNxwx66IobsjuL1_7ZwDQ4S-iCnntvl0Z2aY-weMk-FBRiLcSg-DxKfFpxxJpIK06K9tUa3jdUKoWKn0CW-L06ACg5eaJ6ct3FLZtubH-wdS0=&uniplatform=NZKPT&language=CHS",
+        "content_type": "text/html;charset=UTF-8",
+        "bytes": 43495,
+        "byte_limit": 1500000,
+        "truncated": false
+      }
+    ],
+    "full_text_read": false,
+    "evidence_scope": "database_abstract",
+    "evidence_ref": "02-sources/2026-12-03-pocket-park-reference-checks/ref-47.md",
+    "verified_scope": "杨赟以武汉新洲北壕社区讨论适老化改造与使用需求匹配；案例建议不能直接外推为所有老年群体的普遍偏好。",
+    "remaining": "学术全文及具体数据/表图未核验；政策保留历史版本与效力边界。"
+  },
+  {
+    "ref_no": 48,
+    "candidate_id": "2023-wu-urban-pocket-parks-C28",
+    "source_file": "02-sources/2023-wu-urban-pocket-parks/full.md",
+    "line_start": 369,
+    "line_end": 370,
+    "citation_raw": "[48] 王茜.适老化视角下寒地城市口袋公园景观设计研究 ——以沈阳市为例[D].沈阳:鲁迅美术学院,2022. DOI: 10.27217/d.cnki.glxmc.2022.000257. [ Wang (Q/X). Study on landscape design of urban pocket park in cold area from the perspective of suitable aging—A case study of Shenyang[D]. Shenyang: Luxun Academy of Fine Arts, 2022. ]",
+    "lookup_status": "substantive_primary_evidence",
+    "lookup_attempts": [
+      {
+        "ref_no": 48,
+        "doi_from_original": "10.27217/d.cnki.glxmc.2022.000257",
+        "status": "fetched",
+        "request_url": "https://doi.org/10.27217/d.cnki.glxmc.2022.000257",
+        "http_status": 200,
+        "final_url": "https://www.chndoi.org/Resolution/Handler?doi=10.27217/d.cnki.glxmc.2022.000257",
+        "content_type": "text/html;charset=UTF-8",
+        "byte_limit": 1000000,
+        "truncated": false
+      },
+      {
+        "ref_no": 48,
+        "request_url": "https://link.cnki.net/doi/10.27217/d.cnki.glxmc.2022.000257",
+        "status": "fetched",
+        "final_url": "https://kns.cnki.net/kcms2/article/abstract?v=UvyXjb1MNoOPCq0aruXL_kVCap-p5yFsxEvIqv8F9oy9WqtUn8Z_uoNh48xH6hpckCLPxLGRNRw7G9SJajC6_lKSx1uPqFikFcQmbC9uZzjMDbxuyMaYoCqqLvCeekE-uaWW0axfhl_cOQKe0hMr0ZhKyJ8YQGT9DzEOnB_YetuGIGX9qbYjWw==&uniplatform=NZKPT&language=CHS",
+        "content_type": "text/html;charset=UTF-8",
+        "bytes": 50171,
+        "byte_limit": 1500000,
+        "truncated": false
+      }
+    ],
+    "full_text_read": false,
+    "evidence_scope": "database_abstract",
+    "evidence_ref": "02-sources/2026-12-03-pocket-park-reference-checks/ref-48.md",
+    "verified_scope": "王茜以沈阳为对象讨论寒地口袋公园适老化，提出安全、冬季、持续使用、参与和地域等原则；地域与季节条件需保留。",
+    "remaining": "学术全文及具体数据/表图未核验；政策保留历史版本与效力边界。"
+  },
+  {
+    "ref_no": 49,
+    "candidate_id": "2023-wu-urban-pocket-parks-C28",
+    "source_file": "02-sources/2023-wu-urban-pocket-parks/full.md",
+    "line_start": 371,
+    "line_end": 372,
+    "citation_raw": "[49] 张祺.基于使用后评价（POE）的城市口袋公园设计优化 策略研究——以黄山昱中花园为例[D].合肥:安徽大学, 2022. [ Zhang Q. Research on optimization strategy of urban pocket park design based on Post- use Evaluation (POE) —A case study of Yuzhong garden in Huangshan [D]. Hefei: Anhui University, 2022. ]",
+    "lookup_status": "not_yet_targeted",
+    "lookup_attempts": [
+      {
+        "ref_no": 49,
+        "doi_from_original": null,
+        "status": "not_attempted_no_doi"
+      }
+    ],
+    "full_text_read": false,
+    "remaining": "仍需原始正文或可核对的原始摘要；HTTP 200、DOI落地页壳和综述转引不计为语义核验。"
+  },
+  {
+    "ref_no": 50,
+    "candidate_id": "2023-wu-urban-pocket-parks-C28",
+    "source_file": "02-sources/2023-wu-urban-pocket-parks/full.md",
+    "line_start": 373,
+    "line_end": 374,
+    "citation_raw": "[50] Hu Y E. A novel planning of vest-pocket park in historic urban area in metropolis: A case study of Beijing[M]// Green Intelligent Transportation Systems. Singapore: Springer Singapore, 2017:1035- 1053. DOI:10.1007/978- 981-10-3551-7\\_83",
+    "lookup_status": "substantive_primary_evidence",
+    "lookup_attempts": [
+      {
+        "ref_no": 50,
+        "doi_from_original": "10.1007/978-981-10-3551-7_83",
+        "status": "lookup_error",
+        "request_url": "https://doi.org/10.1007/978-981-10-3551-7_83",
+        "error": "Remote end closed connection without response"
+      },
+      {
+        "ref_no": 50,
+        "request_url": "https://link.springer.com/chapter/10.1007/978-981-10-3551-7_83",
+        "status": "lookup_error",
+        "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1032)>"
+      }
+    ],
+    "full_text_read": false,
+    "evidence_scope": "publisher_metadata_and_abstract",
+    "evidence_ref": "02-sources/2026-12-03-pocket-park-reference-checks/ref-50.md",
+    "verified_scope": "Yue Hu的北京什刹海选址研究公开摘要使用GIS数据库及加权适宜性评价。出版社标注首次在线2017-07-12，而引用格式使用2018书籍年份；两者应分别记录。该研究支持2020年前已有选址评价的存在，不能据此宣称已读付费章节全文。",
+    "remaining": "学术全文及具体数据/表图未核验；政策保留历史版本与效力边界。"
+  },
+  {
+    "ref_no": 51,
+    "candidate_id": "2023-wu-urban-pocket-parks-C28",
+    "source_file": "02-sources/2023-wu-urban-pocket-parks/full.md",
+    "line_start": 375,
+    "line_end": 376,
+    "citation_raw": "[51] 张熙凌.城市口袋公园老年群体满意度评价及优化策略 研究——以重庆市渝中半岛为例[D].重庆:西南大学,2020. [ Zhang X L. A study on the satisfaction evaluation and optimization strategy of the elderly group in urban pocket parks: A case study of Yuzhong peninsula in Chongqing [D]. Chongqing: Southwest University, 2020. ] DOI:10.2 7684/d.cnki.gxndx.2020.000236",
+    "lookup_status": "substantive_primary_evidence",
+    "lookup_attempts": [
+      {
+        "ref_no": 51,
+        "doi_from_original": "10.27684/d.cnki.gxndx.2020.000236",
+        "status": "fetched",
+        "request_url": "https://doi.org/10.27684/d.cnki.gxndx.2020.000236",
+        "http_status": 200,
+        "final_url": "https://www.chndoi.org/Resolution/Handler?doi=10.27684/d.cnki.gxndx.2020.000236",
+        "content_type": "text/html;charset=UTF-8",
+        "byte_limit": 1000000,
+        "truncated": false
+      },
+      {
+        "ref_no": 51,
+        "request_url": "https://link.cnki.net/doi/10.27684/d.cnki.gxndx.2020.000236",
+        "status": "fetched",
+        "final_url": "https://kns.cnki.net/kcms2/article/abstract?v=UvyXjb1MNoPB7Y4jC7X3h0eT0m4TK5t_mvLtx9YXj4wxEX_4GakoDwandzAwzy1oykljm5u14RBidW7di1aCmdrzwt0Vuf74taYBm-vz0CRJAIPIg29pT6Po0u490iwBe27SrryikPDY722X7qVHibSiYTautrrgpZEuNDYE3IzB7iZkQRQdow==&uniplatform=NZKPT&language=CHS",
+        "content_type": "text/html;charset=UTF-8",
+        "bytes": 49848,
+        "byte_limit": 1500000,
+        "truncated": false
+      }
+    ],
+    "full_text_read": false,
+    "evidence_scope": "database_abstract",
+    "evidence_ref": "02-sources/2026-12-03-pocket-park-reference-checks/ref-51.md",
+    "verified_scope": "张熙凌以重庆渝中半岛为对象区分微绿地、微广场及机会空间，运用问卷和IPA分析满意度，并开展健康路游园设计；摘要支持方法及案例范围。",
+    "remaining": "学术全文及具体数据/表图未核验；政策保留历史版本与效力边界。"
+  },
+  {
+    "ref_no": 52,
+    "candidate_id": "2023-wu-urban-pocket-parks-C28",
+    "source_file": "02-sources/2023-wu-urban-pocket-parks/full.md",
+    "line_start": 377,
+    "line_end": 380,
+    "citation_raw": "[52] 石乙杉.重庆巴南区城市口袋公园适老性优化策略研究[D].重庆:重庆交通大学,2021. [ Shi Y S. Study on the ag-ing optimization strategy of Banan district urban pocket park in Chongqing[D]. Chongqing: Chongqing Jiaotong University, 2021. ]",
+    "lookup_status": "not_yet_targeted",
+    "lookup_attempts": [
+      {
+        "ref_no": 52,
+        "doi_from_original": null,
+        "status": "not_attempted_no_doi"
+      }
+    ],
+    "full_text_read": false,
+    "remaining": "仍需原始正文或可核对的原始摘要；HTTP 200、DOI落地页壳和综述转引不计为语义核验。"
+  },
+  {
+    "ref_no": 53,
+    "candidate_id": "2023-wu-urban-pocket-parks-C28",
+    "source_file": "02-sources/2023-wu-urban-pocket-parks/full.md",
+    "line_start": 381,
+    "line_end": 382,
+    "citation_raw": "[53] 侯珈明.城市口袋公园的儿童友好性研究——以西城区 为例[D].北京:北京建筑大学,2022. [ Hou J M. Research on the child- friendliness of urban pocket parks: Taking Beijing Xicheng district as an example[D]. Beijing: Beijing University of Civil Engineering and Architecture, 2022. ]",
+    "lookup_status": "not_yet_targeted",
+    "lookup_attempts": [
+      {
+        "ref_no": 53,
+        "doi_from_original": null,
+        "status": "not_attempted_no_doi"
+      }
+    ],
+    "full_text_read": false,
+    "remaining": "仍需原始正文或可核对的原始摘要；HTTP 200、DOI落地页壳和综述转引不计为语义核验。"
+  },
+  {
+    "ref_no": 54,
+    "candidate_id": "2023-wu-urban-pocket-parks-C28",
+    "source_file": "02-sources/2023-wu-urban-pocket-parks/full.md",
+    "line_start": 383,
+    "line_end": 384,
+    "citation_raw": "[54] 王悦.基于BWS方法的口袋公园空间安全感评价研究 ——以合肥市主城区为例[D].合肥安徽农业大学,2022. [ Wang Y. Research on space sense of security evaluation of pocket park based on BWS method—Taking the main urban area of Hefei as an example[D]. Hefei: Anhui Agricultural University, 2022. ]",
+    "lookup_status": "not_yet_targeted",
+    "lookup_attempts": [
+      {
+        "ref_no": 54,
+        "doi_from_original": null,
+        "status": "not_attempted_no_doi"
+      }
+    ],
+    "full_text_read": false,
+    "remaining": "仍需原始正文或可核对的原始摘要；HTTP 200、DOI落地页壳和综述转引不计为语义核验。"
+  },
+  {
+    "ref_no": 55,
+    "candidate_id": "2023-wu-urban-pocket-parks-C28",
+    "source_file": "02-sources/2023-wu-urban-pocket-parks/full.md",
+    "line_start": 385,
+    "line_end": 386,
+    "citation_raw": "[55] 陈婷,徐丽华,马淇蔚,等.基于使用者感知的杭州上城区口袋 公园满意度评价及应用研究[J].园林,2022,39(10):119- 125. [ Chen T, Xu L H, Ma Q W, et al. Research on satisfaction evaluation and application of pocket park in Shangcheng district of Hangzhou based on user perception [J]. Landscape Architecture Academic Journal, 2022,39 (10):119-125. ] DOI:10.12193/j.laing.2022.10.0119.015",
+    "lookup_status": "substantive_primary_evidence",
+    "lookup_attempts": [
+      {
+        "ref_no": 55,
+        "doi_from_original": "10.12193/j.laing.2022.10.0119.015",
+        "status": "fetched",
+        "request_url": "https://doi.org/10.12193/j.laing.2022.10.0119.015",
+        "http_status": 200,
+        "final_url": "https://www.gardenmagazine.cn/ylzz/article/abstract/20221015",
+        "content_type": "text/html; charset=utf-8",
+        "byte_limit": 1000000,
+        "truncated": false
+      }
+    ],
+    "full_text_read": false,
+    "evidence_scope": "publisher_abstract",
+    "evidence_ref": "02-sources/2026-12-03-pocket-park-reference-checks/ref-55.md",
+    "verified_scope": "陈婷等调查杭州6个口袋公园，以18项指标开展IPA分析，提出休憩和清洁等改善方向；研究样本和指标需保留，不能概括为全国统一优先序。",
+    "remaining": "学术全文及具体数据/表图未核验；政策保留历史版本与效力边界。"
+  },
+  {
+    "ref_no": 56,
+    "candidate_id": "2023-wu-urban-pocket-parks-C29",
+    "source_file": "02-sources/2023-wu-urban-pocket-parks/full.md",
+    "line_start": 387,
+    "line_end": 388,
+    "citation_raw": "[56] 李伟.基于POE评价方法的西安明城区口袋公园景观设 施优化策略研究[D].西安:西安建筑科技大学,2022. [ Li W. Study on optimization strategy of landscape facilities of pocket park in Xi'an city based on POE evaluation method[D]. Xi'an: Xi'an University of Architecture and Technology, 2022. ]",
+    "lookup_status": "not_yet_targeted",
+    "lookup_attempts": [
+      {
+        "ref_no": 56,
+        "doi_from_original": null,
+        "status": "not_attempted_no_doi"
+      }
+    ],
+    "full_text_read": false,
+    "remaining": "仍需原始正文或可核对的原始摘要；HTTP 200、DOI落地页壳和综述转引不计为语义核验。"
+  },
+  {
+    "ref_no": 57,
+    "candidate_id": "2023-wu-urban-pocket-parks-C29",
+    "source_file": "02-sources/2023-wu-urban-pocket-parks/full.md",
+    "line_start": 389,
+    "line_end": 390,
+    "citation_raw": "[57] 曾李帼,刘纯青,冯莹,等.口袋公园景观评价体系构建研 究[J].福建工程学院学报,2020,18(3):300-306. [ Zeng L G, Liu C Q, Feng Y, et al. Research on constructing an evaluation system for pocket parks' landscape[J]. Journal of Fujian University of Technology, 2020,18(3):300- 306. ] DOI:10.3969/j.issn.1672-4348.2020.03.017",
+    "lookup_status": "substantive_primary_evidence",
+    "lookup_attempts": [
+      {
+        "ref_no": 57,
+        "doi_from_original": "10.3969/j.issn.1672-4348.2020.03.017",
+        "status": "fetched",
+        "request_url": "https://doi.org/10.3969/j.issn.1672-4348.2020.03.017",
+        "http_status": 200,
+        "final_url": "https://d.wanfangdata.com.cn/periodical/CiBQZXJpb2RpY2FsQ0hJU29scjkyMDI2MTAxMjE5NTI0NxIRZmpnY3h5eGIyMDIwMDMwMTcaCGE0Ym1yaHUy",
+        "content_type": "text/html",
+        "byte_limit": 1000000,
+        "truncated": false
+      },
+      {
+        "ref_no": 57,
+        "request_url": "https://gcxyxb.fjut.edu.cn/oa/DArticle.aspx?id=202003017&type=view",
+        "status": "fetched",
+        "final_url": "https://gcxyxb.fjut.edu.cn/oa/DArticle.aspx?id=202003017&type=view",
+        "content_type": "text/html; charset=gb2312",
+        "bytes": 27163,
+        "byte_limit": 1500000,
+        "truncated": false
+      }
+    ],
+    "full_text_read": false,
+    "evidence_scope": "publisher_abstract",
+    "evidence_ref": "02-sources/2026-12-03-pocket-park-reference-checks/ref-57.md",
+    "verified_scope": "曾李帼等2020年以统计分析与AHP构建评价体系，初选29项指标后筛选15项，比较社会文化、行为心理、美学和生态层面；摘要没有完整问卷和权重表，尚不能复算。",
+    "remaining": "学术全文及具体数据/表图未核验；政策保留历史版本与效力边界。"
+  },
+  {
+    "ref_no": 58,
+    "candidate_id": "2023-wu-urban-pocket-parks-C29",
+    "source_file": "02-sources/2023-wu-urban-pocket-parks/full.md",
+    "line_start": 391,
+    "line_end": 392,
+    "citation_raw": "[58] 曾威,冯莹,曾李帼.基于AHP法的泉州7个口袋公园景 观评价[J].园林,2020(12):54-58. [ Zeng W, Feng Y, Zeng L G. Landscape evaluation of seven pocket parks in Quanzhou based on AHP[J]. Landscape Architecture Academic Journal, 2020(12):54-58. ] DOI:10.12193/j.laing.2 020.12.0054.008",
+    "lookup_status": "substantive_primary_evidence",
+    "lookup_attempts": [
+      {
+        "ref_no": 58,
+        "doi_from_original": "10.12193/j.laing.2020.12.0054.008",
+        "status": "fetched",
+        "request_url": "https://doi.org/10.12193/j.laing.2020.12.0054.008",
+        "http_status": 200,
+        "final_url": "https://www.gardenmagazine.cn/ylzz/article/abstract/20201209",
+        "content_type": "text/html; charset=utf-8",
+        "byte_limit": 1000000,
+        "truncated": false
+      }
+    ],
+    "full_text_read": false,
+    "evidence_scope": "publisher_metadata_and_abstract",
+    "evidence_ref": "02-sources/2026-12-03-pocket-park-reference-checks/ref-58.md",
+    "verified_scope": "曾威、冯莹、曾李帼以AHP评价泉州7个口袋公园，设置美学、生态和行为层面。官网题录列2020(12):54—59，综述文末列54—58；记录题录差异，最终页码仍待PDF末页核对。",
+    "remaining": "学术全文及具体数据/表图未核验；政策保留历史版本与效力边界。"
+  },
+  {
+    "ref_no": 59,
+    "candidate_id": "2023-wu-urban-pocket-parks-C29",
+    "source_file": "02-sources/2023-wu-urban-pocket-parks/full.md",
+    "line_start": 393,
+    "line_end": 396,
+    "citation_raw": "[59] 杨清茹.成都市新都大道沿线口袋公园景观评价及优化策略研究[D].雅安:四川农业大学,2022. [ Yang Q R.Study on landscape evaluation and optimization strategy of pocket park along Xindu avenue in Chengdu[D]. Ya'an: Sichuan Agricultural University, 2022. ]",
+    "lookup_status": "not_yet_targeted",
+    "lookup_attempts": [
+      {
+        "ref_no": 59,
+        "doi_from_original": null,
+        "status": "not_attempted_no_doi"
+      }
+    ],
+    "full_text_read": false,
+    "remaining": "仍需原始正文或可核对的原始摘要；HTTP 200、DOI落地页壳和综述转引不计为语义核验。"
+  },
+  {
+    "ref_no": 60,
+    "candidate_id": "2023-wu-urban-pocket-parks-C29",
+    "source_file": "02-sources/2023-wu-urban-pocket-parks/full.md",
+    "line_start": 397,
+    "line_end": 398,
+    "citation_raw": "[60] Ding K, Zhang Y A. Practical research on the application of sponge city reconstruction in pocket parks based on the analytic hierarchy process[J]. Complexity, 2021,2021: 1-10. DOI:10.1155/2021/5531935",
+    "lookup_status": "substantive_primary_evidence",
+    "lookup_attempts": [
+      {
+        "ref_no": 60,
+        "doi_from_original": "10.1155/2021/5531935",
+        "status": "lookup_error",
+        "request_url": "https://doi.org/10.1155/2021/5531935",
+        "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1032)>"
+      },
+      {
+        "ref_no": 60,
+        "request_url": "https://onlinelibrary.wiley.com/doi/full/10.1155/2021/5531935",
+        "status": "lookup_error",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    ],
+    "full_text_read": false,
+    "evidence_scope": "publisher_abstract_and_targeted_sections",
+    "evidence_ref": "02-sources/2026-12-03-pocket-park-reference-checks/ref-60.md",
+    "verified_scope": "Ding与Zhang于2021-03-25发表，研究巢湖一处口袋公园雨水系统海绵改造，以AHP作改造前后评价。原文页面开放，但本次只针对摘要、背景与案例概况阅读，不声称全文通读，也不把其案例结论推广为所有口袋公园的雨洪成效。",
+    "remaining": "学术全文及具体数据/表图未核验；政策保留历史版本与效力边界。"
+  },
+  {
+    "ref_no": 61,
+    "candidate_id": "2023-wu-urban-pocket-parks-C29",
+    "source_file": "02-sources/2023-wu-urban-pocket-parks/full.md",
+    "line_start": 399,
+    "line_end": 400,
+    "citation_raw": "[61] 张国壮,赵丹,孙立坚,等.口袋公园空间适宜性及多目标优 化选址分析[J].测绘科学,2022,47(9):224-234. [ Zhang G Z, Zhao D, Sun L J, et al. The analysis of spatial suitability and multi-objective optimal location of urban pocket park [J]. Science of Surveying and Mapping, 2022,47(9):224- 234. ] DOI:10.16251/j.cnki.1009-2307.20 22.09.027",
+    "lookup_status": "substantive_primary_evidence",
+    "lookup_attempts": [
+      {
+        "ref_no": 61,
+        "doi_from_original": "10.16251/j.cnki.1009-2307.2022.09.027",
+        "status": "fetched",
+        "request_url": "https://doi.org/10.16251/j.cnki.1009-2307.2022.09.027",
+        "http_status": 200,
+        "final_url": "https://www.chndoi.org/Resolution/Handler?doi=10.16251/j.cnki.1009-2307.2022.09.027",
+        "content_type": "text/html;charset=UTF-8",
+        "byte_limit": 1000000,
+        "truncated": false
+      },
+      {
+        "ref_no": 61,
+        "request_url": "https://link.cnki.net/doi/10.16251/j.cnki.1009-2307.2022.09.027",
+        "status": "fetched",
+        "final_url": "https://kns.cnki.net/kcms2/article/abstract?v=UvyXjb1MNoNtMuwBL44e9Q6_ALLYmgBo5nBmEu_EZmU1tNTYI6XSf_cIAj3gA6zd6YGH8i23PXcHcm9jto6V-9KHnGlwPB5hOQGZQ_kTz74KNEjttbgCiUSl-TvjMpEXxCu9wVWL_seJe9hjy_HwxcAOEFdzM1zoXtWPai0c8Is=&uniplatform=NZKPT&language=CHS",
+        "content_type": "text/html;charset=UTF-8",
+        "bytes": 43912,
+        "byte_limit": 1500000,
+        "truncated": false
+      }
+    ],
+    "full_text_read": false,
+    "evidence_scope": "database_abstract",
+    "evidence_ref": "02-sources/2026-12-03-pocket-park-reference-checks/ref-61.md",
+    "verified_scope": "张国壮等在武汉汉阳采用ANP与多准则决策开展选址，77处新增公园等为模型情景方案；不是已经完成的建设数量或实际监测效果。",
+    "remaining": "学术全文及具体数据/表图未核验；政策保留历史版本与效力边界。"
+  },
+  {
+    "ref_no": 62,
+    "candidate_id": "2023-wu-urban-pocket-parks-C29",
+    "source_file": "02-sources/2023-wu-urban-pocket-parks/full.md",
+    "line_start": 401,
+    "line_end": 402,
+    "citation_raw": "[62] Lin P Y, Lau S S Y, Qin H, et al. Effects of urban planning indicators on urban heat island: A case study of pocket parks in high- rise high- density environment[J]. Landscape and Urban Planning, 2017,168:48-60. DOI:10.1016/ j.landurbplan.2017.09.024",
+    "lookup_status": "no_substantive_primary_evidence",
+    "lookup_attempts": [
+      {
+        "ref_no": 62,
+        "doi_from_original": "10.1016/j.landurbplan.2017.09.024",
+        "status": "lookup_error",
+        "request_url": "https://doi.org/10.1016/j.landurbplan.2017.09.024",
+        "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1032)>"
+      },
+      {
+        "ref_no": 62,
+        "request_url": "https://www.sciencedirect.com/science/article/pii/S0169204617302554",
+        "status": "lookup_error",
+        "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1032)>"
+      }
+    ],
+    "full_text_read": false,
+    "remaining": "仍需原始正文或可核对的原始摘要；HTTP 200、DOI落地页壳和综述转引不计为语义核验。",
+    "discovery_note": "检索发现出版社页面或摘要线索；本次直接页面读取未稳定成功，未纳入正式证据计数。"
+  },
+  {
+    "ref_no": 63,
+    "candidate_id": "2023-wu-urban-pocket-parks-C29",
+    "source_file": "02-sources/2023-wu-urban-pocket-parks/full.md",
+    "line_start": 403,
+    "line_end": 404,
+    "citation_raw": "[63] 钟佳定,刘建麟,许月丽,等.口袋公园内有无植物影响行 人风环境的评估[J].建筑节能(中英文),2021,49(12):132- 138. [ Zhong J D, Liu J L, Xu Y L, et al. Assessment on pedestrian—level wind around a pocket park with and without vegetation inside street canyons[J]. Building Energy Efficiency, 2021,49(12):132-138. ]",
+    "lookup_status": "not_yet_targeted",
+    "lookup_attempts": [
+      {
+        "ref_no": 63,
+        "doi_from_original": null,
+        "status": "not_attempted_no_doi"
+      }
+    ],
+    "full_text_read": false,
+    "remaining": "仍需原始正文或可核对的原始摘要；HTTP 200、DOI落地页壳和综述转引不计为语义核验。"
+  },
+  {
+    "ref_no": 64,
+    "candidate_id": "2023-wu-urban-pocket-parks-C29",
+    "source_file": "02-sources/2023-wu-urban-pocket-parks/full.md",
+    "line_start": 405,
+    "line_end": 406,
+    "citation_raw": "[64] 卓志雄,吴天杰,洪长兴,等.热岛效应视角下口袋公园对 城市热环境的影响研究[J].林业资源管理,2022(1):95- 105. [ Zhuo Z X, Wu T J, Hong C X, et al. Research on the impact of pocket parks on urban thermal environment from the perspective of heat island effect[J]. Forest Resources Management, 2022(1):95-105. ] DOI:10.13466/j. cnki.lyzygl.2022.01.012",
+    "lookup_status": "substantive_primary_evidence",
+    "lookup_attempts": [
+      {
+        "ref_no": 64,
+        "doi_from_original": "10.13466/j.cnki.lyzygl.2022.01.012",
+        "status": "fetched",
+        "request_url": "https://doi.org/10.13466/j.cnki.lyzygl.2022.01.012",
+        "http_status": 200,
+        "final_url": "https://www.chndoi.org/Resolution/Handler?doi=10.13466/j.cnki.lyzygl.2022.01.012",
+        "content_type": "text/html;charset=UTF-8",
+        "byte_limit": 1000000,
+        "truncated": false
+      },
+      {
+        "ref_no": 64,
+        "request_url": "https://link.cnki.net/doi/10.13466/j.cnki.lyzygl.2022.01.012",
+        "status": "fetched",
+        "final_url": "https://kns.cnki.net/kcms2/article/abstract?v=UvyXjb1MNoO6S0UCDZb7VQBIEXgtG45mYEZgIQxtItuO9M2vr9wlrIrXU7wPrHizZoZGmUFh-Q2faOktDF8p3rYtW0RBqcj5leklTJgr-y30Ave1iOMXpgx9oYrKHwn_yOxcRkFQC4WLe166GLVwkDA50TYsDgUhWtYJPknsZwE=&uniplatform=NZKPT&language=CHS",
+        "content_type": "text/html;charset=UTF-8",
+        "bytes": 43135,
+        "byte_limit": 1500000,
+        "truncated": false
+      }
+    ],
+    "full_text_read": false,
+    "evidence_scope": "publisher_abstract",
+    "evidence_ref": "02-sources/2026-12-03-pocket-park-reference-checks/ref-64.md",
+    "verified_scope": "卓志雄等以福州调查口袋公园及周边环境与热环境的关系，涉及面积、形状、植物覆盖与建筑形态；摘要报告关联，不能转成全国适用的单因素因果阈值。",
+    "remaining": "学术全文及具体数据/表图未核验；政策保留历史版本与效力边界。"
+  },
+  {
+    "ref_no": 65,
+    "candidate_id": "2023-wu-urban-pocket-parks-C29",
+    "source_file": "02-sources/2023-wu-urban-pocket-parks/full.md",
+    "line_start": 407,
+    "line_end": 408,
+    "citation_raw": "[65] 刘文静,孟庆林,汪俊松.广州口袋公园冬季使用率与热 环境敏感性分析[J].建筑科学,2022,38(6):59-69. [ Liu W J, Meng Q L, Wang J S. Sensitivity analysis of pocket parks utilization rate and thermal environment in winter of Guangzhou[J]. Building Science, 2022,38(6):59- 69. ] DOI:10.13614/j.cnki.11-1962/tu.2022.06.09",
+    "lookup_status": "substantive_primary_evidence",
+    "lookup_attempts": [
+      {
+        "ref_no": 65,
+        "doi_from_original": "10.13614/j.cnki.11-1962/tu.2022.06.09",
+        "status": "fetched",
+        "request_url": "https://doi.org/10.13614/j.cnki.11-1962/tu.2022.06.09",
+        "http_status": 200,
+        "final_url": "https://www.chndoi.org/Resolution/Handler?doi=10.13614/j.cnki.11-1962/tu.2022.06.09",
+        "content_type": "text/html;charset=UTF-8",
+        "byte_limit": 1000000,
+        "truncated": false
+      },
+      {
+        "ref_no": 65,
+        "request_url": "https://link.cnki.net/doi/10.13614/j.cnki.11-1962/tu.2022.06.09",
+        "status": "fetched",
+        "final_url": "https://kns.cnki.net/kcms2/article/abstract?v=UvyXjb1MNoPVrBMogW6gZPCRbMaJloCF908mHosZw3bUmCm5pL30BqGZ6CIXreJTesx_tDHJIi8fVLEKFQlHSnZsX0GafTNdUGBZ8cG68A4egKdUe3vXR43N65pQV8e9iAOo3yPo7twns1qEWC2emDRvaa127lKPciglMQsnnsI=&uniplatform=NZKPT&language=CHS",
+        "content_type": "text/html;charset=UTF-8",
+        "bytes": 44170,
+        "byte_limit": 1500000,
+        "truncated": false
+      }
+    ],
+    "full_text_read": false,
+    "evidence_scope": "database_abstract",
+    "evidence_ref": "02-sources/2026-12-03-pocket-park-reference-checks/ref-65.md",
+    "verified_scope": "刘文静等以广州三类口袋公园开展冬季热环境测量和使用人群统计，比较日照和形态的关联；结论需要保留冬季、广州、类型差异条件。",
+    "remaining": "学术全文及具体数据/表图未核验；政策保留历史版本与效力边界。"
+  },
+  {
+    "ref_no": 66,
+    "candidate_id": "2023-wu-urban-pocket-parks-C29",
+    "source_file": "02-sources/2023-wu-urban-pocket-parks/full.md",
+    "line_start": 409,
+    "line_end": 409,
+    "citation_raw": "[66] 蓝荣钦,徐青,杨晓梅等.基于网格服务的空间信息3维可视 化技术[J].测绘科学技术学报,2009,26(5):326-329. [ Lan R Q, Xu Q, Yang X M, et al. Spatial information 3D visualization based on grid service[J]. Journal of Geomatics Science and Technology, 2009,26(5):326-329. ] DOI:10.3969/ j.issn.1673-6338.2009.05.004",
+    "lookup_status": "no_substantive_primary_evidence",
+    "lookup_attempts": [
+      {
+        "ref_no": 66,
+        "doi_from_original": "10.3969/j.issn.1673-6338.2009.05.004",
+        "status": "fetched",
+        "request_url": "https://doi.org/10.3969/j.issn.1673-6338.2009.05.004",
+        "http_status": 200,
+        "final_url": "https://d.wanfangdata.com.cn/periodical/CiBQZXJpb2RpY2FsQ0hJU29scjkyMDI2MTAxMjE5NTI0NxIPY2h4eXhiMjAwOTA1MDA0GghodDZobXoycA%253D%253D",
+        "content_type": "text/html",
+        "byte_limit": 1000000,
+        "truncated": false
+      }
+    ],
+    "full_text_read": false,
+    "remaining": "仍需原始正文或可核对的原始摘要；HTTP 200、DOI落地页壳和综述转引不计为语义核验。"
+  }
+]

@@ -1,0 +1,106 @@
+{
+  "processing_profile": "compact-v4",
+  "doc_id": "2023-wu-urban-pocket-parks",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "source_assets": [
+    {
+      "path": "02-sources/2023-wu-urban-pocket-parks/full.md",
+      "sha256": "sha256:4c20d1a87a6a6b8fe185a3d6ebb1bc91af62e8b71071c662b4c19ecb1213faf8",
+      "role": "raw_markdown",
+      "language": "zh-Hans"
+    },
+    {
+      "path": "02-sources/2023-wu-urban-pocket-parks/images/7d05b5ce8cf6c42bc315f069aad2b7b23264a133ae157215cc688ed97ab89093.jpg",
+      "sha256": "sha256:c244b8a680e2ac19148645c6da2a73981827a5cb86019d1c64aa3655e956456f",
+      "role": "referenced_figure"
+    },
+    {
+      "path": "02-sources/2023-wu-urban-pocket-parks/images/d5d17ab9ec17a8322f09f1ea3e1212d10f4d961a78609ebaa09952958246da0d.jpg",
+      "sha256": "sha256:fc5d7609a28f2d73d944c27e56fe9186132e492fe1bc76e36a719e5b453d966e",
+      "role": "referenced_figure"
+    },
+    {
+      "path": "02-sources/2023-wu-urban-pocket-parks/images/325a584d3e5ca86363db581528a372198dc5943d35057a73825eff5190f2a25b.jpg",
+      "sha256": "sha256:b67ad820a145ac8dc584076768c29dba183893eddc6b75fffbb9eb132cb56ee9",
+      "role": "referenced_figure"
+    },
+    {
+      "path": "02-sources/2023-wu-urban-pocket-parks/images/a19587f95fcce6e46c03ce265ecc6bffa71bed9cb6181aae7aa615f718b22f1a.jpg",
+      "sha256": "sha256:a61e6c24ec7ea333ff1606da136e58cb6879c1bf8bed592a45885c267ee3cf6d",
+      "role": "referenced_figure"
+    },
+    {
+      "path": "02-sources/2023-wu-urban-pocket-parks/images/7ad06afcd7a62c831ffd29284ef577e7204dbd29d6103be3cd130511d25b6a06.jpg",
+      "sha256": "sha256:2d77d92e289b56126034298dcbcd4806df03bc981b24300907f2cb60337b4caf",
+      "role": "referenced_figure"
+    },
+    {
+      "path": "02-sources/2023-wu-urban-pocket-parks/images/c0e9c1bdd92b19408912f580f4df4ef108f71c87b51e713b1219498bfb9ddbbc.jpg",
+      "sha256": "sha256:ddf4d7f2306d087753136fdfdc1d2039c9020940ab1ae522081ceeb3b3c3fb49",
+      "role": "referenced_figure"
+    },
+    {
+      "path": "02-sources/2023-wu-urban-pocket-parks/images/e05d5a7c5bc30aecbfe222e52e10c7658b96061b2b4d8c4d0cccddea9664c2ff.jpg",
+      "sha256": "sha256:b8829597917dc1287b27cc8a41f7a5bb0eba9b9c4c174e0f1b4724c7e9335257",
+      "role": "referenced_figure"
+    }
+  ],
+  "input_fingerprint": "sha256:45ee28272bf22a5cc637546b1465a3fed363b1317725c67db09fc85e8e6aa7af",
+  "processing_scope": {
+    "mode": "full_asset",
+    "assets": [
+      "02-sources/2023-wu-urban-pocket-parks/full.md"
+    ]
+  },
+  "coverage": {
+    "source_blocks_total": 29,
+    "source_blocks_reviewed": 29,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 1,
+    "scope_assets_reviewed": 1,
+    "scope_lines_total": 409,
+    "scope_lines_reviewed": 409
+  },
+  "candidate_counts": {
+    "deferred": 29
+  },
+  "candidate_type_counts": {
+    "unit": 2,
+    "claim": 17,
+    "topic": 5,
+    "evidence": 5
+  },
+  "status": "completed",
+  "knowledge_writeback_status": "deferred",
+  "semantic_acceptance": {
+    "reread_status": "accepted_with_findings",
+    "reviewer_kind": "agent",
+    "reviewer_id": "agent:codex",
+    "reviewed_at": "2026-12-03T18:01:27+08:00",
+    "source_version": "sha256:45ee28272bf22a5cc637546b1465a3fed363b1317725c67db09fc85e8e6aa7af",
+    "omission_count": 0,
+    "acceptance_boundary": "Agent完整阅读full.md全部409行（双语摘要、表、脚注图注、参考文献）；回查摘要/结论及方法分母、阶段数量与源表，查看7张引用图。仅接受密集图谱可辨认的主标签与结构，未逐项读取细小节点；图片不纳入逐行scope。原PDF与其他同目录产物未阅读，不覆盖被引原文和外部事实核验。OCR、时间不一致及层级缺口见summary。"
+  },
+  "baseline": {
+    "git_status_before": "clean",
+    "existing_units": 20,
+    "existing_processing_packages": 2,
+    "domain": "design-history",
+    "structural_health_score": 120,
+    "structural_health_max": 130,
+    "hierarchy_assignment_missing": 20
+  },
+  "output_hashes": {
+    "source-map.jsonl": "sha256:de717d69663a245534c328db34702026b096047294fe206ff6e94943319cd7ae",
+    "semantic-units.jsonl": "sha256:ef4a49b6438acb85cae72874e00fe0bc14388a1ebe34905556f49c8ab6c26f36",
+    "candidate-ledger.jsonl": "sha256:72fadf6462351220fee43a8821a53c4fc6a1c45942edc8b92cd6ab6bfa05b3b6",
+    "summary.md": "sha256:ec32bcfd4619d2da1261990db8b9eb0cea7b0db4fc51a1c41e76e914947666ae"
+  },
+  "validation": {
+    "processing_package": "passed",
+    "new_candidates_schema": "passed",
+    "repository_closure": "blocked_by_preexisting_candidate_ledger_errors",
+    "generated_projections": "restored_to_baseline_after_partial_refresh"
+  }
+}

@@ -4,12 +4,21 @@
 
 一个用户目标原则上对应一个 work package。工作包可以包含多次 checkpoint，但不得因每次网络请求、每个文件或每个候选另建 batch。
 
-批量大小由以下约束动态决定，不设人为固定小批次数：
+批量大小在紧凑裁决上限内由以下约束动态决定：
 
 - 外部 API 限流与失败恢复窗口。
 - 上下文可承载的语义审查量。
 - 写回对象是否互相独立。
 - 单次 dry-run diff 是否仍可审阅。
+
+### 紧凑裁决协议
+
+- 每批至多 50 项，每张题目卡至多 3KB；本次长任务每轮合并输入亦不得超过 3KB（UTF-8 字节），超限必须缩小或精简，不能隐藏截断。
+- Agent 只返回裁决 JSONL：`id`、`verdict`、短 `reason`、`refs`；完整知识卡由既有类型化写回流程中的模板脚本生成。模板只执行经 Agent 批准的 exact change-set，不自动选择对象、类型、事实或语义判决。
+- 来源片段与必要证据按 ID 定向读取；本批未读到的内容不得声称已复核。语义不足保持 deferred 并记录具体缺口，不能因吞吐量要求自动批准或拒绝。
+- 每批完成 dry-run、落盘与定向校验后覆写 resolution/handoff.md（至多 15 行）及滚动状态；只记录本批变化、累计数、未解决项和下一批入口。
+- 每 3–5 批压缩上下文；恢复遵循 AGENTS.md 薄上下文不变量。客户端无主动压缩接口时记录能力限制，不虚报已压缩。
+- checkpoint 复用 change-aware 定向检查，不重复全量收尾。工作包结束才运行一次 `--refresh-generated --full --check-generated`；重复执行必须保持确定性产物幂等，HEAD 漂移发布门禁继续保留，不以跳过失败冒充通过。
 
 ## 二、最小 Candidate Envelope
 
@@ -46,9 +55,15 @@ candidate -> needs_evidence -> ready_for_review -> approved -> applied
 
 统一候选投影额外计算 `lifecycle_class`：`active`、`terminal`、`historical_non_replay`。它是派生调度字段，不回写历史 R1 账本。`applied/no_delta/rejected` 属于 terminal；只读迁移引用属于 historical_non_replay；backlog 和研究债务只统计 active。
 
+### 历史包内编号的只读投影兼容
+
+旧账本若复用包内编号，可在 `06-runtime/governance/legacy-candidate-map.json` 登记 schema_version 为 `1` 的显式 `sources` 映射。每项包含真实账本 `path`、规范化 `sha256` 及完整一对一 `id_map`。映射须经 Agent 核对，不修改历史账本；投影保留 `legacy_origin_ref`，映射文件进入输入指纹。旧 `pending` 仅投影为 `candidate`（决策仍 pending），`reject` 投影为 `rejected`；不提升审批或验证状态。追加决策使用映射后的全局 ID。
+
+未登记的重复 ID 继续阻断；指纹漂移、缺项、重复或非一对一映射均阻断发布，保留上次成功索引，错误由命令输出报告。
+
 ### 追加式 Candidate 裁决
 
-历史 `candidate-ledger.jsonl` 是 R1 证据，不得为更新状态而原地改写。后续语义裁决写入当前 work package 的 `candidate-decision-ledger.jsonl`，由统一候选投影按 work package 路径和行序确定性叠加。每条转换至少包含：
+历史 `candidate-ledger.jsonl` 是 R1 证据，不得为更新状态而原地改写。后续语义裁决写入当前 work package 的 `candidate-decision-ledger.jsonl`（支持 `03-processing/` 包内 checkpoint 及 `06-runtime/automation/` 包），由统一候选投影按 work package 路径和行序确定性叠加。每条转换至少包含：
 
 ```json
 {"candidate_id":"stable-id","expected_state":"needs_evidence","state":"deferred","decision":{"status":"deferred","reason":"...","decided_by":"Agent","decided_at":"2026-08-09"},"updated_at":"2026-08-09"}

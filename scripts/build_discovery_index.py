@@ -14,6 +14,7 @@ import yaml
 BASE = Path(__file__).resolve().parents[1]
 CANDIDATE_OUTPUT = "06-runtime/state/candidate-index.jsonl"
 MANIFEST_OUTPUT = "06-runtime/state/discovery-manifest.json"
+LEGACY_MAP = "06-runtime/governance/legacy-candidate-map.json"
 REQUIRED_FIELDS = {
     "candidate_id",
     "origin_type",
@@ -97,11 +98,10 @@ def candidate_sources(root: Path) -> list[Path]:
 
 
 def candidate_decision_sources(root: Path) -> list[Path]:
-    runtime = root / "06-runtime" / "automation"
-    if not runtime.is_dir():
-        return []
+    roots = (root / "03-processing", root / "06-runtime" / "automation")
     return sorted(
-        (path for path in runtime.rglob("candidate-decision-ledger.jsonl") if path.is_file()),
+        (path for directory in roots if directory.is_dir()
+         for path in directory.rglob("candidate-decision-ledger.jsonl") if path.is_file()),
         key=lambda path: path.relative_to(root).as_posix(),
     )
 
@@ -274,11 +274,61 @@ def apply_candidate_transition(current: dict, transition: dict) -> tuple[dict | 
     return normalized, [], normalizations
 
 
+def legacy_projection_maps(root: Path, sources: list[Path]) -> tuple[dict, list[str]]:
+    """Consume a hash-pinned, explicit identity map; never rewrite R1 ledgers."""
+    path = root / LEGACY_MAP
+    if not path.is_file():
+        return {}, []
+    try:
+        data = json.loads(path.read_text(encoding="utf-8-sig"))
+        if not isinstance(data, dict) or data.get("schema_version") != "1":
+            raise ValueError("unsupported legacy projection map schema")
+        entries = data.get("sources")
+        if not isinstance(entries, list):
+            raise ValueError("legacy projection sources must be a list")
+        known = {p.relative_to(root).as_posix(): p for p in sources}
+        maps = {}
+        for entry in entries:
+            if not isinstance(entry, dict):
+                raise ValueError("legacy projection source must be an object")
+            rel = entry.get("path")
+            if rel not in known or rel in maps:
+                raise ValueError(f"unknown or repeated legacy source: {rel}")
+            if entry.get("sha256") != "sha256:" + sha256(known[rel]):
+                raise ValueError(f"legacy source hash drift: {rel}")
+            records = load_source(known[rel])
+            ids = [c.get("candidate_id") for c in records]
+            id_map = entry.get("id_map")
+            if (not isinstance(id_map, dict) or set(id_map) != set(ids)
+                    or len(ids) != len(set(ids))
+                    or not all(isinstance(v, str) and v for v in id_map.values())
+                    or len(id_map.values()) != len(set(id_map.values()))):
+                raise ValueError(f"legacy identity map must cover unique source IDs exactly: {rel}")
+            maps[rel] = id_map
+        return maps, []
+    except (OSError, ValueError, TypeError, KeyError, yaml.YAMLError) as exc:
+        return {}, [f"{LEGACY_MAP}: {exc}"]
+
+
+def project_legacy_candidate(raw: dict, relative: str, id_map: dict) -> dict:
+    current = deepcopy(raw)
+    old_id = current["candidate_id"]
+    current["candidate_id"] = id_map[old_id]
+    current["legacy_origin_ref"] = {"source_file": relative, "candidate_id": old_id}
+    # Only spelling compatibility; pending stays undecided, never approved.
+    current["state"] = {"pending": "candidate", "reject": "rejected"}.get(
+        current.get("state"), current.get("state"))
+    decision = current.get("decision")
+    if isinstance(decision, dict) and decision.get("status") == "reject":
+        decision["status"] = "rejected"
+    return current
+
+
 def build(root: Path = BASE) -> tuple[list[dict], dict]:
     sources = candidate_sources(root)
     transition_sources = candidate_decision_sources(root)
     indexed: dict[str, dict] = {}
-    issues: list[str] = []
+    legacy_maps, issues = legacy_projection_maps(root, sources)
     normalization_counts: Counter[str] = Counter()
     source_counts: Counter[str] = Counter()
     for path in sources:
@@ -290,6 +340,9 @@ def build(root: Path = BASE) -> tuple[list[dict], dict]:
             continue
         source_counts[relative] = len(records)
         for raw in records:
+            if relative in legacy_maps:
+                raw = project_legacy_candidate(raw, relative, legacy_maps[relative])
+                normalization_counts["explicit_hash_pinned_legacy_projection"] += 1
             item, normalizations = canonical_candidate(raw)
             normalization_counts.update(normalizations)
             issues.extend(validate_candidate(item))
@@ -329,6 +382,8 @@ def build(root: Path = BASE) -> tuple[list[dict], dict]:
 
     candidates = sorted(indexed.values(), key=lambda item: str(item["candidate_id"]))
     all_sources = sources + transition_sources
+    if (root / LEGACY_MAP).is_file():
+        all_sources.append(root / LEGACY_MAP)
     input_state = {
         path.relative_to(root).as_posix(): f"sha256:{sha256(path)}"
         for path in all_sources
@@ -386,6 +441,9 @@ def build(root: Path = BASE) -> tuple[list[dict], dict]:
 
 def main(root: Path = BASE) -> int:
     candidates, manifest = build(root)
+    if manifest["issues"]:
+        print(json.dumps({"issues": manifest["issues"], "published": False}, ensure_ascii=False))
+        return 1
     candidate_path = root / CANDIDATE_OUTPUT
     manifest_path = root / MANIFEST_OUTPUT
     candidate_path.parent.mkdir(parents=True, exist_ok=True)

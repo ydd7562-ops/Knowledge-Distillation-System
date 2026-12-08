@@ -1,0 +1,10 @@
+{"id":"1","verdict":"deferred","reason":"秦朝/前206年叙述与早期模块生产日期仍缺原版及专业断代证据。","refs":["03-processing/2026-unknown-world-design-history-ch03-ch19/source-map.jsonl#DH-C05-B02"]}
+{"id":"2","verdict":"deferred","reason":"帆船译名可按对象区分，但水轮世纪叙述尚未核，复合finding不能整项关闭。","refs":["03-processing/2026-unknown-world-design-history-ch03-ch19/source-map.jsonl#DH-C05-B03"]}
+{"id":"3","verdict":"deferred","reason":"建窑/青白瓷分类需专业窑业记录与原文词语，不由邻近瓷器卡替代。","refs":["03-processing/2026-unknown-world-design-history-ch03-ch19/source-map.jsonl#DH-C05-B04"]}
+{"id":"4","verdict":"no_delta","reason":"当前造纸卡明确不确认蔡伦唯一发明/105年首创，868印本卡仅描述卷本并否定工艺起源等同；两项优先权均未提升外部确认，无新增写回。","refs":["03-processing/2026-unknown-world-design-history-ch03-ch19/source-map.jsonl#DH-C05-B05","04-knowledge/units/procedures/papermaking.md#L51","04-knowledge/units/publications/diamond-sutra-868.md#L43-L53","batch-quality-003-current-card-proof.json","batch-quality-003-diamond-description.json"]}
+{"id":"5","verdict":"deferred","reason":"王祯/毕昇具体生年与发明年仍需分别核；古诗四帖归属不能从传说升级。","refs":["03-processing/2026-unknown-world-design-history-ch03-ch19/source-map.jsonl#DH-C05-B06"]}
+{"id":"6","verdict":"deferred","reason":"孝谦/称德的拼写与人物身份需原版或权威皇室记录；图5.05错位仍需原页。","refs":["03-processing/2026-unknown-world-design-history-ch03-ch19/source-map.jsonl#DH-C05-B07"]}
+{"id":"7","verdict":"deferred","reason":"种姓单因果与钢种关系是独立问题，需社会史和材料史分别绑定。","refs":["03-processing/2026-unknown-world-design-history-ch03-ch19/source-map.jsonl#DH-C05-B09"]}
+{"id":"8","verdict":"deferred","reason":"阿育王铭文与硬币年代及文字/语言类别仍缺精确对象证据，不能任选日期。","refs":["03-processing/2026-unknown-world-design-history-ch03-ch19/source-map.jsonl#DH-C05-B10"]}
+{"id":"9","verdict":"deferred","reason":"1632异常不能关闭全部finding；加涅姆/亚述和全非洲概括仍待分别核实与限定。","refs":["03-processing/2026-unknown-world-design-history-ch03-ch19/source-map.jsonl#DH-C05-B11"]}
+{"id":"10","verdict":"deferred","reason":"瓮棺/海豹等译词需原版及对象编目；祖先身份应保持学者归属和不确定性。","refs":["03-processing/2026-unknown-world-design-history-ch03-ch19/source-map.jsonl#DH-C05-B12"]}

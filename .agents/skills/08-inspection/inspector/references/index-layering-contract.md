@@ -58,10 +58,10 @@
 
 当前仓库中的浏览导航：
 - `05-outputs/index/index.md`
-- `05-outputs/index/persons.md`
-- `05-outputs/index/places.md`
-- `05-outputs/index/publications.md`
-- `05-outputs/index/works.md`
+- `05-outputs/index/persons.md`（按需创建，未产生相应候选或导航时不创建空文件）
+- `05-outputs/index/places.md`（按需创建，未产生相应候选或导航时不创建空文件）
+- `05-outputs/index/publications.md`（按需创建，未产生相应候选或导航时不创建空文件）
+- `05-outputs/index/works.md`（按需创建，未产生相应候选或导航时不创建空文件）
 - `05-outputs/index/README.md`
 
 边界：
@@ -77,7 +77,7 @@
 
 当前仓库中的候选状态：
 - `04-knowledge/quality/relation-candidates.yml`
-- `04-knowledge/structure/dimension-candidates.md`
+- `04-knowledge/structure/dimension-candidates.md`（按需创建，未产生相应候选或导航时不创建空文件）
 - `04-knowledge/structure/taxonomy/`
 - `04-knowledge/quality/conflicts/`（冲突复核与裁决记录，不是 KU 类型）
 - `06-runtime/state/candidate-index.jsonl`（统一派生候选视图，不是知识事实）

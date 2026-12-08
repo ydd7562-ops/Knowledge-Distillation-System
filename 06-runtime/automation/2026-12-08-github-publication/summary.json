@@ -1,0 +1,20 @@
+{
+  "target": "https://github.com/ydd7562-ops/Knowledge-Distillation-System",
+  "authorization": "用户2026-12-08明确要求提交推送并出知识图谱",
+  "graph_nodes": 868,
+  "authoritative_object_relations": 8,
+  "topic_assigned": 697,
+  "unassigned": 171,
+  "archive_nodes": 25,
+  "checks": {
+    "closure_exit": 0,
+    "closure_steps": "18/18",
+    "pytest_passed": 286,
+    "subtests_passed": 21,
+    "browser": "browser-acceptance.json"
+  },
+  "history_plan": "non-force merge preserving both unrelated histories; no unique remote content lost",
+  "content_quality_findings": 147,
+  "intake_history_preserved": "197-unit closure failure remains unchanged; this is a separate publication validation",
+  "whitespace_evidence_policy": ".gitattributes limits whitespace exceptions to immutable 02-sources, automation .log, read-*.txt and existing .diff; code and unit cards remain checked"
+}

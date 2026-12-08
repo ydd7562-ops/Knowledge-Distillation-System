@@ -1,0 +1,51 @@
+{
+  "batch_id": "2026-12-04-design-history-md-intake-recheck",
+  "status": "completed",
+  "current_stage": "verify_apply",
+  "updated_at": "2026-12-05T04:30:06+00:00",
+  "events": [
+    {
+      "at": "2026-12-05T04:30:06+00:00",
+      "event": "stage_started",
+      "stage": "verify_apply"
+    },
+    {
+      "at": "2026-12-05T04:30:06+00:00",
+      "event": "item_processed",
+      "item_id": "DH20261205-E-sonia-cendrars"
+    },
+    {
+      "at": "2026-12-05T04:30:06+00:00",
+      "event": "item_processed",
+      "item_id": "DH20261205-E-thonet-no14"
+    },
+    {
+      "at": "2026-12-05T04:30:06+00:00",
+      "event": "item_processed",
+      "item_id": "DH20261205-E-gutenberg-system"
+    },
+    {
+      "at": "2026-12-05T04:30:06+00:00",
+      "event": "item_processed",
+      "item_id": "DH20261205-E-clara-driscoll"
+    },
+    {
+      "at": "2026-12-05T04:30:06+00:00",
+      "event": "checkpoint",
+      "name": "apply_committed"
+    },
+    {
+      "at": "2026-12-05T04:30:06+00:00",
+      "event": "stage_completed",
+      "stage": "verify_apply"
+    }
+  ],
+  "processed_items": [
+    "DH20261205-E-sonia-cendrars",
+    "DH20261205-E-thonet-no14",
+    "DH20261205-E-gutenberg-system",
+    "DH20261205-E-clara-driscoll"
+  ],
+  "failed_items": [],
+  "input_fingerprint": "sha256:9ff1f1875573f0a262128b6c6c6212360ef571d2efbf3a48feb9f49c841967d1"
+}

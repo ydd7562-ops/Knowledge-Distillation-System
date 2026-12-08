@@ -1,0 +1,30 @@
+{
+  "empty_body": [],
+  "empty_frontmatter_values": [],
+  "missing_sections": [],
+  "text_corruption": [],
+  "title_format": [],
+  "duplicate_titles": [],
+  "cross_type_same_name": [],
+  "body_verify_vs_fm": [],
+  "local_file_broken": [],
+  "body_type_residue": [],
+  "h1_in_body": [],
+  "english_headings": [],
+  "placeholder_content": [],
+  "fm_body_verify_conflict": [],
+  "type_summary": [
+    {
+      "type": "architectures",
+      "count": 1
+    },
+    {
+      "type": "persons",
+      "count": 1
+    },
+    {
+      "type": "terms",
+      "count": 1
+    }
+  ]
+}

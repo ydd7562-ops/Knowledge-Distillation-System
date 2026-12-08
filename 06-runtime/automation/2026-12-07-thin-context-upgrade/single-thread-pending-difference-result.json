@@ -1,0 +1,22 @@
+{
+  "original_ids": 1076,
+  "original_states": {
+    "deferred": 1076
+  },
+  "ledger_ids": 560,
+  "ledger_states": {
+    "applied": 545,
+    "rejected": 9,
+    "no_delta": 6
+  },
+  "closed_ids": 560,
+  "all_difference": 516,
+  "difference_states": {
+    "deferred": 516
+  },
+  "deferred_difference": 516,
+  "deferred_types": {
+    "evidence": 167,
+    "unit": 349
+  }
+}

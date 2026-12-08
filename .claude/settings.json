@@ -2,7 +2,7 @@
   "hooks": {
     "PreToolUse": [
       {
-        "matcher": "Bash|Edit|Write",
+        "matcher": "Bash|Edit|Write|exec_command|functions.exec_command|shell|Read|read_file",
         "hooks": [
           {
             "type": "command",

@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=0">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="format-detection" content="telephone=no">
+    <meta name="format-detection" content="telephone=no">
+    <meta name="format-detection" content="email=no">
+    <meta name="msapplication-tap-highlight" content="no"/>
+    <title></title>
+    <link rel="shortcut icon" href="https://piccache.cnki.net/nxgp/kcms/20261201r/images/gb/kcms8/favicon.ico" type="image/x-icon"/>
+    <link rel="stylesheet" type="text/css" href="https://piccache.cnki.net/nxgp/kcms/20261201r/css/gb/kcms8/layout3.css">
+    <link rel="stylesheet" type="text/css" href="https://piccache.cnki.net/nxgp/kcms/20261201r/css/gb/kcms8/global.css">
+    <script type="text/javascript" src="https://piccache.cnki.net/nxgp/kcms/20261201r/js/jquery-3.7.1.min.js"></script>
+    <script type="text/javascript" src="https://piccache.cnki.net/nxgp/kcms/20261201r/js/apidata/nxgpdata-stucture-analysis-1.0.js"></script>
+    <script type="text/javascript" src="https://piccache.cnki.net/nxgp/kcms/20261201r/js/common.js"></script>
+    <script type="text/javascript" src="https://piccache.cnki.net/nxgp/kcms/20261201r/js/detail.js"></script>
+    <script type="text/javascript" src="https://piccache.cnki.net/nxgp/kcms/20261201r/js/kajax.js"></script>
+    <script type="text/javascript" src="https://piccache.cnki.net/nxgp/kcms/20261201r/js/layer.js"></script>
+    <script type="text/javascript" src="https://piccache.cnki.net/nxgp/kcms/20261201r/js/pagination/jquery.pagination.js"></script>
+    <script type="text/javascript" src="https://piccache.cnki.net/nxgp/kcms/20261201r/js/apidata/nxgpdata-request.js"></script>
+    <script type="text/javascript" src="https://piccache.cnki.net/nxgp/kcms/20261201r/js/apidata/nxgp-literature-data-request.js"></script>
+    <script type="text/javascript" src="https://piccache.cnki.net/nxgp/kcms/20261201r/js/apidata/nxgp-knowledgel-data-request.js"></script>
+    <!--<script type="text/javascript" th:src="${resourceurl}+'js/vue@2.js'"></script>
+    <script type="text/javascript" th:src="${resourceurl}+'js/index.umd.min.js'"></script>-->
+    <script type="text/javascript" src="https://piccache.cnki.net/nxgp/clientverify/20250612v1/scripts/vue@2.js"></script>
+    <script type="text/javascript" src="https://piccache.cnki.net/nxgp/clientverify/20250612v1/scripts/index.umd.min.js"></script>
+    <script type="text/javascript"
+            src="https://piccache.cnki.net/nxgp/kcms/20261201r/plugins/rbook/index.rbook.min.js"></script>
+</head>
+<body>
+<div>
+    <div id="ModuleHeader" >
+        <script type="text/javascript" src="https://piccache.cnki.net/nxgp/kcms/20261201r/js/collectlog.js"></script>
+        <script type="text/javascript" src="https://piccache.cnki.net/2022/nxgp/head/20260915v1/loginhead/loginhead.js"></script>
+        <header>
+            <script type="text/javascript">
+                //objselect: 加载到的头部html页面要放的标签的选择器，默认放到header标签里
+                //callback：回调函数，目前只有AI检索需要回调，因为AI检索无法区分是那个检索
+                FUNCTION_LOGINHEAD.load();
+                $(".headsch").removeClass("active")
+
+            </script>
+        </header>
+        <input class="resource-url" type="hidden"  value="https://piccache.cnki.net/nxgp/kcms/20261201r/"/>
+        <input class="turnpage-switch" type="hidden"  value="1"/>
+        <input class="video-recommend-switch" type="hidden"  value="1"/>
+    </div>
+    <div class="author-banner"></div>
+    <p class="page-title">文献知网节</p>
+
+</div>
+<div id="slider-container"></div>
+<div class="wrapper">
+    <div class="main">
+        <div class="sidebar-a is-off" id="left_part" style="height: 982px;width: 0">
+            <i class="icon icon-arrow" title=""></i>
+            <div class="sidebar-a-con">
+                <script>$("#left_part").show()</script>
+                <h5>文章目录</h5>
+                <div class="catalog-listDiv" style="max-height: 575px;overflow: auto;border-bottom: 1px solid #e2e2e2;">
+                    <span><ul class='catalog-list'> <li class='title-1' title='摘要'>摘要</li> <li class='title-1' title='Abstract'>Abstract</li> <li class='title-1' title='第一章 绪论'>第一章 绪论</li> <li class='title-2' title='&nbsp;&nbsp;&nbsp;&nbsp;第一节 研究背景'>&nbsp;&nbsp;&nbsp;&nbsp;第一节 研究背景</li> <li class='title-2' title='&nbsp;&nbsp;&nbsp;&nbsp;第二节 研究目的及意义'>&nbsp;&nbsp;&nbsp;&nbsp;第二节 研究目的及意义</li> <li class='title-2' title='&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;一、研究目的'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;一、研究目的</li> <li class='title-2' title='&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;二、研究意义'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;二、研究意义</li> <li class='title-2' title='&nbsp;&nbsp;&nbsp;&nbsp;第三节 国内外研究现状综述'>&nbsp;&nbsp;&nbsp;&nbsp;第三节 国内外研究现状综述</li> <li class='title-2' title='&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;一、国外研究现状综述'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;一、国外研究现状综述</li> <li class='title-2' title='&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;二、国内研究现状综述'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;二、国内研究现状综述</li> <li class='title-2' title='&nbsp;&nbsp;&nbsp;&nbsp;第四节 研究内容及方法'>&nbsp;&nbsp;&nbsp;&nbsp;第四节 研究内容及方法</li> <li class='title-2' title='&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;一、研究内容'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;一、研究内容</li> <li class='title-2' title='&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;二、研究方法'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;二、研究方法</li> <li class='title-2' title='&nbsp;&nbsp;&nbsp;&nbsp;第五节 研究框架'>&nbsp;&nbsp;&nbsp;&nbsp;第五节 研究框架</li> <li class='title-1' title='第二章 老年人户外活动特点及需求分析'>第二章 老年人户外活动特点及需求分析</li> <li class='title-2' title='&nbsp;&nbsp;&nbsp;&nbsp;第一节 概念界定'>&nbsp;&nbsp;&nbsp;&nbsp;第一节 概念界定</li> <li class='title-2' title='&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;一、寒地城市'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;一、寒地城市</li> <li class='title-2' title='&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;二、口袋公园'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;二、口袋公园</li> <li class='title-2' title='&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;三、适老化设计'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;三、适老化设计</li> <li class='title-2' title='&nbsp;&nbsp;&nbsp;&nbsp;第二节 老年人户外活动的需求和特征'>&nbsp;&nbsp;&nbsp;&nbsp;第二节 老年人户外活动的需求和特征</li> <li class='title-2' title='&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;一、生理需求'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;一、生理需求</li> <li class='title-2' title='&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;二、心理需求'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;二、心理需求</li> <li class='title-2' title='&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;三、老年人户外活动的范围'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;三、老年人户外活动的范围</li> <li class='title-2' title='&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;四、老年人户外活动的特性'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;四、老年人户外活动的特性</li> <li class='title-2' title='&nbsp;&nbsp;&nbsp;&nbsp;第三节 口袋公园概述'>&nbsp;&nbsp;&nbsp;&nbsp;第三节 口袋公园概述</li> <li class='title-2' title='&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;一、口袋公园的分类'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;一、口袋公园的分类</li> <li class='title-2' title='&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;二、口袋公园的特征'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;二、口袋公园的特征</li> <li class='title-2' title='&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;三、口袋公园的内部空间'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;三、口袋公园的内部空间</li> <li class='title-2' title='&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;四、寒地城市口袋公园环境特征'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;四、寒地城市口袋公园环境特征</li> <li class='title-2' title='&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;五、口袋公园对老年人的积极作用'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;五、口袋公园对老年人的积极作用</li> <li class='title-1' title='第三章 沈阳市口袋公园现状调研分析'>第三章 沈阳市口袋公园现状调研分析</li> <li class='title-2' title='&nbsp;&nbsp;&nbsp;&nbsp;第一节 沈阳市口袋公园现状分析'>&nbsp;&nbsp;&nbsp;&nbsp;第一节 沈阳市口袋公园现状分析</li> <li class='title-2' title='&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;一、调研地区概况'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;一、调研地区概况</li> <li class='title-2' title='&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;二、沈阳市老龄化现状'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;二、沈阳市老龄化现状</li> <li class='title-2' title='&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;三、沈阳市口袋公园调研'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;三、沈阳市口袋公园调研</li> <li class='title-2' title='&nbsp;&nbsp;&nbsp;&nbsp;第二节 老年人活动情况及需求调查分析'>&nbsp;&nbsp;&nbsp;&nbsp;第二节 老年人活动情况及需求调查分析</li> <li class='title-2' title='&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;一、基本情况调查'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;一、基本情况调查</li> <li class='title-2' title='&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;二、老年人的活动需求'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;二、老年人的活动需求</li> <li class='title-2' title='&nbsp;&nbsp;&nbsp;&nbsp;第三节 口袋公园设计现存问题及成因'>&nbsp;&nbsp;&nbsp;&nbsp;第三节 口袋公园设计现存问题及成因</li> <li class='title-2' title='&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;一、现存问题'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;一、现存问题</li> <li class='title-2' title='&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;二、问题的成因'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;二、问题的成因</li> <li class='title-1' title='第四章 沈阳市口袋公园适老化优化设计方法'>第四章 沈阳市口袋公园适老化优化设计方法</li> <li class='title-2' title='&nbsp;&nbsp;&nbsp;&nbsp;第一节 案例分析与总结'>&nbsp;&nbsp;&nbsp;&nbsp;第一节 案例分析与总结</li> <li class='title-2' title='&nbsp;&nbsp;&nbsp;&nbsp;第二节 沈阳市口袋公园设适老化计原则'>&nbsp;&nbsp;&nbsp;&nbsp;第二节 沈阳市口袋公园设适老化计原则</li> <li class='title-2' title='&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;一、安全性原则'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;一、安全性原则</li> <li class='title-2' title='&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;二、适冬性原则'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;二、适冬性原则</li> <li class='title-2' title='&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;三、参与性原则'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;三、参与性原则</li> <li class='title-2' title='&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;四、可持续原则'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;四、可持续原则</li> <li class='title-2' title='&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;五、地域性原则'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;五、地域性原则</li> <li class='title-2' title='&nbsp;&nbsp;&nbsp;&nbsp;第三节 适宜老年人活动的口袋公园整体建构'>&nbsp;&nbsp;&nbsp;&nbsp;第三节 适宜老年人活动的口袋公园整体建构</li> <li class='title-2' title='&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;一、简洁易记的空间布局'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;一、简洁易记的空间布局</li> <li class='title-2' title='&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;二、适合老年人身体尺寸的尺度'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;二、适合老年人身体尺寸的尺度</li> <li class='title-2' title='&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;三、柔化的空间边界'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;三、柔化的空间边界</li> <li class='title-2' title='&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;四、适应老年人需求的公共空间要素'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;四、适应老年人需求的公共空间要素</li> <li class='title-2' title='&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;五、活化的地域特色文化'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;五、活化的地域特色文化</li> <li class='title-2' title='&nbsp;&nbsp;&nbsp;&nbsp;第四节 提升老年人冬季户外的活动体验'>&nbsp;&nbsp;&nbsp;&nbsp;第四节 提升老年人冬季户外的活动体验</li> <li class='title-2' title='&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;一、冬季日照的利用'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;一、冬季日照的利用</li> <li class='title-2' title='&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;二、寒风环境屏蔽设计'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;二、寒风环境屏蔽设计</li> <li class='title-2' title='&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;三、场地内空气湿度的调节'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;三、场地内空气湿度的调节</li> <li class='title-2' title='&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;四、交往空间活化'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;四、交往空间活化</li> <li class='title-1' title='第五章 结论'>第五章 结论</li> <li class='title-2' title='&nbsp;&nbsp;&nbsp;&nbsp;第一节 研究结论'>&nbsp;&nbsp;&nbsp;&nbsp;第一节 研究结论</li> <li class='title-2' title='&nbsp;&nbsp;&nbsp;&nbsp;第二节 研究不足与局限'>&nbsp;&nbsp;&nbsp;&nbsp;第二节 研究不足与局限</li> <li class='title-1' title='参考文献'>参考文献</li> <li class='title-1' title='专业能力展示'>专业能力展示</li> <li class='title-1' title='攻读学位期间取得的研究成果目录'>攻读学位期间取得的研究成果目录</li> <li class='title-1' title='致谢'>致谢</li></ul></span>
+                </div>
+                <div id="kcms-data-fileimages"></div>
+            </div>
+
+        </div>
+        <!--<div class="sidebar-out is-off" id="right_part" style="display:none" th:onclick="javascript:refAuthor('refAuthorDiv',1022579852.nh,23);">
+            <a class="icon icon-arrow" title=""></a>
+            <div class="side-content essayBox">
+                <div id="RefAuthorArea">
+                    <div id="refAuthorDiv"></div>
+                </div>
+            </div>
+        </div>-->
+        <div class="sidebar-out" id="right_part_ai">
+            <!--<a class="icon icon-arrow" title=""></a>-->
+            <!DOCTYPE html>
+<html lang="en">
+<body>
+<div class="right-content side-content">
+    <div class="right-item item-question">
+        <!--<div class="title">
+            <p class="text">推荐问题<img th:src="${resourceurl}+'images/gb/kcms8/show/ailogo.png'"></p>
+            &lt;!&ndash;<span class="icon-display">
+                    <img th:src="${resourceurl}+'images/gb/kcms8/show/icon-cate-black.png'">
+                </span>&ndash;&gt;
+        </div>-->
+        <div class="ai-ask-content">
+            <!--<ul class="ai-ask-question">
+                <li>
+                    <span> 1. 企业数字化转型如何影响其股票流动性？ </span>
+                    <img th:src="${resourceurl}+'images/gb/kcms8/show/arrow-right.png'" alt="">
+                </li>
+                <li>
+                <span>
+                  2. 数字化转型对企业股票流动性的提升是否存在结构异质...否存在结构否存在结构否存在结构否存在结构否存在结构否存在结构
+                </span>
+                    <img th:src="${resourceurl}+'images/gb/kcms8/show/arrow-right.png'" alt="">
+                </li>
+                <li>
+                    <span> 3. 企业数字化转型通过哪些渠道机制提升股票流动性？ </span>
+                    <img th:src="${resourceurl}+'images/gb/kcms8/show/arrow-right.png'" alt="">
+                </li>
+            </ul>-->
+        </div>
+
+    </div>
+</div>
+</body>
+</html>
+            <!DOCTYPE html>
+<html lang="en">
+<body>
+    <div id="kcms-data-common-service"  class="tab-wrap tab-wrap-recommend dis-show sidebar-Recommendedrelated">
+            <div class="Recommendedrelated">
+                <div class="title">服务推荐 </div>
+                <div class="service-list">
+                </div>
+            </div>
+        <div class="book-list" id="booklist"> </div>
+        <div class="recommenda" id="recommend"></div>
+    </div>
+    <!--图书图片推荐模块-->
+    <!--<div id="hotBooks"></div>-->
+</body>
+</html>
+        </div>
+        <div class="container">
+            <div class="doc">
+                <div class="doc-top">
+                    <div class="top-first">
+                        <div id="func608" class="source-info"></div>
+                    </div>
+                    <div class="top-second">
+                        <!DOCTYPE html>
+<html lang="en">
+<body>
+    <div class="optsfun">
+        <div class="btn-tool">
+            <ul class="other-btns">
+
+                <li class="btn-quote" title="引用">
+                    <a href="javascript:void(0)"  onclick="getQuotes()">
+                        <i></i>
+                    </a>
+                    
+                </li>
+
+                <li id="addfavtokpc" class="btn-collect" title="收藏">
+                    <a href="javascript:void(0)"  onclick="AddFavToMyCnki(1,0)" >
+                        <i></i>
+                    </a>
+                </li>
+
+                <li class="btn-share"  onmouseover="sharedet(1)" onmouseout="sharedet(0)" title="分享">
+                    <i class="share-all"></i>
+                </li>
+                <li class="btn-print" title="打印">
+                    <a href="javascript:void(0);" onclick="window.print();">
+                        <i></i>
+                        <!--打印-->
+                    </a>
+                </li>
+
+                <li id="RefTrack" class="btn-follow" title="关注">
+                    <a href="javascript:void(0)" onclick="AddConvernToMyCnki(1,0)">
+                        <i></i>
+                    </a>
+                </li>
+
+               
+                <!--<li class="btn-yxyd" style="display:none" th:if="${#strings.equalsIgnoreCase(uniplatform,'CHKD')}">
+                   <a target="_blank" th:href="${metaDataMap.get('YX_READER_CHKD_URL')}">
+                       <i></i>
+                   </a>
+               </li>-->
+                <li class="btn-note" title="记笔记"> <!--非文艺文汇期刊 或者  非 视频文献-->
+                    <a href="https://xtest.cnki.net/web/page/auth-check?redirectsource=yxread&amp;redirectjump=yxread&amp;filesourcetype=1&amp;dbcode=CMFD&amp;tablename=CMFD202301&amp;filename=1022579852.nh" target="_blank">
+                        <i></i>
+                    </a>
+                </li>
+                
+                <li class="btn-ai-reader" id="cnkiAiReader" title="CNKI AI阅读">
+                    <a target="_blank" href="https://ai.cnki.net/trans?path=study&amp;cid=RGa7mrESpptToOMuMXTtLIdDpABOkPy0aETAVZfzihwm4iM4UTsUTJq-th3gskmnC_zLoD-nugMvMAq_s7RDct-PbckLiJKYEIy_-V_5f6bI1ZqBdCn8bJxRuFKgHA9D&amp;mimetype=PDF&amp;srid=kcms">
+                        <i></i>
+                    </a>
+                </li>
+
+            </ul>
+        </div>
+
+
+    </div>
+</body>
+</html>
+                    </div>
+                    <div><div class="brief">    <div class="wx-tit">        <h1>适老化视角下寒地城市口袋公园景观设计研究            ——以沈阳市为例                                </h1>        <!--<h1 th:if="${#strings.isEmpty(metaDataMap.get('CNTI')) && !#strings.isEmpty(metaDataMap.get('ENTI'))}"><th:block th:utext="${metaDataMap.get('ENTI')}"></th:block>            <th:block th:if="${!#strings.isEmpty(metaDataMap.get('ENST'))}">——A Case Study of Shenyang</th:block>        </h1>-->        <h3 class="author" id="authorpart">            <span>                <a target="_blank" href="https://kns.cnki.net/kcms2/author/detail?v=UvyXjb1MNoM9XDD0Ypyui58dc3fVc0JnQNIvzwGYDoUSH3A1pGm-GrZRDsfZbuGgCtLtjvMQTzXRbwn93zmw5dusyCBKEUz9lCBULaDGIPOnwtBjz9o9WyaExQy-bfe9ZEs8Pl42zxv_d4ZuNJk9wA==">王茜</a>                            </span>        </h3>                <h3 class="author">            <span>                <a target="_blank" href="https://kns.cnki.net/kcms2/organ/detail?v=UvyXjb1MNoNpUH_N5mWyTDHw2A22Awp950xyRkjXujKSiS9Ag6q9LIO_UhuJRw-TDeNewnq-J1R9-OjUd1MYaXPjNfjwykmbgSmFglYyxI5ZME2CAYBLLYVLTNTPXw9Lf7CfGvmjY8R9IhHji4bFue7kHLEp0T87jMp9WkiX3yKf6HBDNpulbmVHTiwT2V1o">                    鲁迅美术学院</a>                            </span>        </h3>            </div>    <input type="hidden" id="abstract_text" value="近年来中国人口老龄化的进程在不断加快,城市也处于持续建设的状态,老年人口数量越来越多,他们需要更多的活动场地。快速建设的城市中人均绿地面积通常较少,造成了供需不均衡的问题,多建设灵活度高、占地面积小的口袋公园可以很大程度上缓解这一问题。寒地城市的独特气候限制了城市绿地的建设,老年人身体心理条件较为特殊,设计他们的活动场地需要考虑得更多。当前寒地城市口袋公园的建设存在受伤防范不足、设施不适配、景观观赏性低、文化性较弱等问题,缺乏对老年人特性及其需求的分析,也缺乏适老性设计。适老化视角下寒地城市口袋公园的景观设计研究,就是通过理论研究和调研调查,提出能够适用于寒地城市并且满足老年人活动需求的、更加适老的设计策略和方法。文章首先明确寒地城市口袋公园相关的研究背景、意义及目的,了解老年人群体的生理心理特点、活动规律以及对活动场所的需求。对国内外寒地城市口袋公园进行研究,再以沈阳市为例,通过实地调研等方式口袋公园的概况及现存问题。利用问卷了解寒地老年人对于口袋公园的评价和需求,剖析当前寒地城市口袋公园适老性弱的原因。基于调研结果分析和国内外优秀案例分析,对沈阳市口袋公园的适老化设计提出安全性原则、适冬性原则、可持续原则、参与性原则和地域性原则五条设计原则。在空间建构上,应当有与环境相适宜尺度、简洁易记的空间布局、柔化的空间边界、满足老年人需求的公共空间要素和活化的地域特色文化。空间布局尽量简洁,便捷形式多样化的同时便于老人进入,增设老年人的辅助设施,同时设施尺寸符合老年人的身体尺寸。从利用日照、屏蔽寒风、调节场地内的空气湿度、活化交往空间这四个方面来提升老年人冬季在户外的活动体验,在满足老年人需求的基础上,提升他们的体验感,增强外出活动意愿。">    <!--    <input type="checkbox" name="FileNameS" class="infocheckbox" style="display:none" value="CDFD2014!1013210915.nh!1!0" dbcode="${dbcode}">-->    <div class="row">        <span class="rowtit">摘要：</span>        <span id="ChDivSummary" name="ChDivSummary" class="abstract-text">近年来中国人口老龄化的进程在不断加快,城市也处于持续建设的状态,老年人口数量越来越多,他们需要更多的活动场地。快速建设的城市中人均绿地面积通常较少,造成了供需不均衡的问题,多建设灵活度高、占地面积小的口袋公园可以很大程度上缓解这一问题。寒地城市的独特气候限制了城市绿地的建设,老年人身体心理条件较为特殊,设计他们的活动场地需要考虑得更多。当前寒地城市口袋公园的建设存在受伤防范不足、设施不适配、景观观赏性低、文化性较弱等问题,缺乏对老年人特性及其需求的分析,也缺乏适老性设计。适老化视角下寒地城市口袋公园的景观设计研究,就是通过理论研究和调研调查,提出能够适用于寒地城市并且满足老年人活动需求的、更加适老的设计策略和方法。文章首先明确寒地城市口袋公园相关的研究背景、意义及目的,了解老年人群体的生理心理特点、活动规律以及对活动场所的需求。对国内外寒地城市口袋公园进行研究,再以沈阳市为例,通过实地调研等方式口袋公园的概况及现存问题。利用问卷了解寒地老年人对于口袋公园的评价和需求,剖析当前寒地城市口袋公园适老性弱的原因。基于调研结果分析和国内外优秀案例分析,对沈阳市口袋公园的适老化设计提出安全性原则、适冬性原则、可持续原则、参与性原则和地域性原则五条设计原则。在空间建构上,应当有与环境相适宜尺度、简洁易记的空间布局、柔化的空间边界、满足老年人需求的公共空间要素和活化的地域特色文化。空间布局尽量简洁,便捷形式多样化的同时便于老人进入,增设老年人的辅助设施,同时设施尺寸符合老年人的身体尺寸。从利用日照、屏蔽寒风、调节场地内的空气湿度、活化交往空间这四个方面来提升老年人冬季在户外的活动体验,在满足老年人需求的基础上,提升他们的体验感,增强外出活动意愿。</span>        <span>            <a id="ChDivSummaryMore" onclick="MoreSummary('ChDivSummary','ChDivSummaryMore','ChDivSummaryReset')"               style="">更多</a>            <a id="ChDivSummaryReset" onclick="ResetSummary('ChDivSummary','ChDivSummaryMore','ChDivSummaryReset')"               style="display:none">还原</a>        </span>        <script type="text/javascript">            AbstractFilter('ChDivSummary', 'ChDivSummaryMore', 'ChDivSummaryReset');        </script>    </div>    <div class="row">        <span class="rowtit">关键词：</span>        <p class="keywords">            <a target="_blank" href="https://kns.cnki.net/kcms2/keyword/detail?v=UvyXjb1MNoNpUH_N5mWyTH-EMDKHDspL-xuohyXmhf_ZZJZj-4d1dbYF7qSOhUlNR5x0jsl5k1SohYJ3X7OfuxwDqyyiyaCGQcaZNXbxyyy3MmE1BTrBp9IcN98RtcIGuhvBQLB-ADoEdPlCcvtkWg==">口袋公园;</a><a target="_blank" href="https://kns.cnki.net/kcms2/keyword/detail?v=UvyXjb1MNoNpUH_N5mWyTH-EMDKHDspL-xuohyXmhf9eHnheZ7tnmStN-rfISiCIsNd3omDaHgBhO1mw9dn0abVqgFGheVPLwUVJ36BskRPvMNDbJlste7KCknk4SAyaWKUW_BTkYsgpmI2H5bKQXg==">寒地城市;</a><a target="_blank" href="https://kns.cnki.net/kcms2/keyword/detail?v=UvyXjb1MNoNpUH_N5mWyTH-EMDKHDspL-xuohyXmhf-yLKLvxsRHJWI3h5DDa8S4BUQBjtVjUS1oUZrhq1_sT43pMaBxGCNuawVEb_yT1LQL0mFE4iBWR0rFrvcns9ZJbUunTZC_2DjVKEH2T7lWOTLdXZ0gMNNK">适老化设计;</a>        </p>            </div></div><div class="row">    <ul>        <li class="top-space">            <span class="rowtit">专辑：</span>            <p>工程科技Ⅱ辑</p>        </li>        <li class="top-space">            <span class="rowtit">专题：</span>            <p>建筑科学与工程</p>        </li>        <li class="top-space">            <span class="rowtit">DOI：</span>            <p>10.27217/d.cnki.glxmc.2022.000257</p>        </li>        <li class="top-space">            <span class="rowtit">分类号：</span>            <p class="clc-code">TU986.5</p>        </li>    </ul></div><div class="row">    <span class="rowtit">导师：</span>    <p class="supervisor">杨帆</p></div><div class="row">    <span class="rowtit">学科专业：</span>    <p class="subject">环境艺术设计（专业学位）</p></div><div class="row" id="bsdzqkcbxx">        <span class="rowtit">硕士电子期刊出版信息：</span>    <p class="year-qi">        <span>            年期：2023年第01期</span>        <span style="padding:20px" id="ndate"></span>    </p></div></div>
+                    
+                    <div id="zqfilelist" class="dissertation-zqfile"></div>
+                    <!DOCTYPE html>
+<html lang="en">
+<body>
+<div class="stats-moudle">
+    <p class="stats-item quote">
+        <span class="stats-sprites cf-num"></span><span class="num" >23</span>
+    </p>
+    <p class="stats-item download">
+        <span class="stats-sprites dfr-num"></span><span class="num" >1801</span>
+    </p>
+    <!--<p class="stats-item quote">
+        <span class="stats-sprites cf-num"></span><span class="num" th:if="${!#strings.isEmpty(metaDataMap.get('CF')) && metaDataMap.get('CF')!='0'}">23</span>
+    </p>
+    <p class="stats-item download">
+        <span class="stats-sprites dfr-num"></span><span class="num" th:if="${!#strings.isEmpty(metaDataMap.get('DFR')) && metaDataMap.get('DFR')!='0'}">1801</span>
+    </p>-->
+    <p class="stats-item share">
+       <!-- <span class="text">分享：<span class="num share-num"></span></span>-->
+        <span class="stats-sprites"></span><span class="num share-num"></span>
+    </p>
+   <!-- <p class="stats-item share">
+        <span class="stats-sprites"></span><span class="num share-num"></span>
+    </p>-->
+    <p class="stats-item applaud">
+        <span class="stats-sprites"></span><span class="num like-num"></span>
+    </p>
+    <p class="stats-item collect">
+        <span class="stats-sprites"></span><span class="num collect-num"></span>
+    </p>
+
+    
+</div>
+</body>
+</html>
+                    <div><div class="operate" id="DownLoadParts">    <div class="operate-left">        <ul class="operate-btn">            <div class="extend-btns">                <li class="btn-cnki-ai">                    <a target="_blank" href="https://ai.cnki.net/trans?path=study&amp;cid=RGa7mrESpptToOMuMXTtLIdDpABOkPy0aETAVZfzihwm4iM4UTsUTJq-th3gskmnC_zLoD-nugMvMAq_s7RDct-PbckLiJKYEIy_-V_5f6bI1ZqBdCn8bJxRuFKgHA9D&amp;mimetype=PDF&amp;srid=kcms">                        <i></i>CNKI AI阅读                    </a>                </li>                <li class="btn-yb-reader">                    <a target="_blank" href="https://bar.cnki.net/bar/download/order?id=%2BbbrIbe6iiYA%2BvD8dQ0EDilyGh6M%2Foyu76w0rLQaKyS5%2FvYq23y3KgQhOLN0TNCCVkTBStnvQmcAhRPkKHDP3CAd%2FeoJPQ4rN%2FKhyn2ijM7cU5DNpzsJBExlSG2DYJiyOKcEuiGBHYRrSZfqbgWXfAqrBqCZ4JEfMxq%2B%2BqHy9SKhalvRyfqhFWmFWyfjAnhN4akS5QdKxdiRZC743njY%2BJUegK0rjomI0GCl%2BqSs%2BTKOGRbuD9CwLUpixpZ%2B%2Bb3Bo3N8h39l3RGT%2F3qPLlQ0xg%2FV3%2BqfatStGr4A9Tar%2F%2F4%2F1KTs2bcw5TkMpAtG3NWaHW0mmSr8kkUR5Q6g3dnHYw%3D%3D"><i></i>原版阅读</a>                </li>            </div>            <div class="download-btns">                <li class="btn-dlcaj">                    <a onclick="WriteKrsDownLog()" target="_blank" id="cajDown" name="cajDown"                       href="https://bar.cnki.net/bar/download/order?id=%2BbbrIbe6iiYA%2BvD8dQ0EDilyGh6M%2Foyu76w0rLQaKyS5%2FvYq23y3KgQhOLN0TNCCVkTBStnvQmcAhRPkKHDP3CAd%2FeoJPQ4rN%2FKhyn2ijM4il80vbNomKFjMOhCCNkgbBlem7EOQsXoZXjDGsrijOEYqVQU7m4DA0dixYqmPrAYDsvWZFlixFVNgzAuGDi60tfbwlTH4OUN0%2FhzF1u1On0QUYEKPiJIG1y7uJhDaqq5pLgWHejxAzCU3TLQmWNkEbVvgBLWtHjZOnbj6My%2Fh3Q5M%2BMWSQNkBgopi7GzS7saGfngYfo4BvMFzO1HciiMU"><i></i>CAJ下载</a>                </li>                <li class="btn-dlpdf">                    <a onclick="WriteKrsDownLog()" target="_blank" id="cajDown" name="cajDown"                       href="https://bar.cnki.net/bar/download/order?id=%2BbbrIbe6iiYA%2BvD8dQ0EDilyGh6M%2Foyu76w0rLQaKyS5%2FvYq23y3KgQhOLN0TNCCVkTBStnvQmcAhRPkKHDP3CAd%2FeoJPQ4rN%2FKhyn2ijM4il80vbNomKFjMOhCCNkgbRL5TrvbD%2FzoXbHrAua2D%2FEYqVQU7m4DA0dixYqmPrAYDsvWZFlixFVNgzAuGDi60tfbwlTH4OUN0%2FhzF1u1On0QUYEKPiJIG1y7uJhDaqq5pLgWHejxAzCU3TLQmWNkEbVvgBLWtHjZOnbj6My%2Fh3Q5M%2BMWSQNkBgopi7GzS7saGfngYfo4BvMFzO1HciiMU"><i></i>PDF下载</a>                </li>                <li class="btn-dlcaj">                    <a target="_blank" id="cajDown" name="cajDown" class="chapterDown" href="../downloaddetail/chapter?v=UvyXjb1MNoOOVGPF1dJCkSU1V2mX2fnyCa7M4vKBUZ24oOBiuISPNde9BiUrCNwWwQm5clDKFRxD5jwUyhmV4BZJx4sFRFrVuyjCz-w-xnw7ZFRIQeT2MA==&amp;uniplatform=NZKPT"><i></i>章节下载</a>                </li>                <li class="btn-zxcaj" style="display: none">                    <a onclick="WriteKrsDownLog()" target="_blank" id="cajZX"><i></i>致谢下载</a>                </li>                <li class="btn-grcg">                    <a target="_blank" href="https://au.cnki.net/author/workbench/myAchievement?platform=kns">                        <i></i>我是作者，免费下载                    </a>                </li>            </div>        </ul>        <!--<div class="opts-down">            <div class="fl info">                <p class="total-inform">                    <span th:if="${!#strings.isEmpty(metaDataMap.get('DFR')) && metaDataMap.get('DFR')!='0'}">下载：1801</span>                    <span th:if="${!#strings.isEmpty(metaDataMap.get('PAGEC'))}">页数：63</span>                    <span th:if="${!#strings.isEmpty(metaDataMap.get('FS'))}">大小：7688K</span>                    <span class="caj-tip">提示：阅读CAJ格式原文，请使用 <a class="caj-download-url" target="_blank" th:href="${metaDataMap.get('CAJ_DOWNLOAD_PATH')}">CAJViewer</a> 打开</span>                </p>            </div>        </div>-->    </div>    <div class="operate-right">        <div class="img-box"><img alt="" class="newqrflag" src="https://piccache.cnki.net/nxgp/kcms/20261201r/images/gb/kcms8/icon-qrcode-download.jpg"></div>        <p class="text">手机扫码阅读</p>    </div></div></div>
+                    <!-- 核心文献推荐 -->
+                    <div id="kcms-data-quoted-corefirerecomend" style="display:none" class="tab-wrap tab-wrap-recommend dis-show"></div>
+
+                    <div id="refpartdiv" class="dis-show">
+                        <h5 class="module-title">
+                            <span><b>引文网络</b></span>
+                        </h5>
+                        <ul class="module-tab tpl_lieteratures" id="1022579852.nh">
+                            <li data-id="references" class="cur references" onclick="changeRefTypeTag(this)">参考文献</li>
+                            <li data-id="citations" class="citations" onclick="changeRefTypeTag(this)">引证文献</li>
+                            <li data-id="coreferences" class="coreferences" onclick="changeRefTypeTag(this)">共引文献</li>
+                            <li data-id="cocitations" class="cocitations" onclick="changeRefTypeTag(this)">同被引文献</li>
+                            <li data-id="secondreferences" class="secondreferences" onclick="changeRefTypeTag(this)">二级参考文献</li>
+                            <li data-id="secondcitations" class="secondcitations" onclick="changeRefTypeTag(this)">二级引证文献</li>
+<!--                            <li style="float: right!important;font-size: 12px;" onclick="exportestudy(2)">批量下载</li>-->
+                        </ul>
+                        <div id="MapArea">
+                            <div id="quoted-refcountpart" class="MapAreaLeft"></div>
+                            <div id="div-literatureRef">
+                                <div id="quoted-references" data-id="references"></div>
+                                <div id="quoted-citations" data-id="citations"></div>
+                                <div id="quoted-coreferences" data-id="co-references"></div>
+                                <div id="quoted-cocitations" data-id="co-citations"></div>
+                                <div id="quoted-secondreferences" data-id="second-references"></div>
+                                <div id="quoted-secondcitations" data-id="second-citations"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div id="literature-recommend" class="dis-none">
+                        <h5 class="module-title">
+                            <span><b>相关文献推荐</b></span>
+                            <input type="hidden" id="param-filename" value="1022579852.nh">
+                        </h5>
+                        <ul class="module-tab" id="Literature-tab">
+                            <li data-id="kcms-data-similar" class="cur" onclick="turnAndWriteEncryptionhz(this,'doc-list-similar')">相似文献</li>
+                            <li data-id="kcms-data-reader-recommend" onclick="turnAndWriteEncryptionhz(this,'doc-list-araDownload')">读者推荐</li>
+                            <li data-id="kcms-related-fund-literature" onclick="turnAndWriteEncryptionhz(this,'doc-list-fundFile')">相关基金文献</li>
+                            <li data-id="kcms-associated-author" onclick="turnAndWriteEncryptionhz(this,'doc-list-author')">关联作者</li>
+                            <li data-id="kcms-study-period-results" onclick="turnAndWriteEncryptionhz(this,'doc-list-achievements')">攻读期成果</li>
+                            <li data-id="kcms-recommend-video" onclick="turnAndWriteEncryptionhz(this,'doc-list-recVideo')">相关视频</li>
+                            <li data-id="kcms-recommend-law" onclick="turnAndWriteEncryptionhz(this,'doc-list-law')">相关法规</li>
+                            <!--<li class="bulkdown" onclick="exportestudy(1)" >批量下载</li>-->
+<!--                            <span class="bulkdown" onclick="moreexport()">导出</span>-->
+                        </ul>
+                        <div id="kcms-data-similar" class="mianbaoxian essayBox"></div>
+                        <div id="kcms-data-reader-recommend" class="mianbaoxian essayBox"></div>
+                        <div id="kcms-related-fund-literature" class="mianbaoxian essayBox" style="display:none"></div>
+                        <div id="kcms-associated-author" class="mianbaoxian essayBox" style="display:none"></div>
+                        <div id="kcms-study-period-results" class="mianbaoxian essayBox" style="display:none"></div>
+                        <input id="period-flag" value="0" type="hidden">
+                        <div id="kcms-recommend-video" class="mianbaoxian video-list"></div>
+                        <div id="kcms-recommend-law" class="mianbaoxian " style="display:none"></div>
+                        <div id="kcms-recommend-hk-law" class="mianbaoxian essayBox" style="display:none"></div>
+                    </div>
+                    <!--图书条目推荐模块-->
+                    <div id="relBooks"></div>
+                </div>
+            </div>
+        </div>
+        <div class="clearfix"></div>
+    </div>
+    <div class="operate-fixed" style="display: none;">
+        <div class="fixed-btn">
+            <ul class="operate-btn">
+                <li class="btn-cnki-ai">
+                    <a target="_blank" href="https://ai.cnki.net/trans?path=study&amp;cid=RGa7mrESpptToOMuMXTtLIdDpABOkPy0aETAVZfzihwm4iM4UTsUTJq-th3gskmnC_zLoD-nugMvMAq_s7RDct-PbckLiJKYEIy_-V_5f6bI1ZqBdCn8bJxRuFKgHA9D&amp;mimetype=PDF&amp;srid=kcms">
+                        <i></i>CNKI AI阅读
+                    </a>
+                </li>
+                <li class="btn-yb-reader">
+                    <a target="_blank" href="https://bar.cnki.net/bar/download/order?id=%2BbbrIbe6iiYA%2BvD8dQ0EDilyGh6M%2Foyu76w0rLQaKyS5%2FvYq23y3KgQhOLN0TNCCVkTBStnvQmcAhRPkKHDP3CAd%2FeoJPQ4rN%2FKhyn2ijM7cU5DNpzsJBExlSG2DYJiyOKcEuiGBHYRrSZfqbgWXfAqrBqCZ4JEfMxq%2B%2BqHy9SKhalvRyfqhFWmFWyfjAnhN4akS5QdKxdiRZC743njY%2BJUegK0rjomI0GCl%2BqSs%2BTKOGRbuD9CwLUpixpZ%2B%2Bb3Bo3N8h39l3RGT%2F3qPLlQ0xg%2FV3%2BqfatStGr4A9Tar%2F%2F4%2F1KTs2bcw5TkMpAtG3NWaHW0mmSr8kkUR5Q6g3dnHYw%3D%3D"><i></i>原版阅读</a>
+                </li>
+                <li class="btn-dlcaj">
+                    <a onclick="WriteKrsDownLog()" target="_blank" id="cajDown" name="cajDown"
+                       href="https://bar.cnki.net/bar/download/order?id=%2BbbrIbe6iiYA%2BvD8dQ0EDilyGh6M%2Foyu76w0rLQaKyS5%2FvYq23y3KgQhOLN0TNCCVkTBStnvQmcAhRPkKHDP3CAd%2FeoJPQ4rN%2FKhyn2ijM4il80vbNomKFjMOhCCNkgbBlem7EOQsXoZXjDGsrijOEYqVQU7m4DA0dixYqmPrAYDsvWZFlixFVNgzAuGDi60tfbwlTH4OUN0%2FhzF1u1On0QUYEKPiJIG1y7uJhDaqq5pLgWHejxAzCU3TLQmWNkEbVvgBLWtHjZOnbj6My%2Fh3Q5M%2BMWSQNkBgopi7GzS7saGfngYfo4BvMFzO1HciiMU"><i></i>CAJ下载</a>
+                </li>
+                <li class="btn-dlpdf">
+                    <a onclick="WriteKrsDownLog()" target="_blank" id="cajDown" name="cajDown"
+                       href="https://bar.cnki.net/bar/download/order?id=%2BbbrIbe6iiYA%2BvD8dQ0EDilyGh6M%2Foyu76w0rLQaKyS5%2FvYq23y3KgQhOLN0TNCCVkTBStnvQmcAhRPkKHDP3CAd%2FeoJPQ4rN%2FKhyn2ijM4il80vbNomKFjMOhCCNkgbRL5TrvbD%2FzoXbHrAua2D%2FEYqVQU7m4DA0dixYqmPrAYDsvWZFlixFVNgzAuGDi60tfbwlTH4OUN0%2FhzF1u1On0QUYEKPiJIG1y7uJhDaqq5pLgWHejxAzCU3TLQmWNkEbVvgBLWtHjZOnbj6My%2Fh3Q5M%2BMWSQNkBgopi7GzS7saGfngYfo4BvMFzO1HciiMU"><i></i>PDF下载</a>
+                </li>
+                <li class="btn-dlcaj">
+                    <a target="_blank" id="cajDown" name="cajDown" class="chapterDown" href="../downloaddetail/chapter?v=UvyXjb1MNoOOVGPF1dJCkSU1V2mX2fnyCa7M4vKBUZ24oOBiuISPNde9BiUrCNwWwQm5clDKFRxD5jwUyhmV4BZJx4sFRFrVuyjCz-w-xnw7ZFRIQeT2MA==&amp;uniplatform=NZKPT"><i></i>章节下载</a>
+                </li>
+                <li class="btn-zxcaj" style="display: none">
+                    <a onclick="WriteKrsDownLog()" target="_blank" id="cajZX"><i></i>致谢下载</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</div>
+<!--<div class="img-wrap" th:if="${!#strings.isEmpty(metaDataMap.get('CLS'))}">
+    <div class="dz-carousel" style="position: relative;z-index: 0;margin-top:-30px;padding: 0 27px 20px;background-color: #f9f9f9;"  id="dz-carousel">
+        <script type="text/javascript" th:src="'https://search.cnki.net/adfiles/ad/R021.js?sc='+${metaDataMap.get('CLS')}"></script>
+    </div>
+</div>-->
+<div id="ModuleFooter">
+    <script type="text/javascript" src="https://piccache.cnki.net/kdn/20260805/footer/footer.js">
+    </script>
+    <script type="text/javascript">
+        var waSrc = "https://t.cnki.net/ql.js";
+        if(waSrc){
+            window.WA_SITE_ID = "bh7tic7m";
+            window.WA_ENDPOINT = "https://t.cnki.net/ql.gif";
+            window.WA_PAYLOAD_MODE = "compact";
+            window.WA_AUTO_TRACK_PAGEVIEW = true;
+        }
+    </script>
+    <script async src="https://t.cnki.net/ql.js"> </script>
+</div>
+<a id="backtop" class="back-top-kcms" href="javascript:scroll(0,0);" target="_self" title="返回顶部"><i class="icon-backtop"></i></a>
+<input id="paramdbcode" type="hidden" value="CMFD"/>
+<input id="paramresource" type="hidden" value="DISSERTATION"/>
+<input id="apiHost" type="hidden" value="https://kns.cnki.net/restapi"/>
+<input id="citation-api-clientId" type="hidden" value="799d0341-91d6-4f19-a9cc-2c9d5b07f9fa"/>
+<input id="paramkcmslink" type="hidden" value="v=UvyXjb1MNoMi3mqkJa9SAZfeYrOklfBxKW5rcsy5xQZat3-NAPdXZrD_eQLBLRNRdDlETlvXGn7LwWLrMUCJzaF3IppKwKJy6z-b4wnGzfceRvqkOgPeODuDOTrmRfC92kOI3x5PulwpElc9cKYl1OhS6yE9YRQA&amp;uniplatform=NZKPT">
+<input id="citation-api-vv" type="hidden" value="a50b9b5f15af712d0a57c594f8a653a0794962e1f7773aea1660380d2fd0b2e07b94e98d82a4bd3ba772d437033a7f96f2ff8db950dbe4e84cc5ed938a75c4f1"/>
+<input id="literature-api-clientId" type="hidden" value="21acf44c-2945-4933-b50c-6aa3723df6eb"/>
+<input id="literature-api-vv" type="hidden" value="4c3b0816b52bbd3a6f59ebdd0f68be66a04ec001b361f28d6263a8eb769b2f806b39b13c8a3f7bce9b481b93f326176c6377eb3a50f1dd2b6106c673a7c4b105"/>
+<input id="publication-api-clientId" type="hidden" value="92b0eb1a-0b84-4d55-a9ee-505dda0efa50"/>
+<input id="publication-api-vv" type="hidden" value="700865b710012cbea804d844f7a250fdbfb0c19869df1b152daae8aa3f411917"/>
+<input id="knowledge-api-clientId" type="hidden" value="4ea81f90-1fa0-4c3f-b1b4-61f1fb92a1b1"/>
+<input id="knowledge-api-vv" type="hidden" value="07eb00cb234daeb692a648775f1b63a2448ed9947fc8f81a03ac501cb58b2aa8a825569d680dff5de14de665cb41ff2202f2373130531706df4dc3ad26e91696"/>
+<input id="params-nvsmkeywors" type="hidden" value="口袋公园;沈阳市;适老化设计;寒地城市;景观设计;">
+<input id="piccachelink" type="hidden" value="https://piccache.cnki.net/nxgp/kcms/20261201r/">
+<input id="wntpApiHost" type="hidden" value="https://kns.cnki.net/image-api/v1/openapi/image/list">
+<input id="filetype" type="hidden" value="PDF;EPUB"/>
+<input id="rbook-api" type="hidden" value="https://t.cnki.net/rbook-api/v1/criteria/query?uniplatform=NRBOOK">
+<input id="mycnkiApiHost" type="hidden"  value="https://recsys.cnki.net/RCDService"/>
+<input id="copy" type="hidden"  value="v=UvyXjb1MNoObjZVLMWnDe5ZvO9UOkpBqpdsNWYwxBcWjPd7ud8d8K3HzcRmMhG-mJwU2zlx_R1HqPoLV5TjY-oLtam7mgQ0r0xaTFpq8nd0N4Q42gOVLmgxwuYVrD4ETiREjSuen3jF7EGsOzO2l8GeeCwByp0RJM9J6j5C7R6g=&amp;uniplatform=NZKPT"/>
+<input id="weibo" type="hidden"  value="v=UvyXjb1MNoObjZVLMWnDe5ZvO9UOkpBqpdsNWYwxBcWjPd7ud8d8K3HzcRmMhG-mJwU2zlx_R1HqPoLV5TjY-oLtam7mgQ0r0xaTFpq8nd0N4Q42gOVLmgxwuYVrD4ETiREjSuen3jERunLUVVpERxYgA2oSCJPFFSik4hIyegL0yRY1LEeu2w==&amp;uniplatform=NZKPT"/>
+<input id="qr" type="hidden"  value="v=UvyXjb1MNoObjZVLMWnDe5ZvO9UOkpBqpdsNWYwxBcWjPd7ud8d8K3HzcRmMhG-mJwU2zlx_R1HqPoLV5TjY-oLtam7mgQ0r0xaTFpq8nd0N4Q42gOVLmgxwuYVrD4ETiREjSuen3jECB5-4VYk0kPQQIH7TP7_BzSMa2dvzLPw=&amp;uniplatform=NZKPT"/>
+<input id="export-id" type="hidden"  value="RGa7mrESpptToOMuMXTtLIdDpABOkPy0aETAVZfzihwm4iM4UTsUTJq-th3gskmnC_zLoD-nugMvMAq_s7RDct-PbckLiJKYEIy_-V_5f6bI1ZqBdCn8bJxRuFKgHA9D"/>
+<input id="export-url" type="hidden"  value="https://kns.cnki.net/dm8/API/GetExport"/>
+<input id="captcha-env" type="hidden" value="prod"/>
+<input id="tHost" type="hidden"  value="https://t.cnki.net"/>
+<!DOCTYPE html>
+<html lang="en">
+<body>
+<input id="video-recommend-url" type="hidden" value="https://k.cnki.net/kedu/pub/resource/KNS"/>
+<input id="page-count" type="hidden" value="63"/>
+
+
+
+<input id="video-id" type="hidden" value="VNop2IiI9sT9VuNX-JENMDElEOL6G8RJjG8uYPp38IOB9BqamUGXOt-mSRtCpgRQw_EbtndiM1MDSASXWe-T0kdiwHJxa_WQd06_XRdGLvWjoHrp-qMlRItc0RjZQo3Z3dIv8zhK_gJt-8fkozOrgSShXaoF40Lip_x3k7io-4xKWkaaOiYqiVMCsunsyYdAEQcAZDVhViZ4QjCr22UbgQ!!"/>
+
+<input id="class-code" type="hidden" value="C038_3"/>
+<input id="article-year" type="hidden" value="2022"/>
+<input id="article-qi" type="hidden" value="01"/>
+</body>
+</html>
+</body>
+<script>
+
+    var fbt = "以沈阳市为例";
+    var title = "适老化视角下寒地城市口袋公园景观设计研究";
+    if(fbt){
+        $('title').html(title+"——"+fbt+" - 中国知网");
+    }else{
+        $('title').html(title+" - 中国知网");
+    }
+
+    $(document).ready(function(){
+        //因现在收藏、关注必须登录个人账号后才能操作，故页面初始化时只有登录后才能初始化 关注、收藏状态
+        utype = getUInfoFromECP("utype");
+        if(utype){
+            AddFavToMyCnki(0);
+            AddConvernToMyCnki(0,0);
+        }
+    });
+
+    var sourceHref ="https://navi.cnki.net/knavi/detail?p=hjhi6GYOI6MdrQ2N7oWscGO0vUwPNtcoMVxZtScKK9teENE7-JKVYQ0iBlOP-UQUp7F6uUQSNZ40ssaLoX5rtfwvYhrnJTsm";
+
+    var cf = "23";
+    if (parseInt(cf) > 0) {
+        $("#right_part").show();
+    }
+
+    //免费文献功能
+    /*var fas = "";
+    if (fas==1) {
+        RenderFreeLiterature("1022579852.nh","CMFD","2022","CMFD202301");
+    }*/
+
+
+    //动态添加广告脚本
+    var srcCode = "GLXMC";
+    var ztCode = "C038";
+    var src = "鲁迅美术学院";
+    getAdsScript(srcCode,ztCode,src);
+
+    var keyword = "口袋公园;;寒地城市;;适老化设计";
+    getBookAdsScript(keyword, ztCode);
+
+    var cf = "23";
+    if (parseInt(cf) > 0) {
+        $("#right_part").show();
+    }
+
+    //博硕电子期刊信息
+    randerDejournalInfo("CMFD","2023","01","CCCM");
+
+
+    //致谢下载
+    handlerZXBtn()
+
+    //CHKD医药主题词&研学阅读
+    if("NZKPT".toUpperCase() == "CHKD"){
+        var param = {
+            "MFLAG": "",
+            "TOPIC": "",
+            "SUS":"",
+            "AMZTC": "",
+            "MZYC": "",
+            "MCYC": "",
+            "MZYXC": "",
+            "MCYXC": ""
+        }
+        RenderAjaxYYThemeWords(JSON.stringify(param));
+        sourceInfo(sourceHref,"GLXMC","86DW29GH","DPY");
+        var utype = getUInfoFromECP("utype");
+        if(utype){
+            getYxRights();
+        }
+    }else{
+        sourceInfo(sourceHref,"GLXMC","PVBT1ZGM","DPY");
+    }
+/*
+    initCNKIAiToolSiler("NZKPT", "CMFD", "DISSERTATION", "1022579852.nh", "RGa7mrESpptToOMuMXTtLIdDpABOkPy0aETAVZfzihwm4iM4UTsUTJq-th3gskmnC_zLoD-nugMvMAq_s7RDct-PbckLiJKYEIy_-V_5f6bI1ZqBdCn8bJxRuFKgHA9D","适老化视角下寒地城市口袋公园景观设计研究");
+*/
+
+    //期刊预检服务
+    var yjq = "itd1iKEiAO7OKjqTXCF0Vvru0/jDHpJbExTBdra4bca3NKQeSeAvWe7Lz6z1Xf8jJP2L8cS32PRhPZDu7SiqlqlU6xxj5RT0vZrPK0RW0BISniFF5vztLKaxBdZhnpUZr+lqTa/AckGr8NMPVnI/wxMBLDe7uq642nOT2jztcpxZU3hUVuDhPniTLit6r4+tC6fS6ZIolqVSRmfQmT4cNg==";
+    if (!!yjq && yjq.length > 0) {
+        RenderAjaxYjDownLoad(yjq);
+    }
+
+    //文献附件
+    var npm = "";
+    if (!!npm && npm.length > 0 && npm.indexOf("ZQ") > -1) {
+        attachments();
+    }
+</script>
+</html>

@@ -30,6 +30,41 @@ class EntrypointDriftTests(unittest.TestCase):
         )
         return root
 
+    def test_template_key_reference_is_not_a_missing_real_file(self):
+        root = self.make_root()
+        (root / "AGENTS.md").write_text(
+            "## 六、关键入口\n`.agents/skills/<category>/<name>/SKILL.md`\n`missing.json`\n## 七、版本说明\n", encoding="utf-8")
+        findings = audit_rule_drift.check_current_agents_key_entries(root)
+        self.assertEqual([f["path"] for f in findings], ["missing.json"])
+
+    def test_optional_reference_does_not_hide_a_required_reference_on_another_line(self):
+        root = self.make_root()
+        doc = root / "01-domain" / "index.md"
+        doc.parent.mkdir()
+        doc.write_text("`04-knowledge/optional.md`（按需创建）\n`04-knowledge/required.md`\n", encoding="utf-8")
+        findings = audit_rule_drift.check_active_reference_targets(root)
+        self.assertEqual([f["path"] for f in findings], ["04-knowledge/required.md"])
+
+    def test_project_origin_is_explicit_and_still_rejects_unconfigured_changes(self):
+        root = self.make_root()
+        policy = root / "01-domain" / "repository-governance.json"
+        policy.parent.mkdir()
+        expected = "https://github.com/example/my-agent.git"
+        policy.write_text(json.dumps({"origin_url": expected}), encoding="utf-8")
+        outputs = {
+            ("rev-parse", "--abbrev-ref", "HEAD"): "main",
+            ("for-each-ref", "--format=%(refname)", "refs/heads"): "refs/heads/main",
+            ("for-each-ref", "--format=%(refname)", "refs/remotes/origin"): "refs/remotes/origin/main",
+            ("worktree", "list", "--porcelain"): "worktree C:/repo\n",
+            ("config", "--get-all", "remote.origin.fetch"): audit_rule_drift.MAIN_FETCH_REFSPEC,
+            ("config", "--get", "remote.origin.url"): expected,
+        }
+        self.assertEqual(audit_rule_drift.check_mainline_only_git_contract(root, lambda *args: outputs[args]), [])
+        outputs[("config", "--get", "remote.origin.url")] = "https://github.com/unexpected/repo.git"
+        self.assertIn("origin_url_mismatch", {f["issue"] for f in audit_rule_drift.check_mainline_only_git_contract(root, lambda *args: outputs[args])})
+        policy.write_text('{"origin_url": ""}', encoding="utf-8")
+        self.assertIn("repository_governance_invalid", {f["issue"] for f in audit_rule_drift.check_mainline_only_git_contract(root, lambda *args: outputs[args])})
+
     def test_entrypoint_budget_rejects_oversized_agents(self):
         root = self.make_root()
         (root / "AGENTS.md").write_text("\n".join(["line"] * 161), encoding="utf-8")

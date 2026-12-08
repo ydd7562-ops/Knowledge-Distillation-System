@@ -1,0 +1,17 @@
+{
+  "1": {
+    "candidate_id": "DH20261204-Q-C07-B06",
+    "findings": [
+      "OCR中的United Nations等明显污染不能引用为独立宣言原文。"
+    ],
+    "refs": [
+      {
+        "source_file": "02-sources/2026-unknown-world-design-history-ch03-ch19/第7章文化的交汇.md",
+        "line_start": 213,
+        "line_end": 335,
+        "block_id": "DH-C07-B06"
+      }
+    ],
+    "origin_ref": "03-processing/2026-unknown-world-design-history-ch03-ch19/source-map.jsonl#DH-C07-B06"
+  }
+}

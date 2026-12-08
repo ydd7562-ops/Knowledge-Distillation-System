@@ -1,0 +1,49 @@
+{
+  "processing_profile": "compact-v4",
+  "doc_id": "web-2026-resolution-ch03-five",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "source_assets": [
+    {
+      "path": "02-sources/web-2026-resolution-ch03-five/evidence-digest.md",
+      "sha256": "sha256:f394dc6a6e2f61ac25fe9a80bff076f2afdb4bc56dcfcf1e40b63760e58f2370",
+      "role": "agent_evidence_digest",
+      "language": "zh-Hans"
+    }
+  ],
+  "input_fingerprint": "sha256:8a1f2c5e2b0482cab55202ceff1caf7fb7661acb6972daf8c6594c1c3bf93b2f",
+  "processing_scope": {
+    "mode": "full_asset",
+    "assets": [
+      "02-sources/web-2026-resolution-ch03-five/evidence-digest.md"
+    ]
+  },
+  "coverage": {
+    "source_blocks_total": 1,
+    "source_blocks_reviewed": 1,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 1,
+    "scope_assets_reviewed": 1,
+    "scope_lines_total": 38,
+    "scope_lines_reviewed": 38
+  },
+  "candidate_counts": {
+    "approved": 5
+  },
+  "status": "completed",
+  "semantic_acceptance": {
+    "reread_status": "accepted_with_findings",
+    "reviewer_kind": "agent",
+    "reviewer_id": "agent:codex",
+    "reviewed_at": "2026-12-07T19:29:47.878656+08:00",
+    "source_version": "sha256:8a1f2c5e2b0482cab55202ceff1caf7fb7661acb6972daf8c6594c1c3bf93b2f",
+    "omission_count": 0,
+    "acceptance_boundary": "5项机构正文相关段及本地摘记已读，接受明确限定，不确认全部古代原物、优先权或学术争议终局。"
+  },
+  "output_hashes": {
+    "source-map.jsonl": "sha256:b313de2d31122c6d095b7d26b7ee003f25b80a0e65dc07f47524a29df37229cf",
+    "semantic-units.jsonl": "sha256:2ca3a76eeecd2164a332cfa85662dc96c5939393fcee90b3545d4aa1562fe9f6",
+    "candidate-ledger.jsonl": "sha256:6d519436258ef13a7184925042102af1de4a4b56d4ec8f6bbe24e72888feb40f",
+    "summary.md": "sha256:1181adeb613889057dfae8b9037a946000165d1b61977b7b2ff40a326e048968"
+  }
+}

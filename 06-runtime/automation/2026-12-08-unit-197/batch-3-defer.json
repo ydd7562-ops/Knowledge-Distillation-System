@@ -1,0 +1,20 @@
+{
+"uneeda-biscuit-boy":"原文中文记述尤尼塔饼干雨衣男孩商标，但未给Uneeda英文名称或设计版本，不由slug命名。",
+"rough-on-rats-poster":"图13.30中文为鼠之灾灭鼠灵招贴，文字证据未给Rough on Rats；需原图可辨字样或规范题名绑定，不从slug补英文。",
+"gamelan":"原文在甘美兰、佳美兰、乐器与交响乐队之间切换，未给gamelan罗马字术名，难定为乐队制度、乐器群或表演传统。",
+"wayang-kulit":"原文仅称哇扬戏剧院皮影，未给wayang kulit完整术名；演出传统、皮制人偶与工艺的边界未定。",
+"oldsmobile-curved-dash":"原文中文描述奥斯莫比曲面仪表盘设计，未出现Oldsmobile Curved Dash英文车型名，部件和整车型号未精确绑定。",
+"behrens-antiqua":"第175行只给字体名Antiqua，未给Behrens Antiqua完整名称；通用西文体类别与具体贝伦斯字体的边界需补证。",
+"montessori-prepared-environment":"原文描述教室、家具与材料的教育设计，但未出现prepared environment术名，不把描述性综合主题强制命名为术语。",
+"acorn-flatware":"原文写橡木餐具并叙银器工作室，却未给Acorn英文系列名；Acorn与橡木/橡果翻译以及材质冲突尚未解决。",
+"morton-salt-girl":"原文明确撑伞女孩商标与莫顿盐业，但未给Morton Salt Girl英文角色名，且场景叙述有疑点；不能从slug生成名称。",
+"bruecke-manifesto-1906":"原文及图18.03为中文桥派宣言，没有英文/德文宣言题名，不能由Die Brücke小组名拼出宣言标题。",
+"expressionism":"所引范围以中文表现主义为标题并讨论诸多艺术家，没有Expressionism英文术名；不能由slug或常识补英文。",
+"oskar-kokoschka":"原文写Oskar Kokoshka，与候选Kokoschka拼写不同；需规范姓名证据，不静默增添字母修正。",
+"cubism":"原文中文立体主义与The Cubist Painters书名明确，但并未给Cubism术语本身；不能把书名形容词变形补入name_en。",
+"czech-cubism":"原文是布拉格建筑与装饰设计的叙述，没有Czech Cubism独立术名；不能据地域和风格常识拼名。",
+"futurist-manifesto-1909":"原文给1909未来主义宣言的中文身份，Futurist movement是运动名；未给规范英文宣言题名，不能由运动名自行生成。",
+"le-figaro-futurism-page":"证据为损坏OCR的报纸版面，含Le Futurisme和宣言文本；未完成独立作品页面与所载宣言、整份报纸的对象边界裁决。",
+"citta-nuova":"原文讲圣埃利亚的城市愿景和车站图纸，但未给Città Nuova项目名称，不能把一组构想静默等同候选项目。",
+"futurism":"原文多次中文未来主义，但本项绑定范围未给Futurism术名；需要明确名称证据与运动/风格类别判定，不从slug补词。"
+}

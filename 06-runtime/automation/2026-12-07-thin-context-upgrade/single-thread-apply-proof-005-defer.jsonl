@@ -1,0 +1,1 @@
+{"candidate_id": "DH20261204-U-fanny-mcian", "record": 234, "verdict": "deferred", "status": "deferred_retained", "rounds": 2, "decision_ref": "batch-middle-001-decisions.jsonl#L1", "target_ref": null, "target_sha256": null, "reason": "I/l姓名字形与校史身份未锚定", "proof_facts_ref": "single-thread-proof-facts-0201-0250.jsonl", "counter_effect": 0}

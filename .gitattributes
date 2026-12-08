@@ -1,3 +1,8 @@
 # Auto detect text files and perform LF normalization
 * text=auto
 *.diff -whitespace
+
+# Immutable captured sources and execution evidence retain original whitespace.
+02-sources/** -whitespace
+06-runtime/automation/**/*.log -whitespace
+06-runtime/automation/**/read-*.txt -whitespace

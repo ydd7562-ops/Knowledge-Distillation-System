@@ -1,0 +1,12 @@
+{
+  "first_payload_output_bytes": 1698,
+  "semantic_unit_read_slice_output_bytes": 699,
+  "actual_semantic_input_bytes": 2397,
+  "additional_metadata_bytes": 0,
+  "stored_card_bytes": 2541,
+  "decisions": 2,
+  "approved": 0,
+  "deferred": 2,
+  "budget_passed": true,
+  "boundary": "记录实际两次语义输入之和；不以重新打包卡片字节数取代实际输入。"
+}

@@ -1,0 +1,197 @@
+{
+  "chapter": 14,
+  "reviewer": "agent:codex",
+  "source_file": "02-sources/2026-unknown-world-design-history-ch03-ch19/第14章 加拿大、澳大利亚和新西兰.md",
+  "read_lines": [
+    1,
+    503
+  ],
+  "blocks": [
+    {
+      "span": [
+        1,
+        6
+      ],
+      "kind": "body_and_caption",
+      "summary": "开拓殖民与占领殖民的比较框架，三国自治与帝国联系。",
+      "candidates": [
+        "settler-colonialism"
+      ],
+      "uncertainty": [
+        "独立与自治的历史阶段不可简化为单一日期。"
+      ]
+    },
+    {
+      "span": [
+        7,
+        67
+      ],
+      "kind": "body_and_caption",
+      "summary": "加拿大原住民桦皮与皮船工艺被殖民经济遮蔽；造船转型、铁路全国市场、关税、农机专利与Massey-Harris收购整合构成工业路径。",
+      "candidates": [
+        "umiak",
+        "kayak",
+        "canadian-pacific-railway",
+        "massey-harris",
+        "little-wanzer",
+        "canadian-national-exhibition"
+      ],
+      "uncertainty": [
+        "51行1858生产早于1860移民；47行1888机构称谓早于1891合并，须区分前身。"
+      ]
+    },
+    {
+      "span": [
+        68,
+        99
+      ],
+      "kind": "body_and_caption",
+      "summary": "印刷创业、Cree铅字、木刻与平版、Brigden、Desbarats与Leggo网点实验及艺术联盟年历共同扩大本地平面设计；进口字样与民族表现并行。",
+      "candidates": [
+        "cree-syllabics-printing",
+        "frederick-brigden",
+        "canadian-illustrated-news",
+        "toronto-art-students-league-calendars"
+      ],
+      "uncertainty": [
+        "半色调优先权与第13章叙述需辨识工艺差异；Armstrong生年1882与出版时期不合；首种本国字体说法需定义。"
+      ]
+    },
+    {
+      "span": [
+        100,
+        113
+      ],
+      "kind": "body_and_caption",
+      "summary": "Van Horne以铁路、航运、酒店、公园和多语宣传形成旅游系统，摄影、绘画与商业艺术参与国家景观形象建构。",
+      "candidates": [
+        "william-cornelius-van-horne",
+        "cpr-tourism-promotion"
+      ],
+      "uncertainty": []
+    },
+    {
+      "span": [
+        114,
+        168
+      ],
+      "kind": "body_and_caption",
+      "summary": "澳洲殖民夺地及市场规模、材料和制造条件限制工业；原住民工具贸易网络与本地气候农牧适应包括剥麦机、蒸发食柜、冷冻、机械剪毛、垦荒犁、阳光收割机和Furphy水车。",
+      "candidates": [
+        "boomerang",
+        "ridley-stripper",
+        "coolgardie-safe",
+        "james-harrison",
+        "wolseley-shearing-machine",
+        "stump-jump-plough",
+        "sunshine-harvester",
+        "furphy-water-cart"
+      ],
+      "uncertainty": [
+        "Wolseley卒年1889与1893迁厂叙述冲突；优先权和本土原型的很可能措辞保留。"
+      ]
+    },
+    {
+      "span": [
+        169,
+        214
+      ],
+      "kind": "body_and_caption",
+      "summary": "澳洲唯美与工艺美术经商店、期刊、课程和建筑整体设计传播，陶玻工厂、铁路本土制造和不统一轨距、博览会及技术博物馆反映工业基础建设；Lucien Henry倡本地动植物装饰，Linton等发展实用艺术教育。",
+      "candidates": [
+        "kosmic-company",
+        "lucien-henry",
+        "james-wr-linton",
+        "phoenix-foundry",
+        "melbourne-industrial-and-technological-museum"
+      ],
+      "uncertainty": [
+        "187、193、199、209行尾缺文，不臆补；首个工业设计师雇主属来源陈述。"
+      ]
+    },
+    {
+      "span": [
+        215,
+        244
+      ],
+      "kind": "body_and_caption",
+      "summary": "进口印刷装备支持报刊；Punch本地版本、Ruby Lindsay等插画家和Bulletin民族主义及种族主义共同塑造澳洲视觉公共领域。",
+      "candidates": [
+        "melbourne-punch",
+        "ruby-lindsay",
+        "the-bulletin-australia",
+        "livingston-hopkins"
+      ],
+      "uncertainty": [
+        "Ruby1897封面与1885生年需核；图14.12的1833年代与刊名历史疑冲突；两个悉尼公报名可能是同刊全名的误拆。"
+      ]
+    },
+    {
+      "span": [
+        245,
+        266
+      ],
+      "kind": "body_and_caption",
+      "summary": "Troedel平版商业印刷、Blamire Young海报工作室及Gill多种设计工作，形成职业实践；Billy Tea包装借内陆袋鼠，原住民身体语言被商品化与民族认同相联。",
+      "candidates": [
+        "charles-troedel",
+        "blamire-young",
+        "billy-tea-trademark",
+        "samuel-thomas-gill"
+      ],
+      "uncertainty": [
+        "Beggarsstaff技术概括待视觉核对；歧视性词汇仅在批判历史语境保存。"
+      ]
+    },
+    {
+      "span": [
+        267,
+        313
+      ],
+      "kind": "body_and_caption",
+      "summary": "毛利航海烹饪与制作知识、Waitangi双语解释差异和殖民土地转移是背景；冷冻船Dunedin和乳业机械服务农牧出口，陶瓷家具、博览会、南肯辛顿式教育及Riley改革未形成统一工业设计体系。",
+      "candidates": [
+        "waka-hourua",
+        "hangi",
+        "dunedin-refrigerated-ship",
+        "milton-pottery",
+        "arthur-dewhurst-riley"
+      ],
+      "uncertainty": [
+        "waka hourua被译空心独木舟恐不当；枪的飞行距离不作技术规范；deLaval分离机年代待核。"
+      ]
+    },
+    {
+      "span": [
+        314,
+        361
+      ],
+      "kind": "body_and_caption",
+      "summary": "传教印刷、毛利人报刊和商业报刊；Harding通过年鉴与Typo实践字体版面、批评和标准化，广告挪用毛利图像；教育出版兴起。",
+      "candidates": [
+        "te-hokioi",
+        "robert-coupland-harding",
+        "typo-newspaper",
+        "whitcombe-and-tombs"
+      ],
+      "uncertainty": [
+        "毛利印刷机来自波兰说法待核；Typo译排字工与排字错误须统一实体并保留异译；338最长运营为成书时说法。"
+      ]
+    },
+    {
+      "span": [
+        362,
+        503
+      ],
+      "kind": "bibliography",
+      "summary": "三地区研究综述、专著论文与学位论文，为后续核查提供导航，不视为已读文献。",
+      "candidates": [],
+      "uncertainty": [],
+      "no_candidate_reason": "书目仅作导航，未独立阅读。"
+    }
+  ],
+  "image_review": {
+    "method": "全部图注已读；独立视觉审查待进行。"
+  },
+  "acceptance_boundary": "503行完整读取；未外核，未正式写回。"
+}

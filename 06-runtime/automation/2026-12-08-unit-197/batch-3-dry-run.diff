@@ -1,0 +1,1532 @@
+--- /dev/null
++++ 04-knowledge/units/events/canadian-national-exhibition.md
+@@ -0,0 +1,46 @@
++---
++title: 加拿大国家博览会（Canadian National Exhibition）
++name_en: Canadian National Exhibition
++type: event
++sub_type: exhibition
++sources:
++- citation: 作者及中文版出版项未确认。《世界设计史：第14章》。用户提供Markdown章节，出版地、出版者、出版年未确认。2026年12月8日来源复核。
++  location: MD第7—67行 / DH-C14-B02 / DH-C14-SU02
++  evidence_ref:
++    doc_id: 2026-unknown-world-design-history-ch03-ch19
++    source_file: 02-sources/2026-unknown-world-design-history-ch03-ch19/第14章 加拿大、澳大利亚和新西兰.md
++    chapter_id: ch14
++    line_start: 7
++    line_end: 67
++translation_note: 英文名称逐字取自绑定MD原文；不从候选slug补名。英文名称直接见本段Canadian National Exhibition
++  Archives图注版权行；对象为 recurring exhibition系列，不冒充1878或1885某一届单次活动。
++tags:
++- 世界设计史
++- 来源支持
++created: '2026-12-08'
++updated: '2026-12-08'
++confidence: medium
++consensus: tentative
++source_count: 1
++last_verified: '2026-12-08'
++review_due: '2027-03-08'
++version: 1
++evidence_status: source_backed
++---
++
++## 描述
++
++本章介绍由多伦多工业展览会发展而来的加拿大国家博览会，作为定期展示工艺、美术、农业与工业产品的活动。
++
++## 证据与限制
++
++英文名称直接见本段Canadian National Exhibition Archives图注版权行；对象为 recurring exhibition系列，不冒充1878或1885某一届单次活动。
++
++仅由所列章节支持，未完成独立来源核验。last_verified记录本次原文复核日期，不表示外部验证；原作、原书版面及未列出的生平、书目信息均未补写。
++
++## 参考文献
++
++作者及中文版出版项未确认。《世界设计史：第14章》。用户提供Markdown章节，出版地、出版者、出版年未确认。2026年12月8日来源复核。
++
++证据定位：02-sources/2026-unknown-world-design-history-ch03-ch19/第14章 加拿大、澳大利亚和新西兰.md，第7—67行。
++候选：DH20261204-U-canadian-national-exhibition。本轮判定与原文读取记录见工作包2026-12-08-unit-197。
+--- /dev/null
++++ 04-knowledge/units/terms/waka-hourua.md
+@@ -0,0 +1,45 @@
++---
++title: 瓦卡奥拉（waka hourua）
++name_en: waka hourua
++type: term
++sub_type: concept_name
++sources:
++- citation: 作者及中文版出版项未确认。《世界设计史：第14章》。用户提供Markdown章节，出版地、出版者、出版年未确认。2026年12月8日来源复核。
++  location: MD第267—313行 / DH-C14-B09 / DH-C14-SU09
++  evidence_ref:
++    doc_id: 2026-unknown-world-design-history-ch03-ch19
++    source_file: 02-sources/2026-unknown-world-design-history-ch03-ch19/第14章 加拿大、澳大利亚和新西兰.md
++    chapter_id: ch14
++    line_start: 267
++    line_end: 313
++translation_note: 英文名称逐字取自绑定MD原文；不从候选slug补名。这是来源给出的毛利语罗马字名称，按原文保留，不补英文释名；不据本段断定船体数量、船型构造或迁徙年表。
++tags:
++- 世界设计史
++- 来源支持
++created: '2026-12-08'
++updated: '2026-12-08'
++confidence: medium
++consensus: tentative
++source_count: 1
++last_verified: '2026-12-08'
++review_due: '2027-03-08'
++version: 1
++evidence_status: source_backed
++---
++
++## 描述
++
++本章以waka hourua称呼毛利人的舟船，并在毛利迁徙及航行工艺语境中介绍它。
++
++## 证据与限制
++
++这是来源给出的毛利语罗马字名称，按原文保留，不补英文释名；不据本段断定船体数量、船型构造或迁徙年表。
++
++仅由所列章节支持，未完成独立来源核验。last_verified记录本次原文复核日期，不表示外部验证；原作、原书版面及未列出的生平、书目信息均未补写。
++
++## 参考文献
++
++作者及中文版出版项未确认。《世界设计史：第14章》。用户提供Markdown章节，出版地、出版者、出版年未确认。2026年12月8日来源复核。
++
++证据定位：02-sources/2026-unknown-world-design-history-ch03-ch19/第14章 加拿大、澳大利亚和新西兰.md，第267—313行。
++候选：DH20261204-U-waka-hourua。本轮判定与原文读取记录见工作包2026-12-08-unit-197。
+--- /dev/null
++++ 04-knowledge/units/works/calaveras-del-monton.md
+@@ -0,0 +1,44 @@
++---
++title: CALAVERAS DEL MONTON封面（CALAVERAS DEL MONTON）
++name_en: CALAVERAS DEL MONTON
++type: work
++sources:
++- citation: 作者及中文版出版项未确认。《世界设计史：第15章》。用户提供Markdown章节，出版地、出版者、出版年未确认。2026年12月8日来源复核。
++  location: MD第48—211行 / DH-C15-B03 / DH-C15-SU03
++  evidence_ref:
++    doc_id: 2026-unknown-world-design-history-ch03-ch19
++    source_file: 02-sources/2026-unknown-world-design-history-ch03-ch19/第15章其他各个地区的初步工业化.md
++    chapter_id: ch15
++    line_start: 48
++    line_end: 211
++translation_note: 英文名称逐字取自绑定MD原文；不从候选slug补名。保留来源西班牙语大写标题，未另造英文译名；对象仅限图15.02的具名印刷封面，不扩展为整个系列、报刊机构或诗歌集合。
++tags:
++- 世界设计史
++- 来源支持
++created: '2026-12-08'
++updated: '2026-12-08'
++confidence: medium
++consensus: tentative
++source_count: 1
++last_verified: '2026-12-08'
++review_due: '2027-03-08'
++version: 1
++evidence_status: source_backed
++---
++
++## 描述
++
++证据中的印刷图像以NUMERO 1. CALAVERAS DEL MONTON为标题，图15.02将其绑定为何塞·瓜达卢普·波萨达约1910年的1号封面。
++
++## 证据与限制
++
++保留来源西班牙语大写标题，未另造英文译名；对象仅限图15.02的具名印刷封面，不扩展为整个系列、报刊机构或诗歌集合。
++
++仅由所列章节支持，未完成独立来源核验。last_verified记录本次原文复核日期，不表示外部验证；原作、原书版面及未列出的生平、书目信息均未补写。
++
++## 参考文献
++
++作者及中文版出版项未确认。《世界设计史：第15章》。用户提供Markdown章节，出版地、出版者、出版年未确认。2026年12月8日来源复核。
++
++证据定位：02-sources/2026-unknown-world-design-history-ch03-ch19/第15章其他各个地区的初步工业化.md，第48—211行。
++候选：DH20261204-U-calaveras-del-monton。本轮判定与原文读取记录见工作包2026-12-08-unit-197。
+--- /dev/null
++++ 04-knowledge/units/institutions/dar-al-fonoun.md
+@@ -0,0 +1,45 @@
++---
++title: Dar-al Fonoun大学（Dar-al Fonoun）
++name_en: Dar-al Fonoun
++type: institution
++sub_type: university
++sources:
++- citation: 作者及中文版出版项未确认。《世界设计史：第15章》。用户提供Markdown章节，出版地、出版者、出版年未确认。2026年12月8日来源复核。
++  location: MD第493—503行 / DH-C15-B13 / DH-C15-SU13
++  evidence_ref:
++    doc_id: 2026-unknown-world-design-history-ch03-ch19
++    source_file: 02-sources/2026-unknown-world-design-history-ch03-ch19/第15章其他各个地区的初步工业化.md
++    chapter_id: ch15
++    line_start: 493
++    line_end: 503
++translation_note: 英文名称逐字取自绑定MD原文；不从候选slug补名。名称保留来源罗马字形式，中文大学为本章明确类别；不补规范转写或独立认可其第一所的优先权表述。
++tags:
++- 世界设计史
++- 来源支持
++created: '2026-12-08'
++updated: '2026-12-08'
++confidence: medium
++consensus: tentative
++source_count: 1
++last_verified: '2026-12-08'
++review_due: '2027-03-08'
++version: 1
++evidence_status: source_backed
++---
++
++## 描述
++
++本章记载阿米尔·卡比尔建立Dar-al Fonoun，并把它放在波斯19世纪教育现代化的叙述中。
++
++## 证据与限制
++
++名称保留来源罗马字形式，中文大学为本章明确类别；不补规范转写或独立认可其第一所的优先权表述。
++
++仅由所列章节支持，未完成独立来源核验。last_verified记录本次原文复核日期，不表示外部验证；原作、原书版面及未列出的生平、书目信息均未补写。
++
++## 参考文献
++
++作者及中文版出版项未确认。《世界设计史：第15章》。用户提供Markdown章节，出版地、出版者、出版年未确认。2026年12月8日来源复核。
++
++证据定位：02-sources/2026-unknown-world-design-history-ch03-ch19/第15章其他各个地区的初步工业化.md，第493—503行。
++候选：DH20261204-U-dar-al-fonoun。本轮判定与原文读取记录见工作包2026-12-08-unit-197。
+--- /dev/null
++++ 04-knowledge/units/works/priester-match-poster.md
+@@ -0,0 +1,44 @@
++---
++title: 普里斯特火柴海报（Priester）
++name_en: Priester
++type: work
++sources:
++- citation: 作者及中文版出版项未确认。《世界设计史：第17章》。用户提供Markdown章节，出版地、出版者、出版年未确认。2026年12月8日来源复核。
++  location: MD第198—256行 / DH-C17-B08 / DH-C17-SU08
++  evidence_ref:
++    doc_id: 2026-unknown-world-design-history-ch03-ch19
++    source_file: 02-sources/2026-unknown-world-design-history-ch03-ch19/第17章 欧美现代设计.md
++    chapter_id: ch17
++    line_start: 198
++    line_end: 256
++translation_note: 英文名称逐字取自绑定MD原文；不从候选slug补名。英文识别字直接取自原文说明的海报字样，不扩写成未出现的正式作品题名；公司与这张获奖海报分开。
++tags:
++- 世界设计史
++- 来源支持
++created: '2026-12-08'
++updated: '2026-12-08'
++confidence: medium
++consensus: tentative
++source_count: 1
++last_verified: '2026-12-08'
++review_due: '2027-03-08'
++version: 1
++evidence_status: source_backed
++---
++
++## 描述
++
++本章记载伯恩哈德参加普里斯特火柴公司的海报竞赛，其获奖设计将火柴图样与Priester文字结合。
++
++## 证据与限制
++
++英文识别字直接取自原文说明的海报字样，不扩写成未出现的正式作品题名；公司与这张获奖海报分开。
++
++仅由所列章节支持，未完成独立来源核验。last_verified记录本次原文复核日期，不表示外部验证；原作、原书版面及未列出的生平、书目信息均未补写。
++
++## 参考文献
++
++作者及中文版出版项未确认。《世界设计史：第17章》。用户提供Markdown章节，出版地、出版者、出版年未确认。2026年12月8日来源复核。
++
++证据定位：02-sources/2026-unknown-world-design-history-ch03-ch19/第17章 欧美现代设计.md，第198—256行。
++候选：DH20261204-U-priester-match-poster。本轮判定与原文读取记录见工作包2026-12-08-unit-197。
+--- /dev/null
++++ 04-knowledge/units/terms/avant-garde.md
+@@ -0,0 +1,45 @@
++---
++title: 先锋派（avant-garde）
++name_en: avant-garde
++type: term
++sub_type: concept_name
++sources:
++- citation: 作者及中文版出版项未确认。《世界设计史：第18章》。用户提供Markdown章节，出版地、出版者、出版年未确认。2026年12月8日来源复核。
++  location: MD第1—24行 / DH-C18-B01 / DH-C18-SU01
++  evidence_ref:
++    doc_id: 2026-unknown-world-design-history-ch03-ch19
++    source_file: 02-sources/2026-unknown-world-design-history-ch03-ch19/第18章 先锋派的艺术与文学.md
++    chapter_id: ch18
++    line_start: 1
++    line_end: 24
++translation_note: 英文名称逐字取自绑定MD原文；不从候选slug补名。登记艺术史术语，不把各国艺术家归为一个有统一制度的机构；词源与年代仅为来源叙述。
++tags:
++- 世界设计史
++- 来源支持
++created: '2026-12-08'
++updated: '2026-12-08'
++confidence: medium
++consensus: tentative
++source_count: 1
++last_verified: '2026-12-08'
++review_due: '2027-03-08'
++version: 1
++evidence_status: source_backed
++---
++
++## 描述
++
++本章介绍avant-garde由军事位置语汇转用于艺术讨论，并将其与文学、图像及形式实验联系起来。
++
++## 证据与限制
++
++登记艺术史术语，不把各国艺术家归为一个有统一制度的机构；词源与年代仅为来源叙述。
++
++仅由所列章节支持，未完成独立来源核验。last_verified记录本次原文复核日期，不表示外部验证；原作、原书版面及未列出的生平、书目信息均未补写。
++
++## 参考文献
++
++作者及中文版出版项未确认。《世界设计史：第18章》。用户提供Markdown章节，出版地、出版者、出版年未确认。2026年12月8日来源复核。
++
++证据定位：02-sources/2026-unknown-world-design-history-ch03-ch19/第18章 先锋派的艺术与文学.md，第1—24行。
++候选：DH20261204-U-avant-garde。本轮判定与原文读取记录见工作包2026-12-08-unit-197。
+--- /dev/null
++++ 04-knowledge/units/works/un-coup-de-des.md
+@@ -0,0 +1,44 @@
++---
++title: 骰子一掷，不会改变偶然（Un coup de dés jamais n'abolira le hasard）
++name_en: Un coup de dés jamais n'abolira le hasard
++type: work
++sources:
++- citation: 作者及中文版出版项未确认。《世界设计史：第18章》。用户提供Markdown章节，出版地、出版者、出版年未确认。2026年12月8日来源复核。
++  location: MD第1—24行 / DH-C18-B01 / DH-C18-SU01
++  evidence_ref:
++    doc_id: 2026-unknown-world-design-history-ch03-ch19
++    source_file: 02-sources/2026-unknown-world-design-history-ch03-ch19/第18章 先锋派的艺术与文学.md
++    chapter_id: ch18
++    line_start: 1
++    line_end: 24
++translation_note: 英文名称逐字取自绑定MD原文；不从候选slug补名。name_en按来源保留法文原题，不另译英文；不同刊载与1914版的排版区别保留为版本问题，不指定某件原件。
++tags:
++- 世界设计史
++- 来源支持
++created: '2026-12-08'
++updated: '2026-12-08'
++confidence: medium
++consensus: tentative
++source_count: 1
++last_verified: '2026-12-08'
++review_due: '2027-03-08'
++version: 1
++evidence_status: source_backed
++---
++
++## 描述
++
++本章介绍马拉美的这首诗在页面上对文字、空白、字体大小和位置的组织，并以1897年刊载页作例。
++
++## 证据与限制
++
++name_en按来源保留法文原题，不另译英文；不同刊载与1914版的排版区别保留为版本问题，不指定某件原件。
++
++仅由所列章节支持，未完成独立来源核验。last_verified记录本次原文复核日期，不表示外部验证；原作、原书版面及未列出的生平、书目信息均未补写。
++
++## 参考文献
++
++作者及中文版出版项未确认。《世界设计史：第18章》。用户提供Markdown章节，出版地、出版者、出版年未确认。2026年12月8日来源复核。
++
++证据定位：02-sources/2026-unknown-world-design-history-ch03-ch19/第18章 先锋派的艺术与文学.md，第1—24行。
++候选：DH20261204-U-un-coup-de-des。本轮判定与原文读取记录见工作包2026-12-08-unit-197。
+--- /dev/null
++++ 04-knowledge/units/publications/der-blaue-reiter-almanac.md
+@@ -0,0 +1,45 @@
++---
++title: 青骑士年历（Blaue Reiter Almanach）
++name_en: Blaue Reiter Almanach
++type: publication
++sub_type: other
++sources:
++- citation: 作者及中文版出版项未确认。《世界设计史：第18章》。用户提供Markdown章节，出版地、出版者、出版年未确认。2026年12月8日来源复核。
++  location: MD第25—49行 / DH-C18-B02 / DH-C18-SU02
++  evidence_ref:
++    doc_id: 2026-unknown-world-design-history-ch03-ch19
++    source_file: 02-sources/2026-unknown-world-design-history-ch03-ch19/第18章 先锋派的艺术与文学.md
++    chapter_id: ch18
++    line_start: 25
++    line_end: 49
++translation_note: 英文名称逐字取自绑定MD原文；不从候选slug补名。使用来源Blaue Reiter Almanach，不由slug添加Der或改拼Almanac；不据本段补全编者名单。
++tags:
++- 世界设计史
++- 来源支持
++created: '2026-12-08'
++updated: '2026-12-08'
++confidence: medium
++consensus: tentative
++source_count: 1
++last_verified: '2026-12-08'
++review_due: '2027-03-08'
++version: 1
++evidence_status: source_backed
++---
++
++## 描述
++
++本章将Blaue Reiter Almanach列为1912年出版的年历，并记载康定斯基为其制作木版画封面。
++
++## 证据与限制
++
++使用来源Blaue Reiter Almanach，不由slug添加Der或改拼Almanac；不据本段补全编者名单。
++
++仅由所列章节支持，未完成独立来源核验。last_verified记录本次原文复核日期，不表示外部验证；原作、原书版面及未列出的生平、书目信息均未补写。
++
++## 参考文献
++
++作者及中文版出版项未确认。《世界设计史：第18章》。用户提供Markdown章节，出版地、出版者、出版年未确认。2026年12月8日来源复核。
++
++证据定位：02-sources/2026-unknown-world-design-history-ch03-ch19/第18章 先锋派的艺术与文学.md，第25—49行。
++候选：DH20261204-U-der-blaue-reiter-almanac。本轮判定与原文读取记录见工作包2026-12-08-unit-197。
+--- /dev/null
++++ 04-knowledge/units/institutions/die-brucke.md
+@@ -0,0 +1,45 @@
++---
++title: 桥派艺术家小组（Die Brücke）
++name_en: Die Brücke
++type: institution
++sub_type: other
++sources:
++- citation: 作者及中文版出版项未确认。《世界设计史：第18章》。用户提供Markdown章节，出版地、出版者、出版年未确认。2026年12月8日来源复核。
++  location: MD第25—49行 / DH-C18-B02 / DH-C18-SU02
++  evidence_ref:
++    doc_id: 2026-unknown-world-design-history-ch03-ch19
++    source_file: 02-sources/2026-unknown-world-design-history-ch03-ch19/第18章 先锋派的艺术与文学.md
++    chapter_id: ch18
++    line_start: 25
++    line_end: 49
++translation_note: 英文名称逐字取自绑定MD原文；不从候选slug补名。登记艺术家组织，不登记1906宣言；来源组成年份1995与其他叙述不合，本卡不采纳该年份，也不自行改成年份。
++tags:
++- 世界设计史
++- 来源支持
++created: '2026-12-08'
++updated: '2026-12-08'
++confidence: medium
++consensus: tentative
++source_count: 1
++last_verified: '2026-12-08'
++review_due: '2027-03-08'
++version: 1
++evidence_status: source_backed
++---
++
++## 描述
++
++本章将Die Brücke明确称为由德累斯顿青年艺术家组成的小组或协会，并讨论其木版画与出版实践。
++
++## 证据与限制
++
++登记艺术家组织，不登记1906宣言；来源组成年份1995与其他叙述不合，本卡不采纳该年份，也不自行改成年份。
++
++仅由所列章节支持，未完成独立来源核验。last_verified记录本次原文复核日期，不表示外部验证；原作、原书版面及未列出的生平、书目信息均未补写。
++
++## 参考文献
++
++作者及中文版出版项未确认。《世界设计史：第18章》。用户提供Markdown章节，出版地、出版者、出版年未确认。2026年12月8日来源复核。
++
++证据定位：02-sources/2026-unknown-world-design-history-ch03-ch19/第18章 先锋派的艺术与文学.md，第25—49行。
++候选：DH20261204-U-die-brucke。本轮判定与原文读取记录见工作包2026-12-08-unit-197。
+--- /dev/null
++++ 04-knowledge/units/persons/ernst-ludwig-kirchner.md
+@@ -0,0 +1,45 @@
++---
++title: 厄恩斯特·路德维希·柯克纳（Ernst Ludwig Kirchner）
++name_en: Ernst Ludwig Kirchner
++type: person
++sub_type: artist
++sources:
++- citation: 作者及中文版出版项未确认。《世界设计史：第18章》。用户提供Markdown章节，出版地、出版者、出版年未确认。2026年12月8日来源复核。
++  location: MD第25—49行 / DH-C18-B02 / DH-C18-SU02
++  evidence_ref:
++    doc_id: 2026-unknown-world-design-history-ch03-ch19
++    source_file: 02-sources/2026-unknown-world-design-history-ch03-ch19/第18章 先锋派的艺术与文学.md
++    chapter_id: ch18
++    line_start: 25
++    line_end: 49
++translation_note: 英文名称逐字取自绑定MD原文；不从候选slug补名。正文与图注采用不同中文译名，取首次明确并列英文名的译名；不以译名差异另建人物。
++tags:
++- 世界设计史
++- 来源支持
++created: '2026-12-08'
++updated: '2026-12-08'
++confidence: medium
++consensus: tentative
++source_count: 1
++last_verified: '2026-12-08'
++review_due: '2027-03-08'
++version: 1
++evidence_status: source_backed
++---
++
++## 描述
++
++本章将其列为桥派艺术家，讨论其宣言字体、木版画及书籍设计。
++
++## 证据与限制
++
++正文与图注采用不同中文译名，取首次明确并列英文名的译名；不以译名差异另建人物。
++
++仅由所列章节支持，未完成独立来源核验。last_verified记录本次原文复核日期，不表示外部验证；原作、原书版面及未列出的生平、书目信息均未补写。
++
++## 参考文献
++
++作者及中文版出版项未确认。《世界设计史：第18章》。用户提供Markdown章节，出版地、出版者、出版年未确认。2026年12月8日来源复核。
++
++证据定位：02-sources/2026-unknown-world-design-history-ch03-ch19/第18章 先锋派的艺术与文学.md，第25—49行。
++候选：DH20261204-U-ernst-ludwig-kirchner。本轮判定与原文读取记录见工作包2026-12-08-unit-197。
+--- /dev/null
++++ 04-knowledge/units/publications/klange.md
+@@ -0,0 +1,45 @@
++---
++title: 和谐（Klänge）
++name_en: Klänge
++type: publication
++sub_type: other
++sources:
++- citation: 作者及中文版出版项未确认。《世界设计史：第18章》。用户提供Markdown章节，出版地、出版者、出版年未确认。2026年12月8日来源复核。
++  location: MD第25—49行 / DH-C18-B02 / DH-C18-SU02
++  evidence_ref:
++    doc_id: 2026-unknown-world-design-history-ch03-ch19
++    source_file: 02-sources/2026-unknown-world-design-history-ch03-ch19/第18章 先锋派的艺术与文学.md
++    chapter_id: ch18
++    line_start: 25
++    line_end: 49
++translation_note: 英文名称逐字取自绑定MD原文；不从候选slug补名。原文德语标题按原样登记；不补英语译题、出版者或本章未说明的文类。
++tags:
++- 世界设计史
++- 来源支持
++created: '2026-12-08'
++updated: '2026-12-08'
++confidence: medium
++consensus: tentative
++source_count: 1
++last_verified: '2026-12-08'
++review_due: '2027-03-08'
++version: 1
++evidence_status: source_backed
++---
++
++## 描述
++
++本章称Klänge为康定斯基1913年出版的著作，并将其与木版画插图实践联系起来。
++
++## 证据与限制
++
++原文德语标题按原样登记；不补英语译题、出版者或本章未说明的文类。
++
++仅由所列章节支持，未完成独立来源核验。last_verified记录本次原文复核日期，不表示外部验证；原作、原书版面及未列出的生平、书目信息均未补写。
++
++## 参考文献
++
++作者及中文版出版项未确认。《世界设计史：第18章》。用户提供Markdown章节，出版地、出版者、出版年未确认。2026年12月8日来源复核。
++
++证据定位：02-sources/2026-unknown-world-design-history-ch03-ch19/第18章 先锋派的艺术与文学.md，第25—49行。
++候选：DH20261204-U-klange。本轮判定与原文读取记录见工作包2026-12-08-unit-197。
+--- /dev/null
++++ 04-knowledge/units/terms/collage.md
+@@ -0,0 +1,45 @@
++---
++title: 拼贴画（collage）
++name_en: collage
++type: term
++sub_type: concept_name
++sources:
++- citation: 作者及中文版出版项未确认。《世界设计史：第18章》。用户提供Markdown章节，出版地、出版者、出版年未确认。2026年12月8日来源复核。
++  location: MD第50—80行 / DH-C18-B03 / DH-C18-SU03
++  evidence_ref:
++    doc_id: 2026-unknown-world-design-history-ch03-ch19
++    source_file: 02-sources/2026-unknown-world-design-history-ch03-ch19/第18章 先锋派的艺术与文学.md
++    chapter_id: ch18
++    line_start: 50
++    line_end: 80
++translation_note: 英文名称逐字取自绑定MD原文；不从候选slug补名。登记广义拼贴形式，与纸本材料为主的papier collé区别，不将两者当同义对象重复建卡。
++tags:
++- 世界设计史
++- 来源支持
++created: '2026-12-08'
++updated: '2026-12-08'
++confidence: medium
++consensus: tentative
++source_count: 1
++last_verified: '2026-12-08'
++review_due: '2027-03-08'
++version: 1
++evidence_status: source_backed
++---
++
++## 描述
++
++本章将把真实物体或物体片段贴到画布上的艺术形式称作collage，以毕加索的作品说明其物质性。
++
++## 证据与限制
++
++登记广义拼贴形式，与纸本材料为主的papier collé区别，不将两者当同义对象重复建卡。
++
++仅由所列章节支持，未完成独立来源核验。last_verified记录本次原文复核日期，不表示外部验证；原作、原书版面及未列出的生平、书目信息均未补写。
++
++## 参考文献
++
++作者及中文版出版项未确认。《世界设计史：第18章》。用户提供Markdown章节，出版地、出版者、出版年未确认。2026年12月8日来源复核。
++
++证据定位：02-sources/2026-unknown-world-design-history-ch03-ch19/第18章 先锋派的艺术与文学.md，第50—80行。
++候选：DH20261204-U-collage。本轮判定与原文读取记录见工作包2026-12-08-unit-197。
+--- /dev/null
++++ 04-knowledge/units/persons/fernand-leger.md
+@@ -0,0 +1,45 @@
++---
++title: 费尔南德·莱热（Fernand Léger）
++name_en: Fernand Léger
++type: person
++sub_type: artist
++sources:
++- citation: 作者及中文版出版项未确认。《世界设计史：第18章》。用户提供Markdown章节，出版地、出版者、出版年未确认。2026年12月8日来源复核。
++  location: MD第50—80行 / DH-C18-B03 / DH-C18-SU03
++  evidence_ref:
++    doc_id: 2026-unknown-world-design-history-ch03-ch19
++    source_file: 02-sources/2026-unknown-world-design-history-ch03-ch19/第18章 先锋派的艺术与文学.md
++    chapter_id: ch18
++    line_start: 50
++    line_end: 80
++translation_note: 英文名称逐字取自绑定MD原文；不从候选slug补名。保留来源重音符号；不补原文以外的作品年表或艺术理论归属。
++tags:
++- 世界设计史
++- 来源支持
++created: '2026-12-08'
++updated: '2026-12-08'
++confidence: medium
++consensus: tentative
++source_count: 1
++last_verified: '2026-12-08'
++review_due: '2027-03-08'
++version: 1
++evidence_status: source_backed
++---
++
++## 描述
++
++本章介绍其立体主义绘画、城市主题和为桑德拉尔文本作插图的实践。
++
++## 证据与限制
++
++保留来源重音符号；不补原文以外的作品年表或艺术理论归属。
++
++仅由所列章节支持，未完成独立来源核验。last_verified记录本次原文复核日期，不表示外部验证；原作、原书版面及未列出的生平、书目信息均未补写。
++
++## 参考文献
++
++作者及中文版出版项未确认。《世界设计史：第18章》。用户提供Markdown章节，出版地、出版者、出版年未确认。2026年12月8日来源复核。
++
++证据定位：02-sources/2026-unknown-world-design-history-ch03-ch19/第18章 先锋派的艺术与文学.md，第50—80行。
++候选：DH20261204-U-fernand-leger。本轮判定与原文读取记录见工作包2026-12-08-unit-197。
+--- /dev/null
++++ 04-knowledge/units/works/fruit-dish-and-glass.md
+@@ -0,0 +1,44 @@
++---
++title: 水果盘和玻璃盘（Fruit Dish and Glass）
++name_en: Fruit Dish and Glass
++type: work
++sources:
++- citation: 作者及中文版出版项未确认。《世界设计史：第18章》。用户提供Markdown章节，出版地、出版者、出版年未确认。2026年12月8日来源复核。
++  location: MD第50—80行 / DH-C18-B03 / DH-C18-SU03
++  evidence_ref:
++    doc_id: 2026-unknown-world-design-history-ch03-ch19
++    source_file: 02-sources/2026-unknown-world-design-history-ch03-ch19/第18章 先锋派的艺术与文学.md
++    chapter_id: ch18
++    line_start: 50
++    line_end: 80
++translation_note: 英文名称逐字取自绑定MD原文；不从候选slug补名。采用来源中文题名，不按常见译名校改；不补材料、尺寸、馆藏或独立核验的创作年。
++tags:
++- 世界设计史
++- 来源支持
++created: '2026-12-08'
++updated: '2026-12-08'
++confidence: medium
++consensus: tentative
++source_count: 1
++last_verified: '2026-12-08'
++review_due: '2027-03-08'
++version: 1
++evidence_status: source_backed
++---
++
++## 描述
++
++本章明确将Fruit Dish and Glass作为布拉克的作品名称，描述其以仿木纹墙纸和绘画片段构成粘贴画。
++
++## 证据与限制
++
++采用来源中文题名，不按常见译名校改；不补材料、尺寸、馆藏或独立核验的创作年。
++
++仅由所列章节支持，未完成独立来源核验。last_verified记录本次原文复核日期，不表示外部验证；原作、原书版面及未列出的生平、书目信息均未补写。
++
++## 参考文献
++
++作者及中文版出版项未确认。《世界设计史：第18章》。用户提供Markdown章节，出版地、出版者、出版年未确认。2026年12月8日来源复核。
++
++证据定位：02-sources/2026-unknown-world-design-history-ch03-ch19/第18章 先锋派的艺术与文学.md，第50—80行。
++候选：DH20261204-U-fruit-dish-and-glass。本轮判定与原文读取记录见工作包2026-12-08-unit-197。
+--- /dev/null
++++ 04-knowledge/units/terms/papier-colle.md
+@@ -0,0 +1,45 @@
++---
++title: 粘贴画（papier collé）
++name_en: papier collé
++type: term
++sub_type: concept_name
++sources:
++- citation: 作者及中文版出版项未确认。《世界设计史：第18章》。用户提供Markdown章节，出版地、出版者、出版年未确认。2026年12月8日来源复核。
++  location: MD第50—80行 / DH-C18-B03 / DH-C18-SU03
++  evidence_ref:
++    doc_id: 2026-unknown-world-design-history-ch03-ch19
++    source_file: 02-sources/2026-unknown-world-design-history-ch03-ch19/第18章 先锋派的艺术与文学.md
++    chapter_id: ch18
++    line_start: 50
++    line_end: 80
++translation_note: 英文名称逐字取自绑定MD原文；不从候选slug补名。术语按法文原形登记，不另造英文释名；对象为艺术形式名称，不为具体《水果盘和玻璃盘》作品。
++tags:
++- 世界设计史
++- 来源支持
++created: '2026-12-08'
++updated: '2026-12-08'
++confidence: medium
++consensus: tentative
++source_count: 1
++last_verified: '2026-12-08'
++review_due: '2027-03-08'
++version: 1
++evidence_status: source_backed
++---
++
++## 描述
++
++本章用papier collé指布拉克将墙纸等纸质材料与绘画结合的粘贴形式，并与更广义的拼贴画并列讨论。
++
++## 证据与限制
++
++术语按法文原形登记，不另造英文释名；对象为艺术形式名称，不为具体《水果盘和玻璃盘》作品。
++
++仅由所列章节支持，未完成独立来源核验。last_verified记录本次原文复核日期，不表示外部验证；原作、原书版面及未列出的生平、书目信息均未补写。
++
++## 参考文献
++
++作者及中文版出版项未确认。《世界设计史：第18章》。用户提供Markdown章节，出版地、出版者、出版年未确认。2026年12月8日来源复核。
++
++证据定位：02-sources/2026-unknown-world-design-history-ch03-ch19/第18章 先锋派的艺术与文学.md，第50—80行。
++候选：DH20261204-U-papier-colle。本轮判定与原文读取记录见工作包2026-12-08-unit-197。
+--- /dev/null
++++ 04-knowledge/units/works/still-life-with-chair-caning.md
+@@ -0,0 +1,44 @@
++---
++title: 有藤椅的静物（Still Life With Chair Caning）
++name_en: Still Life With Chair Caning
++type: work
++sources:
++- citation: 作者及中文版出版项未确认。《世界设计史：第18章》。用户提供Markdown章节，出版地、出版者、出版年未确认。2026年12月8日来源复核。
++  location: MD第50—80行 / DH-C18-B03 / DH-C18-SU03
++  evidence_ref:
++    doc_id: 2026-unknown-world-design-history-ch03-ch19
++    source_file: 02-sources/2026-unknown-world-design-history-ch03-ch19/第18章 先锋派的艺术与文学.md
++    chapter_id: ch18
++    line_start: 50
++    line_end: 80
++translation_note: 英文名称逐字取自绑定MD原文；不从候选slug补名。英文大小写与中文题名沿用原文；不将椅子照片、实体藤编与印刷油布的来源叙述补成已核实的材料清单。
++tags:
++- 世界设计史
++- 来源支持
++created: '2026-12-08'
++updated: '2026-12-08'
++confidence: medium
++consensus: tentative
++source_count: 1
++last_verified: '2026-12-08'
++review_due: '2027-03-08'
++version: 1
++evidence_status: source_backed
++---
++
++## 描述
++
++本章将此作绑定为毕加索的1912年作品，讨论其油布、画布与环绕麻绳造成的物质性表现。
++
++## 证据与限制
++
++英文大小写与中文题名沿用原文；不将椅子照片、实体藤编与印刷油布的来源叙述补成已核实的材料清单。
++
++仅由所列章节支持，未完成独立来源核验。last_verified记录本次原文复核日期，不表示外部验证；原作、原书版面及未列出的生平、书目信息均未补写。
++
++## 参考文献
++
++作者及中文版出版项未确认。《世界设计史：第18章》。用户提供Markdown章节，出版地、出版者、出版年未确认。2026年12月8日来源复核。
++
++证据定位：02-sources/2026-unknown-world-design-history-ch03-ch19/第18章 先锋派的艺术与文学.md，第50—80行。
++候选：DH20261204-U-still-life-with-chair-caning。本轮判定与原文读取记录见工作包2026-12-08-unit-197。
+--- /dev/null
++++ 04-knowledge/units/terms/calligramme.md
+@@ -0,0 +1,45 @@
++---
++title: 视觉诗（calligramme）
++name_en: calligramme
++type: term
++sub_type: concept_name
++sources:
++- citation: 作者及中文版出版项未确认。《世界设计史：第18章》。用户提供Markdown章节，出版地、出版者、出版年未确认。2026年12月8日来源复核。
++  location: MD第81—102行 / DH-C18-B04 / DH-C18-SU04
++  evidence_ref:
++    doc_id: 2026-unknown-world-design-history-ch03-ch19
++    source_file: 02-sources/2026-unknown-world-design-history-ch03-ch19/第18章 先锋派的艺术与文学.md
++    chapter_id: ch18
++    line_start: 81
++    line_end: 102
++translation_note: 英文名称逐字取自绑定MD原文；不从候选slug补名。本卡登记形式术语，不登记同段另以《视觉诗》称呼的诗集，不混同单篇《雨》与文集。
++tags:
++- 世界设计史
++- 来源支持
++created: '2026-12-08'
++updated: '2026-12-08'
++confidence: medium
++consensus: tentative
++source_count: 1
++last_verified: '2026-12-08'
++review_due: '2027-03-08'
++version: 1
++evidence_status: source_backed
++---
++
++## 描述
++
++本章把calligramme定义为由成像文本组成的诗文形式，讨论阿波利奈尔用文字布局表达图像的实验。
++
++## 证据与限制
++
++本卡登记形式术语，不登记同段另以《视觉诗》称呼的诗集，不混同单篇《雨》与文集。
++
++仅由所列章节支持，未完成独立来源核验。last_verified记录本次原文复核日期，不表示外部验证；原作、原书版面及未列出的生平、书目信息均未补写。
++
++## 参考文献
++
++作者及中文版出版项未确认。《世界设计史：第18章》。用户提供Markdown章节，出版地、出版者、出版年未确认。2026年12月8日来源复核。
++
++证据定位：02-sources/2026-unknown-world-design-history-ch03-ch19/第18章 先锋派的艺术与文学.md，第81—102行。
++候选：DH20261204-U-calligramme。本轮判定与原文读取记录见工作包2026-12-08-unit-197。
+--- /dev/null
++++ 04-knowledge/units/persons/guillaume-apollinaire.md
+@@ -0,0 +1,45 @@
++---
++title: 纪尧姆·阿波利奈尔（Guillaume Apollinaire）
++name_en: Guillaume Apollinaire
++type: person
++sub_type: other
++sources:
++- citation: 作者及中文版出版项未确认。《世界设计史：第18章》。用户提供Markdown章节，出版地、出版者、出版年未确认。2026年12月8日来源复核。
++  location: MD第81—102行 / DH-C18-B04 / DH-C18-SU04；MD第50—80行 / DH-C18-B03 / DH-C18-SU03
++  evidence_ref:
++    doc_id: 2026-unknown-world-design-history-ch03-ch19
++    source_file: 02-sources/2026-unknown-world-design-history-ch03-ch19/第18章 先锋派的艺术与文学.md
++    chapter_id: ch18
++    line_start: 50
++    line_end: 102
++translation_note: 英文名称逐字取自绑定MD原文；不从候选slug补名。第81—102行提供创作活动；英文全名补充绑定同章第50—80行首次并列中英文人名，均已实际切片读取。
++tags:
++- 世界设计史
++- 来源支持
++created: '2026-12-08'
++updated: '2026-12-08'
++confidence: medium
++consensus: tentative
++source_count: 1
++last_verified: '2026-12-08'
++review_due: '2027-03-08'
++version: 1
++evidence_status: source_backed
++---
++
++## 描述
++
++本章介绍其对立体主义、俄耳甫斯主义的讨论，以及把时空体验转化为视觉诗文字布局的创作。
++
++## 证据与限制
++
++第81—102行提供创作活动；英文全名补充绑定同章第50—80行首次并列中英文人名，均已实际切片读取。
++
++仅由所列章节支持，未完成独立来源核验。last_verified记录本次原文复核日期，不表示外部验证；原作、原书版面及未列出的生平、书目信息均未补写。
++
++## 参考文献
++
++作者及中文版出版项未确认。《世界设计史：第18章》。用户提供Markdown章节，出版地、出版者、出版年未确认。2026年12月8日来源复核。
++
++证据定位：02-sources/2026-unknown-world-design-history-ch03-ch19/第18章 先锋派的艺术与文学.md，第81—102行。
++候选：DH20261204-U-guillaume-apollinaire。本轮判定与原文读取记录见工作包2026-12-08-unit-197。
+--- /dev/null
++++ 04-knowledge/units/publications/la-prose-du-transsiberien.md
+@@ -0,0 +1,45 @@
++---
++title: 跨西伯利亚和法国小珍妮的散文（La prose du Transsibérien et de la petite Jehanne de France）
++name_en: La prose du Transsibérien et de la petite Jehanne de France
++type: publication
++sub_type: other
++sources:
++- citation: 作者及中文版出版项未确认。《世界设计史：第18章》。用户提供Markdown章节，出版地、出版者、出版年未确认。2026年12月8日来源复核。
++  location: MD第81—102行 / DH-C18-B04 / DH-C18-SU04
++  evidence_ref:
++    doc_id: 2026-unknown-world-design-history-ch03-ch19
++    source_file: 02-sources/2026-unknown-world-design-history-ch03-ch19/第18章 先锋派的艺术与文学.md
++    chapter_id: ch18
++    line_start: 81
++    line_end: 102
++translation_note: 英文名称逐字取自绑定MD原文；不从候选slug补名。同段图注的合作署名与后文夫妻称呼存在冲突；不采纳后文夫妻关系，不把其视为合作归属证据。
++tags:
++- 世界设计史
++- 来源支持
++created: '2026-12-08'
++updated: '2026-12-08'
++confidence: medium
++consensus: tentative
++source_count: 1
++last_verified: '2026-12-08'
++review_due: '2027-03-08'
++version: 1
++evidence_status: source_backed
++---
++
++## 描述
++
++本章将这本1913年书籍与德拉奈－特克和桑德拉尔的合作联系起来，讨论文本、色彩及连续阅读体验。
++
++## 证据与限制
++
++同段图注的合作署名与后文夫妻称呼存在冲突；不采纳后文夫妻关系，不把其视为合作归属证据。
++
++仅由所列章节支持，未完成独立来源核验。last_verified记录本次原文复核日期，不表示外部验证；原作、原书版面及未列出的生平、书目信息均未补写。
++
++## 参考文献
++
++作者及中文版出版项未确认。《世界设计史：第18章》。用户提供Markdown章节，出版地、出版者、出版年未确认。2026年12月8日来源复核。
++
++证据定位：02-sources/2026-unknown-world-design-history-ch03-ch19/第18章 先锋派的艺术与文学.md，第81—102行。
++候选：DH20261204-U-la-prose-du-transsiberien。本轮判定与原文读取记录见工作包2026-12-08-unit-197。
+--- /dev/null
++++ 04-knowledge/units/terms/orphism.md
+@@ -0,0 +1,45 @@
++---
++title: 俄耳甫斯主义（Orphism）
++name_en: Orphism
++type: term
++sub_type: classification
++sources:
++- citation: 作者及中文版出版项未确认。《世界设计史：第18章》。用户提供Markdown章节，出版地、出版者、出版年未确认。2026年12月8日来源复核。
++  location: MD第81—102行 / DH-C18-B04 / DH-C18-SU04
++  evidence_ref:
++    doc_id: 2026-unknown-world-design-history-ch03-ch19
++    source_file: 02-sources/2026-unknown-world-design-history-ch03-ch19/第18章 先锋派的艺术与文学.md
++    chapter_id: ch18
++    line_start: 81
++    line_end: 102
++translation_note: 英文名称逐字取自绑定MD原文；不从候选slug补名。登记艺术史分类名称，不把它建为机构或单一画作；对影响的概括仅为本章解释。
++tags:
++- 世界设计史
++- 来源支持
++created: '2026-12-08'
++updated: '2026-12-08'
++confidence: medium
++consensus: tentative
++source_count: 1
++last_verified: '2026-12-08'
++review_due: '2027-03-08'
++version: 1
++evidence_status: source_backed
++---
++
++## 描述
++
++本章在阿波利奈尔的分类语境中，将Orphism与俄耳甫斯立体主义并列，并讨论其色彩和旋转形状。
++
++## 证据与限制
++
++登记艺术史分类名称，不把它建为机构或单一画作；对影响的概括仅为本章解释。
++
++仅由所列章节支持，未完成独立来源核验。last_verified记录本次原文复核日期，不表示外部验证；原作、原书版面及未列出的生平、书目信息均未补写。
++
++## 参考文献
++
++作者及中文版出版项未确认。《世界设计史：第18章》。用户提供Markdown章节，出版地、出版者、出版年未确认。2026年12月8日来源复核。
++
++证据定位：02-sources/2026-unknown-world-design-history-ch03-ch19/第18章 先锋派的艺术与文学.md，第81—102行。
++候选：DH20261204-U-orphism。本轮判定与原文读取记录见工作包2026-12-08-unit-197。
+--- /dev/null
++++ 04-knowledge/units/persons/pierre-albert-birot.md
+@@ -0,0 +1,45 @@
++---
++title: 皮埃尔·阿尔伯特－比罗特（Pierre Albert-Birot）
++name_en: Pierre Albert-Birot
++type: person
++sub_type: other
++sources:
++- citation: 作者及中文版出版项未确认。《世界设计史：第18章》。用户提供Markdown章节，出版地、出版者、出版年未确认。2026年12月8日来源复核。
++  location: MD第81—102行 / DH-C18-B04 / DH-C18-SU04
++  evidence_ref:
++    doc_id: 2026-unknown-world-design-history-ch03-ch19
++    source_file: 02-sources/2026-unknown-world-design-history-ch03-ch19/第18章 先锋派的艺术与文学.md
++    chapter_id: ch18
++    line_start: 81
++    line_end: 102
++translation_note: 英文名称逐字取自绑定MD原文；不从候选slug补名。姓名保留来源连字符；个人与杂志及具体诗作分别识别。
++tags:
++- 世界设计史
++- 来源支持
++created: '2026-12-08'
++updated: '2026-12-08'
++confidence: medium
++consensus: tentative
++source_count: 1
++last_verified: '2026-12-08'
++review_due: '2027-03-08'
++version: 1
++evidence_status: source_backed
++---
++
++## 描述
++
++本章将其介绍为诗人和先锋派杂志SIC的出版人、编辑，并讨论其诗歌招贴及实验排版。
++
++## 证据与限制
++
++姓名保留来源连字符；个人与杂志及具体诗作分别识别。
++
++仅由所列章节支持，未完成独立来源核验。last_verified记录本次原文复核日期，不表示外部验证；原作、原书版面及未列出的生平、书目信息均未补写。
++
++## 参考文献
++
++作者及中文版出版项未确认。《世界设计史：第18章》。用户提供Markdown章节，出版地、出版者、出版年未确认。2026年12月8日来源复核。
++
++证据定位：02-sources/2026-unknown-world-design-history-ch03-ch19/第18章 先锋派的艺术与文学.md，第81—102行。
++候选：DH20261204-U-pierre-albert-birot。本轮判定与原文读取记录见工作包2026-12-08-unit-197。
+--- /dev/null
++++ 04-knowledge/units/publications/sic-magazine.md
+@@ -0,0 +1,45 @@
++---
++title: SIC杂志（SIC）
++name_en: SIC
++type: publication
++sub_type: serial_publication
++sources:
++- citation: 作者及中文版出版项未确认。《世界设计史：第18章》。用户提供Markdown章节，出版地、出版者、出版年未确认。2026年12月8日来源复核。
++  location: MD第81—102行 / DH-C18-B04 / DH-C18-SU04
++  evidence_ref:
++    doc_id: 2026-unknown-world-design-history-ch03-ch19
++    source_file: 02-sources/2026-unknown-world-design-history-ch03-ch19/第18章 先锋派的艺术与文学.md
++    chapter_id: ch18
++    line_start: 81
++    line_end: 102
++translation_note: 英文名称逐字取自绑定MD原文；不从候选slug补名。名称直接来自正文，不扩写缩写，不把诗歌海报或编辑个人建为同一对象。
++tags:
++- 世界设计史
++- 来源支持
++created: '2026-12-08'
++updated: '2026-12-08'
++confidence: medium
++consensus: tentative
++source_count: 1
++last_verified: '2026-12-08'
++review_due: '2027-03-08'
++version: 1
++evidence_status: source_backed
++---
++
++## 描述
++
++本章记载SIC为阿尔伯特－比罗特出版和编辑的先锋派杂志，页面包含视觉诗、线条画、木版画与实验字体。
++
++## 证据与限制
++
++名称直接来自正文，不扩写缩写，不把诗歌海报或编辑个人建为同一对象。
++
++仅由所列章节支持，未完成独立来源核验。last_verified记录本次原文复核日期，不表示外部验证；原作、原书版面及未列出的生平、书目信息均未补写。
++
++## 参考文献
++
++作者及中文版出版项未确认。《世界设计史：第18章》。用户提供Markdown章节，出版地、出版者、出版年未确认。2026年12月8日来源复核。
++
++证据定位：02-sources/2026-unknown-world-design-history-ch03-ch19/第18章 先锋派的艺术与文学.md，第81—102行。
++候选：DH20261204-U-sic-magazine。本轮判定与原文读取记录见工作包2026-12-08-unit-197。
+--- /dev/null
++++ 04-knowledge/units/persons/pavel-janak.md
+@@ -0,0 +1,45 @@
++---
++title: 帕维尔·贾尼亚克（Pavel Janák）
++name_en: Pavel Janák
++type: person
++sub_type: architect
++sources:
++- citation: 作者及中文版出版项未确认。《世界设计史：第18章》。用户提供Markdown章节，出版地、出版者、出版年未确认。2026年12月8日来源复核。
++  location: MD第103—184行 / DH-C18-B05 / DH-C18-SU05
++  evidence_ref:
++    doc_id: 2026-unknown-world-design-history-ch03-ch19
++    source_file: 02-sources/2026-unknown-world-design-history-ch03-ch19/第18章 先锋派的艺术与文学.md
++    chapter_id: ch18
++    line_start: 103
++    line_end: 184
++translation_note: 英文名称逐字取自绑定MD原文；不从候选slug补名。采用本章明确英文名与重音符号，不补未读的原著论述。
++tags:
++- 世界设计史
++- 来源支持
++created: '2026-12-08'
++updated: '2026-12-08'
++confidence: medium
++consensus: tentative
++source_count: 1
++last_verified: '2026-12-08'
++review_due: '2027-03-08'
++version: 1
++evidence_status: source_backed
++---
++
++## 描述
++
++本章将其列为布拉格建筑设计师，介绍其建筑、家具思想及发起布拉格艺术协会的活动。
++
++## 证据与限制
++
++采用本章明确英文名与重音符号，不补未读的原著论述。
++
++仅由所列章节支持，未完成独立来源核验。last_verified记录本次原文复核日期，不表示外部验证；原作、原书版面及未列出的生平、书目信息均未补写。
++
++## 参考文献
++
++作者及中文版出版项未确认。《世界设计史：第18章》。用户提供Markdown章节，出版地、出版者、出版年未确认。2026年12月8日来源复核。
++
++证据定位：02-sources/2026-unknown-world-design-history-ch03-ch19/第18章 先锋派的艺术与文学.md，第103—184行。
++候选：DH20261204-U-pavel-janak。本轮判定与原文读取记录见工作包2026-12-08-unit-197。
+--- /dev/null
++++ 04-knowledge/units/institutions/prague-artistic-workshops.md
+@@ -0,0 +1,45 @@
++---
++title: 布拉格艺术协会（Prague Artistic Workshops）
++name_en: Prague Artistic Workshops
++type: institution
++sub_type: other
++sources:
++- citation: 作者及中文版出版项未确认。《世界设计史：第18章》。用户提供Markdown章节，出版地、出版者、出版年未确认。2026年12月8日来源复核。
++  location: MD第103—184行 / DH-C18-B05 / DH-C18-SU05
++  evidence_ref:
++    doc_id: 2026-unknown-world-design-history-ch03-ch19
++    source_file: 02-sources/2026-unknown-world-design-history-ch03-ch19/第18章 先锋派的艺术与文学.md
++    chapter_id: ch18
++    line_start: 103
++    line_end: 184
++translation_note: 英文名称逐字取自绑定MD原文；不从候选slug补名。中文协会与英文Workshops的机构性质表述有差别，保留来源称法，不推定法律组织形式或将其等同立体主义运动。
++tags:
++- 世界设计史
++- 来源支持
++created: '2026-12-08'
++updated: '2026-12-08'
++confidence: medium
++consensus: tentative
++source_count: 1
++last_verified: '2026-12-08'
++review_due: '2027-03-08'
++version: 1
++evidence_status: source_backed
++---
++
++## 描述
++
++本章记载贾尼亚克、古卡尔和乔乔升于1912年建立Prague Artistic Workshops，设计家具及装饰用品。
++
++## 证据与限制
++
++中文协会与英文Workshops的机构性质表述有差别，保留来源称法，不推定法律组织形式或将其等同立体主义运动。
++
++仅由所列章节支持，未完成独立来源核验。last_verified记录本次原文复核日期，不表示外部验证；原作、原书版面及未列出的生平、书目信息均未补写。
++
++## 参考文献
++
++作者及中文版出版项未确认。《世界设计史：第18章》。用户提供Markdown章节，出版地、出版者、出版年未确认。2026年12月8日来源复核。
++
++证据定位：02-sources/2026-unknown-world-design-history-ch03-ch19/第18章 先锋派的艺术与文学.md，第103—184行。
++候选：DH20261204-U-prague-artistic-workshops。本轮判定与原文读取记录见工作包2026-12-08-unit-197。
+--- /dev/null
++++ 04-knowledge/units/persons/vratislav-hugo-brunner.md
+@@ -0,0 +1,45 @@
++---
++title: 弗雷夫雨果·布鲁内尔（Vratislav Hugo Brunner）
++name_en: Vratislav Hugo Brunner
++type: person
++sub_type: artist
++sources:
++- citation: 作者及中文版出版项未确认。《世界设计史：第18章》。用户提供Markdown章节，出版地、出版者、出版年未确认。2026年12月8日来源复核。
++  location: MD第103—184行 / DH-C18-B05 / DH-C18-SU05
++  evidence_ref:
++    doc_id: 2026-unknown-world-design-history-ch03-ch19
++    source_file: 02-sources/2026-unknown-world-design-history-ch03-ch19/第18章 先锋派的艺术与文学.md
++    chapter_id: ch18
++    line_start: 103
++    line_end: 184
++translation_note: 英文名称逐字取自绑定MD原文；不从候选slug补名。保留来源中英文并列姓名；不按候选slug或记忆修订中文译名。
++tags:
++- 世界设计史
++- 来源支持
++created: '2026-12-08'
++updated: '2026-12-08'
++confidence: medium
++consensus: tentative
++source_count: 1
++last_verified: '2026-12-08'
++review_due: '2027-03-08'
++version: 1
++evidence_status: source_backed
++---
++
++## 描述
++
++本章介绍其在布拉格先锋派语境中，运用切面图案设计展览目录页与海报。
++
++## 证据与限制
++
++保留来源中英文并列姓名；不按候选slug或记忆修订中文译名。
++
++仅由所列章节支持，未完成独立来源核验。last_verified记录本次原文复核日期，不表示外部验证；原作、原书版面及未列出的生平、书目信息均未补写。
++
++## 参考文献
++
++作者及中文版出版项未确认。《世界设计史：第18章》。用户提供Markdown章节，出版地、出版者、出版年未确认。2026年12月8日来源复核。
++
++证据定位：02-sources/2026-unknown-world-design-history-ch03-ch19/第18章 先锋派的艺术与文学.md，第103—184行。
++候选：DH20261204-U-vratislav-hugo-brunner。本轮判定与原文读取记录见工作包2026-12-08-unit-197。
+--- /dev/null
++++ 04-knowledge/units/persons/filippo-tommaso-marinetti.md
+@@ -0,0 +1,45 @@
++---
++title: 菲利波·托马索·马里内蒂（Filippo Tommaso Marinetti）
++name_en: Filippo Tommaso Marinetti
++type: person
++sub_type: other
++sources:
++- citation: 作者及中文版出版项未确认。《世界设计史：第18章》。用户提供Markdown章节，出版地、出版者、出版年未确认。2026年12月8日来源复核。
++  location: MD第185—190行 / DH-C18-B06 / DH-C18-SU06
++  evidence_ref:
++    doc_id: 2026-unknown-world-design-history-ch03-ch19
++    source_file: 02-sources/2026-unknown-world-design-history-ch03-ch19/第18章 先锋派的艺术与文学.md
++    chapter_id: ch18
++    line_start: 185
++    line_end: 190
++translation_note: 英文名称逐字取自绑定MD原文；不从候选slug补名。个人与宣言文本、刊载版面及Poesia杂志分别识别；不补来源未支持的政治或生平细节。
++tags:
++- 世界设计史
++- 来源支持
++created: '2026-12-08'
++updated: '2026-12-08'
++confidence: medium
++consensus: tentative
++source_count: 1
++last_verified: '2026-12-08'
++review_due: '2027-03-08'
++version: 1
++evidence_status: source_backed
++---
++
++## 描述
++
++本章记载其在《费加罗报》发表未来主义宣言，并创办Poesia以推广新的诗歌及自由诗体。
++
++## 证据与限制
++
++个人与宣言文本、刊载版面及Poesia杂志分别识别；不补来源未支持的政治或生平细节。
++
++仅由所列章节支持，未完成独立来源核验。last_verified记录本次原文复核日期，不表示外部验证；原作、原书版面及未列出的生平、书目信息均未补写。
++
++## 参考文献
++
++作者及中文版出版项未确认。《世界设计史：第18章》。用户提供Markdown章节，出版地、出版者、出版年未确认。2026年12月8日来源复核。
++
++证据定位：02-sources/2026-unknown-world-design-history-ch03-ch19/第18章 先锋派的艺术与文学.md，第185—190行。
++候选：DH20261204-U-filippo-tommaso-marinetti。本轮判定与原文读取记录见工作包2026-12-08-unit-197。
+--- /dev/null
++++ 04-knowledge/units/publications/poesia-magazine.md
+@@ -0,0 +1,45 @@
++---
++title: 诗歌号（Poesia）
++name_en: Poesia
++type: publication
++sub_type: serial_publication
++sources:
++- citation: 作者及中文版出版项未确认。《世界设计史：第18章》。用户提供Markdown章节，出版地、出版者、出版年未确认。2026年12月8日来源复核。
++  location: MD第185—190行 / DH-C18-B06 / DH-C18-SU06
++  evidence_ref:
++    doc_id: 2026-unknown-world-design-history-ch03-ch19
++    source_file: 02-sources/2026-unknown-world-design-history-ch03-ch19/第18章 先锋派的艺术与文学.md
++    chapter_id: ch18
++    line_start: 185
++    line_end: 190
++translation_note: 英文名称逐字取自绑定MD原文；不从候选slug补名。登记刊物，不与诗歌这种一般文类合并；完整卷期未核。
++tags:
++- 世界设计史
++- 来源支持
++created: '2026-12-08'
++updated: '2026-12-08'
++confidence: medium
++consensus: tentative
++source_count: 1
++last_verified: '2026-12-08'
++review_due: '2027-03-08'
++version: 1
++evidence_status: source_backed
++---
++
++## 描述
++
++本章介绍马里内蒂1905年创办、在米兰出版的文学杂志Poesia，并讨论其封面和诗学宣传。
++
++## 证据与限制
++
++登记刊物，不与诗歌这种一般文类合并；完整卷期未核。
++
++仅由所列章节支持，未完成独立来源核验。last_verified记录本次原文复核日期，不表示外部验证；原作、原书版面及未列出的生平、书目信息均未补写。
++
++## 参考文献
++
++作者及中文版出版项未确认。《世界设计史：第18章》。用户提供Markdown章节，出版地、出版者、出版年未确认。2026年12月8日来源复核。
++
++证据定位：02-sources/2026-unknown-world-design-history-ch03-ch19/第18章 先锋派的艺术与文学.md，第185—190行。
++候选：DH20261204-U-poesia-magazine。本轮判定与原文读取记录见工作包2026-12-08-unit-197。
+--- /dev/null
++++ 04-knowledge/units/persons/antonio-santelia.md
+@@ -0,0 +1,45 @@
++---
++title: 安东尼奥·圣埃利亚（Antonio Sant' Elia）
++name_en: Antonio Sant' Elia
++type: person
++sub_type: architect
++sources:
++- citation: 作者及中文版出版项未确认。《世界设计史：第18章》。用户提供Markdown章节，出版地、出版者、出版年未确认。2026年12月8日来源复核。
++  location: MD第372—427行 / DH-C18-B08 / DH-C18-SU08
++  evidence_ref:
++    doc_id: 2026-unknown-world-design-history-ch03-ch19
++    source_file: 02-sources/2026-unknown-world-design-history-ch03-ch19/第18章 先锋派的艺术与文学.md
++    chapter_id: ch18
++    line_start: 372
++    line_end: 427
++translation_note: 英文名称逐字取自绑定MD原文；不从候选slug补名。英文名保留原文撇号及空格，不据slug规范化姓氏；个人与宣言、城市图纸分别识别。
++tags:
++- 世界设计史
++- 来源支持
++created: '2026-12-08'
++updated: '2026-12-08'
++confidence: medium
++consensus: tentative
++source_count: 1
++last_verified: '2026-12-08'
++review_due: '2027-03-08'
++version: 1
++evidence_status: source_backed
++---
++
++## 描述
++
++本章介绍其未来派建筑愿景，关注工业结构、外部电梯和适应汽车、飞机的城市空间。
++
++## 证据与限制
++
++英文名保留原文撇号及空格，不据slug规范化姓氏；个人与宣言、城市图纸分别识别。
++
++仅由所列章节支持，未完成独立来源核验。last_verified记录本次原文复核日期，不表示外部验证；原作、原书版面及未列出的生平、书目信息均未补写。
++
++## 参考文献
++
++作者及中文版出版项未确认。《世界设计史：第18章》。用户提供Markdown章节，出版地、出版者、出版年未确认。2026年12月8日来源复核。
++
++证据定位：02-sources/2026-unknown-world-design-history-ch03-ch19/第18章 先锋派的艺术与文学.md，第372—427行。
++候选：DH20261204-U-antonio-santelia。本轮判定与原文读取记录见工作包2026-12-08-unit-197。
+--- /dev/null
++++ 04-knowledge/units/persons/ardengo-soffici.md
+@@ -0,0 +1,45 @@
++---
++title: 阿尔登格·索菲奇（Ardengo Soffici）
++name_en: Ardengo Soffici
++type: person
++sub_type: other
++sources:
++- citation: 作者及中文版出版项未确认。《世界设计史：第18章》。用户提供Markdown章节，出版地、出版者、出版年未确认。2026年12月8日来源复核。
++  location: MD第372—427行 / DH-C18-B08 / DH-C18-SU08
++  evidence_ref:
++    doc_id: 2026-unknown-world-design-history-ch03-ch19
++    source_file: 02-sources/2026-unknown-world-design-history-ch03-ch19/第18章 先锋派的艺术与文学.md
++    chapter_id: ch18
++    line_start: 372
++    line_end: 427
++translation_note: 英文名称逐字取自绑定MD原文；不从候选slug补名。英文名在第401与408行之间被图像版面隔开；按明确跨行续接绑定，不从slug猜名。
++tags:
++- 世界设计史
++- 来源支持
++created: '2026-12-08'
++updated: '2026-12-08'
++confidence: medium
++consensus: tentative
++source_count: 1
++last_verified: '2026-12-08'
++review_due: '2027-03-08'
++version: 1
++evidence_status: source_backed
++---
++
++## 描述
++
++本章记载其与帕皮尼创办Lacerba，并通过视觉诗与排版组合探索图文构成。
++
++## 证据与限制
++
++英文名在第401与408行之间被图像版面隔开；按明确跨行续接绑定，不从slug猜名。
++
++仅由所列章节支持，未完成独立来源核验。last_verified记录本次原文复核日期，不表示外部验证；原作、原书版面及未列出的生平、书目信息均未补写。
++
++## 参考文献
++
++作者及中文版出版项未确认。《世界设计史：第18章》。用户提供Markdown章节，出版地、出版者、出版年未确认。2026年12月8日来源复核。
++
++证据定位：02-sources/2026-unknown-world-design-history-ch03-ch19/第18章 先锋派的艺术与文学.md，第372—427行。
++候选：DH20261204-U-ardengo-soffici。本轮判定与原文读取记录见工作包2026-12-08-unit-197。
+--- /dev/null
++++ 04-knowledge/units/persons/francesco-cangiullo.md
+@@ -0,0 +1,45 @@
++---
++title: 弗朗切斯科·坎吉洛（Francesco Cangiullo）
++name_en: Francesco Cangiullo
++type: person
++sub_type: other
++sources:
++- citation: 作者及中文版出版项未确认。《世界设计史：第18章》。用户提供Markdown章节，出版地、出版者、出版年未确认。2026年12月8日来源复核。
++  location: MD第372—427行 / DH-C18-B08 / DH-C18-SU08
++  evidence_ref:
++    doc_id: 2026-unknown-world-design-history-ch03-ch19
++    source_file: 02-sources/2026-unknown-world-design-history-ch03-ch19/第18章 先锋派的艺术与文学.md
++    chapter_id: ch18
++    line_start: 372
++    line_end: 427
++translation_note: 英文名称逐字取自绑定MD原文；不从候选slug补名。原文将FrancescoCangiullo连写，本卡仅恢复名与姓间的空格，不新增、替换任何字母；作品书目与图注年份仍待核。
++tags:
++- 世界设计史
++- 来源支持
++created: '2026-12-08'
++updated: '2026-12-08'
++confidence: medium
++consensus: tentative
++source_count: 1
++last_verified: '2026-12-08'
++review_due: '2027-03-08'
++version: 1
++evidence_status: source_backed
++---
++
++## 描述
++
++本章介绍其为Lacerba提供作品，并以字母组成跳舞人物等自由词图像进行实验。
++
++## 证据与限制
++
++原文将FrancescoCangiullo连写，本卡仅恢复名与姓间的空格，不新增、替换任何字母；作品书目与图注年份仍待核。
++
++仅由所列章节支持，未完成独立来源核验。last_verified记录本次原文复核日期，不表示外部验证；原作、原书版面及未列出的生平、书目信息均未补写。
++
++## 参考文献
++
++作者及中文版出版项未确认。《世界设计史：第18章》。用户提供Markdown章节，出版地、出版者、出版年未确认。2026年12月8日来源复核。
++
++证据定位：02-sources/2026-unknown-world-design-history-ch03-ch19/第18章 先锋派的艺术与文学.md，第372—427行。
++候选：DH20261204-U-francesco-cangiullo。本轮判定与原文读取记录见工作包2026-12-08-unit-197。
+--- /dev/null
++++ 04-knowledge/units/persons/giacomo-balla.md
+@@ -0,0 +1,45 @@
++---
++title: 贾科莫·巴拉（Giacomo Balla）
++name_en: Giacomo Balla
++type: person
++sub_type: artist
++sources:
++- citation: 作者及中文版出版项未确认。《世界设计史：第18章》。用户提供Markdown章节，出版地、出版者、出版年未确认。2026年12月8日来源复核。
++  location: MD第372—427行 / DH-C18-B08 / DH-C18-SU08
++  evidence_ref:
++    doc_id: 2026-unknown-world-design-history-ch03-ch19
++    source_file: 02-sources/2026-unknown-world-design-history-ch03-ch19/第18章 先锋派的艺术与文学.md
++    chapter_id: ch18
++    line_start: 372
++    line_end: 427
++translation_note: 英文名称逐字取自绑定MD原文；不从候选slug补名。原文生卒年1895—1911与1912作品及后续活动冲突，故不写生卒年，不自动改为记忆中的年份。
++tags:
++- 世界设计史
++- 来源支持
++created: '2026-12-08'
++updated: '2026-12-08'
++confidence: medium
++consensus: tentative
++source_count: 1
++last_verified: '2026-12-08'
++review_due: '2027-03-08'
++version: 1
++evidence_status: source_backed
++---
++
++## 描述
++
++本章将其列为未来主义艺术家，并讨论其绘画、服装及家具中的动态形状与强烈颜色。
++
++## 证据与限制
++
++原文生卒年1895—1911与1912作品及后续活动冲突，故不写生卒年，不自动改为记忆中的年份。
++
++仅由所列章节支持，未完成独立来源核验。last_verified记录本次原文复核日期，不表示外部验证；原作、原书版面及未列出的生平、书目信息均未补写。
++
++## 参考文献
++
++作者及中文版出版项未确认。《世界设计史：第18章》。用户提供Markdown章节，出版地、出版者、出版年未确认。2026年12月8日来源复核。
++
++证据定位：02-sources/2026-unknown-world-design-history-ch03-ch19/第18章 先锋派的艺术与文学.md，第372—427行。
++候选：DH20261204-U-giacomo-balla。本轮判定与原文读取记录见工作包2026-12-08-unit-197。
+--- /dev/null
++++ 04-knowledge/units/publications/lacerba.md
+@@ -0,0 +1,45 @@
++---
++title: 拉谢巴（Lacerba）
++name_en: Lacerba
++type: publication
++sub_type: serial_publication
++sources:
++- citation: 作者及中文版出版项未确认。《世界设计史：第18章》。用户提供Markdown章节，出版地、出版者、出版年未确认。2026年12月8日来源复核。
++  location: MD第372—427行 / DH-C18-B08 / DH-C18-SU08
++  evidence_ref:
++    doc_id: 2026-unknown-world-design-history-ch03-ch19
++    source_file: 02-sources/2026-unknown-world-design-history-ch03-ch19/第18章 先锋派的艺术与文学.md
++    chapter_id: ch18
++    line_start: 372
++    line_end: 427
++translation_note: 英文名称逐字取自绑定MD原文；不从候选slug补名。登记具名连续出版物，不将其编辑个人或某一页面构图建为同一对象；完整书目未外核。
++tags:
++- 世界设计史
++- 来源支持
++created: '2026-12-08'
++updated: '2026-12-08'
++confidence: medium
++consensus: tentative
++source_count: 1
++last_verified: '2026-12-08'
++review_due: '2027-03-08'
++version: 1
++evidence_status: source_backed
++---
++
++## 描述
++
++本章将Lacerba介绍为帕皮尼与索菲奇开创的文化政治报纸，刊登未来主义宣言与视觉诗实验。
++
++## 证据与限制
++
++登记具名连续出版物，不将其编辑个人或某一页面构图建为同一对象；完整书目未外核。
++
++仅由所列章节支持，未完成独立来源核验。last_verified记录本次原文复核日期，不表示外部验证；原作、原书版面及未列出的生平、书目信息均未补写。
++
++## 参考文献
++
++作者及中文版出版项未确认。《世界设计史：第18章》。用户提供Markdown章节，出版地、出版者、出版年未确认。2026年12月8日来源复核。
++
++证据定位：02-sources/2026-unknown-world-design-history-ch03-ch19/第18章 先锋派的艺术与文学.md，第372—427行。
++候选：DH20261204-U-lacerba。本轮判定与原文读取记录见工作包2026-12-08-unit-197。

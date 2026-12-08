@@ -1,0 +1,61 @@
+{
+  "status": "completed_scoped_followup_with_open_evidence_debt",
+  "created_at": "2026-12-03T19:35:43+08:00",
+  "checkpoint_of": "03-processing/2023-wu-urban-pocket-parks",
+  "scope": "targeted_primary_reference_followup",
+  "coverage": {
+    "total": 66,
+    "scoped_primary": 30,
+    "without_substantive_primary": 36,
+    "academic_full_text_read": 0
+  },
+  "historical_baselines": {
+    "02-sources/2023-wu-urban-pocket-parks/full.md": "sha256:4c20d1a87a6a6b8fe185a3d6ebb1bc91af62e8b71071c662b4c19ecb1213faf8",
+    "03-processing/2023-wu-urban-pocket-parks/manifest.json": "sha256:2aae2491ec230d1e245bfdf6f344171aed521bfc024807665f34fd1b88354513",
+    "03-processing/2023-wu-urban-pocket-parks/candidate-ledger.jsonl": "sha256:72fadf6462351220fee43a8821a53c4fc6a1c45942edc8b92cd6ab6bfa05b3b6"
+  },
+  "planned_targets": [
+    {
+      "target": "04-knowledge/units/publications/urban-pocket-parks-review-2023.md",
+      "expected_sha256": "sha256:89f9f2647bea4058b79cd149138dba22b879a17fdb3a8fb06e31f0f33e3e0f7b",
+      "planned_file": "03-processing/2023-wu-urban-pocket-parks/continuation/evidence-followup/planned/04-knowledge/units/publications/urban-pocket-parks-review-2023.md",
+      "planned_sha256": "sha256:6019df91234d561ad003406555b5bb7a839d375fe4d34d1699e355e17436b228",
+      "action": "enrich_semantic_content_and_source_bindings"
+    },
+    {
+      "target": "04-knowledge/units/terms/pocket-park.md",
+      "expected_sha256": "sha256:bdeeff1375e4c08efebe325dc475fe1139328777e082f891c6f8d7c189356a51",
+      "planned_file": "03-processing/2023-wu-urban-pocket-parks/continuation/evidence-followup/planned/04-knowledge/units/terms/pocket-park.md",
+      "planned_sha256": "sha256:c418593b65588f63efecad1f529111942cfe0a323c3049b19263892accbf76c1",
+      "action": "enrich_semantic_content_and_source_bindings"
+    }
+  ],
+  "evidence_source_manifest": "02-sources/2026-12-03-pocket-park-reference-checks/provenance.json",
+  "validation": {
+    "sync_closure": "passed_16_steps",
+    "primary_snapshot_hashes": "passed_30",
+    "original_package_and_sources": "unchanged_and_valid",
+    "candidate_groups": "5_needs_evidence",
+    "verify_apply": "2_applied_0_blocked",
+    "full_academic_text": "not_read"
+  },
+  "actual_ku_outputs": {
+    "04-knowledge/units/publications/urban-pocket-parks-review-2023.md": "sha256:33613dc312edcdfa69dc2e8b4752424309090b8a41e23401b2bb1d1554ed9c9a",
+    "04-knowledge/units/terms/pocket-park.md": "sha256:8dc87ce91f47623f9572d84d949614f1365dcc02f131eb079e80941599b3a083"
+  },
+  "artifact_hashes": {
+    "candidate-decision-ledger.jsonl": "sha256:9e6c9fc1d51bc82fae016d16f7e5d1de099e23e401d86c833b0171f18d1d5fa9",
+    "closure.log": "sha256:ccf623cd481a648cf56a40bcf9acb92b75765d2d10e516b3e9f19ad0b8134b48",
+    "coverage.json": "sha256:888aa8d7f1ddf62acbd4835a81762839f7cd89cdadccdf716f567787f1f37836",
+    "evidence.jsonl": "sha256:e5e1091c64912d5007d04c5f1b28dece27e4fcf8c87309e7f314f9555ef0da18",
+    "reference-evidence.jsonl": "sha256:8e5960211464c9cc88be217d93601876fd9d7eaa9c46aa8cbfe71078bae72fc4",
+    "reference-inventory.json": "sha256:883d3a2984b5340c976542bc5fe6f3c42428a09655cc4a5466d99a226d2003ff",
+    "runner-state.json": "sha256:baa024644079b04945203c79677f80ee4f2bccd9840182f536e346e82028fa9e",
+    "source-provenance.json": "sha256:d6980f1cf440fd53f944a5a78bcc25192b57dc40b3bdbe982c3345f3efcd2a1c",
+    "summary.md": "sha256:4966d0488f1ad283aa961a0c51ea102e35f06d2daa73f2479d39cb8802de68f5",
+    "writeback-plan.json": "sha256:11d3fc190f30d2ff3c4a1f6ab8a9a0bf8653070c89ebf619e171b4897231a1ff",
+    "writeback-result.json": "sha256:99ee71b27f5dd14d0fd0826ae365fc84b55b5b350ff083c7d9f9636bc36f9313",
+    "planned/04-knowledge/units/publications/urban-pocket-parks-review-2023.md": "sha256:6019df91234d561ad003406555b5bb7a839d375fe4d34d1699e355e17436b228",
+    "planned/04-knowledge/units/terms/pocket-park.md": "sha256:c418593b65588f63efecad1f529111942cfe0a323c3049b19263892accbf76c1"
+  }
+}

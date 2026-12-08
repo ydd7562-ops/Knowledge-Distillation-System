@@ -113,6 +113,7 @@
       ],
       "scripts": [
         "scripts/audit_repo.py",
+        "scripts/read_slice.py",
         "scripts/validate_processing_package.py"
       ]
     },

@@ -35,6 +35,18 @@ class DeterministicContentIntegrityTests(unittest.TestCase):
         path.write_text(UNIT_TEMPLATE.format(description=description), encoding="utf-8")
         return path
 
+    def test_optional_tags_absent_or_empty_list_are_valid_but_empty_scalar_is_reported(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            unit = self.write_unit(root, "具体说明")
+            original = unit.read_text(encoding="utf-8")
+            with patch.object(audit_content_quality, "BASE", root):
+                for replacement in ("", "tags: []\n"):
+                    unit.write_text(original.replace("tags:\n- 测试\n", replacement), encoding="utf-8")
+                    self.assertEqual(audit_content_quality.check_empty_frontmatter_values([unit]), [])
+                unit.write_text(original.replace("tags:\n- 测试\n", "tags:\n"), encoding="utf-8")
+                self.assertEqual(len(audit_content_quality.check_empty_frontmatter_values([unit])), 1)
+
     def test_year_without_dashes_is_not_treated_as_low_semantic_density(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)

@@ -1,47 +1,51 @@
 # Governance Backlog
 
 > Derived status signal; it is not a semantic decision or proof of publication readiness.
-> Snapshot: 2026-11-27 19:28
-> Structural health: 120/130
-> Knowledge units: 20
+> Snapshot: 2026-12-08 20:15
+> Structural health: 108/130
+> Knowledge units: 868
 > Maturity metrics: unscored_semantic_maturity
 
 ## System defects - P0
 
 | ID | Issue | Scope | Status |
 |---|---|---|---|
-| P0-RULE-DRIFT | active rules differ from repository facts | 33 findings | open |
+| P0-FM-sub_type | required frontmatter field missing: sub_type | 143 files | open |
 
 ## System defects - P1
 
 | ID | Issue | Scope | Status |
 |---|---|---|---|
-| P1-TRANSLATION-INDEX-DRIFT | translation index differs from eligible knowledge units | expected=7, indexed=5 | open |
+| P1-DATAFLOW | source-to-processing dataflow is incomplete | 1 findings | open |
 
 ## System defects - P2
 
-No active items.
+| ID | Issue | Scope | Status |
+|---|---|---|---|
+| P2-CONTENT-TITLE | title format issue | 4 findings | open |
 
 ## Research debt (not a system defect)
 
 | ID | Issue | Scope | Status |
 |---|---|---|---|
-| RD-TENTATIVE_UNITS | knowledge units with tentative consensus | 1 | research_debt |
-| RD-UNITS_MISSING_HIERARCHY_ASSIGNMENT | knowledge units missing complete hierarchy assignment | 20 | research_debt |
+| RD-SINGLE_SOURCE_UNITS | knowledge units supported by one source | 796 | research_debt |
+| RD-TENTATIVE_UNITS | knowledge units with tentative consensus | 844 | research_debt |
+| RD-CANDIDATES_NEEDING_EVIDENCE | candidates needing evidence | 82 | research_debt |
+| RD-UNITS_MISSING_HIERARCHY_ASSIGNMENT | knowledge units missing complete hierarchy assignment | 171 | research_debt |
 
 ## Candidate opportunities (not accepted knowledge)
 
 | ID | Issue | Scope | Status |
 |---|---|---|---|
-| OPP-ISOLATED | isolated units may warrant relation review | 10 | candidate_opportunity |
+| OPP-ISOLATED | isolated units may warrant relation review | 187 | candidate_opportunity |
+| OPP-CANDIDATES | active discovery candidates | 265 | candidate_opportunity |
 
 ## Completed mechanical signals
 
 | ID | Issue | Scope | Status |
 |---|---|---|---|
-| C-FM | required frontmatter coverage complete | 2026-11-27 | completed |
-| C-VERIFY | verification state conflicts absent | 2026-11-27 | completed |
-| C-SCHEMA | deprecated type drift absent | 2026-11-27 | completed |
+| C-VERIFY | verification state conflicts absent | 2026-12-08 | completed |
+| C-SCHEMA | deprecated type drift absent | 2026-12-08 | completed |
 
 ## Deferred items (semantic decisions, not derived)
 

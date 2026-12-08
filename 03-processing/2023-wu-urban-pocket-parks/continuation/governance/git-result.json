@@ -1,0 +1,13 @@
+{
+  "status": "applied",
+  "history_preserved_at": "refs/archive/publish-20261203",
+  "history_oid": "2550176b7e2c3f141a05e30c65ee7fd0e1575443",
+  "bundle": "publish-20261203.bundle",
+  "bundle_verified": true,
+  "local_branches": [
+    "main"
+  ],
+  "origin_url_unchanged": true,
+  "fetch_refspec": "+refs/heads/main:refs/remotes/origin/main",
+  "external_operation": "none"
+}

@@ -1,0 +1,11 @@
+{
+  "input_bytes": 2089,
+  "decision_count": 15,
+  "verdicts": {
+    "no_delta": 1,
+    "deferred": 14
+  },
+  "actual_total_input_le_3kb": false,
+  "input_boundary_note": "题目卡2089字节，但随后读取3条既有补证记录及当前卡/外部页面，合并实际语义输入超过3KB；本批不可作为严格整轮<=3KB验收证据。",
+  "writes": "仅本批新工件；未写KU/来源/历史账本/全局生成状态"
+}

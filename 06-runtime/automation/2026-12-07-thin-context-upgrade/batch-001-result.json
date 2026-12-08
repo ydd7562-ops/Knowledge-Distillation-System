@@ -1,0 +1,11 @@
+{
+  "created": 49,
+  "input_bytes": 1932,
+  "decision_count": 50,
+  "handoff_lines": 12,
+  "projection_validated": true,
+  "full_closure_runs": 0,
+  "crlf_recovery": [
+    "DH20261204-U-scriptorium"
+  ]
+}

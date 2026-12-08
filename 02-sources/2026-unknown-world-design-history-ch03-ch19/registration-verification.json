@@ -1,0 +1,13 @@
+{
+  "checked_at": "2026-12-04T18:42:56.260274+08:00",
+  "registration_status": "completed",
+  "source_assets_matching": 340,
+  "raw_byte_copy_verified": true,
+  "image_reference_count": 323,
+  "missing_image_links": 0,
+  "supersedes_fields": {
+    "source-manifest.json.missing_image_links": 0
+  },
+  "correction_note": "首次链接检测发生在图片复制之前；本记录在全部资产复制后逐链接重检，取代预检查的323条missing。来源字节未改动。",
+  "input_fingerprint": "sha256:837c6af24a927ba4b02e1d1a46be7a69390df53ad5cbeb763aeb5a81f4ecfa7f"
+}

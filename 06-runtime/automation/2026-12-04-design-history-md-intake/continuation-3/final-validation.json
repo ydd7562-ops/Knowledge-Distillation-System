@@ -1,0 +1,61 @@
+{
+  "status": "completed_with_documented_limits",
+  "cards_partially_verified": 36,
+  "processing_package_issues": {
+    "2026-unknown-world-design-history-ch03-ch19": [],
+    "web-2026-design-history-continuation-2": [],
+    "web-2026-design-history-continuation-3": [],
+    "web-2026-design-history-recheck": []
+  },
+  "original_source_state": {
+    "declared_status": "completed",
+    "effective_status": "completed",
+    "fingerprint_mode": "text_crlf_to_lf_v1",
+    "input_fingerprint": "sha256:837c6af24a927ba4b02e1d1a46be7a69390df53ad5cbeb763aeb5a81f4ecfa7f",
+    "current_input_fingerprint": "sha256:837c6af24a927ba4b02e1d1a46be7a69390df53ad5cbeb763aeb5a81f4ecfa7f",
+    "assets_total": 340,
+    "assets_matching": 340,
+    "issues": []
+  },
+  "new_ku_creates": 0,
+  "whole_book_facts_fully_verified": false,
+  "chinese_edition_confirmed": false,
+  "completed_at": "2026-12-05T19:52:13.685363+08:00",
+  "sync_closure": {
+    "exit_code": 0,
+    "steps_passed": 16,
+    "log_sha256": "sha256:74b2ec70db925836c8c5210841aa3f67067d1ddcdd3a92c2bdb2023cef68f7df"
+  },
+  "new_evidence_applied": 28,
+  "original_candidate_counts": {
+    "deferred": 1076,
+    "applied": 36
+  },
+  "audit_results": {
+    "frontmatter_malformed": [],
+    "type_mismatches": [],
+    "verification_semantic_issues": {
+      "l7_high_confidence": [],
+      "source_count_1_high_confidence": [],
+      "confirmed_without_external_or_multisource": [],
+      "body_status_frontmatter_conflict": [],
+      "identity_only_external_overreach": []
+    },
+    "verification_state_conflicts": [],
+    "markdown_link_issues": [],
+    "source_hash": {
+      "total_sources": 403,
+      "source_hash_missing": 0,
+      "source_hash_drift": 0,
+      "declared_source_assets": 403,
+      "metadata_files": 0,
+      "reopened_packages": [],
+      "missing_sample": [],
+      "drift_sample": []
+    },
+    "dataflow_issues": [
+      "2026-12-03-pocket-park-reference-checks: missing processing directory"
+    ]
+  },
+  "known_work_subtype_audit_conflicts": 8
+}

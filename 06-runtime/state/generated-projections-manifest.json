@@ -1,0 +1,210 @@
+{
+  "schema_version": "1.0",
+  "manifest_kind": "generated_projection_provenance",
+  "ku_state": {
+    "units": 868,
+    "digest": "sha256:a04fedf052d31940a44877619e3e0f1e25dae1b173e39289c2b71e19c4b308bc"
+  },
+  "projections": [
+    {
+      "name": "relation_index",
+      "status": "rebuildable",
+      "generator": "scripts/build_relation_index.py",
+      "generator_hash": "sha256:14bb008ab90b7fc840298d215e862a54ffa2e514a5d1f55be810328cf741d17c",
+      "parameters": [],
+      "effective_inputs": {
+        "patterns": [
+          "04-knowledge/units/**/*.md",
+          "04-knowledge/structure/**/*.md",
+          "04-knowledge/quality/claim-registry.yml",
+          ".agents/skills/01-intake/ingest/references/relation-types.yml"
+        ],
+        "files": 898,
+        "digest": "sha256:28db927e439b7520e69a061dcb4853f331f3a415000865ef9a32a8fbc4a82142"
+      },
+      "outputs": {
+        "04-knowledge/quality/relation-index.yml": "sha256:7ded6ce2cf865acf5b1ea28866076b5c7bf90c5e57e23e58b080f590f104bbbd"
+      },
+      "missing_outputs": []
+    },
+    {
+      "name": "relation_candidates",
+      "status": "rebuildable",
+      "generator": "scripts/plan_relation_candidates.py",
+      "generator_hash": "sha256:426b2d306d0afa804f693101cbfd6339e3947f40a2e41c2dbc8ff96a2672ae43",
+      "parameters": [],
+      "effective_inputs": {
+        "patterns": [
+          "04-knowledge/units/**/*.md",
+          "04-knowledge/structure/**/*.md",
+          "04-knowledge/quality/claim-registry.yml",
+          "04-knowledge/quality/relation-index.yml"
+        ],
+        "files": 898,
+        "digest": "sha256:fe8e2ef5559aa300bad4d2e56fbed14dfc3d6b28b8b4f890e8ba6326c283c4a9"
+      },
+      "outputs": {
+        "04-knowledge/quality/relation-candidates.yml": "sha256:93be1a912da35beb4315ec8340913e64e384c20e2205c3de34254d02e0d71e88"
+      },
+      "missing_outputs": []
+    },
+    {
+      "name": "translation",
+      "status": "rebuildable",
+      "generator": "scripts/build_translation_index.py",
+      "generator_hash": "sha256:a24fe2b33b6e03e465d3d41fb5cd2e9d548c362e3ec6192cf8f61c55793d4b7e",
+      "parameters": [],
+      "effective_inputs": {
+        "patterns": [
+          "04-knowledge/units/**/*.md",
+          "01-domain/naming-conventions.md"
+        ],
+        "files": 869,
+        "digest": "sha256:4f7ac8e31b0f1a927c1d37f91d8305eaa73c43f1bd502f9e96ad875e2afd58f4"
+      },
+      "outputs": {
+        "04-knowledge/quality/translation-index.yml": "sha256:514e7141340a12d7d43b36645fc7248538b97e61cdd6f3188589b9243e46e486"
+      },
+      "missing_outputs": []
+    },
+    {
+      "name": "discovery_index",
+      "status": "rebuildable",
+      "generator": "scripts/build_discovery_index.py",
+      "generator_hash": "sha256:bd25a348fcd9933e77da85c5853bda3fe416c1097270ab9de57a14cf5d031773",
+      "parameters": [],
+      "effective_inputs": {
+        "patterns": [
+          "04-knowledge/quality/relation-candidates.yml",
+          "03-processing/**/candidate-ledger.jsonl",
+          "06-runtime/automation/**/candidate-ledger.jsonl",
+          "03-processing/**/candidate-decision-ledger.jsonl",
+          "06-runtime/automation/**/candidate-decision-ledger.jsonl",
+          "06-runtime/governance/legacy-candidate-map.json"
+        ],
+        "files": 17,
+        "digest": "sha256:0ef4919b48dc26b92e57257768008de357584a617922656e6446ddd092ad3130"
+      },
+      "outputs": {
+        "06-runtime/state/candidate-index.jsonl": "sha256:c2fe5c12859a3ce9e03a3d47c8ed769076d1d6d08f5367918643e5fef85d017c",
+        "06-runtime/state/discovery-manifest.json": "sha256:0d649a088c7e0afb35c4790f3fb8ccb3f7d16b4379bd2c9518df3c7ba6eb89d6"
+      },
+      "missing_outputs": []
+    },
+    {
+      "name": "output_gallery",
+      "status": "rebuildable",
+      "generator": "scripts/build_output_gallery.py",
+      "generator_hash": "sha256:9bc42e7f6d25e8ad2ccbfc870beb2ce2a68c699fefe71aa022190ace3695b921",
+      "parameters": [],
+      "effective_inputs": {
+        "patterns": [
+          "05-outputs/**/*"
+        ],
+        "files": 17,
+        "digest": "sha256:27dbf469c3da60039d5538b08302da5b511f799a467bb574b3f148f334c6b9d7"
+      },
+      "outputs": {
+        "05-outputs/index/output-gallery.md": "sha256:a9b8a9427a91ee3d4020a96f38b449e7e8e21c6d6ae42fa011533cc27cf6c0f6"
+      },
+      "missing_outputs": []
+    },
+    {
+      "name": "output_navigation",
+      "status": "rebuildable",
+      "generator": "scripts/build_output_gallery.py",
+      "generator_hash": "sha256:9bc42e7f6d25e8ad2ccbfc870beb2ce2a68c699fefe71aa022190ace3695b921",
+      "parameters": [],
+      "effective_inputs": {
+        "patterns": [
+          "06-runtime/state/current-health.json"
+        ],
+        "files": 1,
+        "digest": "sha256:1b049d598ced47993bf3c948c9fc4f4ffeba85f5cb73c7d8a6e7a2314b404ecc"
+      },
+      "outputs": {
+        "05-outputs/index/index.md": "sha256:ac370d8b84e62cb74c228cc801156d965f0ccee0d6b4142eb84baaf17119bfb3"
+      },
+      "missing_outputs": []
+    },
+    {
+      "name": "runtime_index",
+      "status": "rebuildable",
+      "generator": "scripts/build_runtime_index.py",
+      "generator_hash": "sha256:58ce9388d591f6af5816d5a7103ce69c1a72e42b1a95ef846012bfb1d64fd671",
+      "parameters": [],
+      "effective_inputs": {
+        "patterns": [
+          "06-runtime/automation/**/*"
+        ],
+        "files": 1030,
+        "digest": "sha256:6c5c70444e0d1c441115687cc9ccf5d3018a6e0b065a487cdbb216b8db134853"
+      },
+      "outputs": {
+        "06-runtime/automation/index.md": "sha256:c9e92601e092264b177f2e51ce0a523f7e9163807c5b7f3761549a97a28065c1"
+      },
+      "missing_outputs": []
+    },
+    {
+      "name": "skill_registry",
+      "status": "rebuildable",
+      "generator": "scripts/skill_registry.py",
+      "generator_hash": "sha256:1adf4cde29d29249a36942117cba1d4b73feec3515b49098e10a05cfaa414613",
+      "parameters": [],
+      "effective_inputs": {
+        "patterns": [
+          ".agents/skills/**/SKILL.md",
+          ".agents/skills/**/references/*.md"
+        ],
+        "files": 43,
+        "digest": "sha256:60135e9ea15563b1f785a4ae2d0d1be2861fbaebede8ce7f91126d839ff43129"
+      },
+      "outputs": {
+        "06-runtime/state/skill-registry.json": "sha256:452822d7fe200cc874b90f8a91e85843f8e8206c47f3753f6bf799375f4b2e27"
+      },
+      "missing_outputs": []
+    },
+    {
+      "name": "health_and_backlog",
+      "status": "rebuildable",
+      "generator": "scripts/write_current_health.py",
+      "generator_hash": "sha256:7e13dbc325e55e8b80a2157f801cd2f561ee2e19d409ed335216e45e3b0103ba",
+      "parameters": [],
+      "effective_inputs": {
+        "patterns": [
+          "04-knowledge/units/**/*.md",
+          "03-processing/**/*",
+          "04-knowledge/quality/**/*"
+        ],
+        "files": 968,
+        "digest": "sha256:4754b4acc429375130ccd5e35b35435cebcc24afb8d76e70f6f284e2a93f84ae"
+      },
+      "outputs": {
+        "06-runtime/state/current-health.json": "sha256:fdf7bffb19ed801d2a210b9ab822c49bddc9630534331054225039809248b58c",
+        "06-runtime/governance/governance-backlog.md": "sha256:abd33f68fdcb1221d66f4b889bda8c5e9efe912316a48f4a71209489998fba91"
+      },
+      "missing_outputs": []
+    },
+    {
+      "name": "knowledge_graph",
+      "status": "rebuildable",
+      "generator": "scripts/build_knowledge_graph_data.py",
+      "generator_hash": "sha256:388a16e5f35edf6759605e2e6537773a3c7e8342b31cd244d069d586bf9c9510",
+      "parameters": [],
+      "effective_inputs": {
+        "patterns": [
+          "04-knowledge/units/**/*.md",
+          "04-knowledge/structure/**/*.md",
+          "04-knowledge/quality/relation-index.yml"
+        ],
+        "files": 897,
+        "digest": "sha256:2e86ce01c4f95a418285ede7d22ba30487fda3efa71cf4e204b04618a8a8c41e"
+      },
+      "outputs": {
+        "05-outputs/knowledge-graph-data.json": "sha256:d4e04831554a34b1c2db42dc2261fe43c92bb6b7aa0207dbb3a615560fe49633",
+        "05-outputs/knowledge-graph-data.js": "sha256:12e49decee5a612c2f2af9958a2259971e83d89cef16426ffaccf3d08457f389"
+      },
+      "missing_outputs": []
+    }
+  ]
+}

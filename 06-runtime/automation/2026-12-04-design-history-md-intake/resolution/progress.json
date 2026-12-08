@@ -1,0 +1,23 @@
+{
+  "status": "running_not_complete",
+  "checked_at": "2026-12-07T19:38:20.601912+08:00",
+  "baseline_deferred": 1076,
+  "original_candidate_current_counts": {
+    "deferred": 921,
+    "no_delta": 4,
+    "applied": 185,
+    "rejected": 2
+  },
+  "remaining_original_deferred": 921,
+  "new_dispositions_this_turn": 103,
+  "actual_dispositions": {
+    "new_cards_total_since_resolution_start": 149,
+    "of_these_new_partial_verification_cards": 5,
+    "rejected_non_object": 2,
+    "no_delta": 4
+  },
+  "closure_exit": 0,
+  "closure_steps_passed": 16,
+  "known_work_subtype_contract_conflicts": 39,
+  "boundary": "其余144张新卡仅来源支持；审查提案及正在写入但未验收的卡不计完成。"
+}

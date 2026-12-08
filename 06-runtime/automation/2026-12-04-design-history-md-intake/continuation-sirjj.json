@@ -1,0 +1,103 @@
+{
+  "checked_on": "2026-12-05",
+  "reviewer": "agent:/root/sirjj_round2",
+  "mode": "collect_only",
+  "method": "实际打开可读第一方机构报告及遗产管理机构正文。校方Next.js响应中的HTML内容数据作为线索单独列出，不冒充已渲染校史正文。未写KU或索引。",
+  "items": [
+    {
+      "id": "sirjj-founded-1857",
+      "original_claim": "第16章MD第63行：Sir JJ School of Art于1857年成立。",
+      "evidence": [
+        {
+          "url": "https://www.britishcouncil.org/sites/default/files/ihe_design_industry_report_low-res_nov_2016.pdf",
+          "title": "British Council / India Design Council: The Future of Design Education in India (November 2016)",
+          "opened": true,
+          "locator": "PDF第13页（零基12），DESIGN EDUCATION IN INDIA / The Origins，正文行642—657；第2页版权及合作机构身份",
+          "evidence_summary": "British Council发布、与India Design Council合作的机构原始报告在历史背景段明确Sir JJ School of Art在Bombay于1857年起办。第2页说明India Design Council为印度政府自治机构。该资料是机构自己发布的研究报告，不是学校创办档案或校方可读校史。",
+          "direct_quote": "Sir JJ School of Art in Bombay in 1857"
+        }
+      ],
+      "conclusion": "1857年份已获得可读的机构原始报告外部支持；可从“只有搜索摘要”推进为“机构报告局部支持”，但不能称已阅读校方创办档案或确认1857年3月2日首课。",
+      "scope_limitations": "仅核验学校名称、Bombay地点与1857年份。校方网页的正文渲染仍未成功；1857-03-02、成立法律行为与开课是否同日、现校园1878等未在本轮采证。",
+      "failed_leads": [
+        {
+          "url": "https://sirjjsaad.edu.in/",
+          "result": "web.open返回0可读行；urllib HTTP200取得Next.js响应，self.__next_f.push的内容数据可解码得到Our Heritage / A Storied Institution下Founded in 1857的HTML片段。该片段是页面内容数据而非本轮已渲染可见正文，按父代理要求只作线索，不作完成正文核验证据。",
+          "response_sha256": "c78067622a75802d000be30fa452752a0297e1cdaffabf902067fe6359898a7c"
+        },
+        {
+          "url": "https://www.sirjjuniv.in/uploads/quicklinks/pdf/admission-prospectus-202526-5C0A655C-4BBE-408D-8045-43897C6CE3A1.pdf",
+          "result": "web.open失败；urllib标准SSL校验下UNEXPECTED_EOF_WHILE_READING；搜索返回的1857/3月2日文字未用作已证。"
+        },
+        {
+          "url": "https://www.sirjjschool-aad.in/uploads/admission-prospectus-2024-25.pdf",
+          "result": "web.open失败；urllib HTTPS及HTTP均403。"
+        },
+        {
+          "url": "https://vishwakosh.marathi.gov.in/33826/",
+          "result": "政府马拉地百科web.open失败，urllib SSL EOF；搜索内容未作为完成正文核验。"
+        },
+        {
+          "url": "https://dspace.gipe.ac.in/xmlui/bitstream/handle/1/38538/GIPE-004829.pdf?isAllowed=y&sequence=3",
+          "result": "web.open返回Anubis Access Denied，未读原报告。"
+        },
+        {
+          "url": "https://unnatbharatabhiyan.gov.in/public/uploads/aishe_codes/College%20Institution%20AISHE%20Code.pdf",
+          "result": "政府AISHE目录搜索行有1857，但直接open失败，未采用。"
+        }
+      ]
+    },
+    {
+      "id": "osborne-durbar-wing-dates",
+      "original_claim": "第16章图16.03及相关正文涉及Bhai Ram Singh、Osborne装饰，图注标1890—1891。",
+      "evidence": [
+        {
+          "url": "https://www.english-heritage.org.uk/siteassets/home/visit/places-to-visit/osborne/school-visits/ks2-3-teachers-resource-pack-osborne.pdf",
+          "title": "English Heritage: Osborne Teachers’ Resource Pack (January 2018)",
+          "opened": true,
+          "locator": "PDF第6页（零基5、印刷5 OF 14），THE DURBAR WING，177—180行；205—208行图注",
+          "evidence_summary": "遗产管理机构自己的教师包记整个Durbar Wing在1890—1892年增建。图注明确房间由Lockwood Kipling装饰、Bhai Ram Singh雕刻。年份对象是整翼增建，不能直接套为图16.03具体室内物件的设计或完工期。",
+          "direct_quote": "Between 1890 and 1892, the Durbar Wing was added"
+        },
+        {
+          "url": "https://artsandculture.google.com/story/empress-of-india-the-durbar-room-english-heritage/nAWh8uM3CkhkIQ?hl=en",
+          "title": "English Heritage: Empress of India: The Durbar Room (Google Arts & Culture)",
+          "opened": true,
+          "locator": "策展正文64行；85—86行；作者机构署English Heritage、贡献者Michael Hunter与Rose Arkle",
+          "evidence_summary": "English Heritage发布的策展正文同样说明Durbar Wing建于1890—1892；天花材料为Jacksons of London的纤维石膏，石膏模具在Bhai Ram Singh监督下制作。与教师包属于同一机构，不能当两条独立来源。",
+          "direct_quote": "was built much later in 1890 to 1892"
+        }
+      ],
+      "conclusion": "可确认遗产管理机构对Durbar整翼工程给出1890—1892，不支持把整个工程截止期概括为1891；但本书1890—1891可能指具体室内设计或图注阶段，本轮未建立同一性，保持原图注不改、记录范围差异。",
+      "scope_limitations": "本轮没有确认图16.03物件同一性，也没有将1890—1891判为确定错误。两条English Heritage材料同源。",
+      "failed_leads": [
+        {
+          "url": "https://production.english-heritage.org.uk/siteassets/home/visit/places-to-visit/osborne/school-visits/ks2-3-teachers-resource-pack-osborne.pdf",
+          "result": "production域名打开失败，改官方www域名后可读。"
+        }
+      ]
+    },
+    {
+      "id": "osborne-durbar-authorship",
+      "original_claim": "第16章67、72行记Bhai Ram Singh受邀装饰Osborne，图注署名。",
+      "evidence": [
+        {
+          "url": "https://www.english-heritage.org.uk/visit/places/osborne/things-to-do/state-rooms/",
+          "title": "English Heritage: State Rooms at Osborne",
+          "opened": true,
+          "locator": "Durbar Room标题下252行",
+          "evidence_summary": "遗产管理机构页面明确房间由Lockwood Kipling与master carver Bhai Ram Singh设计，支持协作归属，不将全部工序归为单人。",
+          "direct_quote": "Lockwood Kipling, and master carver Bhai Ram Singh"
+        }
+      ],
+      "conclusion": "与前轮V&A合作证据相互支持，Durbar室设计应保留Kipling与Bhai Ram Singh协作及多工种参与边界。",
+      "scope_limitations": "不核验两人的所有具体工序或设计决定，也未核验图注物件同一性。",
+      "failed_leads": [
+        {
+          "url": "https://www.rct.uk/collection/42053/fire-dogs",
+          "result": "搜索有Bhai Ram Singh及c.1890–93，但直接打开失败，不采用该物件年代作为已证。"
+        }
+      ]
+    }
+  ]
+}

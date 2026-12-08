@@ -1,0 +1,365 @@
+{
+  "chapter": 17,
+  "reviewer": "agent:codex",
+  "source_file": "02-sources/2026-unknown-world-design-history-ch03-ch19/第17章 欧美现代设计.md",
+  "read_lines": [
+    1,
+    827
+  ],
+  "blocks": [
+    {
+      "span": [
+        1,
+        18
+      ],
+      "kind": "body_and_caption",
+      "summary": "电力和内燃机扩展设计任务，德国艺术工业协作与美国效率管理构成不同现代化路径。",
+      "candidates": [],
+      "uncertainty": [
+        "11行缺尾；工业萌芽与生产领先之间是作者论证而非统一发展阶段。"
+      ],
+      "no_candidate_reason": "解释框架或书目保留摘要和边界，不直接生成实体。"
+    },
+    {
+      "span": [
+        19,
+        66
+      ],
+      "kind": "body_and_caption",
+      "summary": "欧洲汽车从蒸汽和马车转为内燃机、前置发动机和专门车身，轮胎、道路标识、指南和旅游市场共同形成系统。",
+      "candidates": [
+        "benz-patent-motorwagen",
+        "panhard-system",
+        "bibendum",
+        "michelin-guide",
+        "bugatti-type-13",
+        "rolls-royce-silver-ghost"
+      ],
+      "uncertainty": [
+        "Daimler生年1834疑误；1924合并需区分协议与正式合并；Bibendum是形象名不是Rossillon别名；57句首缺失；优先权不直接确认。"
+      ]
+    },
+    {
+      "span": [
+        67,
+        105
+      ],
+      "kind": "body_and_caption",
+      "summary": "美国自行车技术、曲面仪表挡板、车身分工、电动车和标准配件并行，Ford Model T及高地公园流水线降低成本又限制劳动自主；Galamb拖拉机和Kettering电启动扩展设计。",
+      "candidates": [
+        "oldsmobile-curved-dash",
+        "columbia-electric-car",
+        "ford-model-t",
+        "moving-assembly-line",
+        "joseph-galamb",
+        "fordson-model-f",
+        "charles-kettering"
+      ],
+      "uncertainty": [
+        "74图注1892与正文1893区分；102Durant卒年1974异常；Pope是姓不译教皇；1910产速和流水线启用应分清时点。"
+      ]
+    },
+    {
+      "span": [
+        106,
+        117
+      ],
+      "kind": "body_and_caption",
+      "summary": "航空从滑翔、模型风洞和动力试飞走向军用，Wright、Lilienthal、Santos-Dumont等路线并存。",
+      "candidates": [
+        "wright-flyer",
+        "otto-lilienthal",
+        "alberto-santos-dumont"
+      ],
+      "uncertainty": [
+        "氦气、Junkers双翼专利和1911坦克连等明显可疑，不能作可靠技术史断言。"
+      ]
+    },
+    {
+      "span": [
+        118,
+        149
+      ],
+      "kind": "body_and_caption",
+      "summary": "Muthesius英国研究、德国学校工坊和Lauweriks网格、Van de Velde魏玛教育、Naumann及Schmidt的工业政治理念促成Werkbund，产品与船舶内饰拓展艺术家角色。",
+      "candidates": [
+        "deutscher-werkbund",
+        "hermann-muthesius",
+        "das-englische-haus",
+        "johannes-lauweriks",
+        "friedrich-naumann",
+        "bruno-paul"
+      ],
+      "uncertainty": [
+        "学校任命及最先等仅来源支持；Imperial Navy不是商业公司。"
+      ]
+    },
+    {
+      "span": [
+        150,
+        183
+      ],
+      "kind": "body_and_caption",
+      "summary": "Behrens在AEG将工厂、产品、标识字体和宣传分工协调；与Bernhard合作涡轮机工厂，水壶组合基本形状材质纹理把多样性纳入系列，目录与海报体现组织原则。",
+      "candidates": [
+        "aeg-behrens-design-program",
+        "aeg-turbine-factory",
+        "aeg-electric-kettle",
+        "behrens-antiqua"
+      ],
+      "uncertainty": [
+        "161—164图文已接读；Antiqua并非粗体的同义词；182离开联盟与战争政治的因果未核。"
+      ]
+    },
+    {
+      "span": [
+        184,
+        197
+      ],
+      "kind": "body_and_caption",
+      "summary": "1914科隆展及类型化争论牵涉企业稳定、出口民族主义与个人创造，Arnold漫画加入能实际坐的工匠椅视角；不只是抽象风格二分。",
+      "candidates": [
+        "werkbund-exhibition-cologne-1914",
+        "werkbund-typification-debate",
+        "bruno-taut-glass-pavilion",
+        "karl-arnold-chair-cartoon"
+      ],
+      "uncertainty": [
+        "图17.10图注为AEG海报书却正文指玻璃馆，错配待视觉核对；Simplicissimus不是同步画派。"
+      ]
+    },
+    {
+      "span": [
+        198,
+        256
+      ],
+      "kind": "body_and_caption",
+      "summary": "Sachs与Das Plakat拓展商业艺术；Bernhard Sachplakat、Erdt、Hohlwein、Die Sechs等呈现物体文字及人物构图；Ehmcke、Clara、Deffke/Hinkefuss和Hadank扩大字样标志包装实践。",
+      "candidates": [
+        "das-plakat",
+        "hans-sachs",
+        "sachplakat",
+        "lucian-bernhard",
+        "priester-match-poster",
+        "hans-rudi-erdt",
+        "ludwig-hohlwein",
+        "die-sechs",
+        "fritz-helmuth-ehmcke",
+        "clara-ehmcke",
+        "wilhelm-deffke",
+        "owh-hadank"
+      ],
+      "uncertainty": [
+        "Priester火柴堆出字形及大理石背景描述待图核；Erdt/Gipkens名字年代串联；Ehmcke生年1868与132的1878冲突；Doepler1919出生不可能教授前辈；1916商标书与707书目1917不同；无证据推断纳粹标志直接来源。"
+      ]
+    },
+    {
+      "span": [
+        257,
+        278
+      ],
+      "kind": "body_and_caption",
+      "summary": "德国铸字厂、Weiss、Schneidler、Simons、Tiemann和Koch及私人印刷连接手写字、字体与书籍；莱比锡展和女性馆揭示职业结构不平等。",
+      "candidates": [
+        "emil-rudolf-weiss",
+        "weiss-fraktur",
+        "anna-simons",
+        "rudolf-koch",
+        "janus-presse",
+        "cranach-presse",
+        "bugra-1914"
+      ],
+      "uncertainty": [
+        "Linotype和Monotype非英美不同名同物；263德文样页与正文混排；Johnston误詹姆斯；press运动不是新闻政策；女性馆中世纪等译文异常。"
+      ]
+    },
+    {
+      "span": [
+        279,
+        316
+      ],
+      "kind": "body_and_caption",
+      "summary": "法国艺术等级改革、Poiret时尚及Martine装饰协作和图册传播、Jourdain功能家具与Maison Cubiste等，呈现现代艺术和实用艺术的多样交互。",
+      "candidates": [
+        "societe-des-artistes-decorateurs",
+        "paul-poiret",
+        "atelier-martine",
+        "paul-iribe",
+        "gazette-du-bon-ton",
+        "francis-jourdain",
+        "maison-cubiste"
+      ],
+      "uncertainty": [
+        "291澳大利亚恐奥地利；295与297句尾缺失，Cochin续文不全；Jourdain首个功能准则为夸大；Bing多译名归一。"
+      ]
+    },
+    {
+      "span": [
+        317,
+        349
+      ],
+      "kind": "body_and_caption",
+      "summary": "Dryad藤家具材料适应与商业改革、Omega以现代绘画装饰和供应商合作，DIA适用性原则，Cunard邮轮豪华历史主义构成英国不同方向。",
+      "candidates": [
+        "harry-peach",
+        "dryad-handicrafts",
+        "omega-workshops",
+        "roger-fry",
+        "vanessa-bell",
+        "design-and-industries-association",
+        "fitness-for-purpose"
+      ],
+      "uncertainty": [
+        "323把1888与一战伤亡串联；344布鲁内尔变船名及Celtic年代错乱；Titanic直接致WhiteStar倒闭需核。"
+      ]
+    },
+    {
+      "span": [
+        350,
+        384
+      ],
+      "kind": "body_and_caption",
+      "summary": "Frank Pick组织广告、海报、地图和标识，赞助Kauffer与Johnston字样协调交通视觉环境；Imprint关注工艺与商业印刷。",
+      "candidates": [
+        "frank-pick",
+        "edward-johnston",
+        "johnston-railway-type",
+        "london-underground-roundel",
+        "emcknight-kauffer",
+        "the-imprint"
+      ],
+      "uncertainty": [
+        "LNER1909机构时序待核；James/詹姆斯同Johnston错译；372接379；Caslon铝制等术语不采。"
+      ]
+    },
+    {
+      "span": [
+        385,
+        421
+      ],
+      "kind": "body_and_caption",
+      "summary": "Montessori将儿童尺度家具、教具物化抽象和空间自主活动结合；意大利交通工业、Olivetti M1及Dante海报赋机械文化身份和员工环境。",
+      "candidates": [
+        "maria-montessori",
+        "montessori-prepared-environment",
+        "camillo-olivetti",
+        "olivetti-m1"
+      ],
+      "uncertainty": [
+        "397与408缺尾；Montessori第一优先权不直接用；MI误M1；printing与typing须区分。"
+      ]
+    },
+    {
+      "span": [
+        422,
+        438
+      ],
+      "kind": "body_and_caption",
+      "summary": "Ricordi海报经Dudovich和Mauzan服务时装电影，Bertieri主张可读的历史字体复兴，Nebiolo Inkunabula等体现国民传统与用途。",
+      "candidates": [
+        "achille-mauzan",
+        "raffaello-bertieri",
+        "nebiolo",
+        "inkunabula-type"
+      ],
+      "uncertainty": [
+        "431末句缺失；Ruano源流原文自标资料未证实。"
+      ]
+    },
+    {
+      "span": [
+        439,
+        464
+      ],
+      "kind": "body_and_caption",
+      "summary": "北欧银器及电器、荷兰工艺协会与Philips、俄国Putilov工程显示工艺与机械设计分离及国家条件差异。",
+      "candidates": [
+        "johan-rohde",
+        "acorn-flatware",
+        "philips",
+        "putilov-company"
+      ],
+      "uncertainty": [
+        "Acorn银制餐具误作橡木；Ericsson见第2章引用恐错；人数统计仅来源述。"
+      ]
+    },
+    {
+      "span": [
+        465,
+        514
+      ],
+      "kind": "body_and_caption",
+      "summary": "Taylor时间研究、Frank和Lillian Gilbreth动作研究、时钟打卡和Hollerith制表扩展效率控制，办公室可视监督、Frederick厨房与Piggly Wiggly自助零售、NCR及Automat关联流程、物品与劳动分工。",
+      "candidates": [
+        "scientific-management",
+        "frederick-winslow-taylor",
+        "frank-gilbreth",
+        "lillian-gilbreth",
+        "herman-hollerith",
+        "christine-frederick",
+        "household-engineering",
+        "piggly-wiggly",
+        "national-cash-register",
+        "horn-and-hardart-automat"
+      ],
+      "uncertainty": [
+        "Taylor1865生年异常；485IBM1915及1924命名层次混；513Quisisana1990显误；首次自动售货机需界定；不作为当代管理效果的实证。"
+      ]
+    },
+    {
+      "span": [
+        515,
+        540
+      ],
+      "kind": "body_and_caption",
+      "summary": "美国工业外观与设计教育不足为作者评价，黑人就业障碍与Dana博物馆倡工业艺术反映制度问题；Scott广告心理学、品牌人物和包装支持全国市场及自助零售。",
+      "candidates": [
+        "john-cotton-dana",
+        "modern-german-applied-arts-1912",
+        "walter-dill-scott",
+        "the-theory-of-advertising",
+        "morton-salt-girl"
+      ],
+      "uncertainty": [
+        "Scott广告心理学正文1910与书目1908不同；包装第一公司说法过宽；Morton盐船与效果解释疑错译。"
+      ]
+    },
+    {
+      "span": [
+        541,
+        632
+      ],
+      "kind": "body_and_caption",
+      "summary": "Gibson和Leyendecker插画塑造消费角色，ATF与两代Benton将机械刻字、标准字号和字体家族组织为生产；Colwell女性字样及异域化拉丁字体涉及劳动贡献与刻板印象，AIGA1914建立专业组织。",
+      "candidates": [
+        "gibson-girl",
+        "arrow-collar-man",
+        "american-type-founders",
+        "morris-fuller-benton",
+        "franklin-gothic",
+        "elizabeth-colwell",
+        "aiga"
+      ],
+      "uncertainty": [
+        "5491892公司收购促1885专利因果倒置；样页590有2015污染；622中文字体实际应辨Chinaman拉丁装饰而非汉字；样页不抽取无关事件。"
+      ]
+    },
+    {
+      "span": [
+        633,
+        827
+      ],
+      "kind": "bibliography",
+      "summary": "分领域研究综述及书目支持后续溯源；651未完引文不臆补。",
+      "candidates": [],
+      "uncertainty": [
+        "未读原著不提升独立来源数。"
+      ],
+      "no_candidate_reason": "解释框架或书目保留摘要和边界，不直接生成实体。"
+    }
+  ],
+  "image_review": {
+    "method": "全部正文图注及样页OCR已读，待独立视觉核对。"
+  },
+  "acceptance_boundary": "827行全文读取，截断249—255补读；未外核未正式写回。"
+}

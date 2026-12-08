@@ -28,6 +28,10 @@ TYPE_COLORS = {
     "term": "#10B981",
     "procedure": "#EC4899",
     "event": "#EF4444",
+    "family": "#A855F7",
+    "polity": "#D97706",
+    "architecture": "#64748B",
+    "archive": "#14B8A6",
 }
 TYPE_ZH = {
     "person": "人物",
@@ -38,6 +42,10 @@ TYPE_ZH = {
     "term": "术语",
     "procedure": "程序",
     "event": "事件",
+    "family": "家族",
+    "polity": "政体",
+    "architecture": "建筑",
+    "archive": "档案",
 }
 
 

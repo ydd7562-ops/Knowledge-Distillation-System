@@ -1,0 +1,16 @@
+{
+  "input_bytes": {
+    "batch-quality-003-input.json": 1364,
+    "batch-quality-003-current-card-proof.json": 941,
+    "batch-quality-003-diamond-description.json": 338
+  },
+  "combined_semantic_bytes": 2643,
+  "actual_total_semantic_input_le_3kb": true,
+  "decision_count": 10,
+  "verdicts": {
+    "no_delta": 1,
+    "deferred": 9
+  },
+  "terminal_candidate": "DH20261204-Q-C05-B05",
+  "terminal_scope": "仅证明finding要求的未提升优先权；不声称已核实纸或印本的全球最早年代。"
+}

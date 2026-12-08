@@ -1,0 +1,39 @@
+{
+  "batch_id": "pocket-park-reference-followup-20261203",
+  "status": "completed",
+  "current_stage": "verify_apply",
+  "updated_at": "2026-12-03T11:36:29+00:00",
+  "events": [
+    {
+      "at": "2026-12-03T11:36:29+00:00",
+      "event": "stage_started",
+      "stage": "verify_apply"
+    },
+    {
+      "at": "2026-12-03T11:36:29+00:00",
+      "event": "item_processed",
+      "item_id": "EV-WU-REF-CHRONOLOGY"
+    },
+    {
+      "at": "2026-12-03T11:36:29+00:00",
+      "event": "item_processed",
+      "item_id": "EV-WU-REF-DEFINITION"
+    },
+    {
+      "at": "2026-12-03T11:36:29+00:00",
+      "event": "checkpoint",
+      "name": "apply_committed"
+    },
+    {
+      "at": "2026-12-03T11:36:29+00:00",
+      "event": "stage_completed",
+      "stage": "verify_apply"
+    }
+  ],
+  "processed_items": [
+    "EV-WU-REF-CHRONOLOGY",
+    "EV-WU-REF-DEFINITION"
+  ],
+  "failed_items": [],
+  "input_fingerprint": "sha256:e5e1091c64912d5007d04c5f1b28dece27e4fcf8c87309e7f314f9555ef0da18"
+}

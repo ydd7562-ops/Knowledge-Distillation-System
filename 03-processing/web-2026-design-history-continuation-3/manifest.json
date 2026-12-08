@@ -1,0 +1,267 @@
+{
+  "processing_profile": "compact-v4",
+  "doc_id": "web-2026-design-history-continuation-3",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "source_assets": [
+    {
+      "path": "02-sources/web-2026-design-history-continuation-3/terracotta-army.md",
+      "sha256": "sha256:972809eb12f11f68ccdcb7eff916f3a0e9a1faca0a9bcad0fa68145073c49e09",
+      "raw_sha256": "sha256:f38d950ae17622555cc9ae61ca3ba1646857a6c4eb640bc8cd8ad64ef5646fc0",
+      "role": "agent_evidence_digest",
+      "language": "zh-Hans"
+    },
+    {
+      "path": "02-sources/web-2026-design-history-continuation-3/woodblock-printing.md",
+      "sha256": "sha256:d0af0b3f7103848d654c12eb36500c7f1a1e7eec209c088c411463ad9ffee58f",
+      "raw_sha256": "sha256:677bc4e09effc8a06ffee920297ffd807efb5014c9dc08d672ccd204cba87be7",
+      "role": "agent_evidence_digest",
+      "language": "zh-Hans"
+    },
+    {
+      "path": "02-sources/web-2026-design-history-continuation-3/disegno.md",
+      "sha256": "sha256:be2f7a92174d66be33d05d14a995e036f2964add0cee8326be8b734712a4402f",
+      "raw_sha256": "sha256:912593778da118de51d19d540dbfb57b26037280b712093b8d6094915e921163",
+      "role": "agent_evidence_digest",
+      "language": "zh-Hans"
+    },
+    {
+      "path": "02-sources/web-2026-design-history-continuation-3/carolingian-minuscule.md",
+      "sha256": "sha256:c64ea2ce7699aca224ea1719eabf3ac1ea7c13da46ca4ccb522976d5e848181c",
+      "raw_sha256": "sha256:1241a00ecce05713b6695e3b9dd8c58c7ba8013d0b5233363e80f16f1b26f207",
+      "role": "agent_evidence_digest",
+      "language": "zh-Hans"
+    },
+    {
+      "path": "02-sources/web-2026-design-history-continuation-3/klismos.md",
+      "sha256": "sha256:e27e37b6d1d6ce85b366edfbb739f892dc11e5282f7637784ee94f66c1a622e7",
+      "raw_sha256": "sha256:fe35618e8301ba9583ca58eeb8ac53916cc0dcf9cb38c73e7eaf35c81df9b59d",
+      "role": "agent_evidence_digest",
+      "language": "zh-Hans"
+    },
+    {
+      "path": "02-sources/web-2026-design-history-continuation-3/birchbark-canoe.md",
+      "sha256": "sha256:bcb56ffd1c75a6b9a8e64648624056c20bb751708b5e069a336a007c93a918f8",
+      "raw_sha256": "sha256:ef322392dc91ff1a46002d483bcf73e9d02523e21a71d8e9e97ea4d1b2a81739",
+      "role": "agent_evidence_digest",
+      "language": "zh-Hans"
+    },
+    {
+      "path": "02-sources/web-2026-design-history-continuation-3/windsor-chair.md",
+      "sha256": "sha256:d7bf41778f330717ae353bfd683bff3b0bbc8e21dc4afaa3b99c8786c5305200",
+      "raw_sha256": "sha256:1876755aa0fa8f018317c4d51631f74fd5a79b90ebf51febac52858042c5e831",
+      "role": "agent_evidence_digest",
+      "language": "zh-Hans"
+    },
+    {
+      "path": "02-sources/web-2026-design-history-continuation-3/coolgardie-safe.md",
+      "sha256": "sha256:77146111eeeeef868ed7fb91a8c49bd6524671edf51d7a466bd5771a54d7da33",
+      "raw_sha256": "sha256:6cfb6f3a78075bb41fe5708df71eab5864a8eb78d7c08613d0ade8365d2c1574",
+      "role": "agent_evidence_digest",
+      "language": "zh-Hans"
+    },
+    {
+      "path": "02-sources/web-2026-design-history-continuation-3/bertha-goudy.md",
+      "sha256": "sha256:583b59aa62249c0b16542094f461c928f32af56299f50c7955aea3bc4fb0c3c9",
+      "raw_sha256": "sha256:bea5a35329f756bf4852b3110f48c741e0ac9a564f8a3f2522ddf4b77aba591d",
+      "role": "agent_evidence_digest",
+      "language": "zh-Hans"
+    },
+    {
+      "path": "02-sources/web-2026-design-history-continuation-3/candace-wheeler.md",
+      "sha256": "sha256:2a26e806475c7831d6caf63b217496a0b3ddacf16f4f6b39a5b5c7a9db9cd813",
+      "raw_sha256": "sha256:67c3dfe24d795f320c858a02cf6404db231940a68c8ee4f82aeebebf6dd184bd",
+      "role": "agent_evidence_digest",
+      "language": "zh-Hans"
+    },
+    {
+      "path": "02-sources/web-2026-design-history-continuation-3/lillian-gilbreth.md",
+      "sha256": "sha256:f2cd145dc1a8d4c8a13fc83be413eea1860acb673c6a9b475e627e49daa49df4",
+      "raw_sha256": "sha256:b2734a04a2456d864a053c8e087d5fab92c878c985b7d447814092a17419aaec",
+      "role": "agent_evidence_digest",
+      "language": "zh-Hans"
+    },
+    {
+      "path": "02-sources/web-2026-design-history-continuation-3/josiah-wedgwood.md",
+      "sha256": "sha256:c5056a96e122edd22de7c1125421adb3d6ad78f7e4c3e512de5e87592eb1c5c0",
+      "raw_sha256": "sha256:1f2b6da5972af8b6392bb7a4e6117eeb63378dcb93e816ff26f36bcfb7f12c9b",
+      "role": "agent_evidence_digest",
+      "language": "zh-Hans"
+    },
+    {
+      "path": "02-sources/web-2026-design-history-continuation-3/grammar-of-ornament.md",
+      "sha256": "sha256:cd465dfb1d7587fa4422d74733675ec49216443efe4d1d63fc0fdae5f31bea31",
+      "raw_sha256": "sha256:4642b6ce20b1f4e21b8a9eaaa731058d703e5b262b3f95e828035ae5e47a7a79",
+      "role": "agent_evidence_digest",
+      "language": "zh-Hans"
+    },
+    {
+      "path": "02-sources/web-2026-design-history-continuation-3/kelmscott-press.md",
+      "sha256": "sha256:f1d6edb7325ae7cd8b1fa27b2abd466d1c3eeed7899554443ee1aac18d75b7c4",
+      "raw_sha256": "sha256:ed720e629103f95e02e903e3cdb0d69e790c0e33f974591d8b3b65b9a5b35b5a",
+      "role": "agent_evidence_digest",
+      "language": "zh-Hans"
+    },
+    {
+      "path": "02-sources/web-2026-design-history-continuation-3/john-baskerville.md",
+      "sha256": "sha256:714147d52843b4fda00133c6be47ac8336cf120d51773133df1f218cd5bc6c74",
+      "raw_sha256": "sha256:a277fedc180f1ff3ec28b2ee04f0e91a52dc31b798f7313069f98242f9c4838d",
+      "role": "agent_evidence_digest",
+      "language": "zh-Hans"
+    },
+    {
+      "path": "02-sources/web-2026-design-history-continuation-3/william-playfair.md",
+      "sha256": "sha256:b4f42b15c7003c29f780e5029812c7d25bc545d90faa663c4edaf87a2fda7788",
+      "raw_sha256": "sha256:deb6f4aba008efcafd584fcb392a6637b7fdd71c3d6c510b581d8d762695e720",
+      "role": "agent_evidence_digest",
+      "language": "zh-Hans"
+    },
+    {
+      "path": "02-sources/web-2026-design-history-continuation-3/william-morris.md",
+      "sha256": "sha256:6a26e28af25c476060b28f537d9e6f1696771bfbd41f2d42ca8e1546e672d0dc",
+      "raw_sha256": "sha256:d12344475e3305bd714be37d1b338153165f31b2dab0979dabce05b3184f8827",
+      "role": "agent_evidence_digest",
+      "language": "zh-Hans"
+    },
+    {
+      "path": "02-sources/web-2026-design-history-continuation-3/bruce-rogers.md",
+      "sha256": "sha256:af72db20cb1453b3d922e5d589df4cd957b7671364d4ba11be68e6823c0a0f98",
+      "raw_sha256": "sha256:50e07ad530a283b2cfe3adb0d39c6c8474e1b7adc0099b22ed8ce5ed2ff9115a",
+      "role": "agent_evidence_digest",
+      "language": "zh-Hans"
+    },
+    {
+      "path": "02-sources/web-2026-design-history-continuation-3/panchanan-karmakar.md",
+      "sha256": "sha256:7e11e0915191aabf17207c7b4b61f6932cb894cbc85e06d81168097c93b7592c",
+      "raw_sha256": "sha256:efab624de7af9c8382691c5d0fd7ed9f95ab3de982abaf45fb5c4abfdc2748bc",
+      "role": "agent_evidence_digest",
+      "language": "zh-Hans"
+    },
+    {
+      "path": "02-sources/web-2026-design-history-continuation-3/craft-guild.md",
+      "sha256": "sha256:3001aa3720fefb2d74e91ecdbf2025e92f1fe707f818cad27192d88505e22f15",
+      "raw_sha256": "sha256:3c445e182879731ddccefa00e1c507b5c95345010f2daa2686f235f18975a917",
+      "role": "agent_evidence_digest",
+      "language": "zh-Hans"
+    },
+    {
+      "path": "02-sources/web-2026-design-history-continuation-3/art-nouveau.md",
+      "sha256": "sha256:0bcfb9f24f2ab76871dd71f69323ccd478ef8316ae911708edebc237237a55e8",
+      "raw_sha256": "sha256:27df8f97367249bef5edb4e401cf462bf4f812baa05dd6ffc853e7d5365b2b81",
+      "role": "agent_evidence_digest",
+      "language": "zh-Hans"
+    },
+    {
+      "path": "02-sources/web-2026-design-history-continuation-3/arts-and-crafts-movement.md",
+      "sha256": "sha256:c717d8457e7c6fc552dcf976dbfaa88bf4ea8a34dd01ca955add75d642c26bb7",
+      "raw_sha256": "sha256:34b636f00bb2190fd781eca59ef38046d6622aa5b91a337034dcb305b5886a71",
+      "role": "agent_evidence_digest",
+      "language": "zh-Hans"
+    },
+    {
+      "path": "02-sources/web-2026-design-history-continuation-3/great-exhibition-1851.md",
+      "sha256": "sha256:b707d1c8c2cabc6b1cddf127e5555fbd445fefe22a7f2567008f8fe7a7763ec4",
+      "raw_sha256": "sha256:130d1cf6daa186797b7ff06d7a36bf4b72a8ff68f1e1bc2a59893c73761405d1",
+      "role": "agent_evidence_digest",
+      "language": "zh-Hans"
+    },
+    {
+      "path": "02-sources/web-2026-design-history-continuation-3/deutscher-werkbund.md",
+      "sha256": "sha256:1931095f6022ce68a914f91bce36c686a638038050beeb0405dec3ab39346a61",
+      "raw_sha256": "sha256:d95a646c9bc1e0ec9d0b672d1c8130433e9db467379392fcd8982653de7f5791",
+      "role": "agent_evidence_digest",
+      "language": "zh-Hans"
+    },
+    {
+      "path": "02-sources/web-2026-design-history-continuation-3/aeg-electric-kettle.md",
+      "sha256": "sha256:5aaf599fd6e91c4066e6f668200a9df8120c40b9755d6da11922abde96722035",
+      "raw_sha256": "sha256:73bceee9baeafe3d55f2b0bc80a9c571d53b15d7d6b9c3681139049cb867b20e",
+      "role": "agent_evidence_digest",
+      "language": "zh-Hans"
+    },
+    {
+      "path": "02-sources/web-2026-design-history-continuation-3/i-want-you-for-us-army.md",
+      "sha256": "sha256:239e3aba48d15ee02d5d78df3a732cdd80ec1d98e730dcd4b9f4dc4c6ca2778e",
+      "raw_sha256": "sha256:d1c3d7627d801c4e3b85425215c39a28b7ce8fe68ac957e43c0b8f1130d134b5",
+      "role": "agent_evidence_digest",
+      "language": "zh-Hans"
+    },
+    {
+      "path": "02-sources/web-2026-design-history-continuation-3/zang-tumb-tumb.md",
+      "sha256": "sha256:032e8309f4567cf911387bd2eb842bfa19a75c26f15a1aa93910ffa4e33854cb",
+      "raw_sha256": "sha256:7ad6d8822a48330b4a375e83721689aff6729e358497626135a79e30cb1fe697",
+      "role": "agent_evidence_digest",
+      "language": "zh-Hans"
+    },
+    {
+      "path": "02-sources/web-2026-design-history-continuation-3/dianshizhai-pictorial.md",
+      "sha256": "sha256:8e978aed245b22b688373fdc59ba692003f733245de5dec04d6dc2ec90f35746",
+      "raw_sha256": "sha256:1d3d1d9c9a59a53b88c1ef682f3bd1f91e383b958d3d7b1f78d36ba1adf3eb74",
+      "role": "agent_evidence_digest",
+      "language": "zh-Hans"
+    }
+  ],
+  "input_fingerprint": "sha256:897c0da68de00790d81e8f49868e5ae8be2fce18a37773253db99dc480f65917",
+  "processing_scope": {
+    "mode": "full_asset",
+    "assets": [
+      "02-sources/web-2026-design-history-continuation-3/terracotta-army.md",
+      "02-sources/web-2026-design-history-continuation-3/woodblock-printing.md",
+      "02-sources/web-2026-design-history-continuation-3/disegno.md",
+      "02-sources/web-2026-design-history-continuation-3/carolingian-minuscule.md",
+      "02-sources/web-2026-design-history-continuation-3/klismos.md",
+      "02-sources/web-2026-design-history-continuation-3/birchbark-canoe.md",
+      "02-sources/web-2026-design-history-continuation-3/windsor-chair.md",
+      "02-sources/web-2026-design-history-continuation-3/coolgardie-safe.md",
+      "02-sources/web-2026-design-history-continuation-3/bertha-goudy.md",
+      "02-sources/web-2026-design-history-continuation-3/candace-wheeler.md",
+      "02-sources/web-2026-design-history-continuation-3/lillian-gilbreth.md",
+      "02-sources/web-2026-design-history-continuation-3/josiah-wedgwood.md",
+      "02-sources/web-2026-design-history-continuation-3/grammar-of-ornament.md",
+      "02-sources/web-2026-design-history-continuation-3/kelmscott-press.md",
+      "02-sources/web-2026-design-history-continuation-3/john-baskerville.md",
+      "02-sources/web-2026-design-history-continuation-3/william-playfair.md",
+      "02-sources/web-2026-design-history-continuation-3/william-morris.md",
+      "02-sources/web-2026-design-history-continuation-3/bruce-rogers.md",
+      "02-sources/web-2026-design-history-continuation-3/panchanan-karmakar.md",
+      "02-sources/web-2026-design-history-continuation-3/craft-guild.md",
+      "02-sources/web-2026-design-history-continuation-3/art-nouveau.md",
+      "02-sources/web-2026-design-history-continuation-3/arts-and-crafts-movement.md",
+      "02-sources/web-2026-design-history-continuation-3/great-exhibition-1851.md",
+      "02-sources/web-2026-design-history-continuation-3/deutscher-werkbund.md",
+      "02-sources/web-2026-design-history-continuation-3/aeg-electric-kettle.md",
+      "02-sources/web-2026-design-history-continuation-3/i-want-you-for-us-army.md",
+      "02-sources/web-2026-design-history-continuation-3/zang-tumb-tumb.md",
+      "02-sources/web-2026-design-history-continuation-3/dianshizhai-pictorial.md"
+    ]
+  },
+  "coverage": {
+    "source_blocks_total": 28,
+    "source_blocks_reviewed": 28,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 28,
+    "scope_assets_reviewed": 28,
+    "scope_lines_total": 932,
+    "scope_lines_reviewed": 932
+  },
+  "candidate_counts": {
+    "approved": 28
+  },
+  "status": "completed",
+  "semantic_acceptance": {
+    "reread_status": "accepted_with_findings",
+    "reviewer_kind": "agent",
+    "reviewer_id": "agent:codex",
+    "reviewed_at": "2026-12-05T19:50:22.990311+08:00",
+    "source_version": "sha256:897c0da68de00790d81e8f49868e5ae8be2fce18a37773253db99dc480f65917",
+    "omission_count": 0,
+    "acceptance_boundary": "根Agent审阅7份报告的证据、结论及限制，28卡明确逐对象批准；仅本地摘要全文覆盖，不是全部原网站、原著或图像再次阅读。"
+  },
+  "work_package": "06-runtime/automation/2026-12-04-design-history-md-intake",
+  "output_hashes": {
+    "source-map.jsonl": "sha256:e4ce04ac4a00ef2ba23d12fe45933d2bebed638031de6b752c9c3805cdd981c4",
+    "semantic-units.jsonl": "sha256:7f28c8192e5c54f009d60055ef04cb6dfb576fc542b55b4e079a3be99fd7c5a5",
+    "candidate-ledger.jsonl": "sha256:8b5d95217ad0d01a4a44a5d4c3581841065c61f4055b0165a1dd75ed9e001e6d",
+    "summary.md": "sha256:81dec1bcf27276cd0347d067993a5063769664678cd2b1911a21f0b3d84475fe"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "status": "applied",
+  "date": "2026-12-05",
+  "precheck": "all four target hashes matched before writes",
+  "corrected_cards": 4,
+  "results": [
+    {
+      "target": "04-knowledge/units/procedures/gutenberg-printing-system.md",
+      "sha256": "sha256:6d865086029dd689bb952626ef705dc4aeb05cdcfe9699a6fb2d65931d77463d"
+    },
+    {
+      "target": "04-knowledge/units/works/birchbark-canoe.md",
+      "sha256": "sha256:d4ac80597023b1716813ea782a16ff9a515bf126fff4b6d922a0dc26ec7c8368"
+    },
+    {
+      "target": "04-knowledge/units/works/windsor-chair.md",
+      "sha256": "sha256:36ecf1fb3f216258a33f29de2e4a192816bc54aadfa829f5e24ee91ba489cb5b"
+    },
+    {
+      "target": "04-knowledge/units/persons/josiah-wedgwood.md",
+      "sha256": "sha256:e4b2810dc4a3c8863fdf564d48244d458e47753cb4a5d5b1aeac2f6e940aa20b"
+    }
+  ],
+  "verification_metadata_change": false
+}

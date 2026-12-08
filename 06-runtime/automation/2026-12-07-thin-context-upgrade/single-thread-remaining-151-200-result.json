@@ -1,0 +1,11 @@
+{
+  "records": 50,
+  "counts": {
+    "deferred": 50
+  },
+  "blocked": 50,
+  "new_cards": 0,
+  "remaining_adjudications": 161,
+  "remaining_deferred_counter": 361,
+  "full_closure_runs": 0
+}

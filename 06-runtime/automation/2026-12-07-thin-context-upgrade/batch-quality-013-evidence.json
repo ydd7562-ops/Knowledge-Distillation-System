@@ -1,0 +1,15 @@
+{
+  "candidate_id": "DH20261204-Q-C07-B06",
+  "md_sha256": "f4d5cbbbd37b7916716b05f2bdc2e16585e944421b52d7d616aebaa178776d02",
+  "md_line": 310,
+  "pdf": "F:/1A文献资料库/世界设计史/世界设计史I_章节切分/第7章文化的交汇.pdf",
+  "pdf_sha256": "d3bbfd32254f1241bf925fd4c476a5fb94559312c00fbe71d83fa32f889daa10",
+  "pdf_page": 16,
+  "printed_page": "174",
+  "figure": "7.12",
+  "visible_heading": "In CONGRESS, July 4, 1776. A DECLARATION By the REPRESENTATIVES of the UNITED STATES OF AMERICA, In GENERAL CONGRESS Assembled.",
+  "visual_asset": "batch-quality-013-declaration-heading-crop.png",
+  "resolution": "所指对象为历史宣言单张；MD310段United Nations等串不能引用为宣言原文，整体污染OCR维持排除。现有Dunlap卡L51已明确污染OCR不可引作原文。",
+  "read_boundary": "仅视觉核对标题/日期/对象图版与污染标记邻域；未校读整幅细字，也未证明该串对应的每个正文单词。",
+  "boundary": "不重建宣言全文，不以局部标题证明正文完整或所有印次日期。"
+}

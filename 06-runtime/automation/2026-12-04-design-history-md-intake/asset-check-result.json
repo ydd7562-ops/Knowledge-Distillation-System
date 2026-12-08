@@ -1,0 +1,1632 @@
+{
+  "checked_at": "2026-12-04T18:42:56.260274+08:00",
+  "md_count": 17,
+  "image_count": 323,
+  "md_bytes": 1673051,
+  "image_bytes": 33143626,
+  "source_asset_count": 340,
+  "source_assets_matching": 340,
+  "raw_byte_copy_verified": true,
+  "image_reference_count": 323,
+  "missing_image_references": [],
+  "references": [
+    {
+      "markdown": "第3章 古典时期和早期拜占庭.md",
+      "target": "images/第3章 古典时期和早期拜占庭/32cd2762c787c9fae552db6b87c6eaf738a9f52debe3b09b680f32c30ee28900.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第3章 古典时期和早期拜占庭.md",
+      "target": "images/第3章 古典时期和早期拜占庭/32879f69903f2069e9e77ccd80f452efe362fb022d1a308c778af33333b325e1.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第3章 古典时期和早期拜占庭.md",
+      "target": "images/第3章 古典时期和早期拜占庭/fa4afa7a724a94f63ade057ce9f7b6b0008b1fb942925b7711728ff9f2a85d36.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第3章 古典时期和早期拜占庭.md",
+      "target": "images/第3章 古典时期和早期拜占庭/7d284365ba8a088afee9bda9848c0d21f996a71f69fc3c49991b0e17862044d9.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第3章 古典时期和早期拜占庭.md",
+      "target": "images/第3章 古典时期和早期拜占庭/39f11f88af88b501c0790b90b38299678fd66dfe871c0106ee0bc8811a29ee44.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第3章 古典时期和早期拜占庭.md",
+      "target": "images/第3章 古典时期和早期拜占庭/4e18de8022d193c38f0351cbd61a2aec91031c25f25c3be0dc1257097d9f7519.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第3章 古典时期和早期拜占庭.md",
+      "target": "images/第3章 古典时期和早期拜占庭/b780373894fab52c70cc6ceb4ec241e16ee15e85760ce9fdab3e5fa19fb9d56b.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第4章 中世纪欧洲和伊斯兰世界.md",
+      "target": "images/第4章 中世纪欧洲和伊斯兰世界/b6ee3523178b8dd63f831087e9387efa7a5bf5cadfd680b530eda38f8bbe23f6.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第4章 中世纪欧洲和伊斯兰世界.md",
+      "target": "images/第4章 中世纪欧洲和伊斯兰世界/2aa4fb831f9007c130f9281525b0228493f42186f70add16762979fb8abba96a.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第4章 中世纪欧洲和伊斯兰世界.md",
+      "target": "images/第4章 中世纪欧洲和伊斯兰世界/6b1e881575485ef034b25915bce1bf0fe943f522447dd3ee83e4ac8abd1e94fe.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第4章 中世纪欧洲和伊斯兰世界.md",
+      "target": "images/第4章 中世纪欧洲和伊斯兰世界/b9700bb08f95b6c8777e984a3037f2fcc48a67516d4a96c34247a98846107914.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第4章 中世纪欧洲和伊斯兰世界.md",
+      "target": "images/第4章 中世纪欧洲和伊斯兰世界/25185705adcc21c99555489ada4cc29d20c3b5e8555ae2f0d878eef307d33c8c.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第4章 中世纪欧洲和伊斯兰世界.md",
+      "target": "images/第4章 中世纪欧洲和伊斯兰世界/4398d6a000df317839f5a3c3a97c66feba28ff79b15ef53e54bb63b1a2cb2b1d.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第4章 中世纪欧洲和伊斯兰世界.md",
+      "target": "images/第4章 中世纪欧洲和伊斯兰世界/4106ce1061dc02112f07068df182eed464be1d88926e5465da2a3fc132c2f62c.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第4章 中世纪欧洲和伊斯兰世界.md",
+      "target": "images/第4章 中世纪欧洲和伊斯兰世界/91a3b7edf49eb08e67a4e49f37011ca638787a244d6357994e71ce93d91fc6f0.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第4章 中世纪欧洲和伊斯兰世界.md",
+      "target": "images/第4章 中世纪欧洲和伊斯兰世界/765c505addb272398a6cccdd3b2070d0c8a2ff3e519bfce466a12a38a82c313e.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第5章亚洲、非洲和美洲.md",
+      "target": "images/第5章亚洲、非洲和美洲/72187fff33a644a49674733bd1ab0ffd03196a106fbf5e27024aa09a700ed1c2.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第5章亚洲、非洲和美洲.md",
+      "target": "images/第5章亚洲、非洲和美洲/3461e32c37bd2f361eaf70d07e593e2c191a664ab1e52ed6c3d8b30ada88d680.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第5章亚洲、非洲和美洲.md",
+      "target": "images/第5章亚洲、非洲和美洲/4c8e32737d18e6bfe12dda23a813a0cd2fc4cccfb5749bb6f2691cf48d973d89.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第5章亚洲、非洲和美洲.md",
+      "target": "images/第5章亚洲、非洲和美洲/4b9e48f7bc55b36ccda25abc90ceb586bc8272451fb2876e56e6adbe971512b2.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第5章亚洲、非洲和美洲.md",
+      "target": "images/第5章亚洲、非洲和美洲/dcd59f91b34eac9b10e0cc2a06b980add57904ee393b33cf40bee0e8ae8a1db6.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第5章亚洲、非洲和美洲.md",
+      "target": "images/第5章亚洲、非洲和美洲/aedaa882516081bf0200b4385ee10521391e18de04aec7bf71e7bd8ac2bb4f53.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第5章亚洲、非洲和美洲.md",
+      "target": "images/第5章亚洲、非洲和美洲/0c1c3a88bfc258ced8ab1f1ef39372a49a8e970a630c3c38acbf6ad12f13156a.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第5章亚洲、非洲和美洲.md",
+      "target": "images/第5章亚洲、非洲和美洲/ff5cc477f0edd77e0004d741355288bb7b2b64231150ff35152924144fb71e92.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第5章亚洲、非洲和美洲.md",
+      "target": "images/第5章亚洲、非洲和美洲/3de5f45627009f8bc877fc89436e3e8a64db06800af8f1ab05df4e2aaad09d6d.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第5章亚洲、非洲和美洲.md",
+      "target": "images/第5章亚洲、非洲和美洲/501a620fe2ce031c4aeccc3e706a7dfb7c365673aa553411175c061e748d0bc4.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第5章亚洲、非洲和美洲.md",
+      "target": "images/第5章亚洲、非洲和美洲/5d36800c9fd04b449b2628aec8cb5fba99fc6e00169cf8d98a3f7e1713e28835.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第6章 欧洲文艺复兴与奥斯曼帝国.md",
+      "target": "images/第6章 欧洲文艺复兴与奥斯曼帝国/ab836204eb89684a59f2044a04ad4648eb66ce5ed989947d2208321211e9adc7.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第6章 欧洲文艺复兴与奥斯曼帝国.md",
+      "target": "images/第6章 欧洲文艺复兴与奥斯曼帝国/66e21d5c27b325ba7b5f9861f6dcfc43a136c3585cb7f3a75402b2c82207b9b5.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第6章 欧洲文艺复兴与奥斯曼帝国.md",
+      "target": "images/第6章 欧洲文艺复兴与奥斯曼帝国/87ba7c41cab1175030abbaa0da660d505dea693c47b0b18141d2c758fe5ce27c.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第6章 欧洲文艺复兴与奥斯曼帝国.md",
+      "target": "images/第6章 欧洲文艺复兴与奥斯曼帝国/fbb4ce77e090fb3ab462f15221faa5529358eeac7a69bc29bc7467238109e4cb.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第6章 欧洲文艺复兴与奥斯曼帝国.md",
+      "target": "images/第6章 欧洲文艺复兴与奥斯曼帝国/13d69f1c4b96827f5a7b66e95b68592871748bece53b46595cf771bd339cf815.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第6章 欧洲文艺复兴与奥斯曼帝国.md",
+      "target": "images/第6章 欧洲文艺复兴与奥斯曼帝国/5233663c7a4f9b9116f86b3b81b80ec05d59c32bf2ac58d06c7948298d319e20.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第6章 欧洲文艺复兴与奥斯曼帝国.md",
+      "target": "images/第6章 欧洲文艺复兴与奥斯曼帝国/665310809d5221b60cf49a575dd235e9bcfac76f4850acbb7fb8c3392c0791a8.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第6章 欧洲文艺复兴与奥斯曼帝国.md",
+      "target": "images/第6章 欧洲文艺复兴与奥斯曼帝国/aedbe13cf16bdd9895efca4b17a77e4c79686b65d5c7ca40cd40dee2f515c1fc.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第6章 欧洲文艺复兴与奥斯曼帝国.md",
+      "target": "images/第6章 欧洲文艺复兴与奥斯曼帝国/e7354d2cfff3d026d58a7faecc2326aa1c2e497c9b6a94f5281c7b4fd4d62845.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第6章 欧洲文艺复兴与奥斯曼帝国.md",
+      "target": "images/第6章 欧洲文艺复兴与奥斯曼帝国/b7e6105a86bb887977eaa94e0bc45198500c530e0412e553bc3378efe5ed1769.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第6章 欧洲文艺复兴与奥斯曼帝国.md",
+      "target": "images/第6章 欧洲文艺复兴与奥斯曼帝国/3193ccb88b0a4fdf53b08b5d02c3b17a89bca46269b8c2f992449af071bb35f5.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第6章 欧洲文艺复兴与奥斯曼帝国.md",
+      "target": "images/第6章 欧洲文艺复兴与奥斯曼帝国/f9f7c27d657ade76aad2e35f7079f67b25e41b6d60a3dfacf40b8010d31a64e0.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第6章 欧洲文艺复兴与奥斯曼帝国.md",
+      "target": "images/第6章 欧洲文艺复兴与奥斯曼帝国/e90d244744397d58e167eccbf2124c370debb1c742f3a387bbc3bd784afaf678.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第6章 欧洲文艺复兴与奥斯曼帝国.md",
+      "target": "images/第6章 欧洲文艺复兴与奥斯曼帝国/79e715ec9243d1b360c4c42f42e84ae62f09a1c51907a92f8029f5ec6065a5d3.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第6章 欧洲文艺复兴与奥斯曼帝国.md",
+      "target": "images/第6章 欧洲文艺复兴与奥斯曼帝国/88294fb26bfef19f5abfab8547691a71c0dfc60849d40cba6230763856088f2c.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第6章 欧洲文艺复兴与奥斯曼帝国.md",
+      "target": "images/第6章 欧洲文艺复兴与奥斯曼帝国/4d27174afb089503218c5b51e5b997ee21d4406ae886e635c5b5d857c42e5ca6.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第6章 欧洲文艺复兴与奥斯曼帝国.md",
+      "target": "images/第6章 欧洲文艺复兴与奥斯曼帝国/975491eeda8e21332a4e50668b9ff526bb91d823a4846f0bbde3d89d7f7dac25.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第6章 欧洲文艺复兴与奥斯曼帝国.md",
+      "target": "images/第6章 欧洲文艺复兴与奥斯曼帝国/2c227e5a3553a7b862ca7f5aabf426827c63a7e790a87f15bee86c089e4172d0.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第6章 欧洲文艺复兴与奥斯曼帝国.md",
+      "target": "images/第6章 欧洲文艺复兴与奥斯曼帝国/95f6b45737e7741eb14c55b2a2bda1193f2451e1868df8f154d8c85f96f52a9f.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第6章 欧洲文艺复兴与奥斯曼帝国.md",
+      "target": "images/第6章 欧洲文艺复兴与奥斯曼帝国/eeaa6b7b49be9d72651ac38205e1a19d2fce33135cb9ce2dbe8c12d00298946c.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第6章 欧洲文艺复兴与奥斯曼帝国.md",
+      "target": "images/第6章 欧洲文艺复兴与奥斯曼帝国/8ca867963804529a889f367f7687817037b9b85b1ff1a87b40234546b716710a.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第6章 欧洲文艺复兴与奥斯曼帝国.md",
+      "target": "images/第6章 欧洲文艺复兴与奥斯曼帝国/7508b56c6cec55b39ea0d13b59ee8b1ed317aea2f5b4d52a4a91871e2dc011a6.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第6章 欧洲文艺复兴与奥斯曼帝国.md",
+      "target": "images/第6章 欧洲文艺复兴与奥斯曼帝国/c79ddb0e1469f95020d0734109b2273b053537f7bdd7e0e7088b0155a0d27c3f.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第6章 欧洲文艺复兴与奥斯曼帝国.md",
+      "target": "images/第6章 欧洲文艺复兴与奥斯曼帝国/6772a7ee09e9fc84db3e2512d36fd5618d0dc9b0279e2358508dd59f60fd5f28.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第6章 欧洲文艺复兴与奥斯曼帝国.md",
+      "target": "images/第6章 欧洲文艺复兴与奥斯曼帝国/c5a284460e3b8fc85432cc04326f6e849ce4990fbfcdb9880a23c0f89a1b9968.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第6章 欧洲文艺复兴与奥斯曼帝国.md",
+      "target": "images/第6章 欧洲文艺复兴与奥斯曼帝国/be9aef7e970ec19f77dd356ac016c2394a7dc0cc55311232bab3122b6f2d6024.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第6章 欧洲文艺复兴与奥斯曼帝国.md",
+      "target": "images/第6章 欧洲文艺复兴与奥斯曼帝国/3e1b223e3cbb9f2ed468d47ac84ec675e3cd5937460e48f275406af1a25f28a9.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第6章 欧洲文艺复兴与奥斯曼帝国.md",
+      "target": "images/第6章 欧洲文艺复兴与奥斯曼帝国/5a41b4ddb926b9d53a05f186f4d984fb73169b44fedca54a6949ce47040b046f.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第6章 欧洲文艺复兴与奥斯曼帝国.md",
+      "target": "images/第6章 欧洲文艺复兴与奥斯曼帝国/18edb732934b9ac6e86e0b76a3a9315d0a7fd44aac61342087e08c9d72b47f78.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第6章 欧洲文艺复兴与奥斯曼帝国.md",
+      "target": "images/第6章 欧洲文艺复兴与奥斯曼帝国/beb825358865e52559350ea35b8f08b38854f65c6c9648773233de10224a5097.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第6章 欧洲文艺复兴与奥斯曼帝国.md",
+      "target": "images/第6章 欧洲文艺复兴与奥斯曼帝国/4c65fb77f447475b5e9bc628ce01f2dce5f10cc33a0b63db9808a87ed4ece3af.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第6章 欧洲文艺复兴与奥斯曼帝国.md",
+      "target": "images/第6章 欧洲文艺复兴与奥斯曼帝国/4a351d72eeb84f3e29fb19986d19bef16789dab27974f8c79b74ddba5dd29454.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第6章 欧洲文艺复兴与奥斯曼帝国.md",
+      "target": "images/第6章 欧洲文艺复兴与奥斯曼帝国/e132cb62a64b05ce43a701ba33c403f4926c55e65d0aab2664468f43f2807cc7.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第6章 欧洲文艺复兴与奥斯曼帝国.md",
+      "target": "images/第6章 欧洲文艺复兴与奥斯曼帝国/0c3c091800d563b52f49de302dc05b97fe7206e65edbda1b3bc00de2979fc50d.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第6章 欧洲文艺复兴与奥斯曼帝国.md",
+      "target": "images/第6章 欧洲文艺复兴与奥斯曼帝国/f5170b3eadcfa414dde464a38bea5817808ae5950d4d13e4009198e2ea15495a.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第6章 欧洲文艺复兴与奥斯曼帝国.md",
+      "target": "images/第6章 欧洲文艺复兴与奥斯曼帝国/d651850197358c1a64d752aec79b652f59e0c24a909b1188a016c7c88f5ab1b6.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第6章 欧洲文艺复兴与奥斯曼帝国.md",
+      "target": "images/第6章 欧洲文艺复兴与奥斯曼帝国/be17fe030f92c4106e2018f97dd3c4ae2e0e8eed4ec5de844f046bd92583c3f4.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第7章文化的交汇.md",
+      "target": "images/第7章文化的交汇/099ad7c34d9cc73f672853079c891a3239fe200c9fd9cc6ddb1f7bf251b4f6f8.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第7章文化的交汇.md",
+      "target": "images/第7章文化的交汇/fd7d08a11608020d79599cf5742c8134382c2adcf0f8efa8893678e6c35175b5.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第7章文化的交汇.md",
+      "target": "images/第7章文化的交汇/963a9e2ccff2b8bacf8148de5fe99adc7194f4c6745a2687726d45dd77d75307.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第7章文化的交汇.md",
+      "target": "images/第7章文化的交汇/dc527878478c15fb7d8232967b86b38aafc70e94c21c5493f4d5499111ba62cb.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第7章文化的交汇.md",
+      "target": "images/第7章文化的交汇/21e80942f46d519e0ac8c92a89c60520d6cdaf19190a1245310f83d8a05580ae.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第7章文化的交汇.md",
+      "target": "images/第7章文化的交汇/58f0f59feed062a707bbe5b58641ef3e1bb6db144ed55b431c4c7bbb52a1e5fb.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第7章文化的交汇.md",
+      "target": "images/第7章文化的交汇/d873c574dac19a9b18662a29417c70807f029705df304baf3d4308b29b58604e.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第7章文化的交汇.md",
+      "target": "images/第7章文化的交汇/95be00cdfff77d4d3cb6355fa8897b016ef28b240413350209a8191df68bc728.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第7章文化的交汇.md",
+      "target": "images/第7章文化的交汇/f969fe62a69e5712925237764192df0244327f215d2def612175a28295514765.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第7章文化的交汇.md",
+      "target": "images/第7章文化的交汇/ff3aae3aa0f7cf5e6dd2a0c90a0632ffe2232904f4e5d7b47edd43d381913950.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第7章文化的交汇.md",
+      "target": "images/第7章文化的交汇/a136533de9a66b70543d1fabcb64571e577bfbd9af7f5f3c2bfab53f61e612e6.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第7章文化的交汇.md",
+      "target": "images/第7章文化的交汇/bbfdf614b189e347a4cdc424603848647ec21169b68e5b46f10efa1759325195.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第7章文化的交汇.md",
+      "target": "images/第7章文化的交汇/a42a5f71745b4b8b7c58e0be0a29784218ef65f4e5ad6e272c7da274503a21c9.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第7章文化的交汇.md",
+      "target": "images/第7章文化的交汇/f80bbe00c64b7236f5e72b9485f6d5f74aca1d952afaffa780bd4c8a2a916930.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第7章文化的交汇.md",
+      "target": "images/第7章文化的交汇/7b92f512c976d4f2a0f4cb6e3f544d8e9c26ad20864105025f853e1c9c7fb07b.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第7章文化的交汇.md",
+      "target": "images/第7章文化的交汇/814a3693998b763037df1f876d3b17f66b121622744d0a9b847bee94b1db4344.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第7章文化的交汇.md",
+      "target": "images/第7章文化的交汇/dfc0843b6a2e8477ed3c35b29aec9583dd8717f692614500fb74139470138b84.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第7章文化的交汇.md",
+      "target": "images/第7章文化的交汇/00d48d5ce1be8f9af0d05c0335a480d75ac4a780d03824cda324f3c47edf3d0b.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第7章文化的交汇.md",
+      "target": "images/第7章文化的交汇/b85c72af0db3944647622c0f77f76f4d32985fc989f52aa132331ddbda7b35d3.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第8章 欧洲与美国的工业革命.md",
+      "target": "images/第8章 欧洲与美国的工业革命/0fa0bfb4cc48c67e1fb9c87ebbc5723860546aa9a41aaacd44cf8496171e3856.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第8章 欧洲与美国的工业革命.md",
+      "target": "images/第8章 欧洲与美国的工业革命/21f4f97d8326ed3f3975c4f85ce064856e7d71d5b1054d353af6cd01b9aae10b.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第8章 欧洲与美国的工业革命.md",
+      "target": "images/第8章 欧洲与美国的工业革命/1213198e5caab4755275d4e496e05399cc1f680f217cb1f54151a85e9c6e8ee4.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第8章 欧洲与美国的工业革命.md",
+      "target": "images/第8章 欧洲与美国的工业革命/a551a6ef50ea0e9d9f3666e036902807c9cede259191c45fa574f36bffd6aa71.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第8章 欧洲与美国的工业革命.md",
+      "target": "images/第8章 欧洲与美国的工业革命/f6d34e763e42926c1878be014ec448548d2ca770e84b8f0f2e74c82aa5028d28.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第8章 欧洲与美国的工业革命.md",
+      "target": "images/第8章 欧洲与美国的工业革命/61db0f19cd318c03b4d46ebde4a7fa1f2a7af965ef79ac3184a316b1b26a2be1.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第8章 欧洲与美国的工业革命.md",
+      "target": "images/第8章 欧洲与美国的工业革命/4ff638d986b20d6fc400f726d93f2a44bdaa819453773481127d9d0b9ad7f47d.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第8章 欧洲与美国的工业革命.md",
+      "target": "images/第8章 欧洲与美国的工业革命/910ba355a2bc3c5fef74ac55d64b7ac0c7ce08ac1a0a19c2dc8b6cda64f4f084.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第8章 欧洲与美国的工业革命.md",
+      "target": "images/第8章 欧洲与美国的工业革命/770919657dce278d87c724eb3653036d29d16a00e53c81f07fac9050be3baf34.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第8章 欧洲与美国的工业革命.md",
+      "target": "images/第8章 欧洲与美国的工业革命/7ac24a22195fac454f2856981d5c78e1f25da0ff97c60ca8763828b137cc03d4.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第8章 欧洲与美国的工业革命.md",
+      "target": "images/第8章 欧洲与美国的工业革命/776b2baed77c9b1247ce333f94e86688b75bb4756f94223fa99ea12c7768fdf3.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第8章 欧洲与美国的工业革命.md",
+      "target": "images/第8章 欧洲与美国的工业革命/059c218015d85039d64c891f5bc3724e0ed91cd6a6f74b1e40d1f90a693498bc.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第8章 欧洲与美国的工业革命.md",
+      "target": "images/第8章 欧洲与美国的工业革命/b90cd9c718a9c0389fb61bf1663e4d1fdb78e5a5e6983b59e8b0bbaab2ad73bf.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第8章 欧洲与美国的工业革命.md",
+      "target": "images/第8章 欧洲与美国的工业革命/65e1f4df83e1ec05fe1059378ffa5b9631d6d3b3148c3cd86b2e1c1f7db54001.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第8章 欧洲与美国的工业革命.md",
+      "target": "images/第8章 欧洲与美国的工业革命/90f2f58ed2b80529a2605559386d47abca69b2792425a67dedfe523cc2dd8127.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第8章 欧洲与美国的工业革命.md",
+      "target": "images/第8章 欧洲与美国的工业革命/bf14eb84c51723b2bae13856fd7acbba5b43bccb133f43a54ace76bc52b48eee.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第8章 欧洲与美国的工业革命.md",
+      "target": "images/第8章 欧洲与美国的工业革命/5ce53fa6169ce89989fbd038cc7839e0279f2b2db0d5e54ef4795e5033f36f90.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第8章 欧洲与美国的工业革命.md",
+      "target": "images/第8章 欧洲与美国的工业革命/956a64bd8b484199406200ad09a2e5f36acc8fba3befa7f31cdba8e0b355dcf1.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第8章 欧洲与美国的工业革命.md",
+      "target": "images/第8章 欧洲与美国的工业革命/caf3aa2cbdb0fe3b942c74c90cd4aeb5cfb9f86fb5672c0c3d6df3d5cf4b2a09.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第8章 欧洲与美国的工业革命.md",
+      "target": "images/第8章 欧洲与美国的工业革命/6301ce2f20d767da35005cd10c3989a7540c806494fc590d804aa4a0717e5934.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第9章博览会时代：英国.md",
+      "target": "images/第9章博览会时代：英国/cf2025bdadc9dbf321172ae86ef68a33150303632100d472676ade32ef48e05a.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第9章博览会时代：英国.md",
+      "target": "images/第9章博览会时代：英国/471800da043af2eaaef9eb65ed8ac18582d9352d8dd31b1f8dfc159ba59dd017.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第9章博览会时代：英国.md",
+      "target": "images/第9章博览会时代：英国/5b4808baf8c03438e31f1a66790fe5161d76782fb55f547e6061200606ddeee4.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第9章博览会时代：英国.md",
+      "target": "images/第9章博览会时代：英国/296b0b927559129e8c0876f2d2f8a089f1eb5d323c42168ddc8d65be14dcdaa4.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第9章博览会时代：英国.md",
+      "target": "images/第9章博览会时代：英国/ff19610bfd552cabc0207e6fb902b5e7effd75b2cd38dd7aa22bc1cbadcb0f2b.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第9章博览会时代：英国.md",
+      "target": "images/第9章博览会时代：英国/2d4789de059508b9c9e29023ec60457ea565953f868e965998abbe19afb5deb3.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第9章博览会时代：英国.md",
+      "target": "images/第9章博览会时代：英国/0aa5585f6af7ed21fe4f05e104ac69570af37760acaa906430452b85f3fbd3c7.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第9章博览会时代：英国.md",
+      "target": "images/第9章博览会时代：英国/e82618d752af090704b93b6cd8e233690397fd101a33d7aa43ab52b80247d7db.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第9章博览会时代：英国.md",
+      "target": "images/第9章博览会时代：英国/fd09fb5a85da811a263335e8310837fb2a8df188baa49a09edebde1efcf2c84f.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第9章博览会时代：英国.md",
+      "target": "images/第9章博览会时代：英国/014ec7068db32251e98e2aa4d8229495be120cd18c98f25e4a9e8e74248d5f54.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第9章博览会时代：英国.md",
+      "target": "images/第9章博览会时代：英国/03334a2edae4496321edb9fa0507f3bf9b0ee65864cbf16d5885e6ab5c4efda5.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第10章手工艺理想与艺术运动：英国及其他地区.md",
+      "target": "images/第10章手工艺理想与艺术运动：英国及其他地区/a2ce64ea7cd8a994daef8906779b1674ce4e469cde971ad41217c856445699d0.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第10章手工艺理想与艺术运动：英国及其他地区.md",
+      "target": "images/第10章手工艺理想与艺术运动：英国及其他地区/e6a6220cb469d93f70d86ec64788867dbbbef8fca06d07924a813543ba2e0952.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第10章手工艺理想与艺术运动：英国及其他地区.md",
+      "target": "images/第10章手工艺理想与艺术运动：英国及其他地区/cc26d54dfabae2398cf752f2ba2a7580183409c021171d5f5857cf03ab1e4bc6.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第10章手工艺理想与艺术运动：英国及其他地区.md",
+      "target": "images/第10章手工艺理想与艺术运动：英国及其他地区/ac35764cfea83916cbada9de285a0eeb252ae887290fe3260c5cd929c01808f8.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第10章手工艺理想与艺术运动：英国及其他地区.md",
+      "target": "images/第10章手工艺理想与艺术运动：英国及其他地区/d268fbcd8d9d056d6f6890a775c2fc2eae260fe84397468798b1df87c4b9b6c5.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第10章手工艺理想与艺术运动：英国及其他地区.md",
+      "target": "images/第10章手工艺理想与艺术运动：英国及其他地区/9e086db392a3f8e46cfec848323554cfe33f4a6e53a7708a79c2d91661498d2d.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第10章手工艺理想与艺术运动：英国及其他地区.md",
+      "target": "images/第10章手工艺理想与艺术运动：英国及其他地区/d2715579f60490b11682bce65948ab02f9661db50e0032e9127d413189b0cc18.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第10章手工艺理想与艺术运动：英国及其他地区.md",
+      "target": "images/第10章手工艺理想与艺术运动：英国及其他地区/cbd3787aba7ef3640e00258ba747b2596c813fc562c96e47f237cc05ec996535.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第10章手工艺理想与艺术运动：英国及其他地区.md",
+      "target": "images/第10章手工艺理想与艺术运动：英国及其他地区/27f49ef3d11abd59240dcc1aa660d2721a1b57eeaf397399d2f6c563c1ade537.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第10章手工艺理想与艺术运动：英国及其他地区.md",
+      "target": "images/第10章手工艺理想与艺术运动：英国及其他地区/18c6d6f2818f8e3067375d956623492afd9667e2fd80653f68c503ea68cc330b.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第10章手工艺理想与艺术运动：英国及其他地区.md",
+      "target": "images/第10章手工艺理想与艺术运动：英国及其他地区/188331e0b00c4fa142983fc713449f040c352f41795c0bb159a1d2d295a51dd5.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第10章手工艺理想与艺术运动：英国及其他地区.md",
+      "target": "images/第10章手工艺理想与艺术运动：英国及其他地区/3be92fea14011ad912564d3814d175aef9c9590035411c353c20dbd515f95316.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第10章手工艺理想与艺术运动：英国及其他地区.md",
+      "target": "images/第10章手工艺理想与艺术运动：英国及其他地区/3b63f7b7c3314707490bfbea70c8e2c4b200cea8fa2e6c059a654478655cf136.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第10章手工艺理想与艺术运动：英国及其他地区.md",
+      "target": "images/第10章手工艺理想与艺术运动：英国及其他地区/c595167366236155f415abeb79ddad25ed093c1d22f9d6c45f8baf9d303dd2df.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第10章手工艺理想与艺术运动：英国及其他地区.md",
+      "target": "images/第10章手工艺理想与艺术运动：英国及其他地区/1246f14769982d1f77ef672081c4de54f3f0b1847792da90a709490b929c0d89.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第10章手工艺理想与艺术运动：英国及其他地区.md",
+      "target": "images/第10章手工艺理想与艺术运动：英国及其他地区/f0497cca4c0f9a04ac64f478d9e88f2d607663222a3d408c84f6bdbd906e7433.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第11章 博览会时代：英国之外的欧洲.md",
+      "target": "images/第11章 博览会时代：英国之外的欧洲/7dc7ec2d46fed226c6339df968989276c0161c3354b8233e9d92ea1f45a20c89.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第11章 博览会时代：英国之外的欧洲.md",
+      "target": "images/第11章 博览会时代：英国之外的欧洲/8a1206d8f42cedd227f8695e865565ff31743616648b3d8a25b89f8dfdf35af4.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第11章 博览会时代：英国之外的欧洲.md",
+      "target": "images/第11章 博览会时代：英国之外的欧洲/61ad62ee397d029812b418ac4661cd7b394a8c42444992a20c197906477be385.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第11章 博览会时代：英国之外的欧洲.md",
+      "target": "images/第11章 博览会时代：英国之外的欧洲/7c06104c67992742fb7613405a1373439c689071e6e7d1ddf74e2e0edbb822ec.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第11章 博览会时代：英国之外的欧洲.md",
+      "target": "images/第11章 博览会时代：英国之外的欧洲/9c66b80b905fab77ce63ee8693dce575fde89d99ffc7adbd389ee2940ea22441.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第11章 博览会时代：英国之外的欧洲.md",
+      "target": "images/第11章 博览会时代：英国之外的欧洲/dca704d4be948b6763f2fdb42a088cb352a6be8633564b588a6e6ac2da63523a.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第11章 博览会时代：英国之外的欧洲.md",
+      "target": "images/第11章 博览会时代：英国之外的欧洲/6e06b9d7327782a96c93ee5a6d8ac2e65100ea94eb30179dab5f90f74bb63605.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第11章 博览会时代：英国之外的欧洲.md",
+      "target": "images/第11章 博览会时代：英国之外的欧洲/baf8f8771210e0dc89cdde5d8e2c640260ec56ece63e0b94a14665a0844c395f.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第11章 博览会时代：英国之外的欧洲.md",
+      "target": "images/第11章 博览会时代：英国之外的欧洲/cbfb83cfd7f1c29cb91590e5892fa9c688251747fcf97caf0c9d794267efe534.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第11章 博览会时代：英国之外的欧洲.md",
+      "target": "images/第11章 博览会时代：英国之外的欧洲/088fd2951857eb5fcfecbcda24d88c3c3730d8ae86954d0d3150c1bc049cec86.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第11章 博览会时代：英国之外的欧洲.md",
+      "target": "images/第11章 博览会时代：英国之外的欧洲/1b3dbefc52089af41161cbc53c0ea54aa474b0deaae9d71b063571191ed3bfa6.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第11章 博览会时代：英国之外的欧洲.md",
+      "target": "images/第11章 博览会时代：英国之外的欧洲/8017a951831e307496069462de241c9527ef79f2b6c20e1dce9798b333f823e2.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第11章 博览会时代：英国之外的欧洲.md",
+      "target": "images/第11章 博览会时代：英国之外的欧洲/cc70aa2f076da8708cad4c805214660f147536aa198ba9a6855a41790c3b952e.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第11章 博览会时代：英国之外的欧洲.md",
+      "target": "images/第11章 博览会时代：英国之外的欧洲/838502650318c5caf3b8818d04383a47911aa831db264b5070bd7dd936b68c89.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第11章 博览会时代：英国之外的欧洲.md",
+      "target": "images/第11章 博览会时代：英国之外的欧洲/d391f1a4f2cf62938c34943ab2ea1063fab9413b021889ee70686595882b0804.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第11章 博览会时代：英国之外的欧洲.md",
+      "target": "images/第11章 博览会时代：英国之外的欧洲/e1743d03a1b33b72439422d432c4cf3893f09f5d4e739a7ca3a174bfef041943.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第12章 新艺术和装饰的冲动.md",
+      "target": "images/第12章 新艺术和装饰的冲动/8239fd52bac2b5a3ae9e08058b7f0cb1b569183a6eef3e05f8965116f0f588c3.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第12章 新艺术和装饰的冲动.md",
+      "target": "images/第12章 新艺术和装饰的冲动/5cd45e4c59657d26253c7934391d03f76d00f6d423103ef4e7a9cfd0138a8295.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第12章 新艺术和装饰的冲动.md",
+      "target": "images/第12章 新艺术和装饰的冲动/b736d7f8961cd007600e96173ac64578d90297b556aa0a8cdd9070f5d9bcab30.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第12章 新艺术和装饰的冲动.md",
+      "target": "images/第12章 新艺术和装饰的冲动/85e6b0d84a4e01d27bc59169e606c55ba1a85f108c9336390243156211fd8cbe.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第12章 新艺术和装饰的冲动.md",
+      "target": "images/第12章 新艺术和装饰的冲动/1016ba7c4a52715600a4f4d028574bac73b0ffeaaed7cccc57e9e78dda32fa04.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第12章 新艺术和装饰的冲动.md",
+      "target": "images/第12章 新艺术和装饰的冲动/43a413ed4308726302668d00aafa62cc15cce9ca3f03cd2a19c92d4b56c439a5.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第12章 新艺术和装饰的冲动.md",
+      "target": "images/第12章 新艺术和装饰的冲动/75fcec8481447bc7acfad23f62df71ddcd46be3be433f75d3be15e0d53d2d87b.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第12章 新艺术和装饰的冲动.md",
+      "target": "images/第12章 新艺术和装饰的冲动/8a58ccda842160ecfb1ea6584de17d518b41740b7c968878548eeb81f50f46b8.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第12章 新艺术和装饰的冲动.md",
+      "target": "images/第12章 新艺术和装饰的冲动/51ca1e7e5e48f9df497a0edac7026f17b2ed222e2badf4b4c610ea90b621ceb8.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第12章 新艺术和装饰的冲动.md",
+      "target": "images/第12章 新艺术和装饰的冲动/299cec30fe2d5d6e12d6f546c0f7c7c8e97dc890e70c07e8d62ca6a04b1c966b.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第12章 新艺术和装饰的冲动.md",
+      "target": "images/第12章 新艺术和装饰的冲动/79294da8240acb9d91eb59d993406910b9a8e868d4ef839337698f2d903ed209.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第12章 新艺术和装饰的冲动.md",
+      "target": "images/第12章 新艺术和装饰的冲动/d24cdaa61237864414f3f7f80d3cbeb7bdf11035d3d6cd06b71a9b169bb2e140.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第12章 新艺术和装饰的冲动.md",
+      "target": "images/第12章 新艺术和装饰的冲动/305f6d1a7f3775da329fa192ff569ef35e50faa3b495a2957cc91d18739c00d2.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第12章 新艺术和装饰的冲动.md",
+      "target": "images/第12章 新艺术和装饰的冲动/551c05f4a36637ed08a334401ce4868821db618bea0ea7a074cd6f1556f303eb.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第12章 新艺术和装饰的冲动.md",
+      "target": "images/第12章 新艺术和装饰的冲动/5f886bb89e8902aa9fc93d1f1df1411af816d8c186fe532ae405638d950a3090.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第12章 新艺术和装饰的冲动.md",
+      "target": "images/第12章 新艺术和装饰的冲动/4bf248160aaaedafa5140384d37f02735a89be3545f124d23cc9eb38fb6b4d9b.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第12章 新艺术和装饰的冲动.md",
+      "target": "images/第12章 新艺术和装饰的冲动/d87d5b3f8af32599f6c69283c48f47410fc3c267907294847158ace70a010ec6.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第12章 新艺术和装饰的冲动.md",
+      "target": "images/第12章 新艺术和装饰的冲动/19cfae64f552996e5ae64563a1e549260bcc5b1bbfd80499d2916d80ebcc3eaf.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第12章 新艺术和装饰的冲动.md",
+      "target": "images/第12章 新艺术和装饰的冲动/4f3eda7688f4f6a803499454c8a08028ad2448c681ccad2e0722e3dffc801485.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第12章 新艺术和装饰的冲动.md",
+      "target": "images/第12章 新艺术和装饰的冲动/6588b2494b859958b35dd5dd470a64236202e4b9fe6bca0d2c6f41c21fc8e19f.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第12章 新艺术和装饰的冲动.md",
+      "target": "images/第12章 新艺术和装饰的冲动/ccb482dbb65549c34e927929e10b01e4511c8dcdb3cb5ece737fc4b610c6938c.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第12章 新艺术和装饰的冲动.md",
+      "target": "images/第12章 新艺术和装饰的冲动/66632c030ce08a00e744a7647ba71645091a391960bc1a804bd39bf0435e2638.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第12章 新艺术和装饰的冲动.md",
+      "target": "images/第12章 新艺术和装饰的冲动/a78cba5e2673748ecca8aee6b04db82438f8ddbc4c328be6b6cb9d9831f317eb.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第12章 新艺术和装饰的冲动.md",
+      "target": "images/第12章 新艺术和装饰的冲动/656fc466a655cb94cb252f13968422aeb843387c6b05c3919b925c308549c35e.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第12章 新艺术和装饰的冲动.md",
+      "target": "images/第12章 新艺术和装饰的冲动/c172255e1d3fcd5c52b2e36520418eceda88845a6fe49c440a063d0b2d6a6b4d.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第12章 新艺术和装饰的冲动.md",
+      "target": "images/第12章 新艺术和装饰的冲动/096a37b04299391159822fd5c4286316d95f78ace9410ac8213c1ab879b86748.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第12章 新艺术和装饰的冲动.md",
+      "target": "images/第12章 新艺术和装饰的冲动/6501b0bf5a9bba62e992fef472506a7157a0e655ad47ca1795f58ed3bb7c6dc7.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第12章 新艺术和装饰的冲动.md",
+      "target": "images/第12章 新艺术和装饰的冲动/2bb16cca6d95ac75bbcab7cfbc327ed5cae851811ff612f65c9d1e3088161507.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第12章 新艺术和装饰的冲动.md",
+      "target": "images/第12章 新艺术和装饰的冲动/337c55775a9b3dcb0f8e9f17e13790a272d0be7dca559b6c9466a01f9873a269.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第12章 新艺术和装饰的冲动.md",
+      "target": "images/第12章 新艺术和装饰的冲动/cf2339bc79ed1dc3c7734c582e34cdac6917ef9a84d4569c583369e76d1aa01a.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第12章 新艺术和装饰的冲动.md",
+      "target": "images/第12章 新艺术和装饰的冲动/365b99503a3794bf29adf8665a30f1c98cc387f411875f6664be627757a682cb.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第12章 新艺术和装饰的冲动.md",
+      "target": "images/第12章 新艺术和装饰的冲动/e5755fdb595b488acf1c51c529cc54374c5f7e2244e753725f9f6fbde1024639.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第12章 新艺术和装饰的冲动.md",
+      "target": "images/第12章 新艺术和装饰的冲动/6af636cc4d9fe0c57d0946df27afb41a7ae46cc7871afec164b34db7bdcb5657.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第12章 新艺术和装饰的冲动.md",
+      "target": "images/第12章 新艺术和装饰的冲动/acb5dcf2152733ee4403f8d3c8d5a21b9e24582c9948c00f487e8a000b4e5b57.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第13章美国.md",
+      "target": "images/第13章美国/408a8d01d35b45b6b313ce4f7be3ae457cd876aca13a0956dd027d8bc7f39e8c.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第13章美国.md",
+      "target": "images/第13章美国/7e373f864f2ce4615f5d56d1c02d9ae9911ab36ab405b224a2da3c7fb30f80bf.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第13章美国.md",
+      "target": "images/第13章美国/e1ffbba42362f199ef619c55e5ee35a511f2720783d4014bc9d0a28bc2c90dc2.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第13章美国.md",
+      "target": "images/第13章美国/ba531c0bfd7775d8a06ce9761bdf6a744d982141f0e9ebffe7c938d0c2843e89.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第13章美国.md",
+      "target": "images/第13章美国/0ed5d1c3d0a9626a23dfada90af33cb1e25b339270e25c9577d09543ba6cc720.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第13章美国.md",
+      "target": "images/第13章美国/ed763d268a22f90b40da0a5def8c4e1757beb3149fc84e8ff575796b790e57c0.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第13章美国.md",
+      "target": "images/第13章美国/7cec9b8187154b229501ad4aaae300b57a9cc357b0a6051a0a4653b465e3a1ec.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第13章美国.md",
+      "target": "images/第13章美国/9b13dcaba46c455b809c99b24ba085c231d80cd40667b703ee3e6625aa1898f0.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第13章美国.md",
+      "target": "images/第13章美国/f5cad1af7854db1f21fa65bd69de46927a893bb3d5690fbcc63c5ebfe95a8dd7.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第13章美国.md",
+      "target": "images/第13章美国/429c911435ee4450af532632799ccd22b7dec2a6df880284c4a1849cf0a5759d.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第13章美国.md",
+      "target": "images/第13章美国/f43daf11354d7665c778ae87cd4260fe7b387a61d000a0300ae157f5a5faa357.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第13章美国.md",
+      "target": "images/第13章美国/03b14f663e36f52fc95bc6ef902a51e874d4270de5c1921c2606de653a1d4e11.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第13章美国.md",
+      "target": "images/第13章美国/3c2c94125b57be671286453a7ee001e224d72e5b64fbb78122a37849f7502c6a.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第13章美国.md",
+      "target": "images/第13章美国/140adf51de095414f91707b94d2b9d4a6b9d005d2709fc832005fb6eadfa01a6.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第13章美国.md",
+      "target": "images/第13章美国/d274cdd54bfe83d80dfb16d67b9f8a9d084ebac6899fa3dad83118623b12f2d0.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第13章美国.md",
+      "target": "images/第13章美国/b91856b523529ce36e2175d6460728d94ce9a46b768a898858b0dd25e16204be.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第13章美国.md",
+      "target": "images/第13章美国/b649201642f1b706c0ce6d20b0fbd7fb10c79a99623a167a6c80875a415c05af.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第13章美国.md",
+      "target": "images/第13章美国/7ccb40ed29220869f875aa84075c15be8ce07b3227f1c6e05bd04cd383fc48af.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第13章美国.md",
+      "target": "images/第13章美国/8d78097048cf20733a95a51dc142f8a19df5798d12ce01b20eebc7141f0de50e.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第13章美国.md",
+      "target": "images/第13章美国/20ba86b587ecd1df0d8de583478bb73a8d6013469ce244d09087345ad3e82225.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第13章美国.md",
+      "target": "images/第13章美国/2aacd9835e4c2f0c78cfeca2f77d282e36d52e9c923932d4a6a755217bb20081.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第13章美国.md",
+      "target": "images/第13章美国/47ec202892faed0742db1ea2360f6d19eaf41ec1de2a062315318537df6cce90.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第13章美国.md",
+      "target": "images/第13章美国/bccf87a693d6894ade0aaa00e9d68fe6dae759ef239452025c092d224e7b3370.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第13章美国.md",
+      "target": "images/第13章美国/4354a1f3aba3a31d56e22dedee57b086e2562f8753a9ec51ced7ff9b4f5cac93.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第13章美国.md",
+      "target": "images/第13章美国/827523b9129c0b20a8016246fea477a6b36257de54f45f1b394c34ce853ed218.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第13章美国.md",
+      "target": "images/第13章美国/8aa9b3c2442900d0741c72e38bafcbfc6775b196dd2ae7aed9e66d4e66199154.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第13章美国.md",
+      "target": "images/第13章美国/dd66f91f833e8634d69906ed493f8fc40b19743c79e037df2c512b59f72684c8.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第13章美国.md",
+      "target": "images/第13章美国/e0ee36e3bc664a93947a9c4edf9125cbfc2160a212ad92182ac302308515221b.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第13章美国.md",
+      "target": "images/第13章美国/7863340857c2607604f29b5d63030a4338823b891f3d4437686b8215677580e0.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第13章美国.md",
+      "target": "images/第13章美国/d257f7191d4985999188db70ef9149a88a9767ee457356c8215c4e6296f811ee.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第13章美国.md",
+      "target": "images/第13章美国/f45cf897f4df35946856483f9d49c41e6136b11ba7be1c2a3c0556f57092be05.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第13章美国.md",
+      "target": "images/第13章美国/9df92be624759767e7f87afafb8cd213ca210eeb9120f72b1379ee8ed160ff5c.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第13章美国.md",
+      "target": "images/第13章美国/ed1f8ebe367bccac06bc3398dde175c5d2bfc9e4fab3e675dc01ccfa79a332ca.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第13章美国.md",
+      "target": "images/第13章美国/54ce731441166ee805b580da31ef03bfc89503477e446c87f6ffbbd2cbea6bd8.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第13章美国.md",
+      "target": "images/第13章美国/788e19331bb557d66191adec0883fadaf87c7a489b94da4edc0c3e0d3465e48d.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第13章美国.md",
+      "target": "images/第13章美国/d2dc1dd48ae8060895a22a7f96659c3071e20768729f348b0f93c7798718c1b9.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第13章美国.md",
+      "target": "images/第13章美国/5ff0e61eb39666fd178aa87d00e9d04735b064548031533d06f3f9ca2659f27a.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第13章美国.md",
+      "target": "images/第13章美国/1068868ff3025aa95ea271145439a517002933282b4e4c07e4f4b5d7de49f245.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第13章美国.md",
+      "target": "images/第13章美国/ec2cce3c28d6f3d4136472bfa43973d0869df962b605037148fd70ae1c95fccb.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第13章美国.md",
+      "target": "images/第13章美国/594c3f558fa1ce827c8f8e54b439f0da7d28c55f8c9c88a18ccdec0a14c009d1.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第14章 加拿大、澳大利亚和新西兰.md",
+      "target": "images/第14章 加拿大、澳大利亚和新西兰/49962f326b3486df1695e5b0f7c3236164db3130d48a5d4053144ad87ad5981a.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第14章 加拿大、澳大利亚和新西兰.md",
+      "target": "images/第14章 加拿大、澳大利亚和新西兰/98ca2c8bda3052f568ef5c4aedb13a436c30c3f8819b577c4f60a91553624921.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第14章 加拿大、澳大利亚和新西兰.md",
+      "target": "images/第14章 加拿大、澳大利亚和新西兰/432409288d2b3303dc68b37b29c8bad63e186d22ad1480cbdffe4a8f0dbf6822.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第14章 加拿大、澳大利亚和新西兰.md",
+      "target": "images/第14章 加拿大、澳大利亚和新西兰/2580986aa72e8e692d87f9541650da46e5ca7e506e1f4958c8714384667824fe.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第14章 加拿大、澳大利亚和新西兰.md",
+      "target": "images/第14章 加拿大、澳大利亚和新西兰/215a5d5b076585c5e98c4cbd577b3cd229306aa5f147ff8866ab0265c8d8d032.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第14章 加拿大、澳大利亚和新西兰.md",
+      "target": "images/第14章 加拿大、澳大利亚和新西兰/12d204e200391f7d5fc3333e625d2a30f46ee33dcc8570306f64d3124689f99b.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第14章 加拿大、澳大利亚和新西兰.md",
+      "target": "images/第14章 加拿大、澳大利亚和新西兰/3e17f1136da8d411b2a5167067429fc9eb4a6a9757f5ab936f3b54ecdbf39a77.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第14章 加拿大、澳大利亚和新西兰.md",
+      "target": "images/第14章 加拿大、澳大利亚和新西兰/a1eb6037f5d3a3a434832d332ff0f3fcb74d0aba7e4bff644741eff75ede8fbe.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第14章 加拿大、澳大利亚和新西兰.md",
+      "target": "images/第14章 加拿大、澳大利亚和新西兰/456430be1aa457d563e54049e0976af9202b673419f302a78a807df1e3aae8f5.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第14章 加拿大、澳大利亚和新西兰.md",
+      "target": "images/第14章 加拿大、澳大利亚和新西兰/e4ecf8f47233973a42c559ef4bdb19e29ec7865a99e1a11366210c9c8b9dce08.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第14章 加拿大、澳大利亚和新西兰.md",
+      "target": "images/第14章 加拿大、澳大利亚和新西兰/ff3f984fdf6857e8c981dc77ba69332b3fe88a12780138f8853643f6e538fa8c.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第14章 加拿大、澳大利亚和新西兰.md",
+      "target": "images/第14章 加拿大、澳大利亚和新西兰/238a9c2ec6715fc97c4720d3f16ec4f8e63f11f65d71fe24084ecf073dd6aef9.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第14章 加拿大、澳大利亚和新西兰.md",
+      "target": "images/第14章 加拿大、澳大利亚和新西兰/950bec647e3a39eefda5d7a5e30dd9b30fdbb12900e66156b17390edc05d9019.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第14章 加拿大、澳大利亚和新西兰.md",
+      "target": "images/第14章 加拿大、澳大利亚和新西兰/f7b836f9eb6db958d422910cc9d73cbdfeb3dfb4318e1195947e7371999cd397.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第14章 加拿大、澳大利亚和新西兰.md",
+      "target": "images/第14章 加拿大、澳大利亚和新西兰/dd82cc48f9ec15f9483ce779d376b265f1659d19e13462e39e78462b924d9a78.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第14章 加拿大、澳大利亚和新西兰.md",
+      "target": "images/第14章 加拿大、澳大利亚和新西兰/f8a87ae843ea203d14d7446893b52cbad2207680aa20b3930ea4b6afb1aee95b.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第14章 加拿大、澳大利亚和新西兰.md",
+      "target": "images/第14章 加拿大、澳大利亚和新西兰/2e5f9118e0e3639edf8c65845c5f86a6a7118c08d274e95a29a8a299eb3acc7f.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第14章 加拿大、澳大利亚和新西兰.md",
+      "target": "images/第14章 加拿大、澳大利亚和新西兰/7d00f4589e3789a9549f16236f1992dfdd745be80c75b61f20a4623404cbea1f.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第15章其他各个地区的初步工业化.md",
+      "target": "images/第15章其他各个地区的初步工业化/732c02289fbe6b6062a5eee9a5bf114151c8e6d542dce753dfd04f0c1658a776.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第15章其他各个地区的初步工业化.md",
+      "target": "images/第15章其他各个地区的初步工业化/1c9cfe957b107de73cb8b9c0a845d2ea3681b8b88c0e5a9d6db0a224c00e6062.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第15章其他各个地区的初步工业化.md",
+      "target": "images/第15章其他各个地区的初步工业化/3573e030ebcf64f8482a361af71e4f186dd705c64d7c23c454b85be91d2f73f7.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第15章其他各个地区的初步工业化.md",
+      "target": "images/第15章其他各个地区的初步工业化/bd2dbcb30727c476f31a14459feab9f68bb87e268adb10964304566e872ee911.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第15章其他各个地区的初步工业化.md",
+      "target": "images/第15章其他各个地区的初步工业化/18c66d64e8dbad6de4b4188037f973c108df0ab9f255b1b1c143a855586aca03.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第15章其他各个地区的初步工业化.md",
+      "target": "images/第15章其他各个地区的初步工业化/e42c02de584e725af5c27990ca8cbb31c9bab94fadc80f7f5aaa5219be118940.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第15章其他各个地区的初步工业化.md",
+      "target": "images/第15章其他各个地区的初步工业化/6f2e2e82acd273d9fa10bbfdbd1d83769c3fab8739848417206996808548d9be.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第15章其他各个地区的初步工业化.md",
+      "target": "images/第15章其他各个地区的初步工业化/06a6361f175bf95661daa75b7b1ff43986f16e30017102abc51b62c9ef6300d5.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第15章其他各个地区的初步工业化.md",
+      "target": "images/第15章其他各个地区的初步工业化/b8ebb8dc53612022b1ac65919a913199a9c6ea5486f3357c5747472acac5ee4d.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第15章其他各个地区的初步工业化.md",
+      "target": "images/第15章其他各个地区的初步工业化/f7694f2d8357f76ba1156ad750fc093bf48f40b2f8d331964a23261855efc1ca.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第15章其他各个地区的初步工业化.md",
+      "target": "images/第15章其他各个地区的初步工业化/319b856bb4ca32c863afa5417c54f221795bc2e09d747193e564a32bbe97ac39.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第15章其他各个地区的初步工业化.md",
+      "target": "images/第15章其他各个地区的初步工业化/0670a6ef2723485d17e30b52bffd845cf88f1d483b302f094c0c61893c8fdcd4.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第15章其他各个地区的初步工业化.md",
+      "target": "images/第15章其他各个地区的初步工业化/d19cc1c84315ca48366df41cc5da4990a1fdc16d05f23051990316d8da13667f.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第15章其他各个地区的初步工业化.md",
+      "target": "images/第15章其他各个地区的初步工业化/4e82e0f659c48dfe94fbf291835b9b0dceef0770276d7d496110c329d030433f.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第15章其他各个地区的初步工业化.md",
+      "target": "images/第15章其他各个地区的初步工业化/9e0813f76d4f3db4f52db470dc6a5f6f58e8a94a60b02f7b0b7942a0def19208.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第15章其他各个地区的初步工业化.md",
+      "target": "images/第15章其他各个地区的初步工业化/ba9e62b5a407067b3fb91b187ffc631061e9c7638a03493c4fba53e480443d4c.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第15章其他各个地区的初步工业化.md",
+      "target": "images/第15章其他各个地区的初步工业化/4a9b9711a830bdecc6289976c8fbd7c76d1d808f3755d6ce5fdd7a58bee2c49d.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第15章其他各个地区的初步工业化.md",
+      "target": "images/第15章其他各个地区的初步工业化/d88a1ed8800294f7c75091ba6e6dc0a5caea3d4a54a2e8cd43320adae2253c52.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第16章亚非地区及前工业化国家.md",
+      "target": "images/第16章亚非地区及前工业化国家/e10debd854090c1fe9d42f395050d8e20c3ddf795d146eb2f0f177293dfe0565.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第16章亚非地区及前工业化国家.md",
+      "target": "images/第16章亚非地区及前工业化国家/8febf75beacb896b0610296e9b14576cd4921a360272dc3cd63aa5c5ca9c010c.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第16章亚非地区及前工业化国家.md",
+      "target": "images/第16章亚非地区及前工业化国家/50fa02b6a169c423b1bad26acee538b2047fe6bd16f3e957bd3879c4a4c733cd.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第16章亚非地区及前工业化国家.md",
+      "target": "images/第16章亚非地区及前工业化国家/cf5e040d856d45e14266b54b418ce42376992739d9d062401592643141b8027c.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第16章亚非地区及前工业化国家.md",
+      "target": "images/第16章亚非地区及前工业化国家/9e3a5c4f7d6dc8c91b74e0f89da537f37c4cc81b92a5a792e56a31f746ee209b.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第16章亚非地区及前工业化国家.md",
+      "target": "images/第16章亚非地区及前工业化国家/c3f6428c503ea680fc33eaba0965aef3e8202f3d37cab1bca0b3902fceb6ffb7.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第16章亚非地区及前工业化国家.md",
+      "target": "images/第16章亚非地区及前工业化国家/c09b77e4818f9e3d4034b06cd72f7a7d2b59659f52b97b7f22b418a3334ab245.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第16章亚非地区及前工业化国家.md",
+      "target": "images/第16章亚非地区及前工业化国家/1df99aec75a5fb0555c2f3297945f9f8f973bc2af5e427c2e4b00236a7fdac7a.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第16章亚非地区及前工业化国家.md",
+      "target": "images/第16章亚非地区及前工业化国家/9e4a175d51f48857d55865a43d6c7bc1bd9839fdf63be3324ac4e13c9a8ac231.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第16章亚非地区及前工业化国家.md",
+      "target": "images/第16章亚非地区及前工业化国家/efe274b5ce2e027a21ddf37d67000f91597df6dbc1fce89cca7cfc465a63020a.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第16章亚非地区及前工业化国家.md",
+      "target": "images/第16章亚非地区及前工业化国家/0e501a61721bee36d5a7acb7336e8c3f245c12f203e8ff70dc332c1f3d442d9a.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第16章亚非地区及前工业化国家.md",
+      "target": "images/第16章亚非地区及前工业化国家/06b7f02b3daf1c2680db1a553eeb431454c2400ae92c0936f8e1e5bbcf9b6a8a.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第16章亚非地区及前工业化国家.md",
+      "target": "images/第16章亚非地区及前工业化国家/12781cc922c1907a62d6cc4f6ace0d581e5074f4f6bbdb438d06199af370c260.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第16章亚非地区及前工业化国家.md",
+      "target": "images/第16章亚非地区及前工业化国家/8a5f4942ba99135192b64b3468326d586fefe8efe2b4f631a114bf97f53f112a.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第17章 欧美现代设计.md",
+      "target": "images/第17章 欧美现代设计/0b551abbeba3b272af90ccc9abdfe472ace6cf60a96b2e3ea19fbced5e5011d6.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第17章 欧美现代设计.md",
+      "target": "images/第17章 欧美现代设计/506c29bf698b8d5e1857494bb44be67cd0f18c58bb0592caa7ffedc4776ffa23.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第17章 欧美现代设计.md",
+      "target": "images/第17章 欧美现代设计/09269ab3d4a68d09a052dbba08b339a485bc611d168445d5ce2fc318cf88c642.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第17章 欧美现代设计.md",
+      "target": "images/第17章 欧美现代设计/5e1e94c452b15b84f8248e51760642873a848c51640082ca12bdff505fd46a4f.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第17章 欧美现代设计.md",
+      "target": "images/第17章 欧美现代设计/c354516b96c7f68503715e529eb0024de773645f7d6e4af95284c0ffaaf8a3a9.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第17章 欧美现代设计.md",
+      "target": "images/第17章 欧美现代设计/7d0fd37d474c3ec1ce1e484ce95bf4356c598980bcd3abf9aad9b1f186980527.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第17章 欧美现代设计.md",
+      "target": "images/第17章 欧美现代设计/72c52cd87da73d0a865b4ccf06cfee8bf619cbc196d0b7963c431b701b3bb241.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第17章 欧美现代设计.md",
+      "target": "images/第17章 欧美现代设计/c7d852f185ac3797dda543e8f588e05d7c4837b979dbc71452ebcc6e0482ec4a.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第17章 欧美现代设计.md",
+      "target": "images/第17章 欧美现代设计/88bf933aee2c7a1c812b76572b78290803b7b6d68f6c81c77f244c737aabe091.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第17章 欧美现代设计.md",
+      "target": "images/第17章 欧美现代设计/c5b79e102be5e7b7906d86ee1b484c4938d9dd6386b164edc2c9e41b1a1ac3f7.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第17章 欧美现代设计.md",
+      "target": "images/第17章 欧美现代设计/8c75babd784d8cb76aceaa7c5fec4d5b68e957ec2bb12990bd710fdce6180a38.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第17章 欧美现代设计.md",
+      "target": "images/第17章 欧美现代设计/b45cff639c34ee809414e8bc4288eece9f055aef49ff878893647b07bcad23eb.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第17章 欧美现代设计.md",
+      "target": "images/第17章 欧美现代设计/9794dca8eaee92a7795292a4459801d5d01b13b42631d8bf0ba56f8cc817cb8d.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第17章 欧美现代设计.md",
+      "target": "images/第17章 欧美现代设计/3eb42217a021e628e48c751a91665d824d517f0ace524a76a9783b7264039148.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第17章 欧美现代设计.md",
+      "target": "images/第17章 欧美现代设计/c9914ca18cf78bdbac04cec37f32deb14f2e2ca54451380bc78d9e068d27e1c6.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第17章 欧美现代设计.md",
+      "target": "images/第17章 欧美现代设计/302975e8056e5f5e62d627a1b43df18540c7076087f45dd9425bd712a0596352.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第17章 欧美现代设计.md",
+      "target": "images/第17章 欧美现代设计/d05c7e07c24f7ab6202d4fb67adfaff76f7a1eeba25ee7f720db7220b704916a.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第17章 欧美现代设计.md",
+      "target": "images/第17章 欧美现代设计/1f5f89b6addde85cf093dbdbba6a575818b15c299c91322ee763d0192b58dffa.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第17章 欧美现代设计.md",
+      "target": "images/第17章 欧美现代设计/633e10136054363354206721f9f38ebd2a4b31e1c0f544db074da6cae0f4b9da.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第17章 欧美现代设计.md",
+      "target": "images/第17章 欧美现代设计/363c0edce0dfca98ed24d8ab79ab87b7a01904292c6b7bdaf7cbb44cf8d0e11e.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第17章 欧美现代设计.md",
+      "target": "images/第17章 欧美现代设计/99a06c6e7655dca5a5f08db7d67c159d1843627b6ba313605c1b06d0eabb0004.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第17章 欧美现代设计.md",
+      "target": "images/第17章 欧美现代设计/8a7ed5829a0b2607bc035655f5385a04b06d42932a917a1b8e2bc1af89a3a1d4.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第17章 欧美现代设计.md",
+      "target": "images/第17章 欧美现代设计/db64e70cac57d59a3789d9e3393bc512e1c36a33269ba9d3b65e9f6771b9abb2.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第17章 欧美现代设计.md",
+      "target": "images/第17章 欧美现代设计/e2d40091f8152a6298b81033e328c51eee8ff186a2cf93a47dbb363367560c54.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第17章 欧美现代设计.md",
+      "target": "images/第17章 欧美现代设计/f825cd3f33c173acc67826a8ae88da232a989051b96eb2d180abfcb79e6cb6a9.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第17章 欧美现代设计.md",
+      "target": "images/第17章 欧美现代设计/804c15eb3b936c16001af19e32c20f143497d69dbeaac7dcc84ae7262fae18a0.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第17章 欧美现代设计.md",
+      "target": "images/第17章 欧美现代设计/7b7149143b65d040f89497943ee957d55d1934f3e810f880708c9d5fa468158f.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第18章 先锋派的艺术与文学.md",
+      "target": "images/第18章 先锋派的艺术与文学/92850eb5dd88d2b62608a89cbb75625802965eae24e974e4d3201897d6d8b074.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第18章 先锋派的艺术与文学.md",
+      "target": "images/第18章 先锋派的艺术与文学/937fab3b0c500386fcd9357e4eb13495dd306765f67d4b9c22134ec1f31d138d.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第18章 先锋派的艺术与文学.md",
+      "target": "images/第18章 先锋派的艺术与文学/3a31d6b64c07277ed89f1a2d8903ca239c854f829e19d8ce0a522ad0d23d603a.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第18章 先锋派的艺术与文学.md",
+      "target": "images/第18章 先锋派的艺术与文学/6fdf4d2a7e003cee735331515b4c32f78a87f46f747e46c34ff13135a60fc1ba.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第18章 先锋派的艺术与文学.md",
+      "target": "images/第18章 先锋派的艺术与文学/178affd17990829b068c1cf4a2069811b9f629e51331427e0e5aabf2cec18fd7.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第18章 先锋派的艺术与文学.md",
+      "target": "images/第18章 先锋派的艺术与文学/75f0ecc999eb26318f2fd4373a31d7ad5dfdc2cd80194d094d00014048b3cc2f.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第18章 先锋派的艺术与文学.md",
+      "target": "images/第18章 先锋派的艺术与文学/9197046fafe86cbb3e9f67ebca97a0dfe57da38f0f94bdf7cfb0c0c2326ee4cc.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第18章 先锋派的艺术与文学.md",
+      "target": "images/第18章 先锋派的艺术与文学/2a113dfb0bdb47c382427d69b3a28b9f6a352698fd6e1fefdcf257f87ff96ba7.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第18章 先锋派的艺术与文学.md",
+      "target": "images/第18章 先锋派的艺术与文学/746f4dcbd127a7add65501e0aff8b7747c057317e6fe9d78719025a524b16b11.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第18章 先锋派的艺术与文学.md",
+      "target": "images/第18章 先锋派的艺术与文学/451dcb03b0583fce1e2b43886b24730a2aa166451d5b6ff8ba21651989218a24.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第18章 先锋派的艺术与文学.md",
+      "target": "images/第18章 先锋派的艺术与文学/f111523f61256e8b744ac51b05158c3dc693e46a7dcb0c75859f4963292455a8.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第18章 先锋派的艺术与文学.md",
+      "target": "images/第18章 先锋派的艺术与文学/c709b70aabe126c74dd0eaa807cd72616823979cd8bd8b6137c337135c2e86f2.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第18章 先锋派的艺术与文学.md",
+      "target": "images/第18章 先锋派的艺术与文学/894fd2223f05cdae59af5295d6d1ac172c092a4c7b2e331b911ba908ea9d5a38.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第18章 先锋派的艺术与文学.md",
+      "target": "images/第18章 先锋派的艺术与文学/2b89084b233089b28b9984107cb9ba44c624c43a26e9344ea96427d0c86b2603.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第18章 先锋派的艺术与文学.md",
+      "target": "images/第18章 先锋派的艺术与文学/1b5d98890e7e65feed9996da0ce3e79cdc0a946e45b3960a695b7c57a6a4b393.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第18章 先锋派的艺术与文学.md",
+      "target": "images/第18章 先锋派的艺术与文学/dbc609b64bed08e30524f3f2283bd5cd9966099721b55b30c6cbdd02ede37180.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第18章 先锋派的艺术与文学.md",
+      "target": "images/第18章 先锋派的艺术与文学/ff1fb2dfebee2a3b130eecde3ce8b31e8bdc0c942ea2dd96658ba3dd02f50c70.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第18章 先锋派的艺术与文学.md",
+      "target": "images/第18章 先锋派的艺术与文学/ff47bc5e657f5e75e18242eccc49e64d43d967275a198e05177c7884c8d3a576.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第18章 先锋派的艺术与文学.md",
+      "target": "images/第18章 先锋派的艺术与文学/d8919756bdac00abf57ebea5b4b674a9bab1c0740304d052c375f32783e38a1a.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第18章 先锋派的艺术与文学.md",
+      "target": "images/第18章 先锋派的艺术与文学/7f7fc002dfba9a4c60d9b8dfb7b6a2845c3635eb87fa67a5c4ec0ac0b24b9fc3.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第19章第一次世界大战.md",
+      "target": "images/第19章第一次世界大战/4f4dc0c99e8391bdd44ea807a1a9cc076565cc1d32b8087e37fbb525b283f586.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第19章第一次世界大战.md",
+      "target": "images/第19章第一次世界大战/fe26770f3e90784c88f92d878c3fa4799195ed1995ba8a721e6493c6d6c31166.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第19章第一次世界大战.md",
+      "target": "images/第19章第一次世界大战/0050394c03db68e3bd786465e93ef4dfca1e7ae79c049984a2ddf8f6176c9609.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第19章第一次世界大战.md",
+      "target": "images/第19章第一次世界大战/7f39bf7fbd0a24b8b58fcfdf4402adce5b44ad21baa1dccaf4d30d66c68230db.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第19章第一次世界大战.md",
+      "target": "images/第19章第一次世界大战/f47988b6c272bb0061884e921aa45449f155178282193f75a575811732a6d4c4.jpg",
+      "status": "present"
+    },
+    {
+      "markdown": "第19章第一次世界大战.md",
+      "target": "images/第19章第一次世界大战/999ac63360d7d68c551946069d3413fa9514d36d78f3adc5bc89c99206d4d322.jpg",
+      "status": "present"
+    }
+  ],
+  "input_fingerprint": "sha256:837c6af24a927ba4b02e1d1a46be7a69390df53ad5cbeb763aeb5a81f4ecfa7f",
+  "valid": true,
+  "correction_note": "首次链接检测发生在图片复制之前；本记录在全部资产复制后逐链接重检，取代预检查的323条missing。来源字节未改动。"
+}

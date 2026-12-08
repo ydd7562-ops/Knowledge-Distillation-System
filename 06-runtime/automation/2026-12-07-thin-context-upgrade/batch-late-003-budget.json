@@ -1,0 +1,8 @@
+{
+  "question_card_utf8_bytes": 2077,
+  "additional_semantic_excerpt_utf8_bytes": 2561,
+  "semantic_input_lower_bound_bytes": 4638,
+  "single_card_within_3KB": true,
+  "combined_semantic_input_within_3KB": false,
+  "note": "只记录实际题目卡与10项定向语义摘要；另有规则读取及命令/元数据开销。不能将题目卡大小冒称总输入。"
+}

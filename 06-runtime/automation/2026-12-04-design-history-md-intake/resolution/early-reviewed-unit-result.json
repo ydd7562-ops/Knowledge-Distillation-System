@@ -1,0 +1,163 @@
+{
+  "status": "preflight_passed_not_applied",
+  "checked_at": "2026-12-07",
+  "reviewed_proposals": 236,
+  "planned_count": 216,
+  "created": [],
+  "skipped": [
+    {
+      "candidate_id": "DH20261204-U-banausoi",
+      "path": "04-knowledge/units/terms/banausoi.md",
+      "reason": "实时候选投影叠加WP追加台账已applied；现有目标只读保留",
+      "sha256": "b253e9d02bd846279711286bf3011678ed1e3142e0e373d1cc094d723499b918"
+    },
+    {
+      "candidate_id": "DH20261204-U-kylix",
+      "path": "04-knowledge/units/works/kylix.md",
+      "reason": "实时候选投影叠加WP追加台账已applied；现有目标只读保留",
+      "sha256": "4c5b0d970b28a99c66824f765592699b3bd723e06cd15da215aabf0f2bf3289e"
+    },
+    {
+      "candidate_id": "DH20261204-U-greek-slip-painting",
+      "path": "04-knowledge/units/procedures/greek-slip-painting.md",
+      "reason": "实时候选投影叠加WP追加台账已applied；现有目标只读保留",
+      "sha256": "c708ddb89a776f06d018727027748e0d5305f7be830152f78e783d3f3ffce72c"
+    },
+    {
+      "candidate_id": "DH20261204-U-folding-chair-type",
+      "path": "04-knowledge/units/works/folding-chair-type.md",
+      "reason": "实时候选投影叠加WP追加台账已applied；现有目标只读保留",
+      "sha256": "61472da78cd975db274e96f3065ff38b289f466db0831a68babb8533dc4a75b8"
+    },
+    {
+      "candidate_id": "DH20261204-U-philon-of-byzantium",
+      "path": "04-knowledge/units/persons/philon-of-byzantium.md",
+      "reason": "实时候选投影叠加WP追加台账已applied；现有目标只读保留",
+      "sha256": "cf4766a71093ba07518b2482d2306ee069b2df09976b34a1b90a77a2f1c6fca6"
+    },
+    {
+      "candidate_id": "DH20261204-U-ctesibius",
+      "path": "04-knowledge/units/persons/ctesibius.md",
+      "reason": "实时候选投影叠加WP追加台账已applied；现有目标只读保留",
+      "sha256": "74b885434e607f758e7936b3b108257bdde42a464f77d476d32a7a0b7a1123de"
+    },
+    {
+      "candidate_id": "DH20261204-U-archimedes",
+      "path": "04-knowledge/units/persons/archimedes.md",
+      "reason": "实时候选投影叠加WP追加台账已applied；现有目标只读保留",
+      "sha256": "450e639e343db4a493a298aa271843d5330be613384fcba037cb04451262e31e"
+    },
+    {
+      "candidate_id": "DH20261204-U-hero-of-alexandria",
+      "path": "04-knowledge/units/persons/hero-of-alexandria.md",
+      "reason": "实时候选投影叠加WP追加台账已applied；现有目标只读保留",
+      "sha256": "3b42783b4eab69e6e6aa8c180a44d79fc4a924293eafa3b628f310039dcc4b3e"
+    },
+    {
+      "candidate_id": "DH20261204-U-trireme",
+      "path": "04-knowledge/units/works/trireme.md",
+      "reason": "实时候选投影叠加WP追加台账已applied；现有目标只读保留",
+      "sha256": "e0861172ec1112a89319139e4a1ccc7843f282ce0f8040fb0ef3fda178ad19e1"
+    },
+    {
+      "candidate_id": "DH20261204-U-greek-alphabet",
+      "path": "04-knowledge/units/terms/greek-alphabet.md",
+      "reason": "实时候选投影叠加WP追加台账已applied；现有目标只读保留",
+      "sha256": "27173c0837e59a7cd548b9b3868aeb9b74e6a1a074b2210ee2624216aafefa7f"
+    },
+    {
+      "candidate_id": "DH20261204-U-sella-curulis",
+      "path": "04-knowledge/units/works/sella-curulis.md",
+      "reason": "实时候选投影叠加WP追加台账已applied；现有目标只读保留",
+      "sha256": "c8cdf24f8df4373468738260a8e0f6887bcf0f31cf604453132745fb3d6ae042"
+    },
+    {
+      "candidate_id": "DH20261204-U-crosby-garrett-helmet",
+      "path": "04-knowledge/units/works/crosby-garrett-helmet.md",
+      "reason": "实时候选投影叠加WP追加台账已applied；现有目标只读保留",
+      "sha256": "8262c29fc5a4eef4ea0a7ad117fb8611cde767fa7a93d5e10260f1f67e12425c"
+    },
+    {
+      "candidate_id": "DH20261204-U-mould-based-batch-production",
+      "path": "04-knowledge/units/procedures/mould-based-batch-production.md",
+      "reason": "实时候选投影叠加WP追加台账已applied；现有目标只读保留",
+      "sha256": "f6e44a801733d6f02958ac4e8257dbe66849bd198a7a5fde4ce00c292c453110"
+    },
+    {
+      "candidate_id": "DH20261204-U-glassblowing",
+      "path": "04-knowledge/units/procedures/glassblowing.md",
+      "reason": "实时候选投影叠加WP追加台账已applied；现有目标只读保留",
+      "sha256": "efa06a7ad69b478c0538b07e1f9f31cc5ddd4bd649a4572fe25f301a66ad23b1"
+    },
+    {
+      "candidate_id": "DH20261204-U-libelli",
+      "path": "04-knowledge/units/terms/libelli.md",
+      "reason": "实时候选投影叠加WP追加台账已applied；现有目标只读保留",
+      "sha256": "d3987b348ccbe9e5d44ab0b6d416238aee5d9075eb3315b5331cde8c1f44e328"
+    },
+    {
+      "candidate_id": "DH20261204-U-roman-shop-sign",
+      "path": "04-knowledge/units/terms/roman-shop-sign.md",
+      "reason": "实时候选投影叠加WP追加台账已applied；现有目标只读保留",
+      "sha256": "b506033a11595a6f96840a1c7581bafbcabbf80bba9fe2a33679e3379d7d26e8"
+    },
+    {
+      "candidate_id": "DH20261204-U-roman-lettering-workflow",
+      "path": "04-knowledge/units/procedures/roman-lettering-workflow.md",
+      "reason": "实时候选投影叠加WP追加台账已applied；现有目标只读保留",
+      "sha256": "c0dfe8feb8705907dc2341131d6e27c27c28313367d8685b651d03c457f5ddbf"
+    },
+    {
+      "candidate_id": "DH20261204-U-capitalis-rustica",
+      "path": "04-knowledge/units/terms/capitalis-rustica.md",
+      "reason": "实时候选投影叠加WP追加台账已applied；现有目标只读保留",
+      "sha256": "4cfd818d22eb91817af57bcdcfbac5f7d3176a144774dfdc6083cc23cd5dc7be"
+    },
+    {
+      "candidate_id": "DH20261204-U-hallstatt-culture",
+      "path": "04-knowledge/units/terms/hallstatt-culture.md",
+      "reason": "实时候选投影叠加WP追加台账已applied；现有目标只读保留",
+      "sha256": "afffd839ea36634f3c52403e03ae930ba5c7636b79490788cad26aedaa16e9a7"
+    },
+    {
+      "candidate_id": "DH20261204-U-la-tene-culture",
+      "path": "04-knowledge/units/terms/la-tene-culture.md",
+      "reason": "实时候选投影叠加WP追加台账已applied；现有目标只读保留",
+      "sha256": "6a5feb5b68c1a84ab421bac360e274e19cd9853d6f73b1681f9951ca72a42b9e"
+    }
+  ],
+  "expected_untouched_nonproposal_count": 25,
+  "input_fingerprints": {
+    "06-runtime\\automation\\2026-12-04-design-history-md-intake\\resolve-inventory-early.json": "efa60c0f00b564b16e3b5f5f9599efdcd1f6dbbcf50713eb6972180a4f27ef3b",
+    "06-runtime\\state\\candidate-index.jsonl": "e4b88a35a825d71b8d192d683d61407b81774aeab3152de4a4b16909bbe923b5",
+    "06-runtime\\automation\\2026-12-04-design-history-md-intake\\candidate-decision-ledger.jsonl": "c25ae58942db29105fe92932ab06c1cfd7503d068603e050dd129c01e0dbb4f9"
+  },
+  "plan_sha256": "019174011752e90127fd816da14bb70a7e48d451ec1a834387d2cd1fd92affad",
+  "write_boundary": "仅此精确计划内新建独立KU；禁止覆盖、merge、alias、编辑topic、台账、索引或来源",
+  "preflight": {
+    "status": "passed",
+    "checked_count": 216,
+    "errors": [],
+    "checks": [
+      "typed paths",
+      "taxonomy/subtype",
+      "controlled roles",
+      "bilingual title",
+      "source paths and span bounds",
+      "source_count bindings",
+      "source_backed/medium/tentative",
+      "complete body",
+      "local references",
+      "all expected_absent",
+      "content SHA256"
+    ],
+    "source_fingerprints": {
+      "02-sources/2026-unknown-world-design-history-ch03-ch19/第4章 中世纪欧洲和伊斯兰世界.md": "dedc4e1ae3021c9b889defef29663faf480d7cbfb55123fe4fe91056b7b736bb",
+      "02-sources/2026-unknown-world-design-history-ch03-ch19/第5章亚洲、非洲和美洲.md": "22eb18d257f57467b306035c7ed537cad05bd3336210f2995deffcae61a42d1f",
+      "02-sources/2026-unknown-world-design-history-ch03-ch19/第7章文化的交汇.md": "f4d5cbbbd37b7916716b05f2bdc2e16585e944421b52d7d616aebaa178776d02",
+      "02-sources/2026-unknown-world-design-history-ch03-ch19/第6章 欧洲文艺复兴与奥斯曼帝国.md": "02351bddf0b647a57a642c96581c27f0b9b0b763b20cd39e88ad687a550f485d",
+      "02-sources/2026-unknown-world-design-history-ch03-ch19/第15章其他各个地区的初步工业化.md": "963519a3d44f7068c1f2f911f0a08bd595d82311f8ec88b4a4fa9a6c44a6c286",
+      "02-sources/2026-unknown-world-design-history-ch03-ch19/第8章 欧洲与美国的工业革命.md": "b29274b6c714726beea1dc80bc75e9d5d36dcbe9c2073a09568dbe47d6315f42"
+    }
+  }
+}

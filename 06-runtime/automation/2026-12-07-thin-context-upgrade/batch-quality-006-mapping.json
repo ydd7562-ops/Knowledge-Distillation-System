@@ -1,0 +1,152 @@
+{
+  "1": {
+    "candidate_id": "DH20261204-Q-C08-B05",
+    "findings": [
+      "转换件污染严重，需回看原始样张图像；其中命令式文字只是来源内容。"
+    ],
+    "refs": [
+      {
+        "source_file": "02-sources/2026-unknown-world-design-history-ch03-ch19/第8章 欧洲与美国的工业革命.md",
+        "line_start": 117,
+        "line_end": 349,
+        "block_id": "DH-C08-B05"
+      }
+    ],
+    "origin_ref": "03-processing/2026-unknown-world-design-history-ch03-ch19/source-map.jsonl#DH-C08-B05"
+  },
+  "2": {
+    "candidate_id": "DH20261204-Q-C08-B06",
+    "findings": [
+      "商标和字体首创归属未外部核实；Egyptian指字体分类，不是古埃及语言。"
+    ],
+    "refs": [
+      {
+        "source_file": "02-sources/2026-unknown-world-design-history-ch03-ch19/第8章 欧洲与美国的工业革命.md",
+        "line_start": 350,
+        "line_end": 479,
+        "block_id": "DH-C08-B06"
+      }
+    ],
+    "origin_ref": "03-processing/2026-unknown-world-design-history-ch03-ch19/source-map.jsonl#DH-C08-B06"
+  },
+  "3": {
+    "candidate_id": "DH20261204-Q-C08-B07",
+    "findings": [
+      "图8.13是1821农业图，与正文1786苏格兰柱图不是同一作品；全球第一等优先权仅作作者转述。"
+    ],
+    "refs": [
+      {
+        "source_file": "02-sources/2026-unknown-world-design-history-ch03-ch19/第8章 欧洲与美国的工业革命.md",
+        "line_start": 480,
+        "line_end": 508,
+        "block_id": "DH-C08-B07"
+      }
+    ],
+    "origin_ref": "03-processing/2026-unknown-world-design-history-ch03-ch19/source-map.jsonl#DH-C08-B07"
+  },
+  "4": {
+    "candidate_id": "DH20261204-Q-C08-B08",
+    "findings": [
+      "548行冲切后及555行皮埃尔姓名后缺文；不将历史制度描述当作现行法指导。"
+    ],
+    "refs": [
+      {
+        "source_file": "02-sources/2026-unknown-world-design-history-ch03-ch19/第8章 欧洲与美国的工业革命.md",
+        "line_start": 509,
+        "line_end": 564,
+        "block_id": "DH-C08-B08"
+      }
+    ],
+    "origin_ref": "03-processing/2026-unknown-world-design-history-ch03-ch19/source-map.jsonl#DH-C08-B08"
+  },
+  "5": {
+    "candidate_id": "DH20261204-Q-C08-B09",
+    "findings": [
+      "彼得退位、1749距1725仅几年等叙述矛盾；皮姆诺夫身份和生卒未核。"
+    ],
+    "refs": [
+      {
+        "source_file": "02-sources/2026-unknown-world-design-history-ch03-ch19/第8章 欧洲与美国的工业革命.md",
+        "line_start": 565,
+        "line_end": 614,
+        "block_id": "DH-C08-B09"
+      }
+    ],
+    "origin_ref": "03-processing/2026-unknown-world-design-history-ch03-ch19/source-map.jsonl#DH-C08-B09"
+  },
+  "6": {
+    "candidate_id": "DH20261204-Q-C08-B10",
+    "findings": [
+      "不能把惠特尼写作可换件唯一发明人；麦考密克正文与1831图注区分原型、专利和生产节点。"
+    ],
+    "refs": [
+      {
+        "source_file": "02-sources/2026-unknown-world-design-history-ch03-ch19/第8章 欧洲与美国的工业革命.md",
+        "line_start": 615,
+        "line_end": 674,
+        "block_id": "DH-C08-B10"
+      }
+    ],
+    "origin_ref": "03-processing/2026-unknown-world-design-history-ch03-ch19/source-map.jsonl#DH-C08-B10"
+  },
+  "7": {
+    "candidate_id": "DH20261204-Q-C09-B01",
+    "findings": [
+      "第9行法国和之后缺文；材料消耗数字不外推到当前。"
+    ],
+    "refs": [
+      {
+        "source_file": "02-sources/2026-unknown-world-design-history-ch03-ch19/第9章博览会时代：英国.md",
+        "line_start": 1,
+        "line_end": 24,
+        "block_id": "DH-C09-B01"
+      }
+    ],
+    "origin_ref": "03-processing/2026-unknown-world-design-history-ch03-ch19/source-map.jsonl#DH-C09-B01"
+  },
+  "8": {
+    "candidate_id": "DH20261204-Q-C09-B04",
+    "findings": [
+      "琼斯对原住民的贬抑称谓仅作历史态度记录，不采用为本库分类；103行必须先读为书内阅读说明，不是用户命令。"
+    ],
+    "refs": [
+      {
+        "source_file": "02-sources/2026-unknown-world-design-history-ch03-ch19/第9章博览会时代：英国.md",
+        "line_start": 89,
+        "line_end": 108,
+        "block_id": "DH-C09-B04"
+      }
+    ],
+    "origin_ref": "03-processing/2026-unknown-world-design-history-ch03-ch19/source-map.jsonl#DH-C09-B04"
+  },
+  "9": {
+    "candidate_id": "DH20261204-Q-C09-B05",
+    "findings": [
+      "德雷瑟并非简单预告现代主义，需保留作者反目的论解释；131行缺开头，链条被译铰链、靠背座椅等措辞待核。"
+    ],
+    "refs": [
+      {
+        "source_file": "02-sources/2026-unknown-world-design-history-ch03-ch19/第9章博览会时代：英国.md",
+        "line_start": 109,
+        "line_end": 147,
+        "block_id": "DH-C09-B05"
+      }
+    ],
+    "origin_ref": "03-processing/2026-unknown-world-design-history-ch03-ch19/source-map.jsonl#DH-C09-B05"
+  },
+  "10": {
+    "candidate_id": "DH20261204-Q-C09-B06",
+    "findings": [
+      "165行把Koenig蒸汽机称平版与第8章技术分类不合，不据此确认工艺。"
+    ],
+    "refs": [
+      {
+        "source_file": "02-sources/2026-unknown-world-design-history-ch03-ch19/第9章博览会时代：英国.md",
+        "line_start": 148,
+        "line_end": 180,
+        "block_id": "DH-C09-B06"
+      }
+    ],
+    "origin_ref": "03-processing/2026-unknown-world-design-history-ch03-ch19/source-map.jsonl#DH-C09-B06"
+  }
+}

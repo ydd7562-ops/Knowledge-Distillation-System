@@ -1,0 +1,210 @@
+{
+  "chapter": 16,
+  "reviewer": "agent:codex",
+  "source_file": "02-sources/2026-unknown-world-design-history-ch03-ch19/第16章亚非地区及前工业化国家.md",
+  "read_lines": [
+    1,
+    326
+  ],
+  "blocks": [
+    {
+      "span": [
+        1,
+        16
+      ],
+      "kind": "body_and_caption",
+      "summary": "殖民原料和工业品分配、展览中的文明等级，是作者反思工业设计定义排除非工业生产的框架。",
+      "candidates": [],
+      "uncertainty": [
+        "9行帝国主义引语缺尾；不接受殖民者对原住民能力的判断。"
+      ],
+      "no_candidate_reason": "解释框架和书目只保留语义及来源边界，不直接建独立实体。"
+    },
+    {
+      "span": [
+        17,
+        56
+      ],
+      "kind": "body_and_caption",
+      "summary": "1851印度展区奢侈手工与原料展示服务帝国形象；铁路兼具交通便利、等级车厢适应和进口产品倾销、本地工业受压。",
+      "candidates": [
+        "indian-third-class-double-deck-carriage",
+        "colonial-deindustrialization"
+      ],
+      "uncertainty": [
+        "37正文1863与49样页1860不一致；class为车厢等级不应译为公民等级；700对12000比较的因果表述不明。"
+      ]
+    },
+    {
+      "span": [
+        57,
+        81
+      ],
+      "kind": "body_and_caption",
+      "summary": "Hunter、Sir JJ学校、Lockwood Kipling及Bhai Ram Singh代表不同教育方向；Birdwood保护手工同时限制工业的浪漫观与殖民经济相合，Jaipur本地就业课程提供另一组织路径。",
+      "candidates": [
+        "alexander-hunter",
+        "sir-jj-school-of-art",
+        "john-lockwood-kipling",
+        "bhai-ram-singh",
+        "george-birdwood",
+        "jaipur-school-of-art"
+      ],
+      "uncertainty": [
+        "Madho Singh II1880—1922疑在位而非生年，与1860创办主体不合；East India Company1858为行政统治转移不一定公司解散；Redgrave多译名归一。"
+      ]
+    },
+    {
+      "span": [
+        82,
+        94
+      ],
+      "kind": "body_and_caption",
+      "summary": "1883Jaipur展览及博物馆由当地发起，1886伦敦殖民印度展以匠人和建筑营造永恒传统；真实性诉求可能遮蔽经济剥削。",
+      "candidates": [
+        "jaipur-exhibition-1883",
+        "colonial-and-indian-exhibition-1886",
+        "gwalior-gateway"
+      ],
+      "uncertainty": []
+    },
+    {
+      "span": [
+        95,
+        108
+      ],
+      "kind": "body_and_caption",
+      "summary": "本土中产和经济民族主义以swadeshi消费、Ranade与Bose技术教育研究工业倡议、Naoroji批判推动本地工业能力，抵制外货意愿超出供给能力。",
+      "candidates": [
+        "swadeshi",
+        "mahadev-govind-ranade",
+        "pramathanath-bose",
+        "dadabhai-naoroji"
+      ],
+      "uncertainty": [
+        "97句说明疑未说明误译；99宗教聚会HinduMela与国会山混乱；非闭关锁国同义。"
+      ]
+    },
+    {
+      "span": [
+        109,
+        128
+      ],
+      "kind": "body_and_caption",
+      "summary": "多语铅字生产由Wilkins与Panchanan Karmakar等合作，经Serampore扩展；本地雕刻劳动和讽刺期刊回应殖民图像。",
+      "candidates": [
+        "panchanan-karmakar",
+        "charles-wilkins",
+        "serampore-mission-press",
+        "a-grammar-of-the-bengali-language",
+        "basantak"
+      ],
+      "uncertainty": [
+        "Punch误译木偶戏，应指刊物谱系；第一部孟加拉语书需界定，不把英语语法教材变成全孟加拉语书。"
+      ]
+    },
+    {
+      "span": [
+        129,
+        155
+      ],
+      "kind": "body_and_caption",
+      "summary": "Bagchi的Calcutta Art Studio和Ravi Varma以平版神话图像面向大众，神话绘画转广告加商品，商业日历成为格式。",
+      "candidates": [
+        "annada-prasad-bagchi",
+        "calcutta-art-studio",
+        "raja-ravi-varma",
+        "ravi-varma-press",
+        "mellins-food-shakuntala-poster"
+      ],
+      "uncertainty": [
+        "129接142、144接154；油画式石印不是用油画颜料直接印刷的可靠技术说明。"
+      ]
+    },
+    {
+      "span": [
+        156,
+        184
+      ],
+      "kind": "body_and_caption",
+      "summary": "非洲殖民由武器、资源与分散铁路支撑，本地家居农具制作和传承持续；南非矿业财富集中与低薪劳动并存，不能由资源出口推定创新工业经济。",
+      "candidates": [
+        "colonial-railway-networks",
+        "african-household-craft",
+        "de-beers-consolidated-mines"
+      ],
+      "uncertainty": [
+        "158利比亚疑利比里亚；任何战役都不能抵御的绝对论不采；不提炼武器构造性能作操作知识。"
+      ]
+    },
+    {
+      "span": [
+        185,
+        200
+      ],
+      "kind": "body_and_caption",
+      "summary": "肥皂与法国商业海报把产品关联文明和帝国价值，黑人仆役及舞台异域形象呈现歧视和消费观看机制。",
+      "candidates": [
+        "pears-soap-colonial-advertising",
+        "colonial-advertising-imagery"
+      ],
+      "uncertainty": [
+        "193样页1984与1887图注不合；分析并不认可种族等级。"
+      ]
+    },
+    {
+      "span": [
+        201,
+        223
+      ],
+      "kind": "body_and_caption",
+      "summary": "越南殖民基础设施与加工工业服务法国，Hanoi展览Dufau海报美化统治；荷属东印度强迫耕作、种植园及宫廷蜡染甘美兰皮影生产，与Semarang展的殖民孩童隐喻形成张力。",
+      "candidates": [
+        "hanoi-exhibition-1902",
+        "clementine-helene-dufau",
+        "cultivation-system",
+        "gamelan",
+        "wayang-kulit",
+        "semarang-colonial-exhibition-1914",
+        "albert-pieter-hahn"
+      ],
+      "uncertainty": [
+        "Doumer1837生年疑误；217蜡染说明缺尾；哈恩公爵为误译；几乎无出版广告仅是资料概括，不作全面不存在。"
+      ]
+    },
+    {
+      "span": [
+        224,
+        245
+      ],
+      "kind": "body_and_caption",
+      "summary": "暹罗在主权压力下发展贸易，Low、Bradley与王室组织泰文字印刷及教材、官方文件和纸币，海外彩色宗教图与Poulain广告形成交流。",
+      "candidates": [
+        "dan-beach-bradley",
+        "bangkok-recorder",
+        "royal-gazette-siam",
+        "poulain-siam-trade-card"
+      ],
+      "uncertainty": [
+        "230每周报与1844记录者关系需核；西方国家表述误；图注1868仅为待核来源日期。"
+      ]
+    },
+    {
+      "span": [
+        246,
+        326
+      ],
+      "kind": "bibliography",
+      "summary": "展览、印度民族工业和图像文化、非洲经济与泰国设计的研究综述和书目，仅作导航。",
+      "candidates": [],
+      "uncertainty": [
+        "312年代范围1990—1931明显异常，出版项缺尾。"
+      ],
+      "no_candidate_reason": "解释框架和书目只保留语义及来源边界，不直接建独立实体。"
+    }
+  ],
+  "image_review": {
+    "method": "所有图注与正文已读；待独立视觉核对。"
+  },
+  "acceptance_boundary": "326行全文读取，保留缺尾及史实不确定，未正式写回。"
+}

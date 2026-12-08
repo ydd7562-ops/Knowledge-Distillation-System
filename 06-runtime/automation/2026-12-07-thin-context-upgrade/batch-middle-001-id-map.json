@@ -1,0 +1,302 @@
+{
+  "1": {
+    "candidate_id": "DH20261204-U-fanny-mcian",
+    "expected_state": "deferred",
+    "review_ref": "06-runtime/automation/2026-12-04-design-history-md-intake/resolve-inventory-middle.json",
+    "record_key": "DH20261204-U-fanny-mcian"
+  },
+  "2": {
+    "candidate_id": "DH20261204-U-pneumatic-bicycle-tyre",
+    "expected_state": "deferred",
+    "review_ref": "06-runtime/automation/2026-12-04-design-history-md-intake/resolve-inventory-middle.json",
+    "record_key": "DH20261204-U-pneumatic-bicycle-tyre"
+  },
+  "3": {
+    "candidate_id": "DH20261204-U-william-george-armstrong",
+    "expected_state": "deferred",
+    "review_ref": "06-runtime/automation/2026-12-04-design-history-md-intake/resolve-inventory-middle.json",
+    "record_key": "DH20261204-U-william-george-armstrong"
+  },
+  "4": {
+    "candidate_id": "DH20261204-U-beggarstaff-brothers",
+    "expected_state": "deferred",
+    "review_ref": "06-runtime/automation/2026-12-04-design-history-md-intake/resolve-inventory-middle.json",
+    "record_key": "DH20261204-U-beggarstaff-brothers"
+  },
+  "5": {
+    "candidate_id": "DH20261204-U-yellow-book",
+    "expected_state": "deferred",
+    "review_ref": "06-runtime/automation/2026-12-04-design-history-md-intake/resolve-inventory-middle.json",
+    "record_key": "DH20261204-U-yellow-book"
+  },
+  "6": {
+    "candidate_id": "DH20261204-U-savoy-magazine",
+    "expected_state": "deferred",
+    "review_ref": "06-runtime/automation/2026-12-04-design-history-md-intake/resolve-inventory-middle.json",
+    "record_key": "DH20261204-U-savoy-magazine"
+  },
+  "7": {
+    "candidate_id": "DH20261204-U-leon-de-laborde",
+    "expected_state": "deferred",
+    "review_ref": "06-runtime/automation/2026-12-04-design-history-md-intake/resolve-inventory-middle.json",
+    "record_key": "DH20261204-U-leon-de-laborde"
+  },
+  "8": {
+    "candidate_id": "DH20261204-U-bon-marche",
+    "expected_state": "deferred",
+    "review_ref": "06-runtime/automation/2026-12-04-design-history-md-intake/resolve-inventory-middle.json",
+    "record_key": "DH20261204-U-bon-marche"
+  },
+  "9": {
+    "candidate_id": "DH20261204-U-paris-exhibition-1867",
+    "expected_state": "deferred",
+    "review_ref": "06-runtime/automation/2026-12-04-design-history-md-intake/resolve-inventory-middle.json",
+    "record_key": "DH20261204-U-paris-exhibition-1867"
+  },
+  "10": {
+    "candidate_id": "DH20261204-U-eiffel-tower",
+    "expected_state": "deferred",
+    "review_ref": "06-runtime/automation/2026-12-04-design-history-md-intake/resolve-inventory-middle.json",
+    "record_key": "DH20261204-U-eiffel-tower"
+  },
+  "11": {
+    "candidate_id": "DH20261204-U-galerie-des-machines-1889",
+    "expected_state": "deferred",
+    "review_ref": "06-runtime/automation/2026-12-04-design-history-md-intake/resolve-inventory-middle.json",
+    "record_key": "DH20261204-U-galerie-des-machines-1889"
+  },
+  "12": {
+    "candidate_id": "DH20261204-U-schneider-and-cie",
+    "expected_state": "deferred",
+    "review_ref": "06-runtime/automation/2026-12-04-design-history-md-intake/resolve-inventory-middle.json",
+    "record_key": "DH20261204-U-schneider-and-cie"
+  },
+  "13": {
+    "candidate_id": "DH20261204-U-jules-cheret",
+    "expected_state": "deferred",
+    "review_ref": "06-runtime/automation/2026-12-04-design-history-md-intake/resolve-inventory-middle.json",
+    "record_key": "DH20261204-U-jules-cheret"
+  },
+  "14": {
+    "candidate_id": "DH20261204-U-henri-toulouse-lautrec",
+    "expected_state": "deferred",
+    "review_ref": "06-runtime/automation/2026-12-04-design-history-md-intake/resolve-inventory-middle.json",
+    "record_key": "DH20261204-U-henri-toulouse-lautrec"
+  },
+  "15": {
+    "candidate_id": "DH20261204-U-moulin-rouge-poster-1891",
+    "expected_state": "deferred",
+    "review_ref": "06-runtime/automation/2026-12-04-design-history-md-intake/resolve-inventory-middle.json",
+    "record_key": "DH20261204-U-moulin-rouge-poster-1891"
+  },
+  "16": {
+    "candidate_id": "DH20261204-U-theophile-alexandre-steinlen",
+    "expected_state": "deferred",
+    "review_ref": "06-runtime/automation/2026-12-04-design-history-md-intake/resolve-inventory-middle.json",
+    "record_key": "DH20261204-U-theophile-alexandre-steinlen"
+  },
+  "17": {
+    "candidate_id": "DH20261204-U-lait-pur-sterilise-poster",
+    "expected_state": "deferred",
+    "review_ref": "06-runtime/automation/2026-12-04-design-history-md-intake/resolve-inventory-middle.json",
+    "record_key": "DH20261204-U-lait-pur-sterilise-poster"
+  },
+  "18": {
+    "candidate_id": "DH20261204-U-kunstgewerbe",
+    "expected_state": "deferred",
+    "review_ref": "06-runtime/automation/2026-12-04-design-history-md-intake/resolve-inventory-middle.json",
+    "record_key": "DH20261204-U-kunstgewerbe"
+  },
+  "19": {
+    "candidate_id": "DH20261204-U-julius-lessing",
+    "expected_state": "deferred",
+    "review_ref": "06-runtime/automation/2026-12-04-design-history-md-intake/resolve-inventory-middle.json",
+    "record_key": "DH20261204-U-julius-lessing"
+  },
+  "20": {
+    "candidate_id": "DH20261204-U-siemens-halske",
+    "expected_state": "deferred",
+    "review_ref": "06-runtime/automation/2026-12-04-design-history-md-intake/resolve-inventory-middle.json",
+    "record_key": "DH20261204-U-siemens-halske"
+  },
+  "21": {
+    "candidate_id": "DH20261204-U-werner-von-siemens",
+    "expected_state": "deferred",
+    "review_ref": "06-runtime/automation/2026-12-04-design-history-md-intake/resolve-inventory-middle.json",
+    "record_key": "DH20261204-U-werner-von-siemens"
+  },
+  "22": {
+    "candidate_id": "DH20261204-U-krupp",
+    "expected_state": "deferred",
+    "review_ref": "06-runtime/automation/2026-12-04-design-history-md-intake/resolve-inventory-middle.json",
+    "record_key": "DH20261204-U-krupp"
+  },
+  "23": {
+    "candidate_id": "DH20261204-U-johann-poppe",
+    "expected_state": "deferred",
+    "review_ref": "06-runtime/automation/2026-12-04-design-history-md-intake/resolve-inventory-middle.json",
+    "record_key": "DH20261204-U-johann-poppe"
+  },
+  "24": {
+    "candidate_id": "DH20261204-U-kaiser-wilhelm-der-grosse",
+    "expected_state": "deferred",
+    "review_ref": "06-runtime/automation/2026-12-04-design-history-md-intake/resolve-inventory-middle.json",
+    "record_key": "DH20261204-U-kaiser-wilhelm-der-grosse"
+  },
+  "25": {
+    "candidate_id": "DH20261204-U-michael-thonet",
+    "expected_state": "deferred",
+    "review_ref": "06-runtime/automation/2026-12-04-design-history-md-intake/resolve-inventory-middle.json",
+    "record_key": "DH20261204-U-michael-thonet"
+  },
+  "26": {
+    "candidate_id": "DH20261204-U-gebruder-thonet",
+    "expected_state": "deferred",
+    "review_ref": "06-runtime/automation/2026-12-04-design-history-md-intake/resolve-inventory-middle.json",
+    "record_key": "DH20261204-U-gebruder-thonet"
+  },
+  "27": {
+    "candidate_id": "DH20261204-U-bentwood-chair-production",
+    "expected_state": "deferred",
+    "review_ref": "06-runtime/automation/2026-12-04-design-history-md-intake/resolve-inventory-middle.json",
+    "record_key": "DH20261204-U-bentwood-chair-production"
+  },
+  "28": {
+    "candidate_id": "DH20261204-U-rudolf-eitelberger",
+    "expected_state": "deferred",
+    "review_ref": "06-runtime/automation/2026-12-04-design-history-md-intake/resolve-inventory-middle.json",
+    "record_key": "DH20261204-U-rudolf-eitelberger"
+  },
+  "29": {
+    "candidate_id": "DH20261204-U-lobmeyr",
+    "expected_state": "deferred",
+    "review_ref": "06-runtime/automation/2026-12-04-design-history-md-intake/resolve-inventory-middle.json",
+    "record_key": "DH20261204-U-lobmeyr"
+  },
+  "30": {
+    "candidate_id": "DH20261204-U-ganz-and-company",
+    "expected_state": "deferred",
+    "review_ref": "06-runtime/automation/2026-12-04-design-history-md-intake/resolve-inventory-middle.json",
+    "record_key": "DH20261204-U-ganz-and-company"
+  },
+  "31": {
+    "candidate_id": "DH20261204-U-karoly-zipernowsky",
+    "expected_state": "deferred",
+    "review_ref": "06-runtime/automation/2026-12-04-design-history-md-intake/resolve-inventory-middle.json",
+    "record_key": "DH20261204-U-karoly-zipernowsky"
+  },
+  "32": {
+    "candidate_id": "DH20261204-U-skoda-works",
+    "expected_state": "deferred",
+    "review_ref": "06-runtime/automation/2026-12-04-design-history-md-intake/resolve-inventory-middle.json",
+    "record_key": "DH20261204-U-skoda-works"
+  },
+  "33": {
+    "candidate_id": "DH20261204-U-prasident-automobile",
+    "expected_state": "deferred",
+    "review_ref": "06-runtime/automation/2026-12-04-design-history-md-intake/resolve-inventory-middle.json",
+    "record_key": "DH20261204-U-prasident-automobile"
+  },
+  "34": {
+    "candidate_id": "DH20261204-U-hans-ledwinka",
+    "expected_state": "deferred",
+    "review_ref": "06-runtime/automation/2026-12-04-design-history-md-intake/resolve-inventory-middle.json",
+    "record_key": "DH20261204-U-hans-ledwinka"
+  },
+  "35": {
+    "candidate_id": "DH20261204-U-edmund-rumpler",
+    "expected_state": "deferred",
+    "review_ref": "06-runtime/automation/2026-12-04-design-history-md-intake/resolve-inventory-middle.json",
+    "record_key": "DH20261204-U-edmund-rumpler"
+  },
+  "36": {
+    "candidate_id": "DH20261204-U-ansaldo",
+    "expected_state": "deferred",
+    "review_ref": "06-runtime/automation/2026-12-04-design-history-md-intake/resolve-inventory-middle.json",
+    "record_key": "DH20261204-U-ansaldo"
+  },
+  "37": {
+    "candidate_id": "DH20261204-U-politecnico-di-milano",
+    "expected_state": "deferred",
+    "review_ref": "06-runtime/automation/2026-12-04-design-history-md-intake/resolve-inventory-middle.json",
+    "record_key": "DH20261204-U-politecnico-di-milano"
+  },
+  "38": {
+    "candidate_id": "DH20261204-U-pirelli",
+    "expected_state": "deferred",
+    "review_ref": "06-runtime/automation/2026-12-04-design-history-md-intake/resolve-inventory-middle.json",
+    "record_key": "DH20261204-U-pirelli"
+  },
+  "39": {
+    "candidate_id": "DH20261204-U-illustrazione-italiana",
+    "expected_state": "deferred",
+    "review_ref": "06-runtime/automation/2026-12-04-design-history-md-intake/resolve-inventory-middle.json",
+    "record_key": "DH20261204-U-illustrazione-italiana"
+  },
+  "40": {
+    "candidate_id": "DH20261204-U-domenica-del-corriere",
+    "expected_state": "deferred",
+    "review_ref": "06-runtime/automation/2026-12-04-design-history-md-intake/resolve-inventory-middle.json",
+    "record_key": "DH20261204-U-domenica-del-corriere"
+  },
+  "41": {
+    "candidate_id": "DH20261204-U-achille-beltrame",
+    "expected_state": "deferred",
+    "review_ref": "06-runtime/automation/2026-12-04-design-history-md-intake/resolve-inventory-middle.json",
+    "record_key": "DH20261204-U-achille-beltrame"
+  },
+  "42": {
+    "candidate_id": "DH20261204-U-dragon-style",
+    "expected_state": "deferred",
+    "review_ref": "06-runtime/automation/2026-12-04-design-history-md-intake/resolve-inventory-middle.json",
+    "record_key": "DH20261204-U-dragon-style"
+  },
+  "43": {
+    "candidate_id": "DH20261204-U-malling-hansen-writing-ball",
+    "expected_state": "deferred",
+    "review_ref": "06-runtime/automation/2026-12-04-design-history-md-intake/resolve-inventory-middle.json",
+    "record_key": "DH20261204-U-malling-hansen-writing-ball"
+  },
+  "44": {
+    "candidate_id": "DH20261204-U-fritz-hansen",
+    "expected_state": "deferred",
+    "review_ref": "06-runtime/automation/2026-12-04-design-history-md-intake/resolve-inventory-middle.json",
+    "record_key": "DH20261204-U-fritz-hansen"
+  },
+  "45": {
+    "candidate_id": "DH20261204-U-iittala",
+    "expected_state": "deferred",
+    "review_ref": "06-runtime/automation/2026-12-04-design-history-md-intake/resolve-inventory-middle.json",
+    "record_key": "DH20261204-U-iittala"
+  },
+  "46": {
+    "candidate_id": "DH20261204-U-arabia-ceramics",
+    "expected_state": "deferred",
+    "review_ref": "06-runtime/automation/2026-12-04-design-history-md-intake/resolve-inventory-middle.json",
+    "record_key": "DH20261204-U-arabia-ceramics"
+  },
+  "47": {
+    "candidate_id": "DH20261204-U-fiskars",
+    "expected_state": "deferred",
+    "review_ref": "06-runtime/automation/2026-12-04-design-history-md-intake/resolve-inventory-middle.json",
+    "record_key": "DH20261204-U-fiskars"
+  },
+  "48": {
+    "candidate_id": "DH20261204-U-lars-magnus-ericsson",
+    "expected_state": "deferred",
+    "review_ref": "06-runtime/automation/2026-12-04-design-history-md-intake/resolve-inventory-middle.json",
+    "record_key": "DH20261204-U-lars-magnus-ericsson"
+  },
+  "49": {
+    "candidate_id": "DH20261204-U-ericsson-telephone",
+    "expected_state": "deferred",
+    "review_ref": "06-runtime/automation/2026-12-04-design-history-md-intake/resolve-inventory-middle.json",
+    "record_key": "DH20261204-U-ericsson-telephone"
+  },
+  "50": {
+    "candidate_id": "DH20261204-U-athens-school-arts",
+    "expected_state": "deferred",
+    "review_ref": "06-runtime/automation/2026-12-04-design-history-md-intake/resolve-inventory-middle.json",
+    "record_key": "DH20261204-U-athens-school-arts"
+  }
+}

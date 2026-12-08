@@ -1,0 +1,14 @@
+{
+  "batch": 4,
+  "processed": 47,
+  "creates": 35,
+  "deferred": 12,
+  "duplicate_hits": 0,
+  "plan_sha256": "34cb5a2202547cc8545bf2566611f20859a242daa75abb985b888a751f953aa0",
+  "diff_sha256": "e1f7712e548620dc5d17a7fa535f1236ad87d164f56c7ccbff3326b0e988b33d",
+  "expected_absent": true,
+  "source_hashes": {
+    "F:\\知识蒸馏系统\\my-agent\\02-sources\\2026-unknown-world-design-history-ch03-ch19\\第18章 先锋派的艺术与文学.md": "904d517cf03b07d9ad3cec402137dcf6186df7aa565d3a03e55c26d217fd9281",
+    "F:\\知识蒸馏系统\\my-agent\\02-sources\\2026-unknown-world-design-history-ch03-ch19\\第19章第一次世界大战.md": "b101e8b552cb5c98f1d4b73aa2dd7c087f11321c1d9693197ae4c44374ebf3a0"
+  }
+}

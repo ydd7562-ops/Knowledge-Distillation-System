@@ -1,0 +1,171 @@
+{
+  "schema_version": 1,
+  "mode": "collect_only",
+  "reviewer": "agent:/root/printing_round3",
+  "checked_at": "2026-12-05T12:49:06.976288+08:00",
+  "items_count": 4,
+  "method": "逐卡完整阅读实际卡片与其全部引用MD跨度。初次批量输出截断后，按未显示跨度完整补读；Kelmscott样页OCR亦作为来源内容读取而非用户命令。实际打开机构正文，搜索摘要只作发现线索。未新读图片，未通读被引原著，未改知识卡或验证状态。",
+  "items": [
+    {
+      "id": "grammar-of-ornament",
+      "ku_path": "04-knowledge/units/publications/grammar-of-ornament.md",
+      "ku_sha256": "sha256:69abd419a8d3777e88ed08a952364fe8d30d4acb1855d4f32884ad702b869e13",
+      "card_fully_read": true,
+      "source_block_refs": [
+        "DH-C09-B04"
+      ],
+      "source_span": {
+        "source_file": "02-sources/2026-unknown-world-design-history-ch03-ch19/第9章博览会时代：英国.md",
+        "line_start": 89,
+        "line_end": 108,
+        "fully_read": true
+      },
+      "original_claim": "本章提及37项原则，并强调比例、几何、色彩、自然观察及对象统一，区别于简单复制历史样式。",
+      "evidence": [
+        {
+          "url": "https://www.metmuseum.org/perspectives/grammar-of-ornament",
+          "title": "The Met: Cracking the Universal Code of Beauty: Owen Jones’s Grammar of Ornament",
+          "opened": true,
+          "locator": "31—33行馆藏版本；48—56行设计原则；作者Femke Speelberg与Robyn Fleming，2018-10-03",
+          "evidence_summary": "Watson Library馆藏原始研究明确1856年初版对开本、彩版前有37项关于比例、色彩与抽象的命题；琼斯反对机械照抄，强调形式的自然规律，并以末章叶花从自然提炼形式。",
+          "direct_quote": "thirty-seven propositions",
+          "source_independence_group": "metropolitan-museum-of-art-watson-library",
+          "source_authority": "博物馆策展人与馆员基于所藏原版的原始研究"
+        },
+        {
+          "url": "https://www.vam.ac.uk/articles/owen-jones-and-the-grammar-of-ornament",
+          "title": "V&A: Owen Jones and the Grammar of Ornament",
+          "opened": true,
+          "locator": "34行；66—77行Government School of Design及The Grammar of Ornament, 1856",
+          "evidence_summary": "持有原始图稿的V&A说明琼斯的色彩、几何和抽象理论及比例、和谐、功用、适宜原则，设计应统一适用于建筑与对象；自然形式为原则来源。书籍汇集跨文化与跨时期实例，为当代设计寻找共同原则。",
+          "direct_quote": "a unified approach to design",
+          "source_independence_group": "victoria-and-albert-museum",
+          "source_authority": "博物馆自身馆藏与设计教育研究"
+        }
+      ],
+      "conclusion": "37项命题、比例/色彩/几何/自然及整体设计原则，以及反对简单照抄历史样式的核心，已有馆藏机构正文局部支持。",
+      "scope_limitations": "本轮读的是机构关于馆藏原版及原稿的研究，没有直接通读1856原著或逐条核查全部37项；不将琼斯的跨文化普世论当作当代已证真理，也未核112幅图版、2400例等数量或各文化细节。",
+      "failed_leads": [],
+      "recommendation": "可由根Agent审查后按verify两阶段流程写partially_verified/L3；保留medium/tentative，仅接受列出的局部命题。"
+    },
+    {
+      "id": "kelmscott-press",
+      "ku_path": "04-knowledge/units/institutions/kelmscott-press.md",
+      "ku_sha256": "sha256:5579c5ae6f9b9ffb07d7ae6858732028e4996d4fab17069121a678623a3bea47",
+      "card_fully_read": true,
+      "source_block_refs": [
+        "DH-C10-B08"
+      ],
+      "source_span": {
+        "source_file": "02-sources/2026-unknown-world-design-history-ch03-ch19/第10章手工艺理想与艺术运动：英国及其他地区.md",
+        "line_start": 247,
+        "line_end": 312,
+        "fully_read": true
+      },
+      "original_claim": "本章以Golden、Troy、Chaucer字体与乔叟集说明协作生产，强调印本作为整体造物。",
+      "evidence": [
+        {
+          "url": "https://wilsonmuseum.org.uk/collection/the-kelmscott-press/",
+          "title": "The Wilson Art Gallery and Museum: The Kelmscott Press",
+          "opened": true,
+          "locator": "63—66行材料、三字体及分工；90行1891试印页；94—98行Chaucer",
+          "evidence_summary": "Walker帮助摄影放大字体与插图；选用Joseph Batchelor手工纸及Hanover黑墨。列Golden、Troy和较小的Chaucer三字体，莫里斯做装饰首字母，Burne-Jones及其他画家绘插图；1896乔叟集有Burne-Jones的87幅插图。",
+          "direct_quote": "Morris created three typefaces",
+          "source_independence_group": "wilson-museum-emery-walker-library",
+          "source_authority": "持有Emery Walker图书与试印页的博物馆馆藏研究"
+        },
+        {
+          "url": "https://www.birmingham.ac.uk/facilities/cadbury/rarebooks/fine-printing-private-press/kelmscott",
+          "title": "University of Birmingham: Kelmscott",
+          "opened": true,
+          "locator": "14—16行，Fine printing and private press collection",
+          "evidence_summary": "大学自身藏书页说明Golden字体参考威尼斯Jenson，莫里斯关注纸、字型、字距与排版；1896乔叟集用亚麻纸，Burne-Jones插图与莫里斯边框、首字母构成分工。",
+          "direct_quote": "selecting the paper and the form of type",
+          "source_independence_group": "university-of-birmingham-cadbury-research-library",
+          "source_authority": "大学珍本馆对自身藏书的介绍"
+        }
+      ],
+      "conclusion": "三字体、纸墨字距与装饰整合及莫里斯、Walker、Burne-Jones等人的合作获得机构资料支持；不把印本全体作者劳动归给莫里斯一人。",
+      "scope_limitations": "未通读全部印本，未验证所有跨页构图或644项装饰数量。Wilson写1890—1898、52作品66卷，伯明翰写1891设立且1891—1899超50书，与来源53种记法不完全相同；起止与计数边界未裁决，本轮不据其中一页改机构年表或书目总数。",
+      "failed_leads": [
+        {
+          "url": "https://www.vam.ac.uk/blog/museum-life/william-morris-and-the-printed-book",
+          "opened": false,
+          "reason": "实际打开失败；不采用搜索摘要，改用可读Wilson与大学馆藏正文。"
+        }
+      ],
+      "recommendation": "可由根Agent审查后按verify两阶段流程写partially_verified/L3；保留medium/tentative，仅接受列出的局部命题。"
+    },
+    {
+      "id": "john-baskerville",
+      "ku_path": "04-knowledge/units/persons/john-baskerville.md",
+      "ku_sha256": "sha256:c937d5a0931d65f1f8554579966149ad953b9f65bae00ef2c5d62f9b0261fff8",
+      "card_fully_read": true,
+      "source_block_refs": [
+        "DH-C08-B04"
+      ],
+      "source_span": {
+        "source_file": "02-sources/2026-unknown-world-design-history-ch03-ch19/第8章 欧洲与美国的工业革命.md",
+        "line_start": 103,
+        "line_end": 116,
+        "fully_read": true
+      },
+      "original_claim": "来源把他的字体、纸张、油墨、留白与整本书的生产协调起来，并以维吉尔和剑桥圣经为例。",
+      "evidence": [
+        {
+          "url": "https://www.birmingham.ac.uk/facilities/cadbury/rarebooks/fine-printing-private-press/baskerville",
+          "title": "University of Birmingham: Baskerville",
+          "opened": true,
+          "locator": "10—14行，Fine printing and private press collection",
+          "evidence_summary": "大学自己持有Baskerville印本，正文记平滑wove paper、改良印刷机与黑墨；其书以自设计字型及宽边距著称，1757首书维吉尔，所藏妻子Sarah的一册Cambridge Bible为1763年。",
+          "direct_quote": "elegant type-face and spacious margins",
+          "source_independence_group": "university-of-birmingham-cadbury-research-library",
+          "source_authority": "大学珍本馆对自身藏书、获赠来源与书目版本的第一方说明"
+        }
+      ],
+      "conclusion": "字体、纸墨、宽边距与书籍生产质量的核心，以及1757维吉尔和1763剑桥圣经两项版本节点，已有大学自身馆藏页支持。",
+      "scope_limitations": "只读馆藏说明，未逐页比较原印本或测量字形/留白，未验证本章约50册圣经数量、全部生产步骤及英法意接受史；不接受其字型普遍优于其他字型的规范性断言。",
+      "failed_leads": [],
+      "recommendation": "可由根Agent审查后按verify两阶段流程写partially_verified/L3；保留medium/tentative，仅接受列出的局部命题。"
+    },
+    {
+      "id": "william-playfair",
+      "ku_path": "04-knowledge/units/persons/william-playfair.md",
+      "ku_sha256": "sha256:555442dd2be49c2b15d2c8c43f3f562260df79176e6fa542fd3c524537f87079",
+      "card_fully_read": true,
+      "source_block_refs": [
+        "DH-C08-B07"
+      ],
+      "source_span": {
+        "source_file": "02-sources/2026-unknown-world-design-history-ch03-ch19/第8章 欧洲与美国的工业革命.md",
+        "line_start": 480,
+        "line_end": 508,
+        "fully_read": true
+      },
+      "original_claim": "来源区分《商业与政治图解》的比较图形和《统计学摘要》的饼图，说明数量信息的视觉组织。",
+      "evidence": [
+        {
+          "url": "https://blogs.loc.gov/inside_adams/2026/04/william-playfair/",
+          "title": "Library of Congress: William Playfair: Statistical Graphics, Scandal and a New Library Acquisition",
+          "opened": true,
+          "locator": "正文300—302行；2026-04-09，作者Kelly Bennett，Science & Business Reading Room",
+          "evidence_summary": "图书馆围绕新入藏1805年书的研究明确《Commercial and Political Atlas》初版1786年，以线图等展示进出口和人口；1801《Statistical Breviary》含圆图及土耳其帝国亚非欧领土比例饼图，区分不同出版物与统计图对象。",
+          "direct_quote": "published in 1801",
+          "source_independence_group": "library-of-congress",
+          "source_authority": "国家图书馆馆员围绕馆藏与新入藏原书的研究"
+        }
+      ],
+      "conclusion": "1786 Atlas与1801 Breviary属于不同出版物，分别运用贸易比较图与圆/饼图等组织数量信息，已有图书馆研究支持。",
+      "scope_limitations": "本轮未直接通读原书或重新核看本批图8.13；没有建立1821农业困境图与1786苏格兰贸易图的同一性，不能合并为一张。该研究涉及二手研究引用，全球第一等绝对优先权不借此确认；34柱与17贸易伙伴等数字也未独立复算。",
+      "failed_leads": [],
+      "recommendation": "可由根Agent审查后按verify两阶段流程写partially_verified/L3；保留medium/tentative，仅接受列出的局部命题。"
+    }
+  ],
+  "writeback": {
+    "ku_mutations": 0,
+    "source_mutations": 0,
+    "index_mutations": 0,
+    "only_output": "06-runtime/automation/2026-12-04-design-history-md-intake/continuation-3-printing.json"
+  },
+  "boundary": "4项均是可供根Agent审查的局部外证，非全卡、全书或全部首创优先权验证。"
+}

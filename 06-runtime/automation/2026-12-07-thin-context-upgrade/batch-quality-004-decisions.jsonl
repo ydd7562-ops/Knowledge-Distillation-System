@@ -1,0 +1,10 @@
+{"id":"1","verdict":"deferred","reason":"quilliq标准转写需对象级权威名称证据；低分辨率材料不能支持技术停滞推论。","refs":["03-processing/2026-unknown-world-design-history-ch03-ch19/source-map.jsonl#DH-C05-B13"]}
+{"id":"2","verdict":"deferred","reason":"第45/72行残句须原版页；草图实现与否须逐项实物/工程史证据，不能用人物卡覆盖缺文。","refs":["03-processing/2026-unknown-world-design-history-ch03-ch19/source-map.jsonl#DH-C06-B02"]}
+{"id":"3","verdict":"deferred","reason":"1893年后世船图与15世纪实物须分层绑定；殖民价值框架仍需作者归属，未见全部处理证明。","refs":["03-processing/2026-unknown-world-design-history-ch03-ch19/source-map.jsonl#DH-C06-B03"]}
+{"id":"4","verdict":"deferred","reason":"拉丁OCR残文须原版高分辨率校勘；图像怪异人种仅可作历史观念，不能填补为人类学事实。","refs":["03-processing/2026-unknown-world-design-history-ch03-ch19/source-map.jsonl#DH-C06-B06"]}
+{"id":"5","verdict":"deferred","reason":"数项第一/唯一需限定作品和地区；Ratdolt/Holbein先后冲突仍待各自年代与关联记录。","refs":["03-processing/2026-unknown-world-design-history-ch03-ch19/source-map.jsonl#DH-C06-B08"]}
+{"id":"6","verdict":"deferred","reason":"控制标记必须保持惰性来源数据，不能执行；图版校勘仍缺原页，不将防注入边界冒充OCR已修复。","refs":["03-processing/2026-unknown-world-design-history-ch03-ch19/source-map.jsonl#DH-C06-B09"]}
+{"id":"7","verdict":"deferred","reason":"Plantin拼写、Kis/Janson归属和最早报纸是独立对象问题，均需逐条权威记录。","refs":["03-processing/2026-unknown-world-design-history-ch03-ch19/source-map.jsonl#DH-C06-B10"]}
+{"id":"8","verdict":"deferred","reason":"16世纪毛瑟枪需原语言器物名；炮归属及行会/宫廷团体身份未分别证明。","refs":["03-processing/2026-unknown-world-design-history-ch03-ch19/source-map.jsonl#DH-C06-B11"]}
+{"id":"9","verdict":"deferred","reason":"图格拉语源及1591/1592版本冲突未解；穆特菲卡优先权须限定语言/机构范围，不能整项关闭。","refs":["03-processing/2026-unknown-world-design-history-ch03-ch19/source-map.jsonl#DH-C06-B12"]}
+{"id":"10","verdict":"deferred","reason":"贝宁/刚果地理需分别对象记录；全非洲性别/不创新概括不能普遍化，尚无完整处理证明。","refs":["03-processing/2026-unknown-world-design-history-ch03-ch19/source-map.jsonl#DH-C07-B01"]}

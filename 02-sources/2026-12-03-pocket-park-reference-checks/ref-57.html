@@ -1,0 +1,297 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="zh-CN" lang="zh-CN" dir="ltr">
+<head>
+    <meta http-equiv="pics-label" content="(pics-1.1 &quot;http://www.icra.org/ratingsv02.html&quot; l gen true for &quot;http://www.allnet.cn&quot; r (nz 1 vz 1 lz 1 oz 1 cz 1))" />
+    <meta http-equiv="content-type" content="text/html" charset="gb2312" />
+    <meta http-equiv="content-language" content="zh-cn" />
+    <meta http-equiv="imagetoolbar" content="false" />
+    <title>
+        口袋公园景观评价体系构建研究-《福建工程学院学报》</title>
+    <meta name="robots" content="all" />
+    <meta name="author" content="西安知先信息技术有限公司，三才(TM)期刊采编系统，稿件管理平台" />
+    <meta name="copyright" content="(c) 版权所有 2003-2026 西安知先信息技术有限公司，三才(TM)期刊采编系统" />
+    <meta name="description" content="三才(TM)期刊采编系统，稿件管理平台" />
+    <meta name="keywords" content="三才(TM)期刊采编系统，稿件管理平台，稿件管理系统" />
+    <style type="text/css" media="screen">
+        @import "StyleSheet.css";
+    </style>
+    <link href="StyleSheet.css" rel="stylesheet" type="text/css" />
+    <script type="text/javascript" src="/js/common.js"
+        charset="utf-8"></script>
+    <script src="/Js/ShowSubMenu.js" type="text/javascript"></script>
+    <script src="/Js/newstool.js" type="text/javascript"></script>
+    <link href="/oa/" title="RSS" type="application/rss+xml"
+        rel="alternate">
+    <script src="/Syscss/jquery-1.7.1.js" type="text/javascript"></script>
+    <script src="/Js/ZeroClipboard-1.0.7.js"
+        type="text/javascript"></script>
+    <script language="javascript" type="text/javascript">
+        function copy() {
+            var div = document.getElementById('referencestop');
+            //ie
+            if (document.body.createControlRange) {
+                div.contentEditable = 'true';
+                var controlRange;
+                controlRange = document.body.createControlRange();
+                controlRange.addElement(div);
+                controlRange.execCommand('Copy');
+
+                div.contentEditable = 'false';
+                alert('成功复制到剪贴板！');
+            }
+            else {
+                try {
+                    netscape.security.PrivilegeManager.enablePrivilege("UniversalXPConnect");
+                } catch (e) {
+                    alert("被浏览器拒绝！\n请在浏览器地址栏输入'about:config'并回车\n然后将'signed.applets.codebase_principal_support'设置为'true'");
+                    return;
+                }
+
+                //ff
+                var clip = Components.classes['@mozilla.org/widget/clipboard;1'].createInstance(Components.interfaces.nsIClipboard);
+                if (!clip)
+                    return;
+                var trans = Components.classes['@mozilla.org/widget/transferable;1'].createInstance(Components.interfaces.nsITransferable);
+                if (!trans)
+                    return;
+                trans.addDataFlavor('text/unicode');
+                var str = new Object();
+                var len = new Object();
+                var str = Components.classes["@mozilla.org/supports-string;1"].createInstance(Components.interfaces.nsISupportsString);
+                alert(div.innerHTML)
+                var copytext = div.innerHTML.replace(/<br>/gi, "\r\n").replace(/&lt;/g, "<").replace(/&gt;/g, ">");
+                str.data = copytext;
+                trans.setTransferData("text/unicode", str, copytext.length * 2);
+                var clipid = Components.interfaces.nsIClipboard;
+                if (!clip)
+                    return false;
+                clip.setData(trans, null, clipid.kGlobalClipboard);
+                alert('成功复制到剪贴板！');
+
+            }
+
+        }
+        
+    </script>
+    <script type="text/javascript">
+        $(function () {
+            $("a[name='delBtn']").click(function () {
+                var id = '202003017';
+                if (id.length == 0) {
+                    //alert("请选择");
+                    return;
+                }
+                id = id.substring(0, id.length);
+                var dataStr = "command=sel&num=" + id;
+                d(dataStr);
+            });
+            function d(str) {
+                $.ajax({
+                    type: "POST",
+                    url: "output.ashx",
+                    data: str,
+                    error: function (request) {
+                        //alert(request);
+                    },
+                    success: function (msg) {
+                        window.open("save.aspx");
+                    }
+                });
+            }
+        })
+    </script>
+</head>
+<body>
+    <form method="post" action="./DArticle.aspx?id=202003017&amp;type=view" id="form1">
+<div>
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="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VW5pdmVyc2l0eWRkAi0PZBYCAgEPDxYCHwAFrQM8YSBocmVmPSdLZXlTZWFyY2guYXNweD90eXBlPUtleVdvcmQmU2VsPeWPo+iii+WFrOWbrScgdGFyZ2V0PSJfYmxhbmsiIHJlbD0iZXh0ZXJuYWwiPuWPo+iii+WFrOWbrTwvYT47Jm5ic3A7PGEgaHJlZj0nS2V5U2VhcmNoLmFzcHg/dHlwZT1LZXlXb3JkJlNlbD3mma/op4Lor4Tku7cnIHRhcmdldD0iX2JsYW5rIiByZWw9ImV4dGVybmFsIj7mma/op4Lor4Tku7c8L2E+OyZuYnNwOzxhIGhyZWY9J0tleVNlYXJjaC5hc3B4P3R5cGU9S2V5V29yZCZTZWw95oyH5qCH562b6YCJJyB0YXJnZXQ9Il9ibGFuayIgcmVsPSJleHRlcm5hbCI+5oyH5qCH562b6YCJPC9hPjsmbmJzcDs8YSBocmVmPSdLZXlTZWFyY2guYXNweD90eXBlPUtleVdvcmQmU2VsPeadg+mHjeiuoeeulycgdGFyZ2V0PSJfYmxhbmsiIHJlbD0iZXh0ZXJuYWwiPuadg+mHjeiuoeeulzwvYT5kZAIvD2QWAgIBDw8WAh8ABdIDPGEgaHJlZj0nS2V5U2VhcmNoLmFzcHg/dHlwZT1LZXlXb3JkJlNlbD1wb2NrZXQgcGFya3MnIHRhcmdldD0iX2JsYW5rIiByZWw9ImV4dGVybmFsIj5wb2NrZXQgcGFya3M8L2E+OyZuYnNwOzxhIGhyZWY9J0tleVNlYXJjaC5hc3B4P3R5cGU9S2V5V29yZCZTZWw9bGFuZHNjYXBlIGV2YWx1YXRpb24nIHRhcmdldD0iX2JsYW5rIiByZWw9ImV4dGVybmFsIj4gbGFuZHNjYXBlIGV2YWx1YXRpb248L2E+OyZuYnNwOzxhIGhyZWY9J0tleVNlYXJjaC5hc3B4P3R5cGU9S2V5V29yZCZTZWw9aW5kZXggc2NyZWVuaW5nJyB0YXJnZXQ9Il9ibGFuayIgcmVsPSJleHRlcm5hbCI+IGluZGV4IHNjcmVlbmluZzwvYT47Jm5ic3A7PGEgaHJlZj0nS2V5U2VhcmNoLmFzcHg/dHlwZT1LZXlXb3JkJlNlbD13ZWlnaHQgY2FsY3VsYXRpb24nIHRhcmdldD0iX2JsYW5rIiByZWw9ImV4dGVybmFsIj4gd2VpZ2h0IGNhbGN1bGF0aW9uPC9hPmRkAjEPZBYCAgEPDxYCHwAFBVRVOTg2ZGQCMw9kFgICAQ8PFgIfAAV5PGEgaHJlZj0iaHR0cDovL2R4LmRvaS5vcmcvMTAuMzk2OS9qLmlzc24uMTY3Mi00MzQ4LjIwMjAuMDMuMDE3IiB0YXJnZXQ9Il9ibGFuayI+MTAuMzk2OS9qLmlzc24uMTY3Mi00MzQ4LjIwMjAuMDMuMDE3PC9hPmRkAjUPZBYCAgEPDxYCHwAFAUFkZAI3D2QWAgIBDw8WAh8ABbsF56eR5a2m5ZCI55CG55qE6K+E5Lu35L2T57O75piv5Y+j6KKL5YWs5Zut5pmv6KeC5bu66K6+55qE6YeN6KaB5YmN5o+Q5ZKM5Z+656GA44CCIOWfuuS6jue7n+iuoeWIhuaekOazleWSjOWxguasoeWIhuaekOazlShBSFAp5a+55Y+j6KKL5YWs5Zut5pmv6KeC6K+E5Lu35oyH5qCH6L+b6KGM562b6YCJ44CB6aqM6K+B5ZKM5p2D6YeN6K6h566X44CCIOe7k+aenOihqOaYjjrov5DnlKhTUFNTLUFNT1Mg6L2v5Lu25ZKM55u45YWz57uf6K6h5YiG5p6Q5pa55rOV5LuOMjkg6aG55Yid6YCJ5oyH5qCH5Lit562b6YCJ5Ye6MTUg6aG55a6i6KeC44CB5YW45Z6L44CB5YWo6Z2i55qE6K+E5Lu35oyH5qCH77yM5bm26YCa6L+H5L+h5pWI5bqm5qOA6aqMP+WHhuWImeWxgueahOadg+mHjeaOkuW6j+S4uuKAnOekvuS8muaWh+WMluKAneKAnOihjOS4uuW/g+eQhuKAneKAnOe+juWtpuKAneKAnOeUn+aAgeKAnT/lkITmjIfmoIflsYLkuK3mnIDph43opoHnmoTlm6DlrZDliIbliKvmmK/igJzpo47moLzmmI7mmbDkuJTnu5/kuIDigJ3igJzlvq7msJTlgJnoiJLpgILluqbigJ3igJznqbrpl7TliKnnlKjnjofpq5jigJ3igJzlnLrmiYDorqTlkIzmhJ/lj4rlvZLlsZ7mhJ/igJ3jgIIg6K+l56CU56m25Li65LuK5ZCO56eR5a2m44CB57O757uf5Zyw6L+b6KGM5Y+j6KKL5YWs5Zut5pmv6KeC6K6+6K6h5o+Q5L6b5LqG5Y+C6ICD5L6d5o2u44CCZGQCOQ9kFgICAQ8PFgIfAAXHB0Egc2NpZW50aWZpYyBhbmQgcmVhc29uYWJsZSBldmFsdWF0aW9uIHN5c3RlbSBpcyBhbiBpbXBvcnRhbnQgcHJlcmVxdWlzaXRlIGFuZCBiYXNpcyBmb3IgcGxhbm5pbmcgbGFuZHNjYXBlIGluIHBvY2tldCBwYXJrcy4gQmFzZWQgb24gc3RhdGlzdGljYWwgYW5hbHlzaXMgYW5kIGFuYWx5dGljYWwgaGllcmFyY2h5IHByb2Nlc3MgKEFIUCksIHRoZSBldmFsdWF0aW9uIGluZGV4ZXMgb2YgcG9ja2V0IHBhcmtz4oCZIGxhbmRzY2FwZSB3ZXJlIHNjcmVlbmVkIG91dCwgdmFsaWRhdGVkIGFuZCB3ZWlnaHRlZC4gUmVzdWx0cyBzaG93IHRoYXQgKDEpIGZpZnRlZW4gb2JqZWN0aXZlLCB0eXBpY2FsIGFuZCBjb21wcmVoZW5zaXZlIGV2YWx1YXRpb24gaW5kZXhlcyB3ZXJlIHNjcmVlbmVkIG91dCBmcm9tIDI5IHByaW1hcnkgb25lcyBieSB1c2luZyBTUFNTLUFNT1Mgc29mdHdhcmUgYW5kIHJlbGF0ZWQgYW5hbHlzaXMgb2Ygc3RhdGlzdGljYWwgbWV0aG9kcywgYW5kIHRoZWlyIHJlbGlhYmlsaXR5IGFuZCB2YWxpZGl0eSB3ZXJlIHZlcmlmaWVkOyAoMikgd2VpZ2h0IHJhbmtpbmcgb2YgdGhlIGNyaXRlcmlvbiBsYXllciB3YXMgYXMgZm9sbG93czogc29jaWFsIGN1bHR1cmUsIGJlaGF2aW9yYWwgcHN5Y2hvbG9neSwgYWVzdGhldGljcywgYW5kIGVjb2xvZ3k7ICgzKSB0aGUgbW9zdCBpbXBvcnRhbnQgZmFjdG9ycyBpbiBlYWNoIGluZGV4IGxheWVyIHdlcmUgcmVzcGVjdGl2ZWx5OiBhIGNsZWFyIGFuZCB1bmlmaWVkIHN0eWxlLCBtaWNyb2NsaW1hdGUgY29tZm9ydCwgaGlnaCBzcGFjZSB1dGlsaXphdGlvbiByYXRlLCBsb2NhdGlvbiBpZGVudGl0eSBhbmQgc2Vuc2Ugb2YgYmVsb25naW5n77yOVGhpcyBzdHVkeSBwcm92aWRlcyByZWZlcmVuY2UgZm9yIGZ1dHVyZSBzY2llbnRpZmljIGFuZCBzeXN0ZW1hdGljIHJlc2VhcmNoIG9uIGxhbmRzY2FwZSBwbGFubmluZyBpbiBwb2NrZXQgcGFya3PvvI5kZAI7D2QWBAIBD2QWAgIBDw8WAh8ABeUPWzFdIOeOi+mmmeaYpS4g5YWs5Zut5Z+O5biCLCDlhbfosaHnmoTnvo7kuL3kuK3lm73prYXlipvlrrblm61bSl0uIOWfjuS5oeW7uuiuviwgMjAxOSgyKTogMjgtMzEuIO6Ag1syXSDmqIrlrZ/nu7QsIOa9mOemuea9vC4g5a+S5Zyw5Z+O5biC5Y+j6KKL5YWs5Zut6K6+6K6h5o6i6K6oW0pdLiDnjrDku6Plm63oibosIDIwMTcoMTIpOiAxMDQuIO6Ag1szXSDlvKDlqpvlqpsuIOWfjuW4guaZr+inguinhuinieivhOS7t+eglOeptui/m+WxleS4juWxleacm1tKXS4g5bGx6KW/5bu6562RLCAyMDEwLCAzNigyKTogMjMtMjQu7oCDWzRdIOadjuS4ueS4uSwg6YOR6ZKw5pemLCDpgrXplIssIOetiS4g5Z+O5biC5Y+j6KKL5YWs5Zut5L2/55So5ZCO6K+E5Lu3KFBPRSnnoJTnqbZbSl0uIOS4reWbveWfjuW4guael+S4miwgMjAxOCwgMTYoMyk6IDQxLTQ2LiDugINbNV0g5YWw5oKmLCDotL7nu7/lqpssIOW6numbqiwg562JLiDpq5jlr4bluqbllYbkuJrljLrlj6Pooovlhazlm63kvb/nlKjnjrDnirbor4Tku7flj4rorr7orqHnrZbnlaXmjqLnqbZbSl0uIOS4reWbveWbreiJuuaWh+aRmCwgMjAxNywgMzMoNik6IDE1Mi0xNTMsIDE4NS4g7oCDWzZdIOadqOa0iywg6buE5bCR5LyfLCDllJDmtKrovokuIOaZr+inguivhOS7t+eglOeptui/m+WxlVtKXS4g5p6X5Lia5LiO546v5aKD56eR5a2mLCAyMDE4LCAzNCgxKTogMTE2LTEyMi4g7oCDWzddIOeOi+m5j+mjniwg5byg6I6J6JCMLCDlrZTlgKnlgKkuIOWfjuW4guWPo+iii+WFrOWbreinhOWIkuiuvuiuoeeglOeptltKXS4g5Lit5Zu95ZCN5Z+OLCAyMDE2KDUpOiA0MC00NC4g7oCDWzhdIOiWm+iWhy4gU1BTU+e7n+iuoeWIhuaekOaWueazleWPiuW6lOeUqE1dLiA054mILiDljJfkuqw6IOeUteWtkOW3peS4muWHuueJiOekviwgMjAxNzogMzA2LTMwOS7ugINbOV0g6auY6aOeLCDpgrXpvpkuIOWfuuS6jlNQU1PliIbmnpDnmoTkuK3kuJzpk4Hot6/lt6XkuJrpgZfkuqfku7flgLzor4Tku7fmjIfmoIfkvJjljJbnoJTnqbZbSl0uIOWfjuW4guW7uuetkSwgMjAxNygxMCk6IDEyMS0xMjMuIO6Ag1sxMF0gSEFJUiBKLCBCTEFDSyBXLiBNdWx0aXZhcmlhdGUgZGF0YSBhbmFseXNpczogYSBnbG9iYWwgcGVyc3BlY3RpdmVbTV0uIDd0aCBlZC4gTmV3IFlvcms6IFByZW50aWNlIEhhbGwsIDIwMDk6IDIwLTIyLu6Ag1sxMV0g5ZC05piO6ZqGLiDnu5PmnoTmlrnnqIvmqKHlnovigJTigJRBTU9TIOaTjeS9nOS4juW6lOeUqFtNXS4g6YeN5bqGOiDph43luoblpKflrablh7rniYjnpL4sIDIwMTY6IDM3LTY4LCA0ODYtNDkwLu6Ag1sxMl0gU0NIRVJNRUxMRUhFTkdFTCBLLCBNT09TQlJVR0dFUiBILCBN7puHTExFUiBILiBFdmFsdWF0aW5nIHRoZSBmaXQgb2Ygc3RydWN0dXJhbCBlcXVhdGlvbiBtb2RlbHM6IHRlc3RzIG9mIHNpZ25pZmljYW5jZSBhbmQgZGVzY3JpcHRpdmUgZ29vZG5lc3Mtb2YtZml0IG1lYXN1cmVzW0pdLiBNUFItb25saW5lLCAyMDAzLCA4KDgpOiAyMy03NC7ugINbMTNdIOWQtOW3py4g5Y+j6KKL5YWs5ZutKFBvY2tldCBQYXJrKTog6auY5a+G5bqm5Z+O5biC55qE57u/6Imy6Kej6I2vW0pdLiDlm63mnpcsIDIwMTUoMik6IDQ1LTQ5LiDugINbMTRdIOadjuaAneWNmuWonC4g5Z+65LqO4oCc5LiJ5YWD6K664oCd55qE5a+S5Zyw5Z+O5biC5Y+j6KKL5YWs5Zut6KeE5YiS6K6+6K6h56CU56m2W0RdLiDlk4jlsJTmu6g6IOS4nOWMl+WGnOS4muWkp+WtpiwgMjAxMy4g7oCDWzE1XSDmlofkvbMsIOeOi+mAiS4g5Z+65LqO4oCc5Y+j6KKL5YWs5Zut4oCd5qaC5b+15LiL55qE5piG5piO5bCP5Z6L57u/5Zyw6K6+6K6h5qih5byP56CU56m2W0pdLiDkuK3lm73luILlnLosIDIwMTQoNTEpOiAxNjktMTcyLiDugINbMTZdIOadqOaihSwg5byg5bu65bmzLCDmnY7lrp3li4csIOetiS4g5Z+O5biC57u/5Zyw56m66Ze05Y+v6L6+5oCn5LiO5a6J5YWo5oSf55u45YWz5oCn56CU56m2OiDku6XljZfmmIzlhavkuIDlhazlm63kuLrkvotbSl0uIOS4reWbveWbreaelywgMjAxOSwgMzUoMTEpOiA3Ni04MC5kZAIDDxYCHgdWaXNpYmxlaGQCPQ8WAh8CaBYCAgEPDxYCHwBlZGQCPw8WAh8BBTBzY3JpcHRsc2l0LmFzcHg/a2luZD1Jc3N1ZSZJc3N1ZV9Obz0yMDIw5bm0MDPmnJ9kAkMPFgIfAQUkREFydGljbGUuYXNweD90eXBlPXZpZXcmaWQ9MjAyMDAzMDE2ZAJFDxYCHwEFKUtleVNlYXJjaC5hc3B4P3R5cGU9WWluWW9uZyZTZWw9MjAyMDAzMDE3ZAJHD2QWAmYPFgIfAQUZcGRmZG93LmFzcHg/U2lkPTIwMjAwMzAxNxYCAgEPDxYCHwAFBDEwNTRkZAJLD2QWAmYPFgIfAQUbUGluTHVuLmFzcHg/dHlwZT1DSyZpZD0xMDAzZAJNDw8WAh8ABQQyNDI1ZGQCTw9kFgICAQ8PFgIfAAUEMzUzNmRkAlMPZBYCAgEPFgIeA3NyYwUbL1FSQ29kZS5hc3B4P29haWQ9MjAyMDAzMDE3ZAJVDw8WAh8ABQoyMDIwLTA2LTI1ZGRk/ufQr/d/a8IeRxTzq44xpY1ksOr9vuCmBHccLubvRSk=" />
+</div>
+
+<div>
+
+	<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="ED04867F" />
+</div>
+    
+    
+    
+    <div id="container">
+        <div id="contents">
+            <a href="DArticle.aspx?type=view&id=202003016" id="Prev">&laquo;上一篇/Previous Article</a>|<a href="scriptlsit.aspx?kind=Issue&Issue_No=2020年03期" id="Content">本期目录/Table
+                of Contents</a>|<a id="Next">下一篇/Next Article&raquo;</a></div>
+        <h1 style="line-height: 120%">
+            <div id="referencestop" class="referencestop">
+                <span id="lbreferencecn">[1]曾李帼、刘纯青、冯莹、王洪达.口袋公园景观评价体系构建研究[J].福建工程学院学报,2020,18(03):300-306.[doi:10.3969/j.issn.1672-4348.2020.03.017]</span>
+                <br />
+                <span id="lbreferenceen">　ZENG Liguo,LIU Chunqing,FENG Ying,et al.Research on constructing an evaluation system for pocket parks’landscape[J].Journal of FuJian University of Technology,2020,18(03):300-306.[doi:10.3969/j.issn.1672-4348.2020.03.017]</span>
+            </div>
+            <a href="#" onclick="copy()" class="referencesa">点击复制</a>
+            <div class="referencesend">
+            </div>
+            <br />
+            <div class="referencetitle">
+                <span id="LbTitleC">口袋公园景观评价体系构建研究</span><span id="downlinks">(<a href="pdfdow.aspx?Sid=202003017" id="pdf" rel="external"><img src="pdf.png" style="border:0px;" title="PDF下载" /></a>)</span></div>
+            <!-- JiaThis Button BEGIN -->
+            <div id="ckepop">
+                <span class="jiathis_txt">分享到：</span> <a class="jiathis_button_qzone"></a><a class="jiathis_button_tsina">
+                </a><a class="jiathis_button_tqq"></a><a class="jiathis_button_renren"></a><a class="jiathis_button_kaixin001">
+                </a><a href="http://www.jiathis.com/share?uid=1541069" class="jiathis jiathis_txt jtico jtico_jiathis"
+                    target="_blank"></a><a class="jiathis_counter_style"></a>
+            </div>
+            <script type="text/javascript">                var jiathis_config = { data_track_clickback: true };</script>
+            <script type="text/javascript" src="http://v2.jiathis.com/code/jia.js?uid=1541069"
+                charset="utf-8"></script>
+            <!-- JiaThis Button END -->
+        </h1>
+        <div id="maginfo">
+            <h2>
+                <span id="LbZaZhiShe">《福建工程学院学报》</span>[ISSN:<span id="LbISSN">2097-3853</span>/CN:<span id="LbCN">35-1351/Z</span>]</h2>
+            <dl id="magname">
+                <dt>卷:</dt>
+                <dd>
+                    <span id="lbvolumne">第18卷</span></dd>
+                <dt>期数:</dt>
+                <dd>
+                    <span id="LbIssue">2020年03期</span></dd>
+            </dl>
+            <dl id="pageinfo">
+                <dt>页码:</dt>
+                <dd>
+                    <span id="LbPageNum">300-306</span></dd>
+            </dl>
+            <dl id="column">
+                <dt>栏目:</dt>
+                <dd>
+                    <span id="LbCoulmn"></span></dd>
+            </dl>
+            <dl id="publishdate">
+                <dt>出版日期:</dt>
+                <dd>
+                    <span id="LbIssueDate">2020-06-25</span></dd>
+            </dl>
+        </div>
+        <div id="articleinfo">
+            <h2>
+                文章信息/Info</h2>
+            <dl id="title">
+                <dt>Title:</dt>
+                <dd>
+                    <span id="LbTitleE">Research on constructing an evaluation system for pocket parks’landscape</span></dd>
+            </dl>
+            
+            <dl id="divauthor">
+                <dt>作者:</dt>
+                <dd>
+                    <span id="LbAuthorC" style="font-size:Larger;"><a href='KeySearch.aspx?type=Name&Sel=曾李帼、刘纯青、冯莹、王洪达' target="_blank" rel="external">曾李帼、刘纯青、冯莹、王洪达</a></span></dd>
+                <dd>
+                    <span id="LbUnitC">泉州师范学院</span></dd>
+            </dl>
+            <dl id="divauthors">
+                <dt>Author(s):</dt>
+                <dd>
+                    <span id="LbAuthorE" style="font-size:Larger;"><a href='KeySearch.aspx?type=Name&Sel=ZENG Liguo' target="_blank" rel="external">ZENG Liguo</a>;&nbsp;<a href='KeySearch.aspx?type=Name&Sel=LIU Chunqing' target="_blank" rel="external"> LIU Chunqing</a>;&nbsp;<a href='KeySearch.aspx?type=Name&Sel=FENG Ying' target="_blank" rel="external"> FENG Ying</a>;&nbsp;<a href='KeySearch.aspx?type=Name&Sel=WANG Hongda' target="_blank" rel="external"> WANG Hongda</a></span></dd>
+                <dd>
+                    <span id="LbUnitE">School of Resource and Environmental Science, Quanzhou Normal University</span></dd>
+                <dd>
+                </dd>
+            </dl>
+            <dl id="divLbKeyC">
+                <dt>关键词:</dt>
+                <dd>
+                    <span id="LbKeyC"><a href='KeySearch.aspx?type=KeyWord&Sel=口袋公园' target="_blank" rel="external">口袋公园</a>;&nbsp;<a href='KeySearch.aspx?type=KeyWord&Sel=景观评价' target="_blank" rel="external">景观评价</a>;&nbsp;<a href='KeySearch.aspx?type=KeyWord&Sel=指标筛选' target="_blank" rel="external">指标筛选</a>;&nbsp;<a href='KeySearch.aspx?type=KeyWord&Sel=权重计算' target="_blank" rel="external">权重计算</a></span></dd>
+            </dl>
+            <dl id="ekey">
+                <dt>Keywords:</dt>
+                <dd>
+                    <span id="LbKeyE"><a href='KeySearch.aspx?type=KeyWord&Sel=pocket parks' target="_blank" rel="external">pocket parks</a>;&nbsp;<a href='KeySearch.aspx?type=KeyWord&Sel=landscape evaluation' target="_blank" rel="external"> landscape evaluation</a>;&nbsp;<a href='KeySearch.aspx?type=KeyWord&Sel=index screening' target="_blank" rel="external"> index screening</a>;&nbsp;<a href='KeySearch.aspx?type=KeyWord&Sel=weight calculation' target="_blank" rel="external"> weight calculation</a></span></dd>
+            </dl>
+            <dl id="divLbFLH">
+                <dt>分类号:</dt>
+                <dd>
+                    <span id="LbFLH">TU986</span></dd>
+            </dl>
+            <dl id="divLbDOI">
+                <dt>DOI:</dt>
+                <dd>
+                    <span id="LbDOI"><a href="http://dx.doi.org/10.3969/j.issn.1672-4348.2020.03.017" target="_blank">10.3969/j.issn.1672-4348.2020.03.017</a></span></dd>
+            </dl>
+            <dl id="divTbWXBSM">
+                <dt>文献标志码:</dt>
+                <dd>
+                    <span id="TbWXBSM">A</span></dd>
+            </dl>
+            <dl id="divLbZY" class="ch">
+                <dt>摘要:</dt>
+                <dd>
+                    <span id="LbZY">科学合理的评价体系是口袋公园景观建设的重要前提和基础。 基于统计分析法和层次分析法(AHP)对口袋公园景观评价指标进行筛选、验证和权重计算。 结果表明:运用SPSS-AMOS 软件和相关统计分析方法从29 项初选指标中筛选出15 项客观、典型、全面的评价指标，并通过信效度检验?准则层的权重排序为“社会文化”“行为心理”“美学”“生态”?各指标层中最重要的因子分别是“风格明晰且统一”“微气候舒适度”“空间利用率高”“场所认同感及归属感”。 该研究为今后科学、系统地进行口袋公园景观设计提供了参考依据。</span></dd>
+            </dl>
+            <dl id="eabs" class="en">
+                <dt>Abstract:</dt>
+                <dd>
+                    <span id="LbZYE">A scientific and reasonable evaluation system is an important prerequisite and basis for planning landscape in pocket parks. Based on statistical analysis and analytical hierarchy process (AHP), the evaluation indexes of pocket parks’ landscape were screened out, validated and weighted. Results show that (1) fifteen objective, typical and comprehensive evaluation indexes were screened out from 29 primary ones by using SPSS-AMOS software and related analysis of statistical methods, and their reliability and validity were verified; (2) weight ranking of the criterion layer was as follows: social culture, behavioral psychology, aesthetics, and ecology; (3) the most important factors in each index layer were respectively: a clear and unified style, microclimate comfort, high space utilization rate, location identity and sense of belonging．This study provides reference for future scientific and systematic research on landscape planning in pocket parks．</span></dd>
+            </dl>
+        </div>
+        <div id="references">
+            <div id="divReferences">
+                <h2>
+                    参考文献/References:</h2>
+                <p>
+                    <span id="LbCK">[1] 王香春. 公园城市, 具象的美丽中国魅力家园[J]. 城乡建设, 2019(2): 28-31. [2] 樊孟维, 潘禹潼. 寒地城市口袋公园设计探讨[J]. 现代园艺, 2017(12): 104. [3] 张媛媛. 城市景观视觉评价研究进展与展望[J]. 山西建筑, 2010, 36(2): 23-24.[4] 李丹丹, 郑钰旦, 邵锋, 等. 城市口袋公园使用后评价(POE)研究[J]. 中国城市林业, 2018, 16(3): 41-46. [5] 兰悦, 贾绿媛, 庞雪, 等. 高密度商业区口袋公园使用现状评价及设计策略探究[J]. 中国园艺文摘, 2017, 33(6): 152-153, 185. [6] 杨洋, 黄少伟, 唐洪辉. 景观评价研究进展[J]. 林业与环境科学, 2018, 34(1): 116-122. [7] 王鹏飞, 张莉萌, 孔倩倩. 城市口袋公园规划设计研究[J]. 中国名城, 2016(5): 40-44. [8] 薛薇. SPSS统计分析方法及应用M]. 4版. 北京: 电子工业出版社, 2017: 306-309.[9] 高飞, 邵龙. 基于SPSS分析的中东铁路工业遗产价值评价指标优化研究[J]. 城市建筑, 2017(10): 121-123. [10] HAIR J, BLACK W. Multivariate data analysis: a global perspective[M]. 7th ed. New York: Prentice Hall, 2009: 20-22.[11] 吴明隆. 结构方程模型——AMOS 操作与应用[M]. 重庆: 重庆大学出版社, 2016: 37-68, 486-490.[12] SCHERMELLEHENGEL K, MOOSBRUGGER H, MLLER H. Evaluating the fit of structural equation models: tests of significance and descriptive goodness-of-fit measures[J]. MPR-online, 2003, 8(8): 23-74.[13] 吴巧. 口袋公园(Pocket Park): 高密度城市的绿色解药[J]. 园林, 2015(2): 45-49. [14] 李思博娜. 基于“三元论”的寒地城市口袋公园规划设计研究[D]. 哈尔滨: 东北农业大学, 2013. [15] 文佳, 王选. 基于“口袋公园”概念下的昆明小型绿地设计模式研究[J]. 中国市场, 2014(51): 169-172. [16] 杨梅, 张建平, 李宝勇, 等. 城市绿地空间可达性与安全感相关性研究: 以南昌八一公园为例[J]. 中国园林, 2019, 35(11): 76-80.</span></p>
+            </div>
+            
+        </div>
+        
+        <div id="sidebar">
+            <h2>
+                常用功能</h2>
+            <div id="navbar" class="item">
+                <h3>
+                    导航/Navigate</h3>
+                <ul>
+                    <li><a href="scriptlsit.aspx?kind=Issue&Issue_No=2020年03期" id="acontent">本期目录/Table of Contents</a></li>
+                    <li><a id="anext">下一篇/Next Article</a></li>
+                    <li><a href="DArticle.aspx?type=view&id=202003016" id="aprev">上一篇/Previous Article</a></li>
+                </ul>
+            </div>
+            <div id="tools" class="item">
+                <h3>
+                    工具/Tools</h3>
+                <ul>
+                    <li><a href="KeySearch.aspx?type=YinYong&Sel=202003017" id="ayinyong" rel="external">引用本文的文章/References</a></li>
+                    <li id="lapdf"><a href="pdfdow.aspx?Sid=202003017" id="apdf" rel="external">下载 PDF/Download
+                        PDF(<span id="lbnum">1054</span>KB)</a></li>
+                    
+                    <li><a href="javascript:void(0)" onclick="window.print();">立即打印本文/Print Now</a></li>
+                    
+                    
+                    <li><a type="button" class="delBtn" id="delBtn" name="delBtn" value="导出">导出</a></li>
+                </ul>
+            </div>
+            <div id="stat" class="item">
+                <h3>
+                    统计/Statistics</h3>
+                <ul>
+                    <li>摘要浏览/Viewed<em><span id="lbView">2425</span></em></li>
+                    <li id="disli">全文下载/Downloads<em><span id="lbDown">3536</span></em></li>
+                    <li>评论/Comments<em><span id="lbComments"></span></em></li>
+                </ul>
+            </div>
+            <div style="text-align:center;">
+                
+                
+
+<span style="display: block; line-height: 20px; height: 20px; padding: 1px 0px;">
+
+<img src="/QRCode.aspx?oaid=202003017" id="QRCodeControl1_img" style=" text-align:center; height:150px; width:150px;" />
+
+                
+            </div>
+        </div>
+        <div id="lastupdate">
+            更新日期/Last Update:
+            <span id="LbTime">2020-06-25</span></div>
+    </div>
+    </form>
+</body>
+</html>

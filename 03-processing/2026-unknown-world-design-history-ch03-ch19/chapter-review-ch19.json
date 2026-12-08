@@ -1,0 +1,111 @@
+{
+  "chapter": 19,
+  "reviewer": "agent:codex",
+  "source_file": "02-sources/2026-unknown-world-design-history-ch03-ch19/第19章第一次世界大战.md",
+  "read_lines": [
+    1,
+    125
+  ],
+  "blocks": [
+    {
+      "span": [
+        1,
+        12
+      ],
+      "kind": "body_and_caption",
+      "summary": "一战机械化、帝国竞争和伤亡为设计转向军需与宣传的背景。",
+      "candidates": [],
+      "uncertainty": [
+        "7行协约国遗漏英国，起始日期和帝国名简化；11十年战争疑战争结束十年后。"
+      ],
+      "no_candidate_reason": "仅保存战争背景或书目导航，不额外建立来源不足的实体。"
+    },
+    {
+      "span": [
+        13,
+        26
+      ],
+      "kind": "body_and_caption",
+      "summary": "军工批量制造与装备改进、战壕障碍和操作条件、海战潜艇及反潜改变战争物质体系。",
+      "candidates": [
+        "industrialized-warfare-design",
+        "mark-i-tank",
+        "u-boat"
+      ],
+      "uncertainty": [
+        "LongMax与ParisGun或混同；坦克通用旋转炮塔不适用于所有一战型号；法国放弃Schneider转英MarkV及UA型号待核；不提炼武器操作技术。"
+      ]
+    },
+    {
+      "span": [
+        27,
+        60
+      ],
+      "kind": "body_and_caption",
+      "summary": "航空从侦察走向攻击，DH4、Breguet14、Fokker及Junkers材料与团队设计、Zeppelin与Wallis飞艇呈现战时生产和战后民用衔接。",
+      "candidates": [
+        "de-havilland-dh4",
+        "breguet-14",
+        "hugo-junkers",
+        "zeppelin",
+        "barnes-wallis",
+        "r80-airship"
+      ],
+      "uncertainty": [
+        "Fokker1896生年异常；J1/JI机型可能混淆；飞机机枪1916首装说法可疑；31接39，43接49；不输出同步射击构造方法。"
+      ]
+    },
+    {
+      "span": [
+        61,
+        78
+      ],
+      "kind": "body_and_caption",
+      "summary": "各国战时信息机构用多媒体动员招募募债节约及敌人形象；Masterman英国宣传与美国Creel/CPI、Gibson绘画部组织艺术家；Leete、Lumley和Flagg指向观者及羞耻修辞形成招募图像。",
+      "candidates": [
+        "war-propaganda",
+        "committee-on-public-information",
+        "division-of-pictorial-publicity",
+        "charles-masterman",
+        "george-creel",
+        "alfred-leete",
+        "savile-lumley",
+        "james-montgomery-flagg",
+        "i-want-you-for-us-army"
+      ],
+      "uncertainty": [
+        "69Leete1916年代需核；73Pennell句缺尾；第一心理战优先权不认定；政治宣传分析不作当代定向策略。"
+      ]
+    },
+    {
+      "span": [
+        79,
+        91
+      ],
+      "kind": "body_and_caption",
+      "summary": "德国商业海报艺术家战时改用更具情感和民族身份的黑字、募债伤残图像，Hohlwein基金海报与多国说明性海报对比；战争需求未直接等于先锋视觉。",
+      "candidates": [
+        "ludendorff-fund-poster",
+        "wartime-blackletter"
+      ],
+      "uncertainty": [
+        "83复战解释需图核是否实际职业复归；89基金译名多个应同一。"
+      ]
+    },
+    {
+      "span": [
+        92,
+        125
+      ],
+      "kind": "bibliography",
+      "summary": "军工史和海报宣传研究的综述、书目与2014访问网址仅作后续核查入口。",
+      "candidates": [],
+      "uncertainty": [],
+      "no_candidate_reason": "仅保存战争背景或书目导航，不额外建立来源不足的实体。"
+    }
+  ],
+  "image_review": {
+    "method": "所有正文图注已读；独立视觉核对待进行。"
+  },
+  "acceptance_boundary": "125行全文完整读取；来源内部疑误保留，未外核未正式写回。"
+}

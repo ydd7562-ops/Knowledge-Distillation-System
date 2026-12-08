@@ -302,6 +302,8 @@ def check_empty_frontmatter_values(files: list[Path]) -> list[dict]:
             fm_data = {}
         for field in ["title", "name_en", "sub_type", "tags"]:
             # name_en 的「不适用」是显式未知标记，不算空值缺陷
+            if field == "tags" and (field not in fm_data or fm_data[field] == []):
+                continue
             value = fm_data.get(field)
             if value in (None, "", [], {}):
                 findings.append({

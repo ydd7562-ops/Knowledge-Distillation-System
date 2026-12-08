@@ -1,0 +1,36 @@
+{
+  "status": "probable_original_work_match",
+  "reviewed_by": "agent:codex",
+  "date": "2026-12-05",
+  "publisher_url": "https://www.bloomsbury.com/us/world-history-of-design-volume-1-9781350012721/",
+  "external_evidence_file": "02-sources/web-2026-design-history-recheck/publisher-bibliographic-match.md",
+  "matched_chapters": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "author_of_matched_original": "Victor Margolin",
+  "original_work_title": "World History of Design Volume 1",
+  "known_page_edition": {
+    "date": "2017-10-05",
+    "format": "paperback",
+    "isbn": "9781350012721"
+  },
+  "chinese_md_edition_confirmed": false,
+  "citation_changes_applied": false,
+  "reason": "17章标题、排列和时段逐一对应；没有用户MD版权页，不能将页面所列2017平装版直接填为中文来源版本。"
+}

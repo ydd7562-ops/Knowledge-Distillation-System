@@ -1,0 +1,6 @@
+[APPLY] evidence=5 planned=5 blocked=0
+  APPLIED: 04-knowledge/units/works/aeolipile.md: evidence_status:source_backed->partially_verified, verification_level:<missing>->L3
+  APPLIED: 04-knowledge/units/works/portland-vase.md: evidence_status:source_backed->partially_verified, verification_level:<missing>->L3
+  APPLIED: 04-knowledge/units/works/gundestrup-cauldron.md: evidence_status:source_backed->partially_verified, verification_level:<missing>->L3
+  APPLIED: 04-knowledge/units/terms/uncial.md: evidence_status:source_backed->partially_verified, verification_level:<missing>->L3
+  APPLIED: 04-knowledge/units/terms/capitalis-quadrata.md: evidence_status:source_backed->partially_verified, verification_level:<missing>->L3

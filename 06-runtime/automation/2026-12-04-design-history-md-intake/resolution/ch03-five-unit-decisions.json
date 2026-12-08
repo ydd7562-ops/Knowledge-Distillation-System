@@ -1,0 +1,117 @@
+[
+  {
+    "candidate_id": "DH20261204-U-aeolipile",
+    "expected_state": "deferred",
+    "state": "approved",
+    "target_ref": "04-knowledge/units/works/aeolipile.md",
+    "payload_patch": {
+      "knowledge_match": {
+        "status": "novel",
+        "target_refs": [],
+        "notes": "具体缺口已补机构材料并明确安全提取边界"
+      },
+      "description": "蒸汽喷流产生反作用而转动的历史演示装置。",
+      "content": "Smith College教学复原说明，水沸腾后蒸汽经管道进入空心球，再由出口喷出产生转动；不沿用原章热水直接进入球体的表述。",
+      "limitation": "教学复原与1886年馆藏演示模型不等于古希腊原物；不确认唯一首创、不推断其工业应用。"
+    },
+    "decision": {
+      "status": "approved",
+      "reason": "具体身份、机制或语境边界经机构正文补查后接受建卡。",
+      "decided_by": "agent:codex",
+      "decided_at": "2026-12-07T19:29:47.878656+08:00"
+    },
+    "updated_at": "2026-12-07T19:29:47.878656+08:00"
+  },
+  {
+    "candidate_id": "DH20261204-U-portland-vase",
+    "expected_state": "deferred",
+    "state": "approved",
+    "target_ref": "04-knowledge/units/works/portland-vase.md",
+    "payload_patch": {
+      "knowledge_match": {
+        "status": "novel",
+        "target_refs": [],
+        "notes": "具体缺口已补机构材料并明确安全提取边界"
+      },
+      "description": "以深色玻璃及切削白色覆层构成人物图像的罗马套色玻璃器。",
+      "content": "British Museum提供的对象记录编号1945,0927.1，日期字段为1/25；Leicester Museums的介绍明确采用公元1—25年。两种原章年代不得平均合并，编目采用日期与其他学术定年须区分。",
+      "limitation": "BM原生链接本轮打不开，GAC数字字段单独不显示纪元；本轮不宣称排除其他学术定年，人物图像的具体身份仍有解释分歧。"
+    },
+    "decision": {
+      "status": "approved",
+      "reason": "具体身份、机制或语境边界经机构正文补查后接受建卡。",
+      "decided_by": "agent:codex",
+      "decided_at": "2026-12-07T19:29:47.878656+08:00"
+    },
+    "updated_at": "2026-12-07T19:29:47.878656+08:00"
+  },
+  {
+    "candidate_id": "DH20261204-U-gundestrup-cauldron",
+    "expected_state": "deferred",
+    "state": "approved",
+    "target_ref": "04-knowledge/units/works/gundestrup-cauldron.md",
+    "payload_patch": {
+      "knowledge_match": {
+        "status": "novel",
+        "target_refs": [],
+        "notes": "具体缺口已补机构材料并明确安全提取边界"
+      },
+      "description": "带浮雕面板的银制器物，标准名称采用丹麦国家博物馆的Gundestrup拼写。",
+      "content": "馆方将制作大概置于前150年至基督诞生，技术风格与色雷斯银器相似，图示又含凯尔特器物；不能将全部神像直接说成希腊神灵。",
+      "limitation": "产地仅最可能罗马尼亚西南或保加利亚西北，传至丹麦路线未知；保留馆方probably与most likely，不伪造唯一确定结论。"
+    },
+    "decision": {
+      "status": "approved",
+      "reason": "具体身份、机制或语境边界经机构正文补查后接受建卡。",
+      "decided_by": "agent:codex",
+      "decided_at": "2026-12-07T19:29:47.878656+08:00"
+    },
+    "updated_at": "2026-12-07T19:29:47.878656+08:00"
+  },
+  {
+    "candidate_id": "DH20261204-U-uncial",
+    "expected_state": "deferred",
+    "state": "approved",
+    "target_ref": "04-knowledge/units/terms/uncial.md",
+    "payload_patch": {
+      "knowledge_match": {
+        "status": "novel",
+        "target_refs": [],
+        "notes": "具体缺口已补机构材料并明确安全提取边界"
+      },
+      "description": "晚古典及早期中世纪拉丁抄本传统中的圆润大写书体名称。",
+      "content": "HMML将Uncial与Half-Uncial分开：前者为大写书体，后者为小写书体；教材以基督教书籍及5—8世纪高等级正文说明拉丁Uncial。",
+      "limitation": "本卡明确限制为拉丁语境，不据此证明原章早期希腊uncial叙述；各地域与时期的变体不全相同。"
+    },
+    "decision": {
+      "status": "approved",
+      "reason": "具体身份、机制或语境边界经机构正文补查后接受建卡。",
+      "decided_by": "agent:codex",
+      "decided_at": "2026-12-07T19:29:47.878656+08:00"
+    },
+    "updated_at": "2026-12-07T19:29:47.878656+08:00"
+  },
+  {
+    "candidate_id": "DH20261204-U-capitalis-quadrata",
+    "expected_state": "deferred",
+    "state": "approved",
+    "target_ref": "04-knowledge/units/terms/capitalis-quadrata.md",
+    "payload_patch": {
+      "knowledge_match": {
+        "status": "novel",
+        "target_refs": [],
+        "notes": "具体缺口已补机构材料并明确安全提取边界"
+      },
+      "description": "以罗马纪念碑铭文大写为先例的正式大写书体。",
+      "content": "HMML明示Square Capitals即Capitalis Quadrata；少数晚古典豪华手稿使用此书体，后世亦用于标题。应区分石刻先例与手稿运用，不视为同一载体。",
+      "limitation": "未量化全部字母变化与分布，不把少数豪华手稿解释成日常书写通则；未重新鉴定本书插图。"
+    },
+    "decision": {
+      "status": "approved",
+      "reason": "具体身份、机制或语境边界经机构正文补查后接受建卡。",
+      "decided_by": "agent:codex",
+      "decided_at": "2026-12-07T19:29:47.878656+08:00"
+    },
+    "updated_at": "2026-12-07T19:29:47.878656+08:00"
+  }
+]

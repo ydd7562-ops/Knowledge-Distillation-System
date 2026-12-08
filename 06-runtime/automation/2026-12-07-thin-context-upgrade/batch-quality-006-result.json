@@ -1,0 +1,11 @@
+{
+  "combined_semantic_bytes": 2284,
+  "actual_total_semantic_input_le_3kb": true,
+  "decision_count": 10,
+  "verdicts": {
+    "no_delta": 1,
+    "deferred": 9
+  },
+  "terminal_candidate": "DH20261204-Q-C08-B10",
+  "terminal_scope": "当前KU已覆盖不唯一及阶段区分；不提升其单源节点日期为外部验证。"
+}

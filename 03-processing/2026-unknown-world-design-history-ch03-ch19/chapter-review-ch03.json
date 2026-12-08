@@ -1,0 +1,24 @@
+{
+  "chapter": 3,
+  "reviewer": "agent:codex",
+  "source_file": "02-sources/2026-unknown-world-design-history-ch03-ch19/第3章 古典时期和早期拜占庭.md",
+  "read_lines": [1, 182],
+  "blocks": [
+    {"span":[1,21],"kind":"body_argument","summary":"本章以希腊罗马工匠共同身份、体力劳动的低社会评价、奴隶制度及理论发明与实际制造的关系为开端；罗马的法律、贸易、军事与工程环境被用来解释造物活动。","uncertainty":["副题年代OCR损坏；关于文明高低和工匠身份的概括属于本章作者叙述，不是经独立验证的普遍结论。"],"candidates":["banausoi"]},
+    {"span":[22,34],"kind":"body_and_caption","summary":"公共雕像表达社会典范，店铺标志传达商业服务；陶艺画家在双耳瓶、酒壶、基里克斯等器形上绘制神话及日常生活，可与陶工分工或兼任并署名。图3.01为阿玛西斯绘马厩场景的基里克斯，文本跨图注说明化妆土与黑绘、红绘陶技法，以及陶器与书籍的文化传播关系。","continuity":"第28行的陶与第34行器技师合读，49为游离页码。","candidates":["kylix","greek-slip-painting"]},
+    {"span":[35,46],"kind":"body_and_caption","summary":"克里斯莫斯椅以居家舒适和比例美为特点，弧背与曲腿体现结构平衡；图3.02以赫格索墓碑浮雕为形制证据。X形折叠椅的携带用途与仪式性家具形成比较，作者据此讨论形式与功能的联系。","continuity":"第40行设与第46行计合读。","candidates":["klismos","folding-chair-type"]},
+    {"span":[47,55],"kind":"body_and_caption","summary":"菲隆、特西比乌斯、阿基米德和亚历山大的希罗被作为理论发明的例子；涉及压缩空气、杠杆、滑轮、蜗杆及多部工程著作。汽转球以加热、供汽与弯曲喷嘴的反作用产生旋转，图3.03为示意图。","uncertainty":["第48行热水顺管道进入球体的机制措辞不精确；不据此生成可执行制造规程。"],"candidates":["philon-of-byzantium","ctesibius","archimedes","hero-of-alexandria","aeolipile"]},
+    {"span":[56,61],"kind":"body_argument","summary":"作者提出奴隶劳动与节省劳力设备采用之间的历史讨论，并列举攻城器械及借鉴腓尼基、埃及经验的三排桨战船。","uncertainty":["奴隶制是否抑制发明是讨论性解释，不能转成单向因果事实。"],"candidates":["trireme"]},
+    {"span":[62,71],"kind":"body_and_caption","summary":"希腊字母叙述包含腓尼基辅音转为元音、城邦书写标准、安色尔字体及不同载体；图3.04被标作查士丁尼门楣铭文。","uncertainty":["图3.04称公元前538年，与查士丁尼的身份年代明显不相容；正文关于率先使用拉丁字母的措辞需复核。"],"candidates":["greek-alphabet","uncial"]},
+    {"span":[72,83],"kind":"body_argument","summary":"罗马通过水磨、军工生产和金属模铸扩大制作规模，举克罗斯比·加勒特头盔及弩炮为例；以装饰型家具对比希腊比例美，提及X形克尔利斯椅。","uncertainty":["罗马人最先认识铁价值的排他性说法不接受为已核实事实；关于洛可可的预示是作者类比。"],"candidates":["sella-curulis","crosby-garrett-helmet","mould-based-batch-production"]},
+    {"span":[84,91],"kind":"body_and_caption","summary":"玻璃吹制使熔融玻璃形成容器，可结合模具；套色玻璃切削制造浮雕。波特兰花瓶作为示例，正文与图3.05将神话般人物图案联系到罗马器物的装饰用途。","uncertainty":["正文将波特兰花瓶置于公元前1世纪，图注却标5—25年；不得合并为确定年代。第90行版权与正文粘连。"],"candidates":["glassblowing","portland-vase"]},
+    {"span":[92,101],"kind":"body_argument","summary":"罗马店铺标志既有工具和产品符号，也有丘比特持鞋、酒神踩葡萄等叙事形象；libelli用于地产、债务人和失物公告，庞贝墙面广告涉及公共浴室、选举、商品和角斗。","candidates":["libelli","roman-shop-sign"]},
+    {"span":[102,117],"kind":"body_and_caption","summary":"罗马碑刻由ordinator先以画笔布局，再由石匠雕刻；罗马字母经希腊及伊特鲁亚传播，正文讨论大写碑文的公共性与capitalis quadrata、capitalis rustica。图3.06为石刻，图3.07为维吉尔梵蒂冈抄本。","continuity":"第104行分号后的字母数量叙述接第114行，跨越两组图注。","uncertainty":["字母增减数量及字体用途的概括有待独立古文字学证据。"],"candidates":["roman-lettering-workflow","capitalis-rustica","capitalis-quadrata"]},
+    {"span":[118,129],"kind":"body_argument","summary":"欧洲铁器时代材料通过哈尔施塔特、拉坦诺和罗马影响区组织；古讷斯楚普大锅被描述为出土丹麦、带浮雕板的银器，其产地有争议。叙述继而转向民族迁徙、武备与动物交织纹。","uncertainty":["Gundestrip为来源拼写；不静默当作标准英文名。把多族群统称东来游牧民族及缺乏哲学的判断带有概括偏向。"],"candidates":["hallstatt-culture","la-tene-culture","gundestrup-cauldron"]},
+    {"span":[130,139],"kind":"body_argument","summary":"拜占庭部分讨论贸易城市、君士坦丁堡、星月市徽及基督教建筑，回到古代菲隆的力学著作与水、气控制自动装置，以此解释一般机械原理向多种器物的应用。","uncertainty":["第132行末在它矗处发生缺文，不能由后文复原；菲隆是古代人物，不因本节标题而归入中世纪拜占庭工程师。"],"candidates":["philon-of-byzantium","pneumatic-automata"]},
+    {"span":[140,182],"kind":"bibliography","summary":"文献综述区分工匠社会史、工程科技史及广告史的参考来源；书目包括Armytage、Burford、Forbes、Headrick、Hodges、Hopper、Kranzberg与Pursell、Landels、Lévy、Mayor、Pacey、Sampson和Stokstad，章节Havelock及论文Wilson。","uncertainty":["Stokstad条目在New York处截断；综述中Hopper书名与Alison Burford姓名粘连。"],"no_candidate_reason":"这些书目只作为本章参考来源索引；没有阅读被引原作，不据此登记已摄入出版物或新增独立证据。"}
+  ],
+  "image_review": {"method":"三幅关键图逐张视觉审查；其余图仅据完整图注读取，不据其生成额外视觉断言。","files":["32879f69903f2069e9e77ccd80f452efe362fb022d1a308c778af33333b325e1.jpg","fa4afa7a724a94f63ade057ce9f7b6b0008b1fb942925b7711728ff9f2a85d36.jpg","39f11f88af88b501c0790b90b38299678fd66dfe871c0106ee0bc8811a29ee44.jpg"],"findings":"墓碑图可见曲背曲腿座椅；汽转球示意可见球、支管、喷口和底部热源；波特兰器物图可见双耳及浅色人物浮雕。照片不能裁定年代。"},
+  "knowledge_screening": {"status":"reviewed","scope":"当前25个KU名称与别名、claim/relation权威索引以及candidate-index中对本章核心对象的检索。","result":"所列对象未见已建同一对象卡；腓尼基造船方法是相邻操作知识，不与三排桨船器形或跨文化借鉴论点合并。","retrieval":"rg -n -i klismos|kismos|aeolipile|philon|ctesibius|hero|libelli|portland|gundestr|sella.curulis 04-knowledge 06-runtime/state/candidate-index.jsonl 无匹配。"},
+  "acceptance_boundary":"本章全部182行正文、标题、图注、版权及参考文献已阅读；缺文和疑点已记录。仅对三幅关键图作视觉审查。未作外部事实核验，未宣称知识写回完成。"
+}

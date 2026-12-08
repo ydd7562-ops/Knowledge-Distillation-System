@@ -1,0 +1,9 @@
+{
+  "source_slice_bytes": 1842,
+  "additional_discovery_metadata_bytes": 220,
+  "actual_semantic_input_bytes": 2062,
+  "stored_card_bytes": 2311,
+  "budget_passed": true,
+  "decisions": 1,
+  "approved": 1
+}

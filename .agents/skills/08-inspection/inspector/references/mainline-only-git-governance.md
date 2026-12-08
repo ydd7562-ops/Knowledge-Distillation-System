@@ -7,7 +7,7 @@
 1. 唯一允许的本地分支和远端分支是 `main`。
 2. 禁止创建功能分支、临时分支、IDE 自动分支、Codex 分支和额外 worktree。
 3. 所有治理修订在同步后的 `main` 上执行；提交前必须先运行受控检查，推送前必须重新确认远端状态。
-4. `origin` 必须指向正式仓库，fetch refspec 必须只跟踪 `refs/heads/main`。
+4. `origin` 必须指向 `01-domain/repository-governance.json` 中明确声明的正式仓库，fetch refspec 必须只跟踪 `refs/heads/main`。未实例化配置的通用测试夹具沿用派生框架基线；不得根据实际远端自动改写期望值。
 5. 发布完成后必须确认：
    - 当前分支为 `main`；
    - 本地仅有 `refs/heads/main`；

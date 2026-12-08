@@ -1,0 +1,20 @@
+{
+  "total_findings": 147,
+  "new_card_findings": 13,
+  "findings": [
+    "  - [04-knowledge/units/works/breguet-14.md] frontmatter 字段为空: sub_type",
+    "  - [04-knowledge/units/works/brownie-camera.md] frontmatter 字段为空: sub_type",
+    "  - [04-knowledge/units/works/calaveras-del-monton.md] frontmatter 字段为空: sub_type",
+    "  - [04-knowledge/units/works/de-havilland-dh4.md] frontmatter 字段为空: sub_type",
+    "  - [04-knowledge/units/works/fruit-dish-and-glass.md] frontmatter 字段为空: sub_type",
+    "  - [04-knowledge/units/works/lhooq.md] frontmatter 字段为空: sub_type",
+    "  - [04-knowledge/units/works/mark-i-tank.md] frontmatter 字段为空: sub_type",
+    "  - [04-knowledge/units/works/priester-match-poster.md] frontmatter 字段为空: sub_type",
+    "  - [04-knowledge/units/works/r80-airship.md] frontmatter 字段为空: sub_type",
+    "  - [04-knowledge/units/works/remington-no2-typewriter.md] frontmatter 字段为空: sub_type",
+    "  - [04-knowledge/units/works/still-life-with-chair-caning.md] frontmatter 字段为空: sub_type",
+    "  - [04-knowledge/units/works/un-coup-de-des.md] frontmatter 字段为空: sub_type",
+    "  - [04-knowledge/units/works/lhooq.md] title 未统一为中英双语: L.H.O.O.Q.（L.H.O.O.Q.）"
+  ],
+  "review": "12 work cards omit sub_type because registry work.sub_types is empty; one alphabetic original title L.H.O.O.Q. is flagged for bilingual format. No invented subtypes or translated names. Closure passed audit steps but is not a zero-findings claim."
+}

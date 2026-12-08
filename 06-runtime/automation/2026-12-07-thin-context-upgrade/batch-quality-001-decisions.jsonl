@@ -1,0 +1,15 @@
+{"id":"1","verdict":"deferred","reason":"副题OCR待原版页；文明/工匠概括仅能保留作者归属，不能普遍化。","refs":["03-processing/2026-unknown-world-design-history-ch03-ch19/source-map.jsonl#DH-C03-B01"]}
+{"id":"2","verdict":"no_delta","reason":"既有Aeolipile卡已明确蒸汽机制并外核；本批复开Smith College记录与当前卡一致，无新增写回。","refs":["03-processing/2026-unknown-world-design-history-ch03-ch19/source-map.jsonl#DH-C03-B04","04-knowledge/units/works/aeolipile.md#L39-L49","https://www.smith.edu/bigbad/historyscitech/museum/ancient_inventions/steamengine2.html#L5"]}
+{"id":"3","verdict":"deferred","reason":"奴隶制与发明的单向因果未获专门历史论证；须保留作者解释及反例边界。","refs":["03-processing/2026-unknown-world-design-history-ch03-ch19/source-map.jsonl#DH-C03-B05"]}
+{"id":"4","verdict":"deferred","reason":"需原版图3.04及拉丁字母使用史证据；年代身份冲突不能凭常识改字。","refs":["03-processing/2026-unknown-world-design-history-ch03-ch19/source-map.jsonl#DH-C03-B06"]}
+{"id":"5","verdict":"deferred","reason":"铁价值的排他性优先权未证；洛可可类比须保持作者归属。","refs":["03-processing/2026-unknown-world-design-history-ch03-ch19/source-map.jsonl#DH-C03-B07"]}
+{"id":"6","verdict":"deferred","reason":"波特兰花瓶已有官方断代补证，但本候选另含版权粘连；原版校勘尚缺，不能整项关闭。","refs":["03-processing/2026-unknown-world-design-history-ch03-ch19/source-map.jsonl#DH-C03-B08","06-runtime/automation/2026-12-04-design-history-md-intake/resolution/ch03-five-evidence-collected.json"]}
+{"id":"7","verdict":"deferred","reason":"已有书体个案核验不证明字母增减和用途概括；仍缺独立古文字学证据。","refs":["03-processing/2026-unknown-world-design-history-ch03-ch19/source-map.jsonl#DH-C03-B10"]}
+{"id":"8","verdict":"deferred","reason":"Gundestrup拼写已有馆藏补证；多族群及哲学概括仍待专门论证，不能整项关闭。","refs":["03-processing/2026-unknown-world-design-history-ch03-ch19/source-map.jsonl#DH-C03-B11","06-runtime/automation/2026-12-04-design-history-md-intake/resolution/ch03-five-evidence-collected.json"]}
+{"id":"9","verdict":"deferred","reason":"原文缺字待原版页；菲隆身份校正不等于缺文已复原。","refs":["03-processing/2026-unknown-world-design-history-ch03-ch19/source-map.jsonl#DH-C03-B12"]}
+{"id":"10","verdict":"deferred","reason":"需完整Stokstad出版项及Hopper/Burford分项书目；截断条目不能冒称已读。","refs":["03-processing/2026-unknown-world-design-history-ch03-ch19/source-map.jsonl#DH-C03-B13"]}
+{"id":"11","verdict":"deferred","reason":"副题前后纪元及年代范围需原版页校勘；不得据章节范围静默改OCR。","refs":["03-processing/2026-unknown-world-design-history-ch03-ch19/source-map.jsonl#DH-C04-B01"]}
+{"id":"12","verdict":"deferred","reason":"第13行缺文待原版；维京贸易/征服二分仅属作者叙述。","refs":["03-processing/2026-unknown-world-design-history-ch03-ch19/source-map.jsonl#DH-C04-B02"]}
+{"id":"13","verdict":"deferred","reason":"首发年代、锁子甲起源和1540年系统/慕黎斯是多重事实，尚缺分别绑定证据。","refs":["03-processing/2026-unknown-world-design-history-ch03-ch19/source-map.jsonl#DH-C04-B04"]}
+{"id":"14","verdict":"deferred","reason":"缺失图4.01需原版图注或精确对象记录；行会停滞属作者解释，不能独立证明。","refs":["03-processing/2026-unknown-world-design-history-ch03-ch19/source-map.jsonl#DH-C04-B05"]}
+{"id":"15","verdict":"deferred","reason":"chest译名需精确对象及语言证据；图注版权串接仍缺原版校勘。","refs":["03-processing/2026-unknown-world-design-history-ch03-ch19/source-map.jsonl#DH-C04-B07"]}

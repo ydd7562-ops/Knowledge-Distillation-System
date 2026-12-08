@@ -1,0 +1,18 @@
+{
+  "status": "applied",
+  "corrected_cards": 3,
+  "results": [
+    {
+      "target": "04-knowledge/units/events/art-nouveau.md",
+      "sha256": "sha256:9731d0459c2bf8f91d2864a0272e917b41c5bd0e29b5f2c51d81088ff4eb6d89"
+    },
+    {
+      "target": "04-knowledge/units/persons/panchanan-karmakar.md",
+      "sha256": "sha256:87de53a282f712b8dd7f57781c07bfdc0c947c8c32ab1b3a2d8ecfb62bd9a589"
+    },
+    {
+      "target": "04-knowledge/units/institutions/deutscher-werkbund.md",
+      "sha256": "sha256:c459110703919a17e9e496f33bd6b58a53d94a7f6044f7510076a1109f4f8d18"
+    }
+  ]
+}

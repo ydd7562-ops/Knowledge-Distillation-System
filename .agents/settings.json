@@ -27,7 +27,12 @@
       "Bash(python scripts/build_enrich_inventory.py *)",
       "Bash(python scripts/build_discovery_index.py *)",
       "Bash(python scripts/build_generated_projection_manifest.py *)",
-      "Bash(python scripts/validate_processing_package.py *)"
+      "Bash(python scripts/validate_processing_package.py *)",
+      "Bash(python scripts/audit_other_pool.py *)",
+      "Bash(python scripts/audit_system_upgrade_chain.py *)",
+      "Bash(python scripts/audit_taxonomy_debt.py *)",
+      "Bash(python scripts/read_slice.py *)",
+      "Bash(python scripts/render_unit_plan.py *)"
     ],
     "confirm": [
       "Bash(python scripts/verify_collect_*.py *)",

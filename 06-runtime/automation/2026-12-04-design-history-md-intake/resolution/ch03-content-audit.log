@@ -1,0 +1,33 @@
+
+============================================================
+ 内容质量全量审查报告
+ 审查范围: 81 个知识元 | 总发现: 18
+============================================================
+
+边界: 仅检查可机械判定的结构、编码、占位、链接和状态一致性；不评估语义细节密度、事实充分性或知识价值。
+
+
+## frontmatter 空字段 (13 项)
+  - [04-knowledge/units/works/aeg-electric-kettle.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/birchbark-canoe.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/coolgardie-safe.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/crosby-garrett-helmet.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/folding-chair-type.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/i-want-you-for-us-army.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/klismos.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/kylix.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/sella-curulis.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/terracotta-army.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/thonet-chair-14.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/trireme.md] frontmatter 字段为空: sub_type
+  - [04-knowledge/units/works/windsor-chair.md] frontmatter 字段为空: sub_type
+
+## title 格式问题 (5 项)
+  - [04-knowledge/units/procedures/greek-slip-painting.md] title 未统一为中英双语: 希腊陶器化妆土绘饰
+  - [04-knowledge/units/procedures/mould-based-batch-production.md] title 未统一为中英双语: 模具成形与批量生产
+  - [04-knowledge/units/procedures/roman-lettering-workflow.md] title 未统一为中英双语: 罗马碑刻字样分工流程
+  - [04-knowledge/units/terms/roman-shop-sign.md] title 未统一为中英双语: 罗马店铺标识
+  - [04-knowledge/units/works/folding-chair-type.md] title 未统一为中英双语: 希腊X形折叠椅
+审查范围: 81 个知识元
+
+总发现: 18

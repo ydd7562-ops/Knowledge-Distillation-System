@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-05",
+  "cards_reviewed": 36,
+  "reviews": [
+    "recheck-early.json",
+    "recheck-late.json"
+  ],
+  "substantive_corrections": 4,
+  "identity_wording_corrections": 3,
+  "corrected_card_count": 7,
+  "correction_plans": [
+    "recheck-content-plan-20261205.jsonl",
+    "recheck-late-content-plan-20261205.jsonl"
+  ],
+  "new_visual_coverage_claimed": false,
+  "external_verification": "4_cards_partially_verified_L3; see recheck-summary.md",
+  "boundary": "对36当前卡与各自引用原始跨度的文本复核；不是全书第二次全文验收。"
+}

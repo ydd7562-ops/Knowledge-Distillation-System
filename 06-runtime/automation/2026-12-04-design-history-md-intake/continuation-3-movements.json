@@ -1,0 +1,202 @@
+{
+  "schema_version": 1,
+  "mode": "collect_only",
+  "reviewer": "agent:/root/printing_round3",
+  "checked_at": "2026-12-05T12:52:37.075755+08:00",
+  "items_count": 4,
+  "method": "完整读取4张当前卡及其全部MD引用跨度；初次批量输出截断部分已补读。实际打开机构正文及1914报刊档案转录的相关段落，不以检索摘要替代语义证据。只读收藏相关片段不冒充网页全读，未新增图片视觉核看。",
+  "items": [
+    {
+      "id": "art-nouveau",
+      "ku_path": "04-knowledge/units/events/art-nouveau.md",
+      "ku_sha256": "sha256:9731d0459c2bf8f91d2864a0272e917b41c5bd0e29b5f2c51d81088ff4eb6d89",
+      "card_fully_read": true,
+      "source_block_refs": [
+        "DH-C12-B01"
+      ],
+      "source_spans": [
+        {
+          "source_file": "02-sources/2026-unknown-world-design-history-ch03-ch19/第12章 新艺术和装饰的冲动.md",
+          "line_start": 1,
+          "line_end": 26,
+          "fully_read": true
+        }
+      ],
+      "original_claim": "本章强调其路线多元，既有植物曲线，也有直线格网，不能仅用鞭形线条定义。",
+      "evidence": [
+        {
+          "url": "https://www.vam.ac.uk/articles/art-nouveau-an-international-style",
+          "title": "V&A: Art Nouveau – an international style",
+          "opened": true,
+          "locator": "33—34行；51行；57—59行；2025-02-25更新",
+          "evidence_summary": "V&A自身馆藏研究明示新艺术在多个国家具有不同名称与特征，自然形式、流线、几何及不对称构图并存；德国偏几何对称，奥地利实例兼有Mackintosh影响的几何精确与曲线。",
+          "direct_quote": "geometric shapes or asymmetrical compositions",
+          "source_independence_group": "victoria-and-albert-museum",
+          "source_authority": "博物馆基于自身跨国藏品的设计史研究"
+        }
+      ],
+      "conclusion": "新艺术的跨国差异与自然曲线、几何构成并存获机构正文支持，不能以单一鞭形线概括全部实践。",
+      "scope_limitations": "这证明多元形式而非每一地方团体都共享同一纲领；未逐件核本书椅子/建筑身份，也不把欧洲以外传播、民族政治或“现代设计第一次”优先权视为已证。无新图像视觉覆盖。",
+      "failed_leads": [],
+      "recommendation": "可由根Agent审查后按verify流程对列明子命题写partially_verified/L3，保留medium/tentative；不作全卡全部命题确认。"
+    },
+    {
+      "id": "arts-and-crafts-movement",
+      "ku_path": "04-knowledge/units/events/arts-and-crafts-movement.md",
+      "ku_sha256": "sha256:6ca69c9ad8ba546d7cf5cbe5c22c49b6d53498798ae8c9d14344e5b02ecbe50f",
+      "card_fully_read": true,
+      "source_block_refs": [
+        "DH-C10-B02"
+      ],
+      "source_spans": [
+        {
+          "source_file": "02-sources/2026-unknown-world-design-history-ch03-ch19/第10章手工艺理想与艺术运动：英国及其他地区.md",
+          "line_start": 31,
+          "line_end": 72,
+          "fully_read": true
+        }
+      ],
+      "original_claim": "本章明确它不是统一样式或全面反机器阵营；手工、外包、机械和商业实践存在不同组合。",
+      "evidence": [
+        {
+          "url": "https://www.vam.ac.uk/articles/arts-and-crafts-an-introduction",
+          "title": "V&A: Arts and Crafts: an introduction",
+          "opened": true,
+          "locator": "34—40行；51—62行；67—70行；2026-12-04更新",
+          "evidence_summary": "博物馆将运动描述为理想而非规定式样，强调物品质量、制作方式与劳动者关系；明确Morris不完全反对机器，而批判劳动分割造成疏离。设计师与制造者、商店建立商业渠道。",
+          "direct_quote": "Morris was not entirely against the use of machines",
+          "source_independence_group": "victoria-and-albert-museum",
+          "source_authority": "博物馆基于自身装饰艺术藏品与运动史的研究"
+        },
+        {
+          "url": "https://wmgallery.org.uk/object-type/metalwork/",
+          "title": "William Morris Gallery: metalwork collection, WAS Benson teapot L32",
+          "opened": true,
+          "locator": "1585—1602行，馆藏L32，1890年代，铜与黄铜，1899/1900目录No.693",
+          "evidence_summary": "地方政府运营画廊的Benson茶壶L32记录明确其金属制品使用机器生产，同时记他参与Art Workers’ Guild、Morris & Co及通过Bing店向欧洲销售。该实例足以限制“全运动均反机器”的概括。",
+          "direct_quote": "unashamedly machine-made",
+          "source_independence_group": "william-morris-gallery-waltham-forest",
+          "source_authority": "政府画廊自身馆藏对象记录"
+        }
+      ],
+      "conclusion": "运动以制作质量、劳动理想而非统一式样组织，Morris并非全面反机器；Benson机器生产的馆藏案例及商业渠道支持不同生产组合并存。",
+      "scope_limitations": "不能由Benson一例推定全部成员或全部产品都用机器，也未核每项外包合同与商业价格；Morris的立场不代表所有国家成员，未证明当代劳动或健康效果。此页只读取L32相关段落，不是1637行全馆藏分类页通读。",
+      "failed_leads": [],
+      "recommendation": "可由根Agent审查后按verify流程对列明子命题写partially_verified/L3，保留medium/tentative；不作全卡全部命题确认。"
+    },
+    {
+      "id": "great-exhibition-1851",
+      "ku_path": "04-knowledge/units/events/great-exhibition-1851.md",
+      "ku_sha256": "sha256:2f987f4edc64e4f9d4231e02cfefc1dcd106a6904d9584617e2c360cb5bbbc5f",
+      "card_fully_read": true,
+      "source_block_refs": [
+        "DH-C09-B03"
+      ],
+      "source_spans": [
+        {
+          "source_file": "02-sources/2026-unknown-world-design-history-ch03-ch19/第9章博览会时代：英国.md",
+          "line_start": 59,
+          "line_end": 88,
+          "fully_read": true
+        }
+      ],
+      "original_claim": "来源叙述科尔、阿尔伯特与帕克斯顿参与，预制铁玻璃建筑及展品并列呈现工业生产；盈余与后续博物馆教育相关。",
+      "evidence": [
+        {
+          "url": "https://royalcommission1851.org/history-archive",
+          "title": "Royal Commission for the Exhibition of 1851: History & Archive",
+          "opened": true,
+          "locator": "2—4行及12—13行",
+          "evidence_summary": "主办委员会自身历史说明1850成立、Albert任主席；展览产生186000英镑盈余后购入South Kensington产业，该区后来成为博物馆、科学、艺术与教育机构中心；档案覆盖展览及产业管理。",
+          "direct_quote": "a surplus of £186,000",
+          "source_independence_group": "royal-commission-exhibition-1851",
+          "source_authority": "原主办委员会的持续机构历史与档案介绍"
+        },
+        {
+          "url": "https://www.vam.ac.uk/articles/the-great-exhibition-of-1851",
+          "title": "V&A: The foundation of the V&A’s Collections: the Great Exhibition of 1851",
+          "opened": true,
+          "locator": "48—57行筹划；73—84行Paxton设计及标准化预制构件；88—91行展品分类与帝国空间分配；2026-05-14",
+          "evidence_summary": "博物馆研究定位Cole、Albert及委员会筹划，Paxton设计与铁玻璃结构，标准化预制构件生产线装配；展品并非只有机器，另有原料、制造品与美术；帝国辖地与外国展区空间分配亦有说明。",
+          "direct_quote": "standardised prefabricated parts",
+          "source_independence_group": "victoria-and-albert-museum",
+          "source_authority": "博物馆围绕自身展览源流、图稿及历史目录的研究"
+        }
+      ],
+      "conclusion": "关键筹划者、Paxton铁玻璃建筑的标准化预制装配，以及展览盈余对South Kensington科学文化教育中心的贡献已有机构正文支持。",
+      "scope_limitations": "未通读1851目录、委员会议事原档或财务账目；不把所有国际展览的唯一第一或学校与博物馆所有制度变化归为单一因果。V&A施工描述为七个月，来源写九个月，可能范围不同，未据此改原文；帝国展示等级应保留。",
+      "failed_leads": [
+        {
+          "url": "https://www.english-heritage.org.uk/visit/inspire-me/what-was-the-great-exhibition-of-1851/",
+          "opened": true,
+          "reason": "虽打开网页框架，find未取得所需Paxton/玻璃正文，未用搜索摘要替代；采用可读委员会及V&A正文。"
+        }
+      ],
+      "recommendation": "可由根Agent审查后按verify流程对列明子命题写partially_verified/L3，保留medium/tentative；不作全卡全部命题确认。"
+    },
+    {
+      "id": "deutscher-werkbund",
+      "ku_path": "04-knowledge/units/institutions/deutscher-werkbund.md",
+      "ku_sha256": "sha256:c459110703919a17e9e496f33bd6b58a53d94a7f6044f7510076a1109f4f8d18",
+      "card_fully_read": true,
+      "source_block_refs": [
+        "DH-C17-B05",
+        "DH-C17-B07"
+      ],
+      "source_spans": [
+        {
+          "source_file": "02-sources/2026-unknown-world-design-history-ch03-ch19/第17章 欧美现代设计.md",
+          "line_start": 118,
+          "line_end": 149,
+          "fully_read": true
+        },
+        {
+          "source_file": "02-sources/2026-unknown-world-design-history-ch03-ch19/第17章 欧美现代设计.md",
+          "line_start": 184,
+          "line_end": 197,
+          "fully_read": true
+        }
+      ],
+      "original_claim": "1907成立，艺术家、制造商、教育者协作讨论质量；学校改革、展览、年鉴与工业客户相联；1914类型争论涉及企业统一与创作自主。",
+      "evidence": [
+        {
+          "url": "https://www.deutscher-werkbund.de/wir-im-dwb/werkbund-geschichte/chronik-des-deutschen-werkbundes-1907-bis-1932/",
+          "title": "Deutscher Werkbund: Chronik 1907 bis 1932",
+          "opened": true,
+          "locator": "74—82行成立及质量/世界市场；129—130行教育合作；149—155行年鉴；170—172行1914争论",
+          "evidence_summary": "组织自身编年史记1907年艺术家与企业共同成立，以提高德国产品质量和世界市场竞争力为目标；1912年鉴与1914科隆展览，后者讨论Muthesius类型化和van de Velde个人造型，双方仍共享质量目标。",
+          "direct_quote": "individuellen Formgebung",
+          "source_independence_group": "deutscher-werkbund",
+          "source_authority": "组织自身历史叙述"
+        },
+        {
+          "url": "https://www.keom02.de/KEOM%202001/archive/dm/z100_17a.html",
+          "title": "Karl Ernst Osthaus-Archiv Z100/17: Van de Velde wider Muthesius, Tägliche Rundschau 06.07.1914",
+          "opened": true,
+          "locator": "档案标识6—12行；原始报刊转录19—34行",
+          "evidence_summary": "档案原始报刊文本并列Muthesius十条及van de Velde反主张：前者联系类型化、稳固品位、出口、展览与定期出版物；后者反对强加规范并强调自由个体创作。直接支持争论内容，不能只凭成立年替代。",
+          "direct_quote": "freier und spontaner Schöpfer",
+          "source_independence_group": "karl-ernst-osthaus-archive",
+          "source_authority": "博物馆档案托管的1914年同时代报刊转录"
+        }
+      ],
+      "conclusion": "质量改革及艺术与产业协作、展览年鉴与出口目标，以及1914类型化与个体创作的争论，获得组织历史和同时代档案转录的局部支持。",
+      "scope_limitations": "编年史页面含若干模板占位或粗略月份，未接受整条时间轴准确性；仅使用明确叙述段，不按January标题确认展览月份。未独立核完各校任命和每个工业客户，也不把原文对社会主义/民族主义的二分解释全部升级为史实。原报刊是转录，未逐字对扫描原版。",
+      "failed_leads": [
+        {
+          "url": "https://www.keom02.de/KEOM%202001/archive/dm/z100_17d.html",
+          "opened": true,
+          "reason": "另读Muthesius 1914-07-12自述相关段，未另计独立来源或扩大本报告主证范围。"
+        }
+      ],
+      "recommendation": "可由根Agent审查后按verify流程对列明子命题写partially_verified/L3，保留medium/tentative；不作全卡全部命题确认。"
+    }
+  ],
+  "writeback": {
+    "ku_mutations": 0,
+    "source_mutations": 0,
+    "index_mutations": 0,
+    "only_output": "06-runtime/automation/2026-12-04-design-history-md-intake/continuation-3-movements.json"
+  },
+  "boundary": "均为可供根Agent审查的局部贡献外证，不是4卡全部命题或所有历史运动同质性的证明。"
+}

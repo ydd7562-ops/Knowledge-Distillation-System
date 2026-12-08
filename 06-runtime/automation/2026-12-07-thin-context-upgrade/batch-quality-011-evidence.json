@@ -1,0 +1,26 @@
+{
+  "candidate_id": "DH20261204-Q-C08-B04",
+  "pdf_page": 11,
+  "printed_page": "199",
+  "pdf_sha256": "651fc92ee1ed7af9fd99e950348e6277b8eef7cac96e707f3189cbee15719f6b",
+  "md_sha256": "b29274b6c714726beea1dc80bc75e9d5d36dcbe9c2073a09568dbe47d6315f42",
+  "md_lines": [
+    105,
+    109
+  ],
+  "corrections": [
+    {
+      "line": 105,
+      "before_tail": "英国人在印刷艺术上投入的",
+      "visible_continuation": "精力远远不够，而法国仍然占据排版领域的主导地位。"
+    },
+    {
+      "line": 109,
+      "before_tail": "在随后的",
+      "visible_continuation": "60年，其字体被运用到了英国几乎全部的图书印刷中，而且在美国殖民地范围内也广泛应用。"
+    }
+  ],
+  "font_scope_proof": "baskerville-type.md L50已明确历史字体不等同现代所有Baskerville数字复刻。",
+  "image": "batch-quality-011-continuations-crop.png",
+  "boundary": "仅原版分栏/跨页断句复原；本书关于印刷应用比例和法国主导的概括不因此成为外部验证史实。"
+}

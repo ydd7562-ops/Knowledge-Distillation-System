@@ -1,0 +1,123 @@
+{
+  "status": "completed_with_documented_limits",
+  "checked_at": "2026-12-05T12:43:38.913810+08:00",
+  "processing_package_issues": {
+    "2026-unknown-world-design-history-ch03-ch19": [],
+    "web-2026-design-history-recheck": [],
+    "web-2026-design-history-continuation-2": []
+  },
+  "original_source_state": {
+    "declared_status": "completed",
+    "effective_status": "completed",
+    "fingerprint_mode": "text_crlf_to_lf_v1",
+    "input_fingerprint": "sha256:837c6af24a927ba4b02e1d1a46be7a69390df53ad5cbeb763aeb5a81f4ecfa7f",
+    "current_input_fingerprint": "sha256:837c6af24a927ba4b02e1d1a46be7a69390df53ad5cbeb763aeb5a81f4ecfa7f",
+    "assets_total": 340,
+    "assets_matching": 340,
+    "issues": []
+  },
+  "new_partial_verification_cards": [
+    {
+      "path": "04-knowledge/units/persons/edward-johnston.md",
+      "sha256": "sha256:60114b92e0406024b7b1fdda67e1422f0511a90f7e4ebdf952d6eed7ecf6d8c1",
+      "source_count": 2,
+      "evidence_status": "partially_verified",
+      "verification_level": "L3"
+    },
+    {
+      "path": "04-knowledge/units/persons/notomi-kaijiro.md",
+      "sha256": "sha256:a997032de3d93c959f9b9e2034da80563a62354d3de260974d5fa9274d1da0f0",
+      "source_count": 2,
+      "evidence_status": "partially_verified",
+      "verification_level": "L3"
+    },
+    {
+      "path": "04-knowledge/units/persons/raja-ravi-varma.md",
+      "sha256": "sha256:c4679592d738798fc86506d54b69328f378a527013af6bee250796bd6e033416",
+      "source_count": 2,
+      "evidence_status": "partially_verified",
+      "verification_level": "L3"
+    },
+    {
+      "path": "04-knowledge/units/persons/robert-coupland-harding.md",
+      "sha256": "sha256:38f2afbe1801df653312e40887e1735f440a4118969ffa9d5201411d19567070",
+      "source_count": 2,
+      "evidence_status": "partially_verified",
+      "verification_level": "L3"
+    }
+  ],
+  "intake_cumulative_partially_verified_cards": 8,
+  "cumulative_cards": [
+    "04-knowledge/units/persons/clara-driscoll.md",
+    "04-knowledge/units/persons/edward-johnston.md",
+    "04-knowledge/units/persons/notomi-kaijiro.md",
+    "04-knowledge/units/persons/raja-ravi-varma.md",
+    "04-knowledge/units/persons/robert-coupland-harding.md",
+    "04-knowledge/units/persons/sonia-delaunay.md",
+    "04-knowledge/units/procedures/gutenberg-printing-system.md",
+    "04-knowledge/units/works/thonet-chair-14.md"
+  ],
+  "original_deferred_candidates": 1076,
+  "new_evidence_candidates": 13,
+  "new_evidence_applied": 4,
+  "new_evidence_deferred": 9,
+  "new_visual_coverage": false,
+  "user_chinese_edition_confirmed": false,
+  "sirjj_year_scope": "1857 supported by institutional original report; exact first class date unverified",
+  "completed_at": "2026-12-05T12:44:44.554296+08:00",
+  "sync_closure": {
+    "exit_code": 0,
+    "steps_passed": 16,
+    "log": "sync-closure.log",
+    "log_sha256": "sha256:466e1a8a786e66b9e3443a36fbad51a83b21632e7c2f9770be7e857b3d910bcb"
+  },
+  "audit_results": {
+    "frontmatter_malformed": [],
+    "type_mismatches": [],
+    "invalid_enums": {
+      "invalid_confidence": [],
+      "invalid_consensus": []
+    },
+    "verification_semantic_issues": {
+      "l7_high_confidence": [],
+      "source_count_1_high_confidence": [],
+      "confirmed_without_external_or_multisource": [],
+      "body_status_frontmatter_conflict": [],
+      "identity_only_external_overreach": []
+    },
+    "verification_state_conflicts": [],
+    "markdown_link_issues": [],
+    "dataflow_issues": [
+      "2026-12-03-pocket-park-reference-checks: missing processing directory"
+    ],
+    "source_hash": {
+      "total_sources": 375,
+      "source_hash_missing": 0,
+      "source_hash_drift": 0,
+      "declared_source_assets": 375,
+      "metadata_files": 0,
+      "reopened_packages": [],
+      "missing_sample": [],
+      "drift_sample": []
+    },
+    "verification_schema": {
+      "missing_evidence_status": {
+        "count": 0,
+        "files": []
+      },
+      "missing_verification_level_when_not_tentative": {
+        "count": 0,
+        "files": []
+      }
+    }
+  },
+  "candidate_projection_counts": {
+    "deferred": 9,
+    "applied": 4
+  },
+  "original_candidate_projection_counts": {
+    "deferred": 1076,
+    "applied": 36
+  },
+  "known_work_subtype_contract_conflicts": 8
+}

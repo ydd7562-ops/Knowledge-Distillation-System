@@ -37,4 +37,4 @@ candidate -> needs_evidence -> ready_for_review -> approved
 
 | slug | 名称 | 状态 |
 |---|---|---|
-| — | 尚未实例化，请先填写 `domain-profile.md` | — |
+| design-history | 设计史（继承domain-profile现有声明） | pilot；现有A/B/C三个试运行维度，未宣称稳定领域体系 |

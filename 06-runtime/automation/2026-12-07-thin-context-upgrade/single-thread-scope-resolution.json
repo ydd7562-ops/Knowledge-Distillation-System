@@ -1,0 +1,13 @@
+{
+  "scoped_difference": 516,
+  "remaining_deferred": 361,
+  "prior_closed": {
+    "no_delta": 4,
+    "applied": 149,
+    "rejected": 2
+  },
+  "remaining_types": {
+    "evidence": 164,
+    "unit": 197
+  }
+}

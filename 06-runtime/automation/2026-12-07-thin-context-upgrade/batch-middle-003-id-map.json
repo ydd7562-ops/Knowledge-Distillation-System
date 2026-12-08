@@ -1,0 +1,38 @@
+{
+  "1": {
+    "candidate_id": "DH20261204-U-otto-eckmann",
+    "expected_state": "deferred",
+    "review_ref": "06-runtime/automation/2026-12-04-design-history-md-intake/resolve-inventory-middle.json",
+    "record_key": "DH20261204-U-otto-eckmann"
+  },
+  "2": {
+    "candidate_id": "DH20261204-U-eckmann-type",
+    "expected_state": "deferred",
+    "review_ref": "06-runtime/automation/2026-12-04-design-history-md-intake/resolve-inventory-middle.json",
+    "record_key": "DH20261204-U-eckmann-type"
+  },
+  "3": {
+    "candidate_id": "DH20261204-U-peter-behrens",
+    "expected_state": "deferred",
+    "review_ref": "06-runtime/automation/2026-12-04-design-history-md-intake/resolve-inventory-middle.json",
+    "record_key": "DH20261204-U-peter-behrens"
+  },
+  "4": {
+    "candidate_id": "DH20261204-U-behrens-schrift",
+    "expected_state": "deferred",
+    "review_ref": "06-runtime/automation/2026-12-04-design-history-md-intake/resolve-inventory-middle.json",
+    "record_key": "DH20261204-U-behrens-schrift"
+  },
+  "5": {
+    "candidate_id": "DH20261204-U-insel-verlag",
+    "expected_state": "deferred",
+    "review_ref": "06-runtime/automation/2026-12-04-design-history-md-intake/resolve-inventory-middle.json",
+    "record_key": "DH20261204-U-insel-verlag"
+  },
+  "6": {
+    "candidate_id": "DH20261204-U-simplicissimus",
+    "expected_state": "deferred",
+    "review_ref": "06-runtime/automation/2026-12-04-design-history-md-intake/resolve-inventory-middle.json",
+    "record_key": "DH20261204-U-simplicissimus"
+  }
+}

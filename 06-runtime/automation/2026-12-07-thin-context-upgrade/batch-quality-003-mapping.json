@@ -1,0 +1,152 @@
+{
+  "1": {
+    "candidate_id": "DH20261204-Q-C05-B02",
+    "findings": [
+      "第27行将前206年称秦朝，年代叙述混乱；早期模块生产日期只保留来源陈述。"
+    ],
+    "refs": [
+      {
+        "source_file": "02-sources/2026-unknown-world-design-history-ch03-ch19/第5章亚洲、非洲和美洲.md",
+        "line_start": 19,
+        "line_end": 32,
+        "block_id": "DH-C05-B02"
+      }
+    ],
+    "origin_ref": "03-processing/2026-unknown-world-design-history-ch03-ch19/source-map.jsonl#DH-C05-B02"
+  },
+  "2": {
+    "candidate_id": "DH20261204-Q-C05-B03",
+    "findings": [
+      "junk被译舢板不准确；水轮应用的前1世纪和3—5世纪叙述有内在张力。"
+    ],
+    "refs": [
+      {
+        "source_file": "02-sources/2026-unknown-world-design-history-ch03-ch19/第5章亚洲、非洲和美洲.md",
+        "line_start": 33,
+        "line_end": 46,
+        "block_id": "DH-C05-B03"
+      }
+    ],
+    "origin_ref": "03-processing/2026-unknown-world-design-history-ch03-ch19/source-map.jsonl#DH-C05-B03"
+  },
+  "3": {
+    "candidate_id": "DH20261204-Q-C05-B04",
+    "findings": [
+      "建窑被列青瓷、青白瓷颜色等分类可能误译；不由军事器物清单生成武器制造规程。"
+    ],
+    "refs": [
+      {
+        "source_file": "02-sources/2026-unknown-world-design-history-ch03-ch19/第5章亚洲、非洲和美洲.md",
+        "line_start": 47,
+        "line_end": 68,
+        "block_id": "DH-C05-B04"
+      }
+    ],
+    "origin_ref": "03-processing/2026-unknown-world-design-history-ch03-ch19/source-map.jsonl#DH-C05-B04"
+  },
+  "4": {
+    "candidate_id": "DH20261204-Q-C05-B05",
+    "findings": [
+      "最古老书籍、纸的唯一发明人等优先权表述不提升为外部确认结论。"
+    ],
+    "refs": [
+      {
+        "source_file": "02-sources/2026-unknown-world-design-history-ch03-ch19/第5章亚洲、非洲和美洲.md",
+        "line_start": 69,
+        "line_end": 80,
+        "block_id": "DH-C05-B05"
+      }
+    ],
+    "origin_ref": "03-processing/2026-unknown-world-design-history-ch03-ch19/source-map.jsonl#DH-C05-B05"
+  },
+  "5": {
+    "candidate_id": "DH20261204-Q-C05-B06",
+    "findings": [
+      "王祯生年及毕昇具体发明年需核；《古诗四帖》归属仅据传。"
+    ],
+    "refs": [
+      {
+        "source_file": "02-sources/2026-unknown-world-design-history-ch03-ch19/第5章亚洲、非洲和美洲.md",
+        "line_start": 81,
+        "line_end": 93,
+        "block_id": "DH-C05-B06"
+      }
+    ],
+    "origin_ref": "03-processing/2026-unknown-world-design-history-ch03-ch19/source-map.jsonl#DH-C05-B06"
+  },
+  "6": {
+    "candidate_id": "DH20261204-Q-C05-B07",
+    "findings": [
+      "孝谦与Shotuku拼写不一致；图5.05旋转字盘图片在排版上靠近日本节，但主题仍属王祯。"
+    ],
+    "refs": [
+      {
+        "source_file": "02-sources/2026-unknown-world-design-history-ch03-ch19/第5章亚洲、非洲和美洲.md",
+        "line_start": 94,
+        "line_end": 111,
+        "block_id": "DH-C05-B07"
+      }
+    ],
+    "origin_ref": "03-processing/2026-unknown-world-design-history-ch03-ch19/source-map.jsonl#DH-C05-B07"
+  },
+  "7": {
+    "candidate_id": "DH20261204-Q-C05-B09",
+    "findings": [
+      "不将种姓与生产缓慢建立单因果；大马士革钢与印度钢的类别关系需复核。"
+    ],
+    "refs": [
+      {
+        "source_file": "02-sources/2026-unknown-world-design-history-ch03-ch19/第5章亚洲、非洲和美洲.md",
+        "line_start": 122,
+        "line_end": 139,
+        "block_id": "DH-C05-B09"
+      }
+    ],
+    "origin_ref": "03-processing/2026-unknown-world-design-history-ch03-ch19/source-map.jsonl#DH-C05-B09"
+  },
+  "8": {
+    "candidate_id": "DH20261204-Q-C05-B10",
+    "findings": [
+      "正文第140行公元前3世纪阿育王与4世纪硬币互相矛盾；将文字与语言混称，起源论不作确定判断。"
+    ],
+    "refs": [
+      {
+        "source_file": "02-sources/2026-unknown-world-design-history-ch03-ch19/第5章亚洲、非洲和美洲.md",
+        "line_start": 140,
+        "line_end": 146,
+        "block_id": "DH-C05-B10"
+      }
+    ],
+    "origin_ref": "03-processing/2026-unknown-world-design-history-ch03-ch19/source-map.jsonl#DH-C05-B10"
+  },
+  "9": {
+    "candidate_id": "DH20261204-Q-C05-B11",
+    "findings": [
+      "穆罕默德1632年去世是明显年代异常；加涅姆关联前6世纪亚述的陈述需复核；没有机器兴趣等概括不能作为全部非洲社会特征。"
+    ],
+    "refs": [
+      {
+        "source_file": "02-sources/2026-unknown-world-design-history-ch03-ch19/第5章亚洲、非洲和美洲.md",
+        "line_start": 147,
+        "line_end": 176,
+        "block_id": "DH-C05-B11"
+      }
+    ],
+    "origin_ref": "03-processing/2026-unknown-world-design-history-ch03-ch19/source-map.jsonl#DH-C05-B11"
+  },
+  "10": {
+    "candidate_id": "DH20261204-Q-C05-B12",
+    "findings": [
+      "瓮棺译名、海豹雕像等措辞可能误译；祖先而非神是学者解释，非确定身份。"
+    ],
+    "refs": [
+      {
+        "source_file": "02-sources/2026-unknown-world-design-history-ch03-ch19/第5章亚洲、非洲和美洲.md",
+        "line_start": 177,
+        "line_end": 200,
+        "block_id": "DH-C05-B12"
+      }
+    ],
+    "origin_ref": "03-processing/2026-unknown-world-design-history-ch03-ch19/source-map.jsonl#DH-C05-B12"
+  }
+}

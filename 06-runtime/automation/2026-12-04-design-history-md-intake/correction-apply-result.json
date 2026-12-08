@@ -1,0 +1,34 @@
+{
+  "status": "applied",
+  "applied_at": "2026-12-04T19:22:02.148840+08:00",
+  "results": [
+    {
+      "target": "04-knowledge/units/persons/lillian-gilbreth.md",
+      "sha256": "sha256:4bb6d04548fc7f36b33f4865cd9ea638c61c1ee12d8d8bfa453d14e809315c6b"
+    },
+    {
+      "target": "04-knowledge/units/institutions/deutscher-werkbund.md",
+      "sha256": "sha256:293e5352e0eab6b9840340df06ba40281cfc2ef1f521a2dd52c8c9f973272e88"
+    },
+    {
+      "target": "04-knowledge/units/terms/craft-guild.md",
+      "sha256": "sha256:f6b9a9b302832aee72e1d80786b1fd6f6ffacdc6e6da11b4d320a1167245d615"
+    },
+    {
+      "target": "04-knowledge/units/persons/josiah-wedgwood.md",
+      "sha256": "sha256:0944d7741f20b211b6f4f22bde49a1e1d2119a2e5c70ba3f921625cd4b6c4a73"
+    },
+    {
+      "target": "04-knowledge/units/persons/panchanan-karmakar.md",
+      "sha256": "sha256:000bea230ee7936b95cb1f38ce979e23874e5574eefc6e7f76d0925dbe72c5b5"
+    },
+    {
+      "target": "04-knowledge/units/publications/zang-tumb-tumb.md",
+      "sha256": "sha256:d97e23054d733a9b74efba5c8fc53ec3b729014ac3eba42e44f35460c3c04b3a"
+    },
+    {
+      "target": "04-knowledge/structure/topics/design-knowledge-and-labor-organization.md",
+      "sha256": "sha256:305f3869fcccc586fbeef620489a403ab809a181df7a4985f9b58d6044291008"
+    }
+  ]
+}

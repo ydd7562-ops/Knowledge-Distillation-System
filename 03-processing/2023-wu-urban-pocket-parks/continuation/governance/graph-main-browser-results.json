@@ -1,0 +1,19 @@
+{
+  "results": [
+    "initial 25 nodes / 8 links",
+    "type filter",
+    "search and detail",
+    "zoom and reset",
+    "empty result",
+    "organization filters",
+    "node drag"
+  ],
+  "final": {
+    "nodes": 25,
+    "links": 8,
+    "status": "显示 25 / 25 个知识元 · 8 条对象关系",
+    "detail": "口袋公园",
+    "transform": "translate(0,0) scale(1)",
+    "invalid": false
+  }
+}

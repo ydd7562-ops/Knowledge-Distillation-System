@@ -1,0 +1,20 @@
+{
+  "1": {
+    "candidate_id": "DH20261204-U-officine-grafiche-ricordi",
+    "expected_state": "deferred",
+    "review_ref": "06-runtime/automation/2026-12-07-thin-context-upgrade/batch-middle-016-proposals.jsonl",
+    "record_key": "DH20261204-U-officine-grafiche-ricordi"
+  },
+  "2": {
+    "candidate_id": "DH20261204-U-adolfo-hohenstein",
+    "expected_state": "deferred",
+    "review_ref": "06-runtime/automation/2026-12-07-thin-context-upgrade/batch-middle-016-proposals.jsonl",
+    "record_key": "DH20261204-U-adolfo-hohenstein"
+  },
+  "3": {
+    "candidate_id": "DH20261204-U-marcello-dudovich",
+    "expected_state": "deferred",
+    "review_ref": "06-runtime/automation/2026-12-07-thin-context-upgrade/batch-middle-016-proposals.jsonl",
+    "record_key": "DH20261204-U-marcello-dudovich"
+  }
+}

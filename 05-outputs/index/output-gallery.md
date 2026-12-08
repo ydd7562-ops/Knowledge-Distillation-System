@@ -13,12 +13,14 @@
 | filed_back | 0 |
 | not_reviewed | 0 |
 | rejected | 0 |
-| reviewed_no_candidates | 0 |
+| reviewed_no_candidates | 2 |
 
 ## Outputs
 
 | output_id | type | artifacts | uncertain | candidates | file-back status |
 |---|---|---:|---:|---:|---|
+| `knowledge-graph-data-current` | derived-graph-data | 5 | 3 | 0 | reviewed_no_candidates |
+| `knowledge-graph-snapshot-20261203` | frozen-graph-view | 6 | 2 | 0 | reviewed_no_candidates |
 
 ## Boundaries
 

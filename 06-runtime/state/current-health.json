@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-27T19:28:11",
+  "timestamp": "2026-12-08T20:15:27",
   "rule_authority": {
     "agents_dir_exists": true,
     "agents_settings_exists": true,
@@ -8,65 +8,199 @@
     "claude_settings_exists": true,
     "claude_skill_adapters_exist": true,
     "agent_guard_exists": true,
-    "adapter_issues": [
-      "missing Claude Skill adapter: system-upgrade",
-      "missing Claude Skill adapter: audit-confidence",
-      "missing Claude Skill adapter: lint",
-      "missing Claude Skill adapter: evolve-hierarchy",
-      "missing Claude Skill adapter: retrospect",
-      "missing Claude Skill adapter: encoding-check",
-      "missing Claude Skill adapter: read-full",
-      "missing Claude Skill adapter: system-review",
-      "missing Claude Skill adapter: knowledge-graph"
-    ],
+    "adapter_issues": [],
     "legacy_references": 0
   },
   "summary": {
-    "total_units": 20,
-    "type_coverage": "9/12",
-    "base_type_coverage": "9/12",
-    "structure_node_coverage": "0/4",
+    "total_units": 868,
+    "type_coverage": "11/12",
+    "base_type_coverage": "11/12",
+    "structure_node_coverage": "4/4",
     "deprecated_type_drift": 0,
-    "hierarchy_version": "missing"
+    "hierarchy_version": "v0.2.0"
   },
   "structure_node_counts": {
-    "domains": 0,
-    "dimensions": 0,
-    "themes": 0,
-    "topics": 0
+    "domains": 1,
+    "dimensions": 3,
+    "themes": 6,
+    "topics": 10
   },
   "structure_node_type_issues": [],
   "hierarchy_structure_issues": [],
   "hierarchy_assignment": {
-    "total_units": 20,
-    "complete_assignments": 0,
-    "units_missing_any_assignment": 20,
+    "total_units": 868,
+    "complete_assignments": 697,
+    "units_missing_any_assignment": 171,
     "field_coverage": {
-      "primary_domain": "0/20",
-      "primary_dimension": "0/20",
-      "primary_theme": "0/20",
-      "topic_memberships": "0/20"
+      "primary_domain": "728/868",
+      "primary_dimension": "697/868",
+      "primary_theme": "697/868",
+      "topic_memberships": "697/868"
     }
   },
   "counts_by_type": {
-    "persons": 4,
+    "persons": 315,
     "families": 0,
-    "institutions": 0,
-    "places": 1,
+    "institutions": 111,
+    "places": 2,
     "polities": 3,
-    "works": 0,
-    "architectures": 1,
-    "publications": 1,
-    "archives": 3,
-    "terms": 2,
-    "procedures": 4,
-    "events": 1
+    "works": 143,
+    "architectures": 29,
+    "publications": 109,
+    "archives": 9,
+    "terms": 92,
+    "procedures": 34,
+    "events": 21
   },
   "required_field_missing": {
     "title": [],
     "name_en": [],
     "type": [],
-    "sub_type": [],
+    "sub_type": [
+      "04-knowledge/units/works/acanthus-wallpaper.md",
+      "04-knowledge/units/works/aeg-electric-kettle.md",
+      "04-knowledge/units/works/aeolipile.md",
+      "04-knowledge/units/works/african-headrest.md",
+      "04-knowledge/units/works/albarello.md",
+      "04-knowledge/units/works/apolinere-enameled.md",
+      "04-knowledge/units/works/arrow-collar-man.md",
+      "04-knowledge/units/works/asante-goldweights.md",
+      "04-knowledge/units/works/asipim.md",
+      "04-knowledge/units/works/auriol-type.md",
+      "04-knowledge/units/works/aztec-sun-stone.md",
+      "04-knowledge/units/works/baskerville-type.md",
+      "04-knowledge/units/works/behrens-schrift.md",
+      "04-knowledge/units/works/benz-patent-motorwagen.md",
+      "04-knowledge/units/works/bibendum.md",
+      "04-knowledge/units/works/billy-tea-trademark.md",
+      "04-knowledge/units/works/birchbark-canoe.md",
+      "04-knowledge/units/works/boomerang.md",
+      "04-knowledge/units/works/breguet-14.md",
+      "04-knowledge/units/works/brownie-camera.md",
+      "04-knowledge/units/works/bugatti-type-13.md",
+      "04-knowledge/units/works/calaveras-del-monton.md",
+      "04-knowledge/units/works/caravel.md",
+      "04-knowledge/units/works/carrack.md",
+      "04-knowledge/units/works/cassone.md",
+      "04-knowledge/units/works/cellini-salt-cellar.md",
+      "04-knowledge/units/works/chinese-junk.md",
+      "04-knowledge/units/works/cizhou-ceramic-pillow.md",
+      "04-knowledge/units/works/clermont-steamboat.md",
+      "04-knowledge/units/works/columbia-electric-car.md",
+      "04-knowledge/units/works/coolgardie-safe.md",
+      "04-knowledge/units/works/cotton-gin.md",
+      "04-knowledge/units/works/crosby-garrett-helmet.md",
+      "04-knowledge/units/works/cymric.md",
+      "04-knowledge/units/works/daydreamer-chair.md",
+      "04-knowledge/units/works/de-havilland-dh4.md",
+      "04-knowledge/units/works/delftsche-slaolie-poster.md",
+      "04-knowledge/units/works/didot-greek-type.md",
+      "04-knowledge/units/works/ding-ware.md",
+      "04-knowledge/units/works/dragonfly-lamp.md",
+      "04-knowledge/units/works/dresser-electroplated-tea-service.md",
+      "04-knowledge/units/works/dunedin-refrigerated-ship.md",
+      "04-knowledge/units/works/eckmann-type.md",
+      "04-knowledge/units/works/ericsson-telephone.md",
+      "04-knowledge/units/works/fell-types.md",
+      "04-knowledge/units/works/fluyt.md",
+      "04-knowledge/units/works/folding-chair-type.md",
+      "04-knowledge/units/works/ford-model-t.md",
+      "04-knowledge/units/works/fordson-model-f.md",
+      "04-knowledge/units/works/franklin-gothic.md",
+      "04-knowledge/units/works/fruit-dish-and-glass.md",
+      "04-knowledge/units/works/furphy-water-cart.md",
+      "04-knowledge/units/works/gibson-girl.md",
+      "04-knowledge/units/works/golden-type.md",
+      "04-knowledge/units/works/gundestrup-cauldron.md",
+      "04-knowledge/units/works/heavy-wheeled-plough.md",
+      "04-knowledge/units/works/horse-collar.md",
+      "04-knowledge/units/works/i-want-you-for-us-army.md",
+      "04-knowledge/units/works/indian-third-class-double-deck-carriage.md",
+      "04-knowledge/units/works/indo-european-furniture.md",
+      "04-knowledge/units/works/inkunabula-type.md",
+      "04-knowledge/units/works/iznik-ceramics.md",
+      "04-knowledge/units/works/jasperware.md",
+      "04-knowledge/units/works/jinrikisha.md",
+      "04-knowledge/units/works/johnston-railway-type.md",
+      "04-knowledge/units/works/join-or-die.md",
+      "04-knowledge/units/works/kaiser-wilhelm-der-grosse.md",
+      "04-knowledge/units/works/kanban.md",
+      "04-knowledge/units/works/karl-arnold-chair-cartoon.md",
+      "04-knowledge/units/works/kayak.md",
+      "04-knowledge/units/works/klismos.md",
+      "04-knowledge/units/works/kylix.md",
+      "04-knowledge/units/works/la-dame-camelias-poster.md",
+      "04-knowledge/units/works/lait-pur-sterilise-poster.md",
+      "04-knowledge/units/works/levha.md",
+      "04-knowledge/units/works/lhooq.md",
+      "04-knowledge/units/works/li-yu-warming-chair.md",
+      "04-knowledge/units/works/little-wanzer.md",
+      "04-knowledge/units/works/london-underground-roundel.md",
+      "04-knowledge/units/works/malling-hansen-writing-ball.md",
+      "04-knowledge/units/works/mark-i-tank.md",
+      "04-knowledge/units/works/maschinenmobel.md",
+      "04-knowledge/units/works/maya-polychrome-vase.md",
+      "04-knowledge/units/works/mechanical-clock.md",
+      "04-knowledge/units/works/mellins-food-shakuntala-poster.md",
+      "04-knowledge/units/works/moche-portrait-vessel.md",
+      "04-knowledge/units/works/moulin-rouge-poster-1891.md",
+      "04-knowledge/units/works/murano-glass.md",
+      "04-knowledge/units/works/nargile.md",
+      "04-knowledge/units/works/nok-terracotta.md",
+      "04-knowledge/units/works/officials-hat-chair.md",
+      "04-knowledge/units/works/olivetti-m1.md",
+      "04-knowledge/units/works/ottoman-brazier.md",
+      "04-knowledge/units/works/paccha.md",
+      "04-knowledge/units/works/paddle-wheel-ship.md",
+      "04-knowledge/units/works/pears-bubbles-advertisement.md",
+      "04-knowledge/units/works/pneumatic-bicycle-tyre.md",
+      "04-knowledge/units/works/portland-vase.md",
+      "04-knowledge/units/works/poulain-siam-trade-card.md",
+      "04-knowledge/units/works/prasident-automobile.md",
+      "04-knowledge/units/works/priester-match-poster.md",
+      "04-knowledge/units/works/queens-ware.md",
+      "04-knowledge/units/works/quipu.md",
+      "04-knowledge/units/works/r80-airship.md",
+      "04-knowledge/units/works/rajah-poster.md",
+      "04-knowledge/units/works/raku-ware.md",
+      "04-knowledge/units/works/red-seal-ship.md",
+      "04-knowledge/units/works/remington-no2-typewriter.md",
+      "04-knowledge/units/works/ridley-stripper.md",
+      "04-knowledge/units/works/rolls-royce-silver-ghost.md",
+      "04-knowledge/units/works/romain-du-roi.md",
+      "04-knowledge/units/works/rover-safety-bicycle.md",
+      "04-knowledge/units/works/rowntree-cocoa-poster.md",
+      "04-knowledge/units/works/samovar.md",
+      "04-knowledge/units/works/sella-curulis.md",
+      "04-knowledge/units/works/sitzmaschine.md",
+      "04-knowledge/units/works/snail-room.md",
+      "04-knowledge/units/works/spectacles.md",
+      "04-knowledge/units/works/spinning-jenny.md",
+      "04-knowledge/units/works/still-life-with-chair-caning.md",
+      "04-knowledge/units/works/stump-jump-plough.md",
+      "04-knowledge/units/works/sunshine-harvester.md",
+      "04-knowledge/units/works/sussex-chair.md",
+      "04-knowledge/units/works/terracotta-army.md",
+      "04-knowledge/units/works/thonet-chair-14.md",
+      "04-knowledge/units/works/trellis-wallpaper.md",
+      "04-knowledge/units/works/trireme.md",
+      "04-knowledge/units/works/tropon-poster.md",
+      "04-knowledge/units/works/tudric.md",
+      "04-knowledge/units/works/umiak.md",
+      "04-knowledge/units/works/un-coup-de-des.md",
+      "04-knowledge/units/works/urpu.md",
+      "04-knowledge/units/works/vargueno.md",
+      "04-knowledge/units/works/verrocchio-bronze-candelabrum.md",
+      "04-knowledge/units/works/wang-zhen-typecase.md",
+      "04-knowledge/units/works/warrens-blacking-advertisement.md",
+      "04-knowledge/units/works/weiss-fraktur.md",
+      "04-knowledge/units/works/windsor-chair.md",
+      "04-knowledge/units/works/wolseley-shearing-machine.md",
+      "04-knowledge/units/works/woman-in-white-poster.md",
+      "04-knowledge/units/works/wood-type.md",
+      "04-knowledge/units/works/wright-flyer.md",
+      "04-knowledge/units/works/zapotec-funerary-urn.md"
+    ],
     "sources": [],
     "created": []
   },
@@ -81,10 +215,15 @@
       "04-knowledge/units/polities/sumerian-city-states.md",
       "04-knowledge/units/architectures/neolithic-dwelling.md",
       "04-knowledge/units/publications/artificers-record.md",
+      "04-knowledge/units/publications/urban-pocket-parks-review-2023.md",
       "04-knowledge/units/archives/book-of-the-dead.md",
       "04-knowledge/units/archives/cuneiform-tablet.md",
       "04-knowledge/units/archives/oracle-bone-inscriptions.md",
+      "04-knowledge/units/terms/micro-green-space.md",
       "04-knowledge/units/terms/oldowan-culture.md",
+      "04-knowledge/units/terms/pocket-park.md",
+      "04-knowledge/units/terms/small-urban-garden.md",
+      "04-knowledge/units/terms/streetside-green-space.md",
       "04-knowledge/units/terms/three-age-system.md",
       "04-knowledge/units/procedures/faience-glazing-process.md",
       "04-knowledge/units/procedures/levallois-technique.md",
@@ -102,10 +241,15 @@
       "04-knowledge/units/polities/sumerian-city-states.md",
       "04-knowledge/units/architectures/neolithic-dwelling.md",
       "04-knowledge/units/publications/artificers-record.md",
+      "04-knowledge/units/publications/urban-pocket-parks-review-2023.md",
       "04-knowledge/units/archives/book-of-the-dead.md",
       "04-knowledge/units/archives/cuneiform-tablet.md",
       "04-knowledge/units/archives/oracle-bone-inscriptions.md",
+      "04-knowledge/units/terms/micro-green-space.md",
       "04-knowledge/units/terms/oldowan-culture.md",
+      "04-knowledge/units/terms/pocket-park.md",
+      "04-knowledge/units/terms/small-urban-garden.md",
+      "04-knowledge/units/terms/streetside-green-space.md",
       "04-knowledge/units/terms/three-age-system.md",
       "04-knowledge/units/procedures/faience-glazing-process.md",
       "04-knowledge/units/procedures/levallois-technique.md",
@@ -126,7 +270,10 @@
       "04-knowledge/units/archives/book-of-the-dead.md",
       "04-knowledge/units/archives/cuneiform-tablet.md",
       "04-knowledge/units/archives/oracle-bone-inscriptions.md",
+      "04-knowledge/units/terms/micro-green-space.md",
       "04-knowledge/units/terms/oldowan-culture.md",
+      "04-knowledge/units/terms/small-urban-garden.md",
+      "04-knowledge/units/terms/streetside-green-space.md",
       "04-knowledge/units/terms/three-age-system.md",
       "04-knowledge/units/procedures/faience-glazing-process.md",
       "04-knowledge/units/procedures/levallois-technique.md",
@@ -147,7 +294,10 @@
       "04-knowledge/units/archives/book-of-the-dead.md",
       "04-knowledge/units/archives/cuneiform-tablet.md",
       "04-knowledge/units/archives/oracle-bone-inscriptions.md",
+      "04-knowledge/units/terms/micro-green-space.md",
       "04-knowledge/units/terms/oldowan-culture.md",
+      "04-knowledge/units/terms/small-urban-garden.md",
+      "04-knowledge/units/terms/streetside-green-space.md",
       "04-knowledge/units/terms/three-age-system.md",
       "04-knowledge/units/procedures/faience-glazing-process.md",
       "04-knowledge/units/procedures/levallois-technique.md",
@@ -168,7 +318,10 @@
       "04-knowledge/units/archives/book-of-the-dead.md",
       "04-knowledge/units/archives/cuneiform-tablet.md",
       "04-knowledge/units/archives/oracle-bone-inscriptions.md",
+      "04-knowledge/units/terms/micro-green-space.md",
       "04-knowledge/units/terms/oldowan-culture.md",
+      "04-knowledge/units/terms/small-urban-garden.md",
+      "04-knowledge/units/terms/streetside-green-space.md",
       "04-knowledge/units/terms/three-age-system.md",
       "04-knowledge/units/procedures/faience-glazing-process.md",
       "04-knowledge/units/procedures/levallois-technique.md",
@@ -213,7 +366,10 @@
       "04-knowledge/units/archives/book-of-the-dead.md",
       "04-knowledge/units/archives/cuneiform-tablet.md",
       "04-knowledge/units/archives/oracle-bone-inscriptions.md",
+      "04-knowledge/units/terms/micro-green-space.md",
       "04-knowledge/units/terms/oldowan-culture.md",
+      "04-knowledge/units/terms/small-urban-garden.md",
+      "04-knowledge/units/terms/streetside-green-space.md",
       "04-knowledge/units/terms/three-age-system.md",
       "04-knowledge/units/procedures/faience-glazing-process.md",
       "04-knowledge/units/procedures/levallois-technique.md",
@@ -227,6 +383,10 @@
       "tags": 4,
       "evidence_status": 3
     },
+    "institutions": {
+      "tags": 0,
+      "evidence_status": 0
+    },
     "places": {
       "tags": 1,
       "evidence_status": 1
@@ -234,6 +394,10 @@
     "polities": {
       "tags": 3,
       "evidence_status": 3
+    },
+    "works": {
+      "tags": 0,
+      "evidence_status": 0
     },
     "architectures": {
       "tags": 1,
@@ -249,7 +413,7 @@
     },
     "terms": {
       "tags": 2,
-      "evidence_status": 2
+      "evidence_status": 5
     },
     "procedures": {
       "tags": 4,
@@ -293,7 +457,9 @@
     "type_candidate_rows": 0,
     "dimension_candidate_rows": 0
   },
-  "dataflow_issues": [],
+  "dataflow_issues": [
+    "2026-12-03-pocket-park-reference-checks: missing processing directory"
+  ],
   "snapshot_disclaimer_missing": [],
   "current_health_exists": true,
   "governance_backlog_exists": true,
@@ -302,30 +468,30 @@
     "chunk_meta_missing": 0
   },
   "evidence_ref": {
-    "sources_with_evidence_ref": 20,
+    "sources_with_evidence_ref": 868,
     "sources_without_evidence_ref": 0,
-    "evidence_ref_resolvable": 20,
+    "evidence_ref_resolvable": 868,
     "evidence_ref_broken": 0
   },
   "claim_traceability": {
     "claim_registry_exists": true,
-    "total_claims": 20,
-    "claims_with_source": 20,
-    "claims_with_source_span": 20,
+    "total_claims": 41,
+    "claims_with_source": 41,
+    "claims_with_source_span": 41,
     "claims_with_supports": 0,
-    "claims_with_supported_by": 20,
+    "claims_with_supported_by": 41,
     "claims_with_statement_en": 20
   },
   "relation_traceability": {
     "relation_index_exists": true,
-    "explicit_relations": 24,
-    "explicit_relations_with_evidence": 24
+    "explicit_relations": 72,
+    "explicit_relations_with_evidence": 72
   },
   "source_hash": {
-    "total_sources": 5,
+    "total_sources": 404,
     "source_hash_missing": 0,
     "source_hash_drift": 0,
-    "declared_source_assets": 5,
+    "declared_source_assets": 404,
     "metadata_files": 0,
     "reopened_packages": [],
     "missing_sample": [],
@@ -342,7 +508,7 @@
     }
   },
   "recall_quality": {
-    "total_chapters": 2,
+    "total_chapters": 8,
     "chapters_without_candidate": [],
     "chapters_without_decision": [],
     "chapters_without_recall": [],
@@ -352,7 +518,7 @@
   "semantic_artifact_integrity": {
     "metric_label": "语义工件完整性",
     "metric_boundary": "只检查覆盖工件与引用闭合，不代表语义验收",
-    "total_chapters": 2,
+    "total_chapters": 8,
     "chapters_without_reading_ledger": [],
     "chapters_without_continuity_map": [],
     "chapters_without_semantic_stitch_log": [],
@@ -361,14 +527,22 @@
   },
   "semantic_acceptance": {
     "metric_kind": "unscored_agent_semantic_acceptance",
-    "total_packages": 2,
+    "total_packages": 8,
     "legacy_packages_without_acceptance": 0,
     "legacy_sample": [],
     "accepted": 0,
-    "accepted_with_findings": 2,
+    "accepted_with_findings": 8,
     "pending_or_invalid": 0,
     "reopened_source_drift": 0,
     "packages": [
+      {
+        "package": "03-processing/2023-wu-urban-pocket-parks",
+        "reread_status": "accepted_with_findings",
+        "effective_status": "accepted_with_findings",
+        "source_version": "sha256:45ee28272bf22a5cc637546b1465a3fed363b1317725c67db09fc85e8e6aa7af",
+        "omission_count": 0,
+        "acceptance_boundary": "Agent完整阅读full.md全部409行（双语摘要、表、脚注图注、参考文献）；回查摘要/结论及方法分母、阶段数量与源表，查看7张引用图。仅接受密集图谱可辨认的主标签与结构，未逐项读取细小节点；图片不纳入逐行scope。原PDF与其他同目录产物未阅读，不覆盖被引原文和外部事实核验。OCR、时间不一致及层级缺口见summary。"
+      },
       {
         "package": "03-processing/2025-design-history-ch01-prehistoric",
         "reread_status": "accepted_with_findings",
@@ -384,289 +558,165 @@
         "source_version": "sha256:2a6b34a010839478310135504e035563a5058b0c99df8b98c23ee71ccde8a5d5",
         "omission_count": 0,
         "acceptance_boundary": "覆盖全部正文段落、章节标题、图注、版权行与参考文献四小节，并与 original.pdf 文本层抽查核对；不覆盖图片视觉判读、候选的事实外部验证、R8/R1 边界条款的最终裁决。断词与译名问题见 summary 第五节，不计为遗漏。"
+      },
+      {
+        "package": "03-processing/2026-unknown-world-design-history-ch03-ch19",
+        "reread_status": "accepted_with_findings",
+        "effective_status": "accepted_with_findings",
+        "source_version": "sha256:837c6af24a927ba4b02e1d1a46be7a69390df53ad5cbeb763aeb5a81f4ecfa7f",
+        "omission_count": 0,
+        "acceptance_boundary": "17MD全部8817行、图注、书目、样页附文与跨页续接均由Agent读取并形成221语义块和候选召回；来源疑点保留。必要图片的整体核看见工作包visual-review-result.json，未接受全部323图的细小字样、色彩或未看图像专有细节。单一来源集，不含外部事实验证或被引原著阅读。36对象已单独审批写回，其余候选明确延期。"
+      },
+      {
+        "package": "03-processing/web-2026-design-history-continuation-2",
+        "reread_status": "accepted_with_findings",
+        "effective_status": "accepted_with_findings",
+        "source_version": "sha256:bf5f777db8dffd7a66ee1ca901290e27976bec4dd0eea6baf9ad30eb660775f4",
+        "omission_count": 0,
+        "acceptance_boundary": "13份本地证据摘记全文及4份收集报告已审阅；仅接受明确的局部命题，用户MD版次与同组其他疑点仍未确认；无新增图像视觉覆盖。"
+      },
+      {
+        "package": "03-processing/web-2026-design-history-continuation-3",
+        "reread_status": "accepted_with_findings",
+        "effective_status": "accepted_with_findings",
+        "source_version": "sha256:897c0da68de00790d81e8f49868e5ae8be2fce18a37773253db99dc480f65917",
+        "omission_count": 0,
+        "acceptance_boundary": "根Agent审阅7份报告的证据、结论及限制，28卡明确逐对象批准；仅本地摘要全文覆盖，不是全部原网站、原著或图像再次阅读。"
+      },
+      {
+        "package": "03-processing/web-2026-design-history-recheck",
+        "reread_status": "accepted_with_findings",
+        "effective_status": "accepted_with_findings",
+        "source_version": "sha256:434533eb3790b3ed9d4e9b6b6129560856682b106998a473b1206458b457ffeb",
+        "omission_count": 0,
+        "acceptance_boundary": "本地9份摘记及收集报告已完整审阅；网页证据由委派Agent实际打开正文，根Agent复核报告及裁决。只接受记录的局部事实，不接受整个原书全部史实已验证。"
+      },
+      {
+        "package": "03-processing/web-2026-resolution-ch03-five",
+        "reread_status": "accepted_with_findings",
+        "effective_status": "accepted_with_findings",
+        "source_version": "sha256:8a1f2c5e2b0482cab55202ceff1caf7fb7661acb6972daf8c6594c1c3bf93b2f",
+        "omission_count": 0,
+        "acceptance_boundary": "5项机构正文相关段及本地摘记已读，接受明确限定，不确认全部古代原物、优先权或学术争议终局。"
       }
     ]
   },
   "rule_drift": {
-    "findings": 33,
-    "details": [
-      {
-        "issue": "missing_referenced_file",
-        "declared_in": "AGENTS.md key entries",
-        "path": ".agents/skills/<category>/<name>/SKILL.md"
-      },
-      {
-        "issue": "script_not_in_settings",
-        "script": "scripts/audit_other_pool.py"
-      },
-      {
-        "issue": "script_not_in_settings",
-        "script": "scripts/audit_system_upgrade_chain.py"
-      },
-      {
-        "issue": "script_not_in_settings",
-        "script": "scripts/audit_taxonomy_debt.py"
-      },
-      {
-        "issue": "verification_log_scope_unclear",
-        "file": "04-knowledge/quality/verification-log.md"
-      },
-      {
-        "issue": "active_reference_target_missing",
-        "file": "01-domain/index.md",
-        "path": "04-knowledge/structure/dimension-candidates.md"
-      },
-      {
-        "issue": "active_reference_target_missing",
-        "file": "01-domain/index.md",
-        "path": "04-knowledge/structure/taxonomy/type-candidates.md"
-      },
-      {
-        "issue": "active_reference_target_missing",
-        "file": "01-domain/taxonomy-registry.md",
-        "path": "04-knowledge/structure/taxonomy/type-candidates.md"
-      },
-      {
-        "issue": "active_reference_target_missing",
-        "file": ".agents/skills/09-display/knowledge-graph/SKILL.md",
-        "path": "05-outputs/knowledge-graph.html"
-      },
-      {
-        "issue": "active_reference_target_missing",
-        "file": ".agents/skills/08-inspection/inspector/references/index-layering-contract.md",
-        "path": "04-knowledge/structure/dimension-candidates.md"
-      },
-      {
-        "issue": "active_reference_target_missing",
-        "file": ".agents/skills/08-inspection/inspector/references/index-layering-contract.md",
-        "path": "04-knowledge/structure/hierarchy/index.md"
-      },
-      {
-        "issue": "active_reference_target_missing",
-        "file": ".agents/skills/08-inspection/inspector/references/index-layering-contract.md",
-        "path": "05-outputs/index/persons.md"
-      },
-      {
-        "issue": "active_reference_target_missing",
-        "file": ".agents/skills/08-inspection/inspector/references/index-layering-contract.md",
-        "path": "05-outputs/index/places.md"
-      },
-      {
-        "issue": "active_reference_target_missing",
-        "file": ".agents/skills/08-inspection/inspector/references/index-layering-contract.md",
-        "path": "05-outputs/index/publications.md"
-      },
-      {
-        "issue": "active_reference_target_missing",
-        "file": ".agents/skills/08-inspection/inspector/references/index-layering-contract.md",
-        "path": "05-outputs/index/works.md"
-      },
-      {
-        "issue": "active_reference_target_missing",
-        "file": ".agents/skills/08-inspection/inspector/references/runtime-artifact-retention.md",
-        "path": "06-runtime/state/generated-projections-manifest.json"
-      },
-      {
-        "issue": "active_reference_target_missing",
-        "file": ".agents/skills/09-display/knowledge-graph/references/data-schema.md",
-        "path": "05-outputs/knowledge-graph-2d-manifest.json"
-      },
-      {
-        "issue": "active_reference_target_missing",
-        "file": ".agents/skills/09-display/knowledge-graph/references/data-schema.md",
-        "path": "05-outputs/knowledge-graph-2d.html"
-      },
-      {
-        "issue": "active_reference_target_missing",
-        "file": ".agents/skills/09-display/knowledge-graph/references/data-schema.md",
-        "path": "05-outputs/knowledge-graph.html"
-      },
-      {
-        "issue": "active_reference_target_missing",
-        "file": ".agents/skills/09-display/knowledge-graph/references/data-schema.md",
-        "path": "05-outputs/vendor/d3.v7.9.0.min.js"
-      },
-      {
-        "issue": "output_artifact_unregistered",
-        "path": "05-outputs/knowledge-graph-data.js"
-      },
-      {
-        "issue": "output_artifact_unregistered",
-        "path": "05-outputs/knowledge-graph-data.json"
-      },
-      {
-        "issue": "knowledge_graph_direct_data_script_missing",
-        "file": "05-outputs/knowledge-graph.html"
-      },
-      {
-        "issue": "knowledge_graph_local_runtime_missing",
-        "file": "05-outputs/knowledge-graph.html"
-      },
-      {
-        "issue": "knowledge_graph_version_artifact_missing",
-        "path": "05-outputs/knowledge-graph.html"
-      },
-      {
-        "issue": "knowledge_graph_version_artifact_missing",
-        "path": "05-outputs/knowledge-graph-2d.html"
-      },
-      {
-        "issue": "knowledge_graph_version_artifact_missing",
-        "path": "05-outputs/knowledge-graph-2d-data.json"
-      },
-      {
-        "issue": "knowledge_graph_version_artifact_missing",
-        "path": "05-outputs/knowledge-graph-2d-data.js"
-      },
-      {
-        "issue": "knowledge_graph_version_artifact_missing",
-        "path": "05-outputs/knowledge-graph-2d-manifest.json"
-      },
-      {
-        "issue": "knowledge_graph_version_artifact_missing",
-        "path": "05-outputs/vendor/d3.v7.9.0.min.js"
-      },
-      {
-        "issue": "output_navigation_snapshot_stale",
-        "file": "05-outputs/index/index.md",
-        "declared": {
-          "知识元总数": 0,
-          "claim 数": 0,
-          "relation 数": 0,
-          "structural_health": 108,
-          "traceability": 0
-        },
-        "expected": {
-          "知识元总数": 20,
-          "claim 数": 20,
-          "relation 数": 28,
-          "structural_health": 120,
-          "traceability": 15
-        }
-      },
-      {
-        "issue": "origin_fetch_not_main_only",
-        "refspecs": []
-      },
-      {
-        "issue": "origin_url_mismatch",
-        "url": "missing"
-      }
-    ]
+    "findings": 0,
+    "details": []
   },
   "architecture_drift": {
     "deprecated_type_drift": 0,
     "deprecated_details": {},
-    "hierarchy_version": "missing",
+    "hierarchy_version": "v0.2.0",
     "hierarchy_has_old_type_refs": false,
     "hierarchy_has_old_statistics": false
   },
   "translation_health": {
     "persons": {
-      "total": 4,
+      "total": 315,
       "coverage": {
-        "name_original": "0/4",
-        "language_original": "0/4",
-        "name_zh": "0/4",
-        "translation_status": "0/4"
+        "name_original": "0/315",
+        "language_original": "0/315",
+        "name_zh": "0/315",
+        "translation_status": "0/315"
       }
     },
     "institutions": {
-      "total": 0,
+      "total": 111,
       "coverage": {
-        "name_original": "0/0",
-        "name_original_language": "0/0",
-        "name_zh": "0/0",
-        "translation_status": "0/0"
+        "name_original": "0/111",
+        "name_original_language": "0/111",
+        "name_zh": "0/111",
+        "translation_status": "0/111"
       }
     },
     "works": {
-      "total": 0,
+      "total": 143,
       "coverage": {
-        "title_original": "0/0",
-        "title_original_language": "0/0",
-        "title_zh": "0/0"
+        "title_original": "0/143",
+        "title_original_language": "0/143",
+        "title_zh": "0/143"
       }
     },
     "publications": {
-      "total": 1,
+      "total": 109,
       "coverage": {
-        "title_original": "0/1",
-        "title_original_language": "0/1",
-        "title_zh": "0/1"
+        "title_original": "0/109",
+        "title_original_language": "0/109",
+        "title_zh": "0/109"
       }
     },
     "terms": {
-      "total": 2,
+      "total": 92,
       "coverage": {
-        "term_original": "0/2",
-        "term_zh": "0/2",
-        "academic_translation_status": "0/2"
+        "term_original": "0/92",
+        "term_zh": "0/92",
+        "academic_translation_status": "0/92"
       }
     }
   },
   "translation_index_integrity": {
     "index_exists": true,
-    "expected": 7,
-    "indexed": 5,
-    "declared_total": 5,
-    "missing": [
-      "persons/tutankhamen",
-      "publications/artificers-record"
-    ],
+    "expected": 770,
+    "indexed": 770,
+    "declared_total": 770,
+    "missing": [],
     "stale": [],
     "duplicate": [],
     "declared_total_mismatch": false
   },
   "relation_health": {
     "relation_index_exists": true,
-    "relation_index_total": 28,
-    "explicit_relation_count": 24,
-    "inferred_relation_count": 4,
+    "relation_index_total": 1422,
+    "explicit_relation_count": 72,
+    "inferred_relation_count": 1350,
     "migrated_from_related_count": 0,
     "weak_inference_count": 0,
     "weak_evidence_count": 0,
     "needs_evidence_count": 0,
-    "relation_type_coverage": "10/75"
+    "relation_type_coverage": "11/75"
   },
   "output_file_back": {
-    "total_outputs": 0,
-    "status_counts": {},
+    "total_outputs": 2,
+    "status_counts": {
+      "reviewed_no_candidates": 2
+    },
     "deferred": 0
   },
   "runtime_artifact_retention": {
-    "files": 1,
-    "r1_provenance": 1,
+    "files": 1028,
+    "r1_provenance": 1028,
     "r2_validated": 0,
     "review_required": 0,
     "ephemeral_residue": 0,
-    "duplicate_capacity_signal": 0,
+    "duplicate_capacity_signal": 914507,
     "metric_boundary": "容量和重复仅是信号；review_required 与 R3 残留是治理问题，不自动授权删除。"
   },
   "structural_health": {
     "score_kind": "structural_contract_health",
     "max_score": 130,
-    "total": 120,
-    "rule_authority": 15,
-    "frontmatter": 20,
+    "total": 108,
+    "rule_authority": 20,
+    "frontmatter": 0,
     "verification_semantics": 20,
     "traceability": 15,
-    "dataflow": 10,
+    "dataflow": 8,
     "report_freshness": 10,
-    "engineering_safety": 0,
+    "engineering_safety": 5,
     "recall_quality": 15,
     "semantic_artifact_integrity": 15
   },
   "knowledge_structure_quality": {
     "score_kind": "knowledge_schema_and_state_integrity",
     "max_score": 65,
-    "total": 54,
+    "total": 61,
     "disambiguation": 15,
     "type_correctness": 10,
     "enum_validity": 10,
     "verification_coverage": 10,
-    "recommended_fields": 9,
-    "hierarchy_assignment": 0
+    "recommended_fields": 8,
+    "hierarchy_assignment": 8
   },
   "evidence_quality": {
     "score_kind": "evidence_chain_integrity",
@@ -679,66 +729,112 @@
   },
   "knowledge_maturity": {
     "metric_kind": "unscored_semantic_maturity",
-    "total_units": 20,
+    "total_units": 868,
     "source_count_distribution": {
-      "missing_or_invalid": 20
+      "missing_or_invalid": 25,
+      "multi_source": 47,
+      "single_source": 796
     },
     "confidence_distribution": {
-      "medium": 1,
-      "missing": 19
+      "medium": 844,
+      "missing": 24
     },
     "consensus_distribution": {
-      "missing": 19,
-      "tentative": 1
+      "missing": 24,
+      "tentative": 844
     },
     "evidence_status_distribution": {
       "externally_verified": 1,
-      "missing": 19
+      "missing": 22,
+      "partially_verified": 43,
+      "source_backed": 802
     },
     "isolated_units": {
-      "count": 10,
+      "count": 187,
       "sample": [
+        "architectures/aeg-turbine-factory.md",
+        "architectures/atelier-elvira.md",
+        "architectures/beurs-van-berlage.md",
+        "architectures/bloemenwerf.md",
+        "architectures/bruno-taut-glass-pavilion.md",
+        "architectures/crystal-palace.md",
+        "architectures/eiffel-tower.md",
+        "architectures/galerie-des-machines-1889.md",
+        "architectures/great-mosque-of-kairouan.md",
+        "architectures/gwalior-gateway.md",
+        "architectures/hill-house.md",
+        "architectures/hotel-tassel.md",
+        "architectures/hvittrask.md",
+        "architectures/igloo.md",
+        "architectures/maison-cubiste.md",
+        "architectures/morris-green-dining-room.md",
         "architectures/neolithic-dwelling.md",
-        "archives/book-of-the-dead.md",
-        "archives/cuneiform-tablet.md",
-        "archives/oracle-bone-inscriptions.md",
-        "persons/tutankhamen.md",
-        "polities/egyptian-dynasties.md",
-        "polities/persian-empire.md",
-        "polities/sumerian-city-states.md",
-        "procedures/piece-mold-casting.md",
-        "publications/artificers-record.md"
+        "architectures/palace-of-westminster.md",
+        "architectures/palais-stoclet.md",
+        "architectures/paris-metro-entrances.md",
+        "architectures/park-guell.md",
+        "architectures/peacock-room.md",
+        "architectures/purkersdorf-sanatorium.md",
+        "architectures/red-house.md",
+        "architectures/sagrada-familia.md"
       ]
     },
     "candidate_debt": {
-      "total": 0,
-      "by_origin_type": {},
-      "by_candidate_type": {},
-      "by_state": {}
+      "total": 265,
+      "by_origin_type": {
+        "source": 265
+      },
+      "by_candidate_type": {
+        "evidence": 183,
+        "unit": 82
+      },
+      "by_state": {
+        "candidate": 5,
+        "deferred": 178,
+        "needs_evidence": 82
+      }
     },
     "candidate_inventory": {
-      "total": 0,
-      "by_origin_type": {},
-      "by_candidate_type": {},
-      "by_state": {},
-      "by_lifecycle_class": {}
+      "total": 1227,
+      "by_origin_type": {
+        "source": 1227
+      },
+      "by_candidate_type": {
+        "claim": 17,
+        "evidence": 238,
+        "hierarchy_change": 2,
+        "topic": 5,
+        "unit": 965
+      },
+      "by_state": {
+        "applied": 939,
+        "candidate": 5,
+        "deferred": 178,
+        "needs_evidence": 82,
+        "no_delta": 11,
+        "rejected": 12
+      },
+      "by_lifecycle_class": {
+        "active": 265,
+        "terminal": 962
+      }
     },
     "research_debt": {
-      "single_source_units": 0,
-      "tentative_units": 1,
+      "single_source_units": 796,
+      "tentative_units": 844,
       "low_confidence_units": 0,
-      "candidates_needing_evidence": 0,
-      "units_missing_hierarchy_assignment": 20
+      "candidates_needing_evidence": 82,
+      "units_missing_hierarchy_assignment": 171
     }
   },
   "content_quality": {
     "metric_kind": "deterministic_content_integrity",
     "metric_boundary": "仅检查可机械判定的结构、编码、占位、链接和状态一致性；不评估语义细节密度、事实充分性或知识价值。",
     "empty_body": 0,
-    "empty_frontmatter_values": 20,
+    "empty_frontmatter_values": 143,
     "missing_sections": 0,
     "text_corruption": 0,
-    "title_format_issues": 0,
+    "title_format_issues": 4,
     "duplicate_titles": 0,
     "cross_type_same_name": 0,
     "body_verify_vs_fm": 0,
@@ -748,7 +844,7 @@
     "english_headings": 0,
     "placeholder_content": 0,
     "fm_body_verify_conflict": 0,
-    "total_files": 20,
-    "total_findings": 20
+    "total_files": 868,
+    "total_findings": 147
   }
 }

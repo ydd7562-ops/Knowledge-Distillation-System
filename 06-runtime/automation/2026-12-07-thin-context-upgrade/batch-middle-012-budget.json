@@ -1,0 +1,10 @@
+{
+  "actual_source_slice_input_bytes": 2399,
+  "additional_semantic_metadata_bytes": 0,
+  "stored_complete_input_bytes": 2751,
+  "decisions": 2,
+  "approved": 2,
+  "line_499_complete": true,
+  "line_501_incomplete_not_claimed_covered": true,
+  "original_sources_unchanged": true
+}

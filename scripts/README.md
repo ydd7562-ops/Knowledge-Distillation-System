@@ -58,3 +58,7 @@
 一个用户目标原则上只有一个 work package。包内 checkpoint 不重复触发全量收尾；最终统一执行一次生成刷新和全量门禁。生成内容先刷新并提交，随后再以 `--check-generated` 验证相对 `HEAD` 无漂移。旧固定行切块摄入器和批次内一次性 writer 已退役，不在工作树保留第二套可执行系统。
 
 退役脚本不在工作树建立第二套归档；Git 历史与系统升级记录承担 provenance。历史 runtime evidence 仍按保留契约原地保存，不受此规则影响。
+
+### 只读切片权限
+
+`read_slice.py --file PATH --lines 1-40,60 --max-tokens 3000` 或 `--ids ID1,ID2` 仅输出受限的 UTF-8 行/JSONL 精确 ID。两种选择同时给出时取交集；行号从 1 开始、含端点。预算按每 UTF-8 字节一个 token 保守计量，截断显式输出 `TRUNCATED`，不得充作已读覆盖。工具不写文件、不生成语义块、不裁决、不执行摄入。`agent_guard.py` 对可识别的直接整文件读取（>200 行或 >100KB）返回 deny 并提示切片，仅拒绝时输出；它不是任意程序的沙箱，Hook 仍须客户端识别和信任。

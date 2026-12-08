@@ -1,0 +1,14 @@
+{
+  "id": "DH20261204-U-bibendum",
+  "verdict": "approved",
+  "reason": "Agent核对：旧potential_conflict没有既有KU目标，实为原文将品牌形象误作画家别名的疑点。当前卡仅明确轮胎堆叠形象，排除作者别名与未证1898，现有KU标题/外文名无重复，不构成既有事实冲突。",
+  "refs": [
+    "batch-late-002-decisions.jsonl",
+    "batch-late-002-mapping.jsonl"
+  ],
+  "knowledge_match": {
+    "status": "novel",
+    "target_refs": [],
+    "notes": "Agent核对：旧potential_conflict没有既有KU目标，实为原文将品牌形象误作画家别名的疑点。当前卡仅明确轮胎堆叠形象，排除作者别名与未证1898，现有KU标题/外文名无重复，不构成既有事实冲突。"
+  }
+}

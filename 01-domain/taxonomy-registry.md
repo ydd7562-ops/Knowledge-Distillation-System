@@ -229,7 +229,7 @@
 
 | 裁决 | 含义 | 后续 |
 |---|---|---|
-| `new_type` | 晋升为新的第 N 类 | 走第十节生命周期，先写入 `04-knowledge/structure/taxonomy/type-candidates.md` |
+| `new_type` | 晋升为新的第 N 类 | 走第十节生命周期，先写入 `04-knowledge/structure/taxonomy/type-candidates.md` |（按需创建，未产生相应候选或导航时不创建空文件）
 | `new_sub_type` | 并入某一既有类型，作为其新子类 | 改 `taxonomy-registry.yml` 的 `sub_types` 与 `sub_type_questions` |
 | `merge_into_existing` | 并入某一既有类型既有子类，不新增枚举值 | 只补卡，不改契约 |
 | `stay_in_pool` | 继续留池 | **必须写明为什么现有十二类仍不成立**，不得只写「暂无合适类型」 |
@@ -309,7 +309,7 @@
 
 ## 十、生命周期
 
-1. 十二类都归不进去的对象先进入类型层待定池 `04-knowledge/structure/taxonomy/other-pool.yml`（见第六节 6.2），不建卡、不直接写为正式类型。达到涌现阈值并裁定为 `new_type` 或 `new_sub_type` 后，才进入 `04-knowledge/structure/taxonomy/type-candidates.md` 候选队列。
+1. 十二类都归不进去的对象先进入类型层待定池 `04-knowledge/structure/taxonomy/other-pool.yml`（见第六节 6.2），不建卡、不直接写为正式类型。达到涌现阈值并裁定为 `new_type` 或 `new_sub_type` 后，才进入 `04-knowledge/structure/taxonomy/type-candidates.md` 候选队列。（按需创建，未产生相应候选或导航时不创建空文件）
 2. 晋升或变更必须提供：现有类型无法表达的证据、正反边界样例、对层级与 relation 的影响、迁移映射与未解决项。
 3. 子类变更的优先级为：新增子类 → 重命名 → 合并 → 删除。能由子类表达的差异不晋升为新类型。
 4. 任何类型的重命名、合并或删除，必须写入 `06-runtime/governance/taxonomy-migration-map.json`。

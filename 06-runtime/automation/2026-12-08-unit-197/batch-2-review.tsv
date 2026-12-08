@@ -1,0 +1,27 @@
+gustav-stickley	27	古斯塔夫·斯蒂克利	Gustav Stickley	person	designer	本章介绍其面向中产阶级市场的家具设计和工艺美术实践，并记载其手艺人工坊与杂志活动。	个人与其企业、杂志分开；不把员工利益共享计划解释为企业法律性质。
+the-craftsman	27	手工艺者	The Craftsman	publication	serial_publication	本章记载斯蒂克利在1901年创办该杂志，刊登家具设计、制作资料及居住生活方式的讨论。	中文标题采用同段后文清晰的《手工艺者》，不复制首句多余书名号；未核各期内容与完整发行年表。
+brownie-camera	28	布朗尼相机	Brownie	work		本章将Brownie明确称作伊士曼柯达公司于1900年上市的儿童相机，并介绍其与冲洗服务网络的联系。	登记具名产品设计，不冒充某一馆藏相机或未经区分的后续全部型号；不将漫画角色另建为本对象。
+george-eastman	28	乔治·伊士曼	George Eastman	person	other	本章介绍其摄影产品研发、业余摄影市场与柯达公司的组织经营活动。	生产商身份与公司、相机产品分别绑定；不补来源以外的发明优先权或专利信息。
+thomas-edison	28	托马斯·阿尔瓦·爱迪生	Thomas Alva Edison	person	other	本章将其明确称为独立发明家兼企业家，介绍其组织机械师、建模师与研究活动以开发和营销产品。	发明家不是现行person子类中的独立词；暂用other，不把团队成果全部改写为个人独立发明。
+remington-no2-typewriter	30	雷明顿2号打字机	Remington No. 2	work		本章将Remington No. 2绑定为带换档键的雷明顿打字机第二个版本，并讨论其办公使用与批量生产背景。	登记明确型号设计，不登记E. Remington & Son企业或全部雷明顿打字机系列；专利沿革未外核。
+the-american-womans-home	30	美国妇女的家	The American Woman's Home	publication	monograph	本章记载凯瑟琳·比切与哈丽叶特·比切·斯托于1869年合写此书，讨论家务管理、厨房组织与家用技术。	书籍与书中炉子设计分开；未直接阅读原书，不把章节转述标为原著阅读。
+fanny-palmer	32	凡尼·帕尔莫	Fanny Palmer	person	artist	本章将其介绍为柯里尔和艾伍兹的合作画家，创作供石版印刷复制的城市、狩猎和交通场景。	采用来源明确的英文名与中文译名；不由候选slug或常见全名扩写姓名。
+grafton-tyler-brown	32	格拉夫顿·泰勒·布朗	Grafton Tyler Brown	person	artist	本章介绍其在美国西海岸从事石版图样与绘画的工作，并记载其建立G.T. Brown & Co.。	个人与公司分开；对行旅同伴等原文推测不改为确定事实。
+patrick-henry-reason	32	帕特里克·亨利·里曾	Patrick Henry Reason	person	artist	本章称其为铜版与石版画家，作品用于期刊和书籍，且与废奴运动的视觉传播有关。	不补作品规范题名；种族排斥及雇佣史仅保留章节所述范围。
+century-dictionary	33	世纪词典与百科全书	Century Dictionary and Cyclopedia	publication	other	本章介绍由德·文尼印刷的多卷词典与百科全书，并讨论条目、语音标记、释义与木刻插画的版式组织。	保留来源完整英文书名，候选短slug不缩写书名；版本、卷数和印期未独立核验。
+harpers-weekly	33	哈珀周刊	Harper's Weekly	publication	serial_publication	本章将其介绍为1857年出现的周刊，并通过封面及内页木刻插图讨论早期图片新闻的实践。	与Harper's New Monthly Magazine等同社刊物分别识别；不由同社人员自动生成任职关系。
+kawkab-amrika	33	美国之星	Kawkab Amrika	publication	serial_publication	本章把Kawkab Amrika列为阿拉伯文报纸，并在章节续接中讨论其阿拉伯字体印刷。	当前绑定第556行的明确刊名；不从跨页续句补创刊年份、主编或出版地。
+the-golden-hills-news	33	金山新闻	Golden Hills News	publication	serial_publication	本章将其列为19世纪中文报纸，介绍早期毛笔书写文字再用平版印刷复制的生产方式。	原文英文名不含The，故name_en保留Golden Hills News；不从slug添加冠词。
+thomas-nast	33	托马斯·纳斯特	Thomas Nast	person	artist	本章介绍其在《哈珀周刊》创作内战图像及政治讽刺画，并讨论反奴隶制与纽约政治主题。	不把图像动员效果或党派象征的起源概括为已独立证实的唯一因果。
+frederick-douglass	34	弗雷德里克·道格拉斯	Frederick Douglass	person	other	本章将其介绍为黑人解放的代言人与出版者，记载其以《北极星》周报开始一系列出版活动。	个人、刊物与解放运动分别识别；未补来源之外的任职和完整生平。
+john-henry-adams-jr	34	小约翰·亨利·亚当斯	John Henry Adams Jr.	person	artist	本章介绍其在《黑人之声》等传播语境中的绘画、插图、卡通与写作，强调积极黑人形象的营造。	Jr.按原文保留，以避免与同名长辈混合；不补原文不详的卒年。
+north-star-newspaper	34	北极星	North Star	publication	serial_publication	本章明确称North Star为周报，并将其与道格拉斯自1847年开始的出版事业联系起来。	name_en按原文不添加The；不与后文《道格拉斯月刊》合并。
+the-colored-american-magazine	34	有色美国人杂志	The Colored American Magazine	publication	serial_publication	本章称其为带插图的月刊，讨论该刊展示黑人艺术、科学与写作成就的传播背景。	刊物与艺术总监分别识别；原文发行时段未独立核验，不补出版者和卷期。
+daniel-berkeley-updike	35	丹尼尔·伯克利·阿普迪克	Daniel Berkeley Updike	person	other	本章介绍其印刷事业、书籍设计选择，以及后来编写印刷字体史著作的活动。	不从本段对印刷厂归属存在疑点的叙述补写确定出版归属；个人与书籍、印刷所分开。
+printing-types	35	印刷字体拾遗：历史、形式和应用	Printing Types: Their History, Forms and Use	publication	monograph	本章称其为阿普迪克于1922年出版的两卷本著作，并引介其对于历史字体与可读性的讨论。	未直接阅读原著；卷数与年份仅由本章支持，不扩展版次或书目识别号。
+stone-and-kimball	35	斯通和金博尔公司	Stone & Kimball	institution	publisher	本章将其列为小型文学作品出版公司，讨论其书籍设计、刊物及海报推广活动。	公司与Herbert Stone、Ingalls Kimball个人分别识别；不补来源以外的沿革。
+the-altar-book	35	圣坛之书	The Altar Book	publication	other	本章将The Altar Book与阿普迪克的早期印刷项目及古德休的装饰、字体设计联系起来。	同段先叙乐山印刷所又称凯姆斯科特出版，归属有疑点；本卡不选定出版者，也不把来源矛盾静默修正。
+edward-penfield	36	爱德华·潘菲尔德	Edward Penfield	person	designer	本章记载其为哈珀刊物创作定期宣传海报，并介绍其人物与背景的图形处理。	原文任职年表存在潜在年龄矛盾，不照录为确定履历；保留明确姓名和海报设计活动。
+frederic-goudy	36	弗莱德·高迪	Fred Goudy	person	designer	本章以Fred Goudy称呼这位独立设计师，介绍其字体、书籍与商业设计实践以及与贝莎的印刷合作。	采用原文短名Fred Goudy，不从slug扩展为Frederic。与既有Bertha Goudy卡为不同人物，已排除夫妻间的近似命中。
+nw-ayer-and-son	36	N.W.艾耶父子广告公司	N.W.Ayer & Son	institution	other	本章将其称为全套服务广告代理商，讨论其从广告中介向文案、艺术指导与设计部门发展的服务。	登记公司，不与创办人或其产品商标合并；创办人父子关系和年份未独立核验。
+will-bradley	36	威尔·布拉德利	Will Bradley	person	designer	本章介绍其插画、字体、书籍、排版与海报设计活动，并记载其为《尹兰德印刷》等刊物创作封面。	本人物与既有Dan Beach Bradley为不同姓名和历史语境，已排除近似命中；不把布拉德利字体单独名称从人名反推出来。

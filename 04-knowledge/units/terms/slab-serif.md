@@ -1,0 +1,65 @@
+---
+title: 粗衬线体（Slab serif）
+name_en: Slab serif
+type: term
+sub_type: classification
+sources:
+- citation: 作者及中文版出版项未确认。《世界设计史：第8章》用户提供Markdown章节。出版地、出版者、出版年未确认。2026年12月7日来源复核。
+  location: MD第350—479行（DH-C08-B06 / DH-C08-SU06）
+  evidence_ref:
+    doc_id: 2026-unknown-world-design-history-ch03-ch19
+    source_file: 02-sources/2026-unknown-world-design-history-ch03-ch19/第8章 欧洲与美国的工业革命.md
+    chapter_id: ch08
+translation_note: 来源英文原名及Agent明确规范译写；没有从slug自动生成或冒称译名已外核；尚未完成权威名称全项外核。
+tags:
+- 世界设计史
+- 来源支持
+- 延期候选逐项裁决
+primary_domain: design-history
+primary_dimension: C
+primary_theme: C.2
+role_in_theme: term_anchor
+topic_memberships:
+- topic: topics/public-images-and-audience-construction.md
+  role: term_anchor
+  primary: true
+  scope_note: 根据已读原引用的生产组织、物质器物、文字复制或公共传播材料定位。
+hierarchy_scope_note: 按逐项语义裁决挂载的单源pilot位置；本次不改议题成员文件、不生成正式关系，跨来源成熟度待研究。
+relations: []
+weak_associations: []
+created: '2026-12-07'
+updated: '2026-12-07'
+confidence: medium
+consensus: tentative
+source_count: 1
+last_verified: '2026-12-07'
+review_due: '2027-03-07'
+version: 1
+evidence_status: source_backed
+---
+
+## 描述
+
+以厚重衬线及较均匀笔画构成的展示字形类别。（e01）
+
+## 核心内容
+
+本章以Figgins所谓Egyptian说明广告字体扩展。（e01）
+
+## 证据与限制
+
+（e01）埃及体并非古埃及语；与拿破仑远征的命名因果只是推测；分类变体不定为单件作品。
+
+上述内容仅由所列章节支持，未完成外部史实核验。last_verified记录来源复核日期，不表示外部验证日期。多章绑定来自同一部尚未确认出版项的书，不构成独立来源互证。
+
+## 在层级体系中的位置
+
+设计史；以C.2作为问题群，材料见[相关议题](../../structure/topics/public-images-and-audience-construction.md)。仅此来源材料支持，不代表跨源成熟分类。
+
+## 相关知识元
+
+本次未批准正式关系；共同议题、相似形式或章节共现不等于影响、因果或同一身份。
+
+## 参考文献
+
+1. 作者及中文版出版项未确认。《世界设计史：第8章》用户提供Markdown章节。出版地、出版者、出版年未确认。2026年12月7日来源复核。 [来源章节](../../../02-sources/2026-unknown-world-design-history-ch03-ch19/第8章 欧洲与美国的工业革命.md)，MD第350—479行（DH-C08-B06 / DH-C08-SU06）。

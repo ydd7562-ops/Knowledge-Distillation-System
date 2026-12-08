@@ -323,3 +323,77 @@ R1–R7、R9 均因缺少对应类型的卡片而无法实测，如实标「待�
 原表格行写「格式『中文名（English Name）』」「不允许未知」，与 1.1 下方新增的共存规则（允许「中文名（显示用英文名）」、括号内非来源原文）互相否定。
 
 **修法**：改写表格行的**值域 / 证据要求**两列，指向共存规则；`未知写法` 保持「不允许未知」（title 必须有值，这点没变）。**1.1 下方的共存规则原文未动。**
+
+
+## 2026-12-03 · 口袋公园摄入续办：只读历史候选投影与增量pilot层级
+
+### 方案审查结论
+- 结论：可执行但有限制。继续用户已提出的MD摄入，正式写回五个KU及来源归属断言；不新增领域，不更改原20个KU。
+- 主要质询：设计史现有scope容纳公共空间设计；新五对象确有书目身份或独立定义，不为凑数建卡。两个问题群只按pilot实例化，单源不能宣布成熟。
+- 自动化选择：明确ID映射绑定两份历史账本哈希，仅在投影层限定命名空间和旧状态拼写；来源漂移或重复映射拒绝发布，保留上次成功索引。历史账本不改写。处理包内追加裁决纳入统一投影。
+- 最近权威落点：synthesize/references/work-package-contract.md；执行器build_discovery_index.py；新增定向行为测试。
+- 历史影响：原始c编号与账本字节保留，legacy_origin_ref记录原ID；后续裁决使用来源限定ID。旧pending只变candidate，决策仍pending；reject只变rejected。不改变知识审批或事实判断。
+- 结构变化：首次物化已有design-history声明、A pilot维度、A.1/A.2 pilot主题及六议题；版本0.1.0，原20卡无迁移，未改领域范围。层级链接与候选写回见摄入包continuation的精确计划。
+- 未解决问题：五条转引证据候选仍deferred；旧20卡挂载和原有Hook适配问题保留。实际校验以continuation/summary.md为准，未执行Git提交或推送。
+
+
+## 2026-12-03 · 全库规则漂移续办与离线展示恢复
+
+### 方案审查结论
+- 结论：可执行。用户继续上一轮遗留问题，范围限规则/配置/展示实现；来源及25个KU的字节指纹均保持不变。
+- 主要质询：模板和按需文件引用不能当作缺失真实目标；可选tags未出现或合法空数组不属空字段；Windows目录联接与符号链接应接受同样的目标核验。新增回归测试保留必需路径、显式空字段和复制目录的拒绝行为。
+- 最近权威落点：Git项目地址由01-domain/repository-governance.json显式声明；mainline-only-git-governance说明约束。检查器仍拒绝未配置远端变化、额外本地分支和宽泛refspec。read-only的三个遗漏脚本权限已登记；验证成功日志仅补边界与表头，成功行原样保留。
+- 历史影响：publish含两条未合并提交，先建立并核验publish-20261203.bundle和refs/archive/publish-20261203，再清理本地分支名。提交仍可恢复；main未变，origin URL未改，无网络Git操作或推送。变更前后信息在当前摄入包continuation/governance中。
+- 展示恢复：主入口及2026-12-03冻结入口使用本地固定d3@7.9.0及许可证，支持12类类型；没有历史快照可恢复，故明确以今日数据首次建立冻结快照，不冒充早期版本。输出登记覆盖全部文件。浏览器以file://实测搜索、类型与组织状态筛选、详情、缩放复位、拖拽、平移、键盘选择和空结果；25节点、8对象关系、5已挂载、20待组织均与数据一致。
+- 入口同步：AGENTS、README及领域导航改为当前设计史pilot状态；没有扩大研究范围或验证知识事实。
+- 验收证据：38项定向测试已通过；完整closure及回归结果见本包governance/summary.md。不以Hook文件存在或结构分数证明客户端已加载Hook。
+- 未解决语义问题：旧20卡层级挂载、5条引文证据线索及单源pilot成熟度继续保留研究债务；不以规则漂移清零关闭这些债务。未授权提交或推送，故保留本地变更。
+
+## 2026-12-08 · 世界设计史薄上下文裁决收尾（单线程）
+
+- 入口：`06-runtime/automation/2026-12-04-design-history-md-intake/resolution/handoff.md`；工作包：`06-runtime/automation/2026-12-07-thin-context-upgrade/`。
+- 完成623条一致结果的apply证明核验：532项写回证明、6项no_delta、9项rejected、76项保留deferred。另核10项历史结论冲突及3个不在一致结果中的精确账本ID；新账本全部560个关闭ID均有证明（545 applied、9 rejected、6 no_delta），未重复建卡或扣减滚动计数。
+- 10项历史冲突按后续具名证明与实际目标解除，当前未决冲突0；原有8条无绑定隔离仍blocked，未进行第三轮短ID映射，不计作8个确定候选。
+- 按完整ID分批对照当前候选投影，确认516差集由361 deferred、149 applied、4 no_delta、2 rejected组成。155项既往关闭与新账本560项分列，不将623条证明记录推导为361项剩余候选。
+- 剩余361项（164 evidence、197 unit）分8批逐项裁决并落盘，唯一ID361、遗漏0、重复0。结果全部保留deferred/blocked，新建卡0、新rejected 0、实际新关闭候选0；待裁决数0不表示deferred问题已解决。164项保留具体finding，197项逐项核候选与绑定摘要并记录身份、版本、类型或重复边界缺口；压缩摘要不足时未据slug补事实或建卡。
+- 裁决依据和逐项未决原因：工作包`single-thread-remaining-*-decisions.jsonl`及`*-defer.jsonl`；汇总为`single-thread-final-adjudication-summary.json`；证明汇总为`single-thread-apply-proof-summary.json`。
+- 本轮未读取历史对话或来源原文，未写02-sources，未commit/push，未新建空rejected；handoff保持15行以内。
+- 全部裁决落盘后只运行1次：`F:\知识蒸馏系统\my-agent\.venv\Scripts\python.exe F:\知识蒸馏系统\my-agent\scripts\run_sync_closure.py --refresh-generated --full --check-generated`，显式工作目录为ROOT。生成文件已刷新，closure退出码1，在第14/19步`audit rule drift`因`[script_not_in_settings] scripts/render_unit_plan.py`停止。内容质量报告另有134项发现（131项sub_type空值、3项title格式）；这不是本次实际退出步骤。
+- 后续skill registry校验、whitespace、生成快照检查、升级链审计及测试未运行；未重跑closure，未宣称全量通过。日志与结果为工作包`single-thread-full-closure.log`、`single-thread-full-closure-result.json`。本轮只更新此唯一治理升级日志，随后停止。
+
+## 2026-12-08 · closure 规则漂移修复（续上条）
+
+### 方案审查结论
+- 结论：可执行且已完成。上条记录的 closure 第14/19步失败根因为 `scripts/render_unit_plan.py` 未登记进 `.agents/settings.json` 权限片段，触发 `check_settings_coverage` 的 `script_not_in_settings`。该脚本为薄上下文工作包新增的纯只读 unit exact-plan 模板辅助，不裁决、不写回、不执行。
+- 主要质询：为何由登记而非删除脚本解决——脚本已在既有工作包 `scope.json` 的 `allowed_writes` 内且被 `tests/test_read_slice.py` 引用，属合法只读辅助；删除会破坏测试。改权限片段是最近权威落点的最小修正。
+- 风险边界：只加一条 allow 登记，不扩散到全库规则；`render_unit_plan.py` 继续不含任何语义判断或文件写入。
+- 自动化选择：`check_settings_coverage` 的机械覆盖判定保持确定性；本次仅补齐磁盘事实与 settings 之间的漂移，不改变语义裁决归属。
+- 历史影响：12-08 裁决与 closure 失败的原有记录原样保留，不改写；本次只追加，未新建平行 impact 文档。
+- 未解决问题：本地 `origin/main...main = 2/17`（落后2、领先17），不满足 mainline-only 治理的 0/0；`--check-generated` 因工作树相对 HEAD 有约1.7万行生成文件差异且未授权 commit，本轮未执行、不宣称通过。
+
+### 验收证据
+- 改动落点：`.agents/settings.json` allow 列表新增 `Bash(python scripts/render_unit_plan.py *)`，在既有工作包 allowed_writes 授权范围内。
+- 定向检查：`scripts/audit_rule_drift.py` 由2项（含 `runtime_index_snapshot_stale`）经生成刷新后归零；`pre_commit_check.py` 规则漂移 0。
+- 完整 closure：`run_sync_closure.py --refresh-generated --full` 退出码 0，18/18 步全过（`sync closure passed`）；此前未运行的 skill registry 校验、whitespace、升级链审计、测试本次均执行。
+- 测试：286 passed、21 subtests passed。
+- 未执行项如实标注：`--check-generated` 与 commit/push 均未执行（见上）。
+
+## 2026-12-08 · 197项unit原文补证与正式建卡
+
+- 范围：361项剩余候选中仅197项-U-，按50/50/50/47四批逐项裁决；164项-Q-不建卡、不修改状态。
+- 结果：新建120张KU，needs_evidence并保留开放77项，查重确认重复0、合并0。库中KU由748增至868。子串近似命中逐一排除，未为凑数创建重复对象。
+- 状态：120张新卡统一confidence: medium / consensus: tentative / evidence_status: source_backed；source_count均为1。英文或原语言名称来自MD切片，连写与跨版续接的处理单列说明，未由slug补名。单源未晋级。
+- 流程：每批approved candidate set → render_plan exact apply plan → dry-run.diff →预检→写卡→哈希复验；共317条仅-U-生命周期转换。原文切片、逐项decision、查重和写入哈希均保存在工作包。
+- 验收证据：F:\知识蒸馏系统\my-agent\06-runtime\automation\2026-12-08-unit-197；acceptance.json证实197唯一ID无遗漏、120卡字段/类型/真实来源与跨度通过、343来源文件未变、17资产版本指纹匹配、164项-Q-清单和178条-Q-投影状态均保留，投影issues=0。
+- 完整closure仅运行1次：指定run_sync_closure.py --refresh-generated --full --check-generated，退出码1；['FAILED: check generated snapshots (exit=1)']。详细证据见full-closure.log与full-closure-result.json；未重跑，不声称后续未执行步骤通过。
+- Git：相对本地origin/main落后2、领先17，不满足0/0；未fetch/pull、未commit/push、未自行同步远端。
+- 未解决项：needs-evidence-77.jsonl逐项列明姓名拼写、英文名、别名、版本、对象边界及矛盾缺口；原图或独立资料未核者继续保留。新增卡未回填的层级归属属于研究债务，不虚构关系或多来源互证。
+- 内容审计边界：147条发现中本轮涉及13条（12张work省略sub_type、L.H.O.O.Q.原题的双语格式1条）；taxonomy-registry.yml的work.sub_types为空，故不填空值、不发明子类；字母作品名不虚构中文译名。见audit-findings-review.json，未声称全库审计零发现。
+
+## 2026-12-08 · GitHub发布准备与868节点知识图谱
+
+- 授权：用户明确要求提交推送至Knowledge-Distillation-System并出知识图谱；采用main普通双亲合并保留本地17提交与远端2提交的独立历史，不强推。两树共同部分内容一致，远端无独有文件。
+- 图谱：主入口868知识元、8条权威对象关系、697已挂载议题、171待组织；不生成虚构关系。去掉大规模布局的边缘硬裁切，增加适配全图和渐进标签显示，支持搜索、类型/组织筛选、选择详情、拖动、平移、缩放和复位。另导出SVG。
+- 冻结边界：2026-12-03二维归档仍为25节点，入口、数据与哈希清单均保留；本次只更新当前主图谱。
+- 验收：发布工作包2026-12-08-github-publication保存浏览器交互记录、截图、SVG及完整检查日志；发布前run_sync_closure.py --refresh-generated --full退出0，18/18步骤通过，286 tests与21 subtests passed。内容审计147条提示仍保留，不声称零研究债务。
+- 发布边界：推送前后重新fetch核对main状态，不改写之前197项unit工作包的closure失败历史；提交哈希和最终同步结果以Git现场及交付回复为准。
