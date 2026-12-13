@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-08T20:21:03",
+  "timestamp": "2026-12-13T22:38:15",
   "rule_authority": {
     "agents_dir_exists": true,
     "agents_settings_exists": true,
@@ -12,7 +12,7 @@
     "legacy_references": 0
   },
   "summary": {
-    "total_units": 868,
+    "total_units": 951,
     "type_coverage": "11/12",
     "base_type_coverage": "11/12",
     "structure_node_coverage": "4/4",
@@ -28,29 +28,29 @@
   "structure_node_type_issues": [],
   "hierarchy_structure_issues": [],
   "hierarchy_assignment": {
-    "total_units": 868,
-    "complete_assignments": 697,
+    "total_units": 951,
+    "complete_assignments": 780,
     "units_missing_any_assignment": 171,
     "field_coverage": {
-      "primary_domain": "728/868",
-      "primary_dimension": "697/868",
-      "primary_theme": "697/868",
-      "topic_memberships": "697/868"
+      "primary_domain": "811/951",
+      "primary_dimension": "780/951",
+      "primary_theme": "780/951",
+      "topic_memberships": "780/951"
     }
   },
   "counts_by_type": {
-    "persons": 315,
+    "persons": 316,
     "families": 0,
-    "institutions": 111,
+    "institutions": 125,
     "places": 2,
     "polities": 3,
-    "works": 143,
-    "architectures": 29,
-    "publications": 109,
+    "works": 171,
+    "architectures": 34,
+    "publications": 131,
     "archives": 9,
-    "terms": 92,
+    "terms": 99,
     "procedures": 34,
-    "events": 21
+    "events": 27
   },
   "required_field_missing": {
     "title": [],
@@ -62,11 +62,13 @@
       "04-knowledge/units/works/aeolipile.md",
       "04-knowledge/units/works/african-headrest.md",
       "04-knowledge/units/works/albarello.md",
+      "04-knowledge/units/works/anglepoise-lamp-1932.md",
       "04-knowledge/units/works/apolinere-enameled.md",
       "04-knowledge/units/works/arrow-collar-man.md",
       "04-knowledge/units/works/asante-goldweights.md",
       "04-knowledge/units/works/asipim.md",
       "04-knowledge/units/works/auriol-type.md",
+      "04-knowledge/units/works/awa-r52-radio-1936.md",
       "04-knowledge/units/works/aztec-sun-stone.md",
       "04-knowledge/units/works/baskerville-type.md",
       "04-knowledge/units/works/behrens-schrift.md",
@@ -74,10 +76,14 @@
       "04-knowledge/units/works/bibendum.md",
       "04-knowledge/units/works/billy-tea-trademark.md",
       "04-knowledge/units/works/birchbark-canoe.md",
+      "04-knowledge/units/works/bkf-chair-1938.md",
+      "04-knowledge/units/works/bolivarian-games-poster-1938.md",
       "04-knowledge/units/works/boomerang.md",
       "04-knowledge/units/works/breguet-14.md",
       "04-knowledge/units/works/brownie-camera.md",
+      "04-knowledge/units/works/bruynzeel-kitchen-1938.md",
       "04-knowledge/units/works/bugatti-type-13.md",
+      "04-knowledge/units/works/buick-y-job-1938.md",
       "04-knowledge/units/works/calaveras-del-monton.md",
       "04-knowledge/units/works/caravel.md",
       "04-knowledge/units/works/carrack.md",
@@ -86,6 +92,7 @@
       "04-knowledge/units/works/chinese-junk.md",
       "04-knowledge/units/works/cizhou-ceramic-pillow.md",
       "04-knowledge/units/works/clermont-steamboat.md",
+      "04-knowledge/units/works/coldspot-refrigerator-1935.md",
       "04-knowledge/units/works/columbia-electric-car.md",
       "04-knowledge/units/works/coolgardie-safe.md",
       "04-knowledge/units/works/cotton-gin.md",
@@ -99,16 +106,21 @@
       "04-knowledge/units/works/dragonfly-lamp.md",
       "04-knowledge/units/works/dresser-electroplated-tea-service.md",
       "04-knowledge/units/works/dunedin-refrigerated-ship.md",
+      "04-knowledge/units/works/eames-plywood-leg-splint-1943.md",
       "04-knowledge/units/works/eckmann-type.md",
+      "04-knowledge/units/works/ekco-ad65-1934.md",
       "04-knowledge/units/works/ericsson-telephone.md",
       "04-knowledge/units/works/fell-types.md",
+      "04-knowledge/units/works/fiesta-dinnerware-1936.md",
       "04-knowledge/units/works/fluyt.md",
       "04-knowledge/units/works/folding-chair-type.md",
       "04-knowledge/units/works/ford-model-t.md",
       "04-knowledge/units/works/fordson-model-f.md",
+      "04-knowledge/units/works/frankfurt-kitchen.md",
       "04-knowledge/units/works/franklin-gothic.md",
       "04-knowledge/units/works/fruit-dish-and-glass.md",
       "04-knowledge/units/works/furphy-water-cart.md",
+      "04-knowledge/units/works/futura-1927.md",
       "04-knowledge/units/works/gibson-girl.md",
       "04-knowledge/units/works/golden-type.md",
       "04-knowledge/units/works/gundestrup-cauldron.md",
@@ -124,6 +136,8 @@
       "04-knowledge/units/works/johnston-railway-type.md",
       "04-knowledge/units/works/join-or-die.md",
       "04-knowledge/units/works/kaiser-wilhelm-der-grosse.md",
+      "04-knowledge/units/works/kali-cigarettes-calendar-1908.md",
+      "04-knowledge/units/works/kalyan-khajina-poster-1924.md",
       "04-knowledge/units/works/kanban.md",
       "04-knowledge/units/works/karl-arnold-chair-cartoon.md",
       "04-knowledge/units/works/kayak.md",
@@ -131,28 +145,36 @@
       "04-knowledge/units/works/kylix.md",
       "04-knowledge/units/works/la-dame-camelias-poster.md",
       "04-knowledge/units/works/lait-pur-sterilise-poster.md",
+      "04-knowledge/units/works/landi-chair-1938.md",
+      "04-knowledge/units/works/levant-fair-flying-camel-1932.md",
       "04-knowledge/units/works/levha.md",
       "04-knowledge/units/works/lhooq.md",
       "04-knowledge/units/works/li-yu-warming-chair.md",
       "04-knowledge/units/works/little-wanzer.md",
+      "04-knowledge/units/works/london-underground-diagram-1933.md",
       "04-knowledge/units/works/london-underground-roundel.md",
       "04-knowledge/units/works/malling-hansen-writing-ball.md",
       "04-knowledge/units/works/mark-i-tank.md",
       "04-knowledge/units/works/maschinenmobel.md",
+      "04-knowledge/units/works/massey-harris-no-20-combine-1937.md",
       "04-knowledge/units/works/maya-polychrome-vase.md",
       "04-knowledge/units/works/mechanical-clock.md",
       "04-knowledge/units/works/mellins-food-shakuntala-poster.md",
       "04-knowledge/units/works/moche-portrait-vessel.md",
+      "04-knowledge/units/works/moka-express-1933.md",
       "04-knowledge/units/works/moulin-rouge-poster-1891.md",
       "04-knowledge/units/works/murano-glass.md",
       "04-knowledge/units/works/nargile.md",
       "04-knowledge/units/works/nok-terracotta.md",
+      "04-knowledge/units/works/normandie-grand-salon-1935.md",
       "04-knowledge/units/works/officials-hat-chair.md",
       "04-knowledge/units/works/olivetti-m1.md",
       "04-knowledge/units/works/ottoman-brazier.md",
       "04-knowledge/units/works/paccha.md",
       "04-knowledge/units/works/paddle-wheel-ship.md",
       "04-knowledge/units/works/pears-bubbles-advertisement.md",
+      "04-knowledge/units/works/perriand-bamboo-chaise-1940.md",
+      "04-knowledge/units/works/ph-4-3-table-lamp-1927.md",
       "04-knowledge/units/works/pneumatic-bicycle-tyre.md",
       "04-knowledge/units/works/portland-vase.md",
       "04-knowledge/units/works/poulain-siam-trade-card.md",
@@ -166,12 +188,15 @@
       "04-knowledge/units/works/red-seal-ship.md",
       "04-knowledge/units/works/remington-no2-typewriter.md",
       "04-knowledge/units/works/ridley-stripper.md",
+      "04-knowledge/units/works/rietveld-red-and-blue-chair-1918.md",
+      "04-knowledge/units/works/rodchenko-workers-club-1925.md",
       "04-knowledge/units/works/rolls-royce-silver-ghost.md",
       "04-knowledge/units/works/romain-du-roi.md",
       "04-knowledge/units/works/rover-safety-bicycle.md",
       "04-knowledge/units/works/rowntree-cocoa-poster.md",
       "04-knowledge/units/works/samovar.md",
       "04-knowledge/units/works/sella-curulis.md",
+      "04-knowledge/units/works/siamese-garuda-insignia.md",
       "04-knowledge/units/works/sitzmaschine.md",
       "04-knowledge/units/works/snail-room.md",
       "04-knowledge/units/works/spectacles.md",
@@ -182,6 +207,7 @@
       "04-knowledge/units/works/sussex-chair.md",
       "04-knowledge/units/works/terracotta-army.md",
       "04-knowledge/units/works/thonet-chair-14.md",
+      "04-knowledge/units/works/tiger-balm-packaging-1909.md",
       "04-knowledge/units/works/trellis-wallpaper.md",
       "04-knowledge/units/works/trireme.md",
       "04-knowledge/units/works/tropon-poster.md",
@@ -193,6 +219,8 @@
       "04-knowledge/units/works/verrocchio-bronze-candelabrum.md",
       "04-knowledge/units/works/wang-zhen-typecase.md",
       "04-knowledge/units/works/warrens-blacking-advertisement.md",
+      "04-knowledge/units/works/wassily-chair-1925.md",
+      "04-knowledge/units/works/we-can-do-it-1942.md",
       "04-knowledge/units/works/weiss-fraktur.md",
       "04-knowledge/units/works/windsor-chair.md",
       "04-knowledge/units/works/wolseley-shearing-machine.md",
@@ -444,7 +472,503 @@
   "migration_todo_sources": [],
   "obsidian_syntax": [],
   "local_file_issues": [],
-  "markdown_link_issues": [],
+  "markdown_link_issues": [
+    {
+      "file": "04-knowledge/units/architectures/australian-pavilion-new-york-1939.md",
+      "link": "<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第31章英联邦国家：加拿大、澳大利亚和新西兰.md#L519>",
+      "issue": "missing"
+    },
+    {
+      "file": "04-knowledge/units/architectures/lawn-road-flats-1934.md",
+      "link": "<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第23章英国.md#L93>",
+      "issue": "missing"
+    },
+    {
+      "file": "04-knowledge/units/architectures/manik-bagh.md",
+      "link": "<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第34章 亚洲：印度、缅甸及其他地区.md#L77>",
+      "issue": "missing"
+    },
+    {
+      "file": "04-knowledge/units/architectures/paimio-sanatorium.md",
+      "link": "<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第26章 斯堪的纳维亚.md#L229>",
+      "issue": "missing"
+    },
+    {
+      "file": "04-knowledge/units/architectures/rietveld-schroder-house-1924-1925.md",
+      "link": "<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第24章西欧与南欧.md#L84>",
+      "issue": "missing"
+    },
+    {
+      "file": "04-knowledge/units/events/futurama-1939.md",
+      "link": "<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第28章美国.md#L699>",
+      "issue": "missing"
+    },
+    {
+      "file": "04-knowledge/units/events/kao-soap-advertising-campaign-1931.md",
+      "link": "<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第36章亚洲：日本.md#L354>",
+      "issue": "missing"
+    },
+    {
+      "file": "04-knowledge/units/events/paris-exposition-1925.md",
+      "link": "<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第22章法国.md#L11>",
+      "issue": "missing"
+    },
+    {
+      "file": "04-knowledge/units/events/paris-exposition-1925.md",
+      "link": "<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第35章亚洲：中国和暹罗.md#L67>",
+      "issue": "missing"
+    },
+    {
+      "file": "04-knowledge/units/events/paris-exposition-1925.md",
+      "link": "<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第36章亚洲：日本.md#L35>",
+      "issue": "missing"
+    },
+    {
+      "file": "04-knowledge/units/events/road-to-victory-exhibition-1942.md",
+      "link": "<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第37章二战时期.md#L839>",
+      "issue": "missing"
+    },
+    {
+      "file": "04-knowledge/units/events/stockholm-exhibition-1930.md",
+      "link": "<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第26章 斯堪的纳维亚.md#L78>",
+      "issue": "missing"
+    },
+    {
+      "file": "04-knowledge/units/events/uk-utility-furniture-scheme-1942.md",
+      "link": "<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第37章二战时期.md#L230>",
+      "issue": "missing"
+    },
+    {
+      "file": "04-knowledge/units/institutions/achimota-college.md",
+      "link": "<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第33章非洲.md#L94>",
+      "issue": "missing"
+    },
+    {
+      "file": "04-knowledge/units/institutions/american-mission-press-beirut.md",
+      "link": "<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第32章 近东及中东地区.md#L707>",
+      "issue": "missing"
+    },
+    {
+      "file": "04-knowledge/units/institutions/artek.md",
+      "link": "<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第26章 斯堪的纳维亚.md#L253>",
+      "issue": "missing"
+    },
+    {
+      "file": "04-knowledge/units/institutions/bauhaus.md",
+      "link": "<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第21章魏玛德国.md#L106>",
+      "issue": "missing"
+    },
+    {
+      "file": "04-knowledge/units/institutions/bauhaus.md",
+      "link": "<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第21章魏玛德国.md#L224>",
+      "issue": "missing"
+    },
+    {
+      "file": "04-knowledge/units/institutions/chilean-school-of-applied-arts.md",
+      "link": "<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第30章 拉丁美洲：智利、阿根廷.md#L68>",
+      "issue": "missing"
+    },
+    {
+      "file": "04-knowledge/units/institutions/ecole-du-meuble.md",
+      "link": "<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第31章英联邦国家：加拿大、澳大利亚和新西兰.md#L43>",
+      "issue": "missing"
+    },
+    {
+      "file": "04-knowledge/units/institutions/elektrit.md",
+      "link": "<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第25章中欧和东欧.md#L327>",
+      "issue": "missing"
+    },
+    {
+      "file": "04-knowledge/units/institutions/industrial-arts-research-institute.md",
+      "link": "<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第36章亚洲：日本.md#L49>",
+      "issue": "missing"
+    },
+    {
+      "file": "04-knowledge/units/institutions/keiji-kobo.md",
+      "link": "<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第36章亚洲：日本.md#L68>",
+      "issue": "missing"
+    },
+    {
+      "file": "04-knowledge/units/institutions/studio-boggeri.md",
+      "link": "<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第27章意大利、德国、苏联和葡萄牙.md#L374>",
+      "issue": "missing"
+    },
+    {
+      "file": "04-knowledge/units/institutions/ta-lung-machinery-works.md",
+      "link": "<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第35章亚洲：中国和暹罗.md#L38>",
+      "issue": "missing"
+    },
+    {
+      "file": "04-knowledge/units/institutions/taller-de-grafica-popular.md",
+      "link": "<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第29章 拉丁美洲：古巴、墨西哥和巴西.md#L394>",
+      "issue": "missing"
+    },
+    {
+      "file": "04-knowledge/units/institutions/taller-de-grafica-popular.md",
+      "link": "<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第37章二战时期.md#L849>",
+      "issue": "missing"
+    },
+    {
+      "file": "04-knowledge/units/institutions/tass-windows-studio.md",
+      "link": "<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第37章二战时期.md#L732>",
+      "issue": "missing"
+    },
+    {
+      "file": "04-knowledge/units/institutions/vkhutemas.md",
+      "link": "<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第20章苏联.md#L137>",
+      "issue": "missing"
+    },
+    {
+      "file": "04-knowledge/units/persons/zheng-mantuo.md",
+      "link": "<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第35章亚洲：中国和暹罗.md#L131>",
+      "issue": "missing"
+    },
+    {
+      "file": "04-knowledge/units/persons/zheng-mantuo.md",
+      "link": "<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第35章亚洲：中国和暹罗.md#L148>",
+      "issue": "missing"
+    },
+    {
+      "file": "04-knowledge/units/publications/abeceda.md",
+      "link": "<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第25章中欧和东欧.md#L187>",
+      "issue": "missing"
+    },
+    {
+      "file": "04-knowledge/units/publications/bantu-world.md",
+      "link": "<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第33章非洲.md#L326>",
+      "issue": "missing"
+    },
+    {
+      "file": "04-knowledge/units/publications/claridade.md",
+      "link": "<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第33章非洲.md#L342>",
+      "issue": "missing"
+    },
+    {
+      "file": "04-knowledge/units/publications/de-stijl.md",
+      "link": "<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第24章西欧与南欧.md#L71>",
+      "issue": "missing"
+    },
+    {
+      "file": "04-knowledge/units/publications/de-stijl.md",
+      "link": "<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第24章西欧与南欧.md#L157>",
+      "issue": "missing"
+    },
+    {
+      "file": "04-knowledge/units/publications/depero-futurista.md",
+      "link": "<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第27章意大利、德国、苏联和葡萄牙.md#L72>",
+      "issue": "missing"
+    },
+    {
+      "file": "04-knowledge/units/publications/die-neue-typographie.md",
+      "link": "<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第21章魏玛德国.md#L415>",
+      "issue": "missing"
+    },
+    {
+      "file": "04-knowledge/units/publications/front-tohosha.md",
+      "link": "<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第37章二战时期.md#L764>",
+      "issue": "missing"
+    },
+    {
+      "file": "04-knowledge/units/publications/iran-e-emruz.md",
+      "link": "<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第32章 近东及中东地区.md#L878>",
+      "issue": "missing"
+    },
+    {
+      "file": "04-knowledge/units/publications/iran-e-emruz.md",
+      "link": "<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第32章 近东及中东地区.md#L915>",
+      "issue": "missing"
+    },
+    {
+      "file": "04-knowledge/units/publications/kino-fot.md",
+      "link": "<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第20章苏联.md#L276>",
+      "issue": "missing"
+    },
+    {
+      "file": "04-knowledge/units/publications/kitchen-planning.md",
+      "link": "<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第37章二战时期.md#L246>",
+      "issue": "missing"
+    },
+    {
+      "file": "04-knowledge/units/publications/klaxon.md",
+      "link": "<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第29章 拉丁美洲：古巴、墨西哥和巴西.md#L487>",
+      "issue": "missing"
+    },
+    {
+      "file": "04-knowledge/units/publications/liangyou.md",
+      "link": "<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第35章亚洲：中国和暹罗.md#L197>",
+      "issue": "missing"
+    },
+    {
+      "file": "04-knowledge/units/publications/mavo.md",
+      "link": "<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第36章亚洲：日本.md#L316>",
+      "issue": "missing"
+    },
+    {
+      "file": "04-knowledge/units/publications/nippon-magazine.md",
+      "link": "<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第36章亚洲：日本.md#L382>",
+      "issue": "missing"
+    },
+    {
+      "file": "04-knowledge/units/publications/pathe-baby.md",
+      "link": "<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第29章 拉丁美洲：古巴、墨西哥和巴西.md#L513>",
+      "issue": "missing"
+    },
+    {
+      "file": "04-knowledge/units/publications/picture-post.md",
+      "link": "<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第37章二战时期.md#L698>",
+      "issue": "missing"
+    },
+    {
+      "file": "04-knowledge/units/publications/picture-post.md",
+      "link": "<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第37章二战时期.md#L711>",
+      "issue": "missing"
+    },
+    {
+      "file": "04-knowledge/units/publications/revista-de-antropofagia.md",
+      "link": "<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第29章 拉丁美洲：古巴、墨西哥和巴西.md#L494>",
+      "issue": "missing"
+    },
+    {
+      "file": "04-knowledge/units/publications/the-fleuron.md",
+      "link": "<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第23章英国.md#L283>",
+      "issue": "missing"
+    },
+    {
+      "file": "04-knowledge/units/publications/the-minimum-dwelling.md",
+      "link": "<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第25章中欧和东欧.md#L62>",
+      "issue": "missing"
+    },
+    {
+      "file": "04-knowledge/units/publications/the-true-record.md",
+      "link": "<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第35章亚洲：中国和暹罗.md#L188>",
+      "issue": "missing"
+    },
+    {
+      "file": "04-knowledge/units/publications/the-true-record.md",
+      "link": "<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第34章 亚洲：印度、缅甸及其他地区.md#L257>",
+      "issue": "missing"
+    },
+    {
+      "file": "04-knowledge/units/publications/ussr-in-construction.md",
+      "link": "<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第27章意大利、德国、苏联和葡萄牙.md#L536>",
+      "issue": "missing"
+    },
+    {
+      "file": "04-knowledge/units/publications/ussr-in-construction.md",
+      "link": "<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第36章亚洲：日本.md#L387>",
+      "issue": "missing"
+    },
+    {
+      "file": "04-knowledge/units/publications/ussr-in-construction.md",
+      "link": "<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第37章二战时期.md#L764>",
+      "issue": "missing"
+    },
+    {
+      "file": "04-knowledge/units/publications/woodcut-world.md",
+      "link": "<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第35章亚洲：中国和暹罗.md#L279>",
+      "issue": "missing"
+    },
+    {
+      "file": "04-knowledge/units/publications/woodcut-world.md",
+      "link": "<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第35章亚洲：中国和暹罗.md#L293>",
+      "issue": "missing"
+    },
+    {
+      "file": "04-knowledge/units/terms/bamum-script.md",
+      "link": "<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第33章非洲.md#L310>",
+      "issue": "missing"
+    },
+    {
+      "file": "04-knowledge/units/terms/buenos-aires-colectivo.md",
+      "link": "<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第30章 拉丁美洲：智利、阿根廷.md#L195>",
+      "issue": "missing"
+    },
+    {
+      "file": "04-knowledge/units/terms/frank-ruhl.md",
+      "link": "<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第32章 近东及中东地区.md#L632>",
+      "issue": "missing"
+    },
+    {
+      "file": "04-knowledge/units/terms/guffa.md",
+      "link": "<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第32章 近东及中东地区.md#L280>",
+      "issue": "missing"
+    },
+    {
+      "file": "04-knowledge/units/terms/haim.md",
+      "link": "<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第32章 近东及中东地区.md#L645>",
+      "issue": "missing"
+    },
+    {
+      "file": "04-knowledge/units/terms/isotype.md",
+      "link": "<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第25章中欧和东欧.md#L444>",
+      "issue": "missing"
+    },
+    {
+      "file": "04-knowledge/units/terms/rosta-windows.md",
+      "link": "<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第20章苏联.md#L54>",
+      "issue": "missing"
+    },
+    {
+      "file": "04-knowledge/units/terms/rosta-windows.md",
+      "link": "<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第37章二战时期.md#L730>",
+      "issue": "missing"
+    },
+    {
+      "file": "04-knowledge/units/works/anglepoise-lamp-1932.md",
+      "link": "<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第23章英国.md#L151>",
+      "issue": "missing"
+    },
+    {
+      "file": "04-knowledge/units/works/anglepoise-lamp-1932.md",
+      "link": "<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第26章 斯堪的纳维亚.md#L160>",
+      "issue": "missing"
+    },
+    {
+      "file": "04-knowledge/units/works/awa-r52-radio-1936.md",
+      "link": "<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第31章英联邦国家：加拿大、澳大利亚和新西兰.md#L280>",
+      "issue": "missing"
+    },
+    {
+      "file": "04-knowledge/units/works/bkf-chair-1938.md",
+      "link": "<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第30章 拉丁美洲：智利、阿根廷.md#L211>",
+      "issue": "missing"
+    },
+    {
+      "file": "04-knowledge/units/works/bolivarian-games-poster-1938.md",
+      "link": "<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第30章 拉丁美洲：智利、阿根廷.md#L341>",
+      "issue": "missing"
+    },
+    {
+      "file": "04-knowledge/units/works/bruynzeel-kitchen-1938.md",
+      "link": "<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第24章西欧与南欧.md#L131>",
+      "issue": "missing"
+    },
+    {
+      "file": "04-knowledge/units/works/buick-y-job-1938.md",
+      "link": "<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第28章美国.md#L461>",
+      "issue": "missing"
+    },
+    {
+      "file": "04-knowledge/units/works/coldspot-refrigerator-1935.md",
+      "link": "<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第28章美国.md#L298>",
+      "issue": "missing"
+    },
+    {
+      "file": "04-knowledge/units/works/eames-plywood-leg-splint-1943.md",
+      "link": "<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第37章二战时期.md#L461>",
+      "issue": "missing"
+    },
+    {
+      "file": "04-knowledge/units/works/ekco-ad65-1934.md",
+      "link": "<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第23章英国.md#L147>",
+      "issue": "missing"
+    },
+    {
+      "file": "04-knowledge/units/works/fiesta-dinnerware-1936.md",
+      "link": "<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第28章美国.md#L214>",
+      "issue": "missing"
+    },
+    {
+      "file": "04-knowledge/units/works/frankfurt-kitchen.md",
+      "link": "<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第24章西欧与南欧.md#L129>",
+      "issue": "missing"
+    },
+    {
+      "file": "04-knowledge/units/works/frankfurt-kitchen.md",
+      "link": "<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第37章二战时期.md#L248>",
+      "issue": "missing"
+    },
+    {
+      "file": "04-knowledge/units/works/futura-1927.md",
+      "link": "<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第21章魏玛德国.md#L397>",
+      "issue": "missing"
+    },
+    {
+      "file": "04-knowledge/units/works/kali-cigarettes-calendar-1908.md",
+      "link": "<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第34章 亚洲：印度、缅甸及其他地区.md#L171>",
+      "issue": "missing"
+    },
+    {
+      "file": "04-knowledge/units/works/kalyan-khajina-poster-1924.md",
+      "link": "<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第34章 亚洲：印度、缅甸及其他地区.md#L227>",
+      "issue": "missing"
+    },
+    {
+      "file": "04-knowledge/units/works/landi-chair-1938.md",
+      "link": "<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第24章西欧与南欧.md#L414>",
+      "issue": "missing"
+    },
+    {
+      "file": "04-knowledge/units/works/levant-fair-flying-camel-1932.md",
+      "link": "<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第32章 近东及中东地区.md#L443>",
+      "issue": "missing"
+    },
+    {
+      "file": "04-knowledge/units/works/london-underground-diagram-1933.md",
+      "link": "<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第23章英国.md#L55>",
+      "issue": "missing"
+    },
+    {
+      "file": "04-knowledge/units/works/massey-harris-no-20-combine-1937.md",
+      "link": "<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第31章英联邦国家：加拿大、澳大利亚和新西兰.md#L113>",
+      "issue": "missing"
+    },
+    {
+      "file": "04-knowledge/units/works/moka-express-1933.md",
+      "link": "<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第27章意大利、德国、苏联和葡萄牙.md#L216>",
+      "issue": "missing"
+    },
+    {
+      "file": "04-knowledge/units/works/normandie-grand-salon-1935.md",
+      "link": "<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第22章法国.md#L206>",
+      "issue": "missing"
+    },
+    {
+      "file": "04-knowledge/units/works/perriand-bamboo-chaise-1940.md",
+      "link": "<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第37章二战时期.md#L354>",
+      "issue": "missing"
+    },
+    {
+      "file": "04-knowledge/units/works/ph-4-3-table-lamp-1927.md",
+      "link": "<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第26章 斯堪的纳维亚.md#L110>",
+      "issue": "missing"
+    },
+    {
+      "file": "04-knowledge/units/works/rietveld-red-and-blue-chair-1918.md",
+      "link": "<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第24章西欧与南欧.md#L81>",
+      "issue": "missing"
+    },
+    {
+      "file": "04-knowledge/units/works/rodchenko-workers-club-1925.md",
+      "link": "<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第20章苏联.md#L149>",
+      "issue": "missing"
+    },
+    {
+      "file": "04-knowledge/units/works/rodchenko-workers-club-1925.md",
+      "link": "<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第22章法国.md#L25>",
+      "issue": "missing"
+    },
+    {
+      "file": "04-knowledge/units/works/siamese-garuda-insignia.md",
+      "link": "<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第35章亚洲：中国和暹罗.md#L312>",
+      "issue": "missing"
+    },
+    {
+      "file": "04-knowledge/units/works/tiger-balm-packaging-1909.md",
+      "link": "<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第34章 亚洲：印度、缅甸及其他地区.md#L244>",
+      "issue": "missing"
+    },
+    {
+      "file": "04-knowledge/units/works/wassily-chair-1925.md",
+      "link": "<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第21章魏玛德国.md#L236>",
+      "issue": "missing"
+    },
+    {
+      "file": "04-knowledge/units/works/we-can-do-it-1942.md",
+      "link": "<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第37章二战时期.md#L811>",
+      "issue": "missing"
+    }
+  ],
   "duplicate_basenames": {},
   "disambiguation": {
     "duplicate_basenames": 0,
@@ -468,9 +992,9 @@
     "chunk_meta_missing": 0
   },
   "evidence_ref": {
-    "sources_with_evidence_ref": 868,
+    "sources_with_evidence_ref": 951,
     "sources_without_evidence_ref": 0,
-    "evidence_ref_resolvable": 868,
+    "evidence_ref_resolvable": 951,
     "evidence_ref_broken": 0
   },
   "claim_traceability": {
@@ -488,10 +1012,10 @@
     "explicit_relations_with_evidence": 72
   },
   "source_hash": {
-    "total_sources": 404,
+    "total_sources": 856,
     "source_hash_missing": 0,
     "source_hash_drift": 0,
-    "declared_source_assets": 404,
+    "declared_source_assets": 856,
     "metadata_files": 0,
     "reopened_packages": [],
     "missing_sample": [],
@@ -508,7 +1032,7 @@
     }
   },
   "recall_quality": {
-    "total_chapters": 8,
+    "total_chapters": 9,
     "chapters_without_candidate": [],
     "chapters_without_decision": [],
     "chapters_without_recall": [],
@@ -518,7 +1042,7 @@
   "semantic_artifact_integrity": {
     "metric_label": "语义工件完整性",
     "metric_boundary": "只检查覆盖工件与引用闭合，不代表语义验收",
-    "total_chapters": 8,
+    "total_chapters": 9,
     "chapters_without_reading_ledger": [],
     "chapters_without_continuity_map": [],
     "chapters_without_semantic_stitch_log": [],
@@ -527,11 +1051,11 @@
   },
   "semantic_acceptance": {
     "metric_kind": "unscored_agent_semantic_acceptance",
-    "total_packages": 8,
+    "total_packages": 9,
     "legacy_packages_without_acceptance": 0,
     "legacy_sample": [],
     "accepted": 0,
-    "accepted_with_findings": 8,
+    "accepted_with_findings": 9,
     "pending_or_invalid": 0,
     "reopened_source_drift": 0,
     "packages": [
@@ -566,6 +1090,14 @@
         "source_version": "sha256:837c6af24a927ba4b02e1d1a46be7a69390df53ad5cbeb763aeb5a81f4ecfa7f",
         "omission_count": 0,
         "acceptance_boundary": "17MD全部8817行、图注、书目、样页附文与跨页续接均由Agent读取并形成221语义块和候选召回；来源疑点保留。必要图片的整体核看见工作包visual-review-result.json，未接受全部323图的细小字样、色彩或未看图像专有细节。单一来源集，不含外部事实验证或被引原著阅读。36对象已单独审批写回，其余候选明确延期。"
+      },
+      {
+        "package": "03-processing/2026-unknown-world-design-history-ch20-ch37",
+        "reread_status": "accepted_with_findings",
+        "effective_status": "accepted_with_findings",
+        "source_version": "sha256:d580830d9d356ffabd4e7e5fa66adc7da87cd8db9f3ae45a1efc66e97dddd38d",
+        "omission_count": 0,
+        "acceptance_boundary": "21份 Markdown 的全文、题注与附录，431张图的概览，原文来源候选与知识卡写回。图像判读以扫描清晰度为限，书目出版项与事实外证未核。"
       },
       {
         "package": "03-processing/web-2026-design-history-continuation-2",
@@ -614,53 +1146,53 @@
   },
   "translation_health": {
     "persons": {
-      "total": 315,
+      "total": 316,
       "coverage": {
-        "name_original": "0/315",
-        "language_original": "0/315",
-        "name_zh": "0/315",
-        "translation_status": "0/315"
+        "name_original": "0/316",
+        "language_original": "0/316",
+        "name_zh": "0/316",
+        "translation_status": "0/316"
       }
     },
     "institutions": {
-      "total": 111,
+      "total": 125,
       "coverage": {
-        "name_original": "0/111",
-        "name_original_language": "0/111",
-        "name_zh": "0/111",
-        "translation_status": "0/111"
+        "name_original": "0/125",
+        "name_original_language": "0/125",
+        "name_zh": "0/125",
+        "translation_status": "0/125"
       }
     },
     "works": {
-      "total": 143,
+      "total": 171,
       "coverage": {
-        "title_original": "0/143",
-        "title_original_language": "0/143",
-        "title_zh": "0/143"
+        "title_original": "0/171",
+        "title_original_language": "0/171",
+        "title_zh": "0/171"
       }
     },
     "publications": {
-      "total": 109,
+      "total": 131,
       "coverage": {
-        "title_original": "0/109",
-        "title_original_language": "0/109",
-        "title_zh": "0/109"
+        "title_original": "0/131",
+        "title_original_language": "0/131",
+        "title_zh": "0/131"
       }
     },
     "terms": {
-      "total": 92,
+      "total": 99,
       "coverage": {
-        "term_original": "0/92",
-        "term_zh": "0/92",
-        "academic_translation_status": "0/92"
+        "term_original": "0/99",
+        "term_zh": "0/99",
+        "academic_translation_status": "0/99"
       }
     }
   },
   "translation_index_integrity": {
     "index_exists": true,
-    "expected": 770,
-    "indexed": 770,
-    "declared_total": 770,
+    "expected": 842,
+    "indexed": 842,
+    "declared_total": 842,
     "missing": [],
     "stale": [],
     "duplicate": [],
@@ -668,9 +1200,9 @@
   },
   "relation_health": {
     "relation_index_exists": true,
-    "relation_index_total": 1422,
+    "relation_index_total": 1578,
     "explicit_relation_count": 72,
-    "inferred_relation_count": 1350,
+    "inferred_relation_count": 1506,
     "migrated_from_related_count": 0,
     "weak_inference_count": 0,
     "weak_evidence_count": 0,
@@ -729,31 +1261,32 @@
   },
   "knowledge_maturity": {
     "metric_kind": "unscored_semantic_maturity",
-    "total_units": 868,
+    "total_units": 951,
     "source_count_distribution": {
       "missing_or_invalid": 25,
-      "multi_source": 47,
-      "single_source": 796
+      "multi_source": 61,
+      "single_source": 865
     },
     "confidence_distribution": {
-      "medium": 844,
+      "medium": 927,
       "missing": 24
     },
     "consensus_distribution": {
       "missing": 24,
-      "tentative": 844
+      "tentative": 927
     },
     "evidence_status_distribution": {
       "externally_verified": 1,
       "missing": 22,
       "partially_verified": 43,
-      "source_backed": 802
+      "source_backed": 885
     },
     "isolated_units": {
-      "count": 187,
+      "count": 192,
       "sample": [
         "architectures/aeg-turbine-factory.md",
         "architectures/atelier-elvira.md",
+        "architectures/australian-pavilion-new-york-1939.md",
         "architectures/beurs-van-berlage.md",
         "architectures/bloemenwerf.md",
         "architectures/bruno-taut-glass-pavilion.md",
@@ -766,62 +1299,64 @@
         "architectures/hotel-tassel.md",
         "architectures/hvittrask.md",
         "architectures/igloo.md",
+        "architectures/lawn-road-flats-1934.md",
         "architectures/maison-cubiste.md",
+        "architectures/manik-bagh.md",
         "architectures/morris-green-dining-room.md",
         "architectures/neolithic-dwelling.md",
+        "architectures/paimio-sanatorium.md",
         "architectures/palace-of-westminster.md",
         "architectures/palais-stoclet.md",
         "architectures/paris-metro-entrances.md",
-        "architectures/park-guell.md",
-        "architectures/peacock-room.md",
-        "architectures/purkersdorf-sanatorium.md",
-        "architectures/red-house.md",
-        "architectures/sagrada-familia.md"
+        "architectures/park-guell.md"
       ]
     },
     "candidate_debt": {
-      "total": 265,
+      "total": 267,
       "by_origin_type": {
-        "source": 265
+        "source": 267
       },
       "by_candidate_type": {
+        "claim": 1,
         "evidence": 183,
+        "relation": 1,
         "unit": 82
       },
       "by_state": {
         "candidate": 5,
-        "deferred": 178,
+        "deferred": 180,
         "needs_evidence": 82
       }
     },
     "candidate_inventory": {
-      "total": 1227,
+      "total": 1313,
       "by_origin_type": {
-        "source": 1227
+        "source": 1313
       },
       "by_candidate_type": {
-        "claim": 17,
+        "claim": 18,
         "evidence": 238,
         "hierarchy_change": 2,
+        "relation": 1,
         "topic": 5,
-        "unit": 965
+        "unit": 1049
       },
       "by_state": {
-        "applied": 939,
+        "applied": 1022,
         "candidate": 5,
-        "deferred": 178,
+        "deferred": 180,
         "needs_evidence": 82,
-        "no_delta": 11,
+        "no_delta": 12,
         "rejected": 12
       },
       "by_lifecycle_class": {
-        "active": 265,
-        "terminal": 962
+        "active": 267,
+        "terminal": 1046
       }
     },
     "research_debt": {
-      "single_source_units": 796,
-      "tentative_units": 844,
+      "single_source_units": 865,
+      "tentative_units": 927,
       "low_confidence_units": 0,
       "candidates_needing_evidence": 82,
       "units_missing_hierarchy_assignment": 171
@@ -831,7 +1366,7 @@
     "metric_kind": "deterministic_content_integrity",
     "metric_boundary": "仅检查可机械判定的结构、编码、占位、链接和状态一致性；不评估语义细节密度、事实充分性或知识价值。",
     "empty_body": 0,
-    "empty_frontmatter_values": 143,
+    "empty_frontmatter_values": 171,
     "missing_sections": 0,
     "text_corruption": 0,
     "title_format_issues": 4,
@@ -844,7 +1379,7 @@
     "english_headings": 0,
     "placeholder_content": 0,
     "fm_body_verify_conflict": 0,
-    "total_files": 868,
-    "total_findings": 147
+    "total_files": 951,
+    "total_findings": 175
   }
 }

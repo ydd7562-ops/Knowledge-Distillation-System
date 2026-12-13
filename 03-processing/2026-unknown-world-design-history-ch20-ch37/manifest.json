@@ -1,0 +1,2569 @@
+{
+  "doc_id": "2026-unknown-world-design-history-ch20-ch37",
+  "processing_profile": "compact-v4",
+  "status": "completed",
+  "registered_at": "2026-12-13",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "input_fingerprint": "sha256:d580830d9d356ffabd4e7e5fa66adc7da87cd8db9f3ae45a1efc66e97dddd38d",
+  "source_assets": [
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/参考文献.md",
+      "sha256": "sha256:7dafbe878a24543126c230e844be8f6ac89ea95dd6da3e8a3a89bc1ccc8bda4d",
+      "role": "supporting_text",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/导论.md",
+      "sha256": "sha256:c0f959968b792de8510728df7bec4696c8125ed656581e4b064f9f71cde9ab90",
+      "role": "supporting_text",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/目录.md",
+      "sha256": "sha256:aabf7481ebbee16256e77f3b0de62314cab4ebba3bd135fb727b74f899af58da",
+      "role": "supporting_text",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/第20章苏联.md",
+      "sha256": "sha256:f2de84aeecc497cb649da29086a4c6a0f5dd3671a7c80fec516de2187157d608",
+      "role": "chapter",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/第21章魏玛德国.md",
+      "sha256": "sha256:f863b2c70bb7394af9d8b5db2ec6e11849776f686790fa7eced42425514018e8",
+      "role": "chapter",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/第22章法国.md",
+      "sha256": "sha256:91018bb2ebae9ae73da0ab501c9f6f3b6b190e7d68cf2872602d8c7549915a51",
+      "role": "chapter",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/第23章英国.md",
+      "sha256": "sha256:deec6577c0c4fee12b58b2b6b4208d3907d643f1eb3b64b6745111637ad83f57",
+      "role": "chapter",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/第24章西欧与南欧.md",
+      "sha256": "sha256:3223d72ba4525c05beb5e8b0f40dc5855bd62eb4065c3e881c528fc6eb6d66a0",
+      "role": "chapter",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/第25章中欧和东欧.md",
+      "sha256": "sha256:8293c029ea5c94130f6921276362f23fbcdb9ae63f206bf08448f6e945eb4fbe",
+      "role": "chapter",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/第26章 斯堪的纳维亚.md",
+      "sha256": "sha256:602149e50973927aff62ceda9cb7bb99378ea5c5a315b0fa346bbc5596751df2",
+      "role": "chapter",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/第27章意大利、德国、苏联和葡萄牙.md",
+      "sha256": "sha256:35fb48f81cc41f35a84f58da58ab5292dd4fcca5d6ad5c85fcb064bcc875b174",
+      "role": "chapter",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/第28章美国.md",
+      "sha256": "sha256:d6bf2dbd236afd69078691f31666745337f12a6d435623c3d6518ffa455adf4c",
+      "role": "chapter",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/第29章 拉丁美洲：古巴、墨西哥和巴西.md",
+      "sha256": "sha256:76407d9f23172f13cfc858c637dd0a1f951102109a9b07c0d80d14788d0958f3",
+      "role": "chapter",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/第30章 拉丁美洲：智利、阿根廷.md",
+      "sha256": "sha256:96d0dc24d329a97fa2dd3fcc974dd9082fee5df771b7711503ee1ef93696bb60",
+      "role": "chapter",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/第31章英联邦国家：加拿大、澳大利亚和新西兰.md",
+      "sha256": "sha256:cff126fc495cdf3afe5373f6b1412d2bfcbc84540773e26b91b49088b9f6c931",
+      "role": "chapter",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/第32章 近东及中东地区.md",
+      "sha256": "sha256:aa7ae860464853f462b252315248e87897d179809ee7dd2b7d8b5cf308a6961b",
+      "role": "chapter",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/第33章非洲.md",
+      "sha256": "sha256:e3967bb3104fb5ee3aeff7b7a0695a0206a848d6d37ab94f623a81af58f78de9",
+      "role": "chapter",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/第34章 亚洲：印度、缅甸及其他地区.md",
+      "sha256": "sha256:d97ab6c89de0b67e5a3f69a1bda12dca34b329949f30b4cf7818059ac2ed9b3b",
+      "role": "chapter",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/第35章亚洲：中国和暹罗.md",
+      "sha256": "sha256:5a35b6d25dc7fde8b9c5ef92bc6ca257b769369ddd9d3bfb6539323030dd31ed",
+      "role": "chapter",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/第36章亚洲：日本.md",
+      "sha256": "sha256:4a3260ec9218bca562b24306e0c037513bea923a3a8ca1010351b4fc95998b49",
+      "role": "chapter",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/第37章二战时期.md",
+      "sha256": "sha256:c0f0d91111653fab4fafbdfbf9966ee32a363f7c708afcfdd9e3c28d5baf3510",
+      "role": "chapter",
+      "language": "zh"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/目录/0293eab6f0c5db23c6b2fb048b2868652727229ca5eb67aa03e820a6dd75afd4.jpg",
+      "sha256": "sha256:f5f5d0918ba175fd36f333c7b591399f0e49c069340247ee79e91cd55084abea",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/目录/0417a904d6827a1ccd056c1d6fbbbf0f26abdee92d0f5d7aa38d0552a2742e50.jpg",
+      "sha256": "sha256:f29ac57e89ef06aaa0aae28944982f038aa5c03c4c0de1e92ef03d667fa30903",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/目录/07e98946e03bf8ca84ca97a8e059fda7793fc00077f634884989401f34564d8e.jpg",
+      "sha256": "sha256:f6fa30377e7af062ca3f2d705eb8c5d598be4228e2d78623072f6a20f0736197",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/目录/0a81f46efcace543bf5f3c5108aea1a96fbab203e6399cda59a8acb4a83f09eb.jpg",
+      "sha256": "sha256:dd4822ee02921f602c05c17b354717d00b7e9528a94a8f69ca984a9065488108",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/目录/0db5bad66386e962878a5d9e9f79ba3c2fbd82fa40d1e162c93c698b74570b0a.jpg",
+      "sha256": "sha256:33fc4cade380751af2600fcfb0d701cb96a290fb66d000b8265304f8a1cc51bd",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/目录/17cc0485d620cdd12c5e88ff25b8ef53f083526f3a69ecd2410af83260e7d6a1.jpg",
+      "sha256": "sha256:dc9450c63612b18256ef0c5104cde0fc8b9a37884ebfb9977dc7486001caf654",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/目录/1dfbd146942311669c4c4341c2c5dbcad782fcec355dc69f8d71d0e8eb48c955.jpg",
+      "sha256": "sha256:d79c88ad14d55c09052664d59bf7903fa77d7a47b66545af6c74df36e7d383a4",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/目录/32f8211b3fd9aa983dc0f15267dbb489db72eefc91cc1be40b144674902baeb5.jpg",
+      "sha256": "sha256:f2a142413367f2be46438d45576c28c678424778084b296fd49263dd55b4b8f1",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/目录/41106064fc9d4daa836cc864d50b873d8eeca24b9e00109f481354402ee81ed0.jpg",
+      "sha256": "sha256:507553b155259d66f86e21062252102238a5aa77df511462e381b727a948b6d7",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/目录/448f1e6e6222f4137d342929667c8ad9e876d26731c1f7d7155da865296247c2.jpg",
+      "sha256": "sha256:d66846e5a58f3f96a57b2e230d2be965514574297d94fc4d736f5957fa686571",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/目录/4e03ba22330ba86cd87448f6c60ec1ac4c186613ef21cf6bfba5664c84262548.jpg",
+      "sha256": "sha256:7e6f28a81928a5a122c6d6e3229c5be9cd4d50f69caee3c761884f58ae77f119",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/目录/52225cfc55e3f25c44f06e241a64606a7e3041a874c8338ff1ee18467169edc3.jpg",
+      "sha256": "sha256:ff5c04ee523e00b3243ca937f41249b6606efcaa75d44162899c65f82af4cb51",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/目录/6976981314d18766821b49e42acba523e313755964735882024fbf4597e7799b.jpg",
+      "sha256": "sha256:45ad8416489f432baac5aebae216329aaade57f57bc3f03ba5ae86384a8a4637",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/目录/b2d7c486625f131ca783acc69e71e67f459a714a322c1db1bcb619eebbc68ba8.jpg",
+      "sha256": "sha256:20d36db7513bf6beae2b1644cc234a202824ee765999b10eb6ed951d59590d0a",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/目录/c7e86afbfb08f8de4e7c2a28493e664f17383aca05673fe2a2986275c6cc81e4.jpg",
+      "sha256": "sha256:f5e123ebd25cbe92222efc397be41a552edb83990a11518215943f405a386799",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/目录/d14496de91ce3cd35527ca6fc5668d609c81671f28017c529f7ff64a02e575ef.jpg",
+      "sha256": "sha256:e660d14b1cc4a761005c68ce098366bd809795677426a8f662e28bd707f8fab7",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/目录/d71596142eae03832d6d0cde15b7b15ca9678cf06344e3fefd4213ce00e7aaa5.jpg",
+      "sha256": "sha256:588bf30448699be0e35913d93770a89c815f76a5f9a31ab760b9ae09f9d2a32a",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/目录/dc714be855d95d6c8ec65b4f85c9ef831e700ed095bd31e597292cbcd3fc92ae.jpg",
+      "sha256": "sha256:65de965f041736a61b76de0ddbf4342bd553d77b198fa2b1b3bcd6aa383c5b08",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/目录/f5cbba6842ed5493b6534b76fa0052e168313ae7adcefda583c770ade799bae2.jpg",
+      "sha256": "sha256:95ea72dd9387bed26cdd5dc5eae8c9a07421fb080bd7fd1d8ca5081356bf5204",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第20章苏联/01c554bcae7d0dec888c5965b539b1f8e6bac6b6dd916e44eff88c5aed666d60.jpg",
+      "sha256": "sha256:4e6ea37794597b8adf57761e49224c223467059bbee913c65cbc14fe1edf4a7b",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第20章苏联/20a3102a8720c2a1a3c44e6b60edd082de12630767332e969f3940a9acf5bc22.jpg",
+      "sha256": "sha256:ad59a0d5ec022914844810faeae7381faa1f7d1134530ca77c760a1e01f54edb",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第20章苏联/3cd0559861b75445d627b35c7f89cdfeee34662b98fc4b3bd630e75cc6d950c8.jpg",
+      "sha256": "sha256:ac6aeb2720e4d3ed144a3f080171dd862d79061c11321950feecc9cb6ac228ee",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第20章苏联/526876e6b3ac40951f8fb74e3315fda42fdbd426e246d709c456c475f0a4be32.jpg",
+      "sha256": "sha256:669ae932295ed3ec637c25fa229a71d6773adbbe2d1eeb06894c04b062cb9cc7",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第20章苏联/5a6159de340e2cb727b6c910add360ab0db39537b861040eacf30da557df9c29.jpg",
+      "sha256": "sha256:5b9c9e8bea6eca369ebb9f9efb16d762fe364e6a9e3e883fd20f468638bd1ff8",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第20章苏联/6b4175011b6c2918bd9de61aeabfc59d2bf31c94c2f3ae8bc5c5aad5b0255cdf.jpg",
+      "sha256": "sha256:f2641c40f769ae81ae2fe78fef34d533a27a0504c54ff920fe1f43d77013d644",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第20章苏联/76f9ed4bcd1119675e0d2868a08d9b8d34b1fc861b3db2015163f612635586a2.jpg",
+      "sha256": "sha256:9e93da4db8a852dcb848586cf487b4479e1bb7a78e3dfca9384e7a2ad6dd0893",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第20章苏联/9b2fbbec23746e594b5c4710cf2674bdcafd89b24ada76c189788fae518bb774.jpg",
+      "sha256": "sha256:7d3a27397c0073644868ecf76616755622e00c710f6a8469b88d2e7c02ee1220",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第20章苏联/9e3027d1aae229000ad72197a924916ece7199cc676204466777333409b83652.jpg",
+      "sha256": "sha256:ef05d4279ae4791aa67c82d40a1cf387db07d19dc7a43e4b45946ce8d3140368",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第20章苏联/a9daf9481f391d4ef91c97c0921132a9503f068fa73afe1a95eb9cd82df137c0.jpg",
+      "sha256": "sha256:f5406e7eafff52032507f9ccd031e79200b146ea91461f5ff7becbfb83adcbb9",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第20章苏联/abf1076fac3929f50f4133eace035d53414b05f358e3c08051fd14122d68307b.jpg",
+      "sha256": "sha256:e3560e4cd36109950a96a2380b17022919fc30baf087d3d2483b4df93cc5981c",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第20章苏联/b69c196112c9508d205384abe6216c62d45d2508d01ec0f98134fd7715899351.jpg",
+      "sha256": "sha256:ffd492639d5a6c3af3ada2fb35509f6a58b2c0a0cad022dfcf7eeed52f89f580",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第20章苏联/cf4c981679f50abe74779966ace682d8524bc7fc7f0b9661a2edfa3dc6402011.jpg",
+      "sha256": "sha256:b7604eb4faecefa208e5c4ec8ce4d157c4ebcabc5199703fde236980652f7da1",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第20章苏联/d59f0492292b4cfcf3c19f27a5aa6f07c3374a8ec5274d5c944c04fad6b2e343.jpg",
+      "sha256": "sha256:5e060c0d95b1fd99f010f377c6ae69db7b9ebda3d6a4e8087792edce041441b9",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第20章苏联/e1c3e7d87740e5aef5f3b19ac423312940cabac597e090b81b34a1de573d2ae0.jpg",
+      "sha256": "sha256:e9fb57eb8810a81042b6e2b23986850573a487796c07e4be31ec4d2960fb999a",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第20章苏联/e59239f03d21eedf321a44701bac4925c3db9cbe83ecc1a63f9017d6828d41f1.jpg",
+      "sha256": "sha256:008ced9c14500f7ae665864547ea689b9660e50413266d99abaebdc94b761e63",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第20章苏联/f9f566540dffcf02356b778449a98a5ea72d92da08e8c6b1284a7417958a4a2e.jpg",
+      "sha256": "sha256:2f96e672b900a692eb931290d7f968e1cb8c1feb0dd1a91069692053f729fed2",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第20章苏联/fb7210993ca5042db208dfa31d9aaba01d3054b38173854ad3710698fe4fb69b.jpg",
+      "sha256": "sha256:2a34758627761e6ebea37df7e3bb4618114b8cabb58c9278a7d20a13f22ddd5f",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第20章苏联/fb8875dc76586c670f7eb11a53e477d1fc57ceaea8c33d2f66115042b8cf3793.jpg",
+      "sha256": "sha256:f08f4d431dd7c7408dc47efcfe133a73d6d157791a72d57b604a6d076244fa45",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第21章魏玛德国/04d2ba94fedfc029706044192e2f983b3edf057964ad4878c2545c438ed18ff1.jpg",
+      "sha256": "sha256:d3e168e0a160d6caccb36a12e0a25a976fe3fb95fcbd099ec08af467dcefe3fd",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第21章魏玛德国/054f78008a27f7509e3948dd8785db3ea0852f50b8018d6a2b7239928bb0f1a3.jpg",
+      "sha256": "sha256:cd49cb5d1212ffa06cd0d504b011e1595b3196aa1fa30339e56efec51a11d241",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第21章魏玛德国/05919fdd54eaee71a7361abca48718fa69f7bfb60b4febafc7e4282f8ef21fac.jpg",
+      "sha256": "sha256:015d3aba2fe004d7769fddb3a6c87359e4845ceaa50e081b8016d7f4a529ed91",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第21章魏玛德国/0ab442699b7ee15462d7dfdec5dfb32882ca0e11423d1af6b06d4f40d84de931.jpg",
+      "sha256": "sha256:9ac2a7cd3d0e6c121c6280778a8b0b09ff28e906093a443abf15d06ecc80048c",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第21章魏玛德国/0c64ae04632a475bf229d31839e81bcf459239a2d737d981ace8befa43927ac3.jpg",
+      "sha256": "sha256:3204d07e8821982b730d3ee39566bf834d1b237c0cba5bd3c9f43c9864d66ae5",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第21章魏玛德国/1503f426eb5b3160972a43421a74c23f8233b3e0c8070d0ea067e0d3de4324be.jpg",
+      "sha256": "sha256:7cbe6e1452cfd125d7eed44c8cb97423b655b62c81b9290f3084c5192e250ba0",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第21章魏玛德国/174f4e59d7c3e8467933c86cee17ddd76722be03a350b3f37421a8d16a925b7c.jpg",
+      "sha256": "sha256:06fb2721e914919ae3e21a59d337c370d00152cca2623f3ee0bd0b6e98e6980f",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第21章魏玛德国/3dc6cc6c776d81d56ac85c8ba99592f7a4993c59ebbea9e102051a37d0f1d34e.jpg",
+      "sha256": "sha256:1a7bd3db28d193a8619a972747cf5de8b8a8606732453f67818243c644b1ee26",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第21章魏玛德国/3ed2bc2789b58cbb22e53e06b276a5a916c55cdccf6b1048247144be937cfd6c.jpg",
+      "sha256": "sha256:d3d388d673e507d273a2fa5f61153409132277b19d0549819a7326e04feb93e2",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第21章魏玛德国/5b74f565a431b08c242704c5db55d7fb5ca840d32fcbb894d78dd66dd3352789.jpg",
+      "sha256": "sha256:8e0f20578894252978a4bc4ac8a729258a40863bba6f22648886c7fc19e9b360",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第21章魏玛德国/6023d5b4e2931f219d73b6e17f56380d8ce24820c9dfed917ee3f900b38dcfaf.jpg",
+      "sha256": "sha256:c6173b4a1b3e03daf52e41f70892acbdaf4710939648e73368c5030fe309cb9d",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第21章魏玛德国/683f1fc52551dc813848b553fef3bd70b6d704576fd83bfe967d8e522086d781.jpg",
+      "sha256": "sha256:97c23b3454246a037af26079107207b2a3c8e7edf513b014404310ebfd963291",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第21章魏玛德国/6c7e7a16fbc2f141a3ed60572cc5d92ec7d914e60a8e44a11b09abc6bb1f8037.jpg",
+      "sha256": "sha256:98f110233ba14a5c143411a7f057bc667e98fb90f5fb63754b90b87f5eb19896",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第21章魏玛德国/7f590bd2b05fe039dedcb63af2338121394a9b42b2d846c2a33359740e9ad9f4.jpg",
+      "sha256": "sha256:079652fb1370856e3da746293bf6167494658f5ab613f498e218cb282656dc3f",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第21章魏玛德国/83bf81f1a974c4a61e01fc3e79d1fcde4bb381103bb6e428cde97c7c052f44dc.jpg",
+      "sha256": "sha256:c1added0cb3bc304a2e0a6abf8a23ee8b158bacbc19c4e06abf3051bbd0f98f1",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第21章魏玛德国/8cd2ba14b6720a0bf64ef2c5a1db9e25e8fb1fecea14bc118b8f9d564737b88c.jpg",
+      "sha256": "sha256:ed2b4c01ff8b618bd81391a3492a4ffd6f8c0b8e1209bed62907ae3df931c7a6",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第21章魏玛德国/8daa6593a21cdb45455a7b26b95ed3a03d0a2fcf40652721537e9eb33a5cc7c2.jpg",
+      "sha256": "sha256:f21802eb86f8d6418567d999ce485b42553572169f7ff0b4328f0cbdad8a4e13",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第21章魏玛德国/917081e2271ac43a0fec5518689ec70f230c16121a65af20e4562dcc11f431b5.jpg",
+      "sha256": "sha256:417a3af2684bc48701087c9737929f7ecf17ddd84277b20985fc4f0e84995b01",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第21章魏玛德国/a727d62a12a2344fcbd9627508d155e93d7dd0ad9f44fe5cb1d9ea14cf7f0aee.jpg",
+      "sha256": "sha256:c258491148212908b1efd852bff91151eced46432cf94f409a0cd48bbd775b7a",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第21章魏玛德国/ab2d8bee9a8345911e7ae1fb71c8f22704cedf64eb3492de9e5db106f005db1f.jpg",
+      "sha256": "sha256:09248e6bf03787f76ea54a211bb952b142bd5ffe2c8e489c1d40bf69cb530222",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第21章魏玛德国/b4359ce0d0e036e2a8ed8f7c7b19110df024353ca4ef7b993c34c1e889f4db43.jpg",
+      "sha256": "sha256:319387af827728f11dd22e95ca46a56a227986da2a2dc423b8d98f7b52184b35",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第21章魏玛德国/d5ed071c1e7814c583c20baaf1fb95c7df8d34721865e611fbff354c68ee36ac.jpg",
+      "sha256": "sha256:b57357ebc2588aa8cf4d2c04765e758f39b7d0e19ff16d9fe55892ce5fdfc1e8",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第21章魏玛德国/f06219367ed5ae7e965b71f67a0c0c73e08c95c8b188e8bd9bf937b8cee841d6.jpg",
+      "sha256": "sha256:9ca9ed7653be514d6b4ca60d868085237cdd10b59272553307dc1140573460ee",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第21章魏玛德国/f2fed7bd519d5330d84d23823114719c9be73d4125f2383a96f63f346dd55990.jpg",
+      "sha256": "sha256:24ede346bbcf52bed88a484e6a2997c6e3514c2845c1d9c685dce7986ef9d29d",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第21章魏玛德国/f3a19a4e7c4e83fc00b9fdc17ffecedfe9f06112c7cd887ee9f4bd222b9a8484.jpg",
+      "sha256": "sha256:d021a9a2ba09a22dd1f078813e5b5cfa7c60ce763de28c11af8be747e7e09ded",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第21章魏玛德国/f462b0abf28b0e4b6fce8a8cea9b6e80a87e9721df8a470c53b02604e1ed4e40.jpg",
+      "sha256": "sha256:be01f47b30a9dcb2e7740d30f3b53a67a9e39c4fc78fb77b998ad914178cc4cf",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第21章魏玛德国/f653c59ba79e73a6f2c0c52d412e959993271b163737dc4a95afa0152ad8b70f.jpg",
+      "sha256": "sha256:779130bdea7e59e6ea5dba1d9546fdfd527332ec83ca62a109ceebe14b8cd4a8",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第21章魏玛德国/fd9ab17f65f24baededa28e500b1e1fdb71e9bf2426b94761a5adc398b98e364.jpg",
+      "sha256": "sha256:8636209b28ccd68970b8dd95dee3e8390246e359dd58ffa886042b33de85122e",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第21章魏玛德国/ff03a14e109c329a02ed7143e8fa14f4c2d8e4fc0b62ef771faff8c64e9514dc.jpg",
+      "sha256": "sha256:77b12abd11f0a69096131620a39102d4907eb54dad7f6131ac3aa55e0b78e048",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第22章法国/0d3f9fdffd3ed9843e9a115de33f6f037067168333424b4915fd0d8c3ea75b2b.jpg",
+      "sha256": "sha256:e8364334962af0e8758d93f15c74b136072ba1b6996f506d4b520a529ffedc2b",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第22章法国/238b28a5223e86c09979ea1b093e3c7a214dc260a4e9e97c973106393e4a281a.jpg",
+      "sha256": "sha256:203ca5594ecc5cc15371903a9b9d1e516e830c3d298aad9833d58e01b1c1d2fe",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第22章法国/342dda019c1920ea4a84d279045133ada861cd20571972d4f89335ef999cfae8.jpg",
+      "sha256": "sha256:2e74d5130ab946a611d0fab26250d881d885ce398cb80c2ab9edfb06842baec1",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第22章法国/4b2b7eb321ecc7f0bb5529bd32a644721d108c78b0758f500847f42cc8c37217.jpg",
+      "sha256": "sha256:70014036a0bb8ab0815f4a5d71671fa35138f660f785e14345532c3de6a7df8a",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第22章法国/544b3867559f85a5e9516801bc3098221164f3e359f152f704ee3b5d88239ed9.jpg",
+      "sha256": "sha256:108ca434aa82d6cc4f06539b84a796e0d89d6d547766bb3c6dac490f55afac04",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第22章法国/74495b32f8127456d2f108512dfb8e926ffcc54c22db8bee03963ea1ab52f2b2.jpg",
+      "sha256": "sha256:31aec08b785d89a6caa98a6903cbee819e38790a33b7cf4f1b0f999a40490e57",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第22章法国/771df5bbbcfb1752c21dbae0f3cb0c929dc800588eaa77841581a25a61fb435d.jpg",
+      "sha256": "sha256:cdb9dd10d516b0b6daeda24e18b46c5ebb3466506b5de338dd9a6df168e6bf99",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第22章法国/79e2b42bbae065c0f61a527c0829abdcc23d16c9be88193222571ab99624610d.jpg",
+      "sha256": "sha256:6b44356c62eab55ef458da51106f7a4884ed85366df7596d7fe9305286aa49f0",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第22章法国/997e89e30ed397953eea3620a358a639065cfeda84f23b89c58383c06da0b037.jpg",
+      "sha256": "sha256:e3948b1a965e646d4eba0c607f169e655e4b78efa2af495c3598ea37bee9411f",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第22章法国/a96dc157462f2701a587b51b9680afa42892ca1ece8883e1617cde2917789aa4.jpg",
+      "sha256": "sha256:0af21b810803832b7eae76aef226999c2387c7cb7775cb9878ed04c33f667cbe",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第22章法国/b5bbaa60cda5f4f1885d30ca5c22757ad5f6650f583d2d94f3b4b39a0bcb82fd.jpg",
+      "sha256": "sha256:43fdc7218c7b5da6de7a9c86c930783db0fba69e798df835cb80825564902575",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第22章法国/b6a1a3903ab1a07c2c0a573e84f66c024e2aa9466d0383735e358847a0e17b5b.jpg",
+      "sha256": "sha256:f4f544f15e87614d1a2a9d0d824fc268524028d9e5af9d01c3bbe3a43bd97201",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第22章法国/b8a137eb7a8637179559ad1cd9e6082568066368daae8642c925448744a494fe.jpg",
+      "sha256": "sha256:78b420739968b6e1cb925268bb86b12e605e2e6f9b32fa56a403021f8b049e3c",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第22章法国/c3527d2c363e5e7df9fa283c7296e54d684e4db2bea97becfa0c7fbb981d4572.jpg",
+      "sha256": "sha256:4bef3d3ef006cb36769d44bf2d29b2a20d499918b433b51011eb4ecfbc3ec0da",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第22章法国/c62df0e9d6b6cd861f2c6c82a70a807e89422016954a398a1bd15381a2a90da9.jpg",
+      "sha256": "sha256:f36785574332383cd5b2076f5f02409312615f0ed3e592f8ad5743dc934e62eb",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第22章法国/cfd92827858358c2bcdf319ce8167196c37ce37d40ec27e601ec421e21d8f3c5.jpg",
+      "sha256": "sha256:64d90b1aa5c24a4b1839681dc03d509308aa6e90459269635fe959fbdccdded7",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第22章法国/d20011c6f3edc78ceb87173509b2057cb48991da14283e5c428c6819b85267f1.jpg",
+      "sha256": "sha256:a11abf4a564806cdab3331eaf920f3edf8d0f11e797e402cb01a7b09e718ab5a",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第22章法国/ded607d9b246de9c95c3219cb8b8de1959237433e78ce894dfaa5a818a02a80b.jpg",
+      "sha256": "sha256:979beca1e430a0bb3c8a50876f7649be08d243f9611ca7a3abd98592b1d1750a",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第22章法国/df0f659fccc72f4b96db7ae560d3371c8f6304aa85b3e1239eb7ef7bbc124bb6.jpg",
+      "sha256": "sha256:df86cdeb7579e28915c51bfdce957ecd7c9393c2cbf100b59a116875cd0aacd2",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第22章法国/fc86ea1714bdfd34dc16a69a532e3ce7d621951944b48b64f84d82766b49c1a8.jpg",
+      "sha256": "sha256:38b3420659860f9e5f7c29d961d480d37c0d7f6345c1c6cb8700344e9ab40d3d",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第23章英国/03e43235a3127f63d52dcb11bb9e8d92fad0137ea3510ae05cce7808e9727df0.jpg",
+      "sha256": "sha256:048cc86240b0ae745e008116e909212288b10a7cd90cc28a931a2047759f720f",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第23章英国/0eadee5cede6d8e66ad6f25534c2e501596c3c90feba9a68baac839dcd0eb3f7.jpg",
+      "sha256": "sha256:6f5ce46f017ae0f75e1ea8993fdc7a6339d85e3dc2227c09b835c347f95c1f11",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第23章英国/13dccf97e4f89ee455dd263756b8a0e7e9b4d756ee0279b43c0fbcf7c77d4cde.jpg",
+      "sha256": "sha256:20b913a5499b77ce1b22f3398444e258e8afd6d39f23cc211b55fb0e0cd6943f",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第23章英国/2ea05046241eb729c2e89d6b0bc457acdcc0c8e7c8141afcd68e8af7248f7892.jpg",
+      "sha256": "sha256:ebbeae62a7e2af6534fc77601468e07d31e81c76f551d66e941828c8c0ba3552",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第23章英国/3bf12d66ad668c582d34d7a0f6dbc90491c8d3be1df0afccb813f8e6551e183e.jpg",
+      "sha256": "sha256:8097fd35bb7594e216b7730bd928a29ce40b2e8d09d3b8cba786e174bda201d5",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第23章英国/3cc6b8df3918752c661399d45b93a2d41f79be36d86d5e37b22293e9849dc355.jpg",
+      "sha256": "sha256:d15b3052b01556b043c6f4aea72b281b985ef69ddfbe33567659eed996e80cd9",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第23章英国/418e6abed09b362e14f8a4bc6150c72ae0e4874ea8b50bb7ed65f3876cde2d54.jpg",
+      "sha256": "sha256:96916a5e2209bbfdd501864e135499b9d54030000edf6c619b82b5c7ec4938fc",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第23章英国/4272928e809e22c40f5d77a41dd5b2ca4ad17cf4f5e9a3915bce3a90051c302c.jpg",
+      "sha256": "sha256:867483d00fb5716a2a0ab31a3ad5cea42876643e9152f25efabf52e644f228bf",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第23章英国/4cc257d23001930391594cf4cd088b26be6603402d0bd4ce4e04c1a8268cdb5c.jpg",
+      "sha256": "sha256:d98dc77cf797a2d38bbed20c8fab74c02078bb7874ab7ee1d89a6ca44c21e77a",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第23章英国/4eee0c20f6899952927d9fe3b164057f3784565ed63aab328fe072920bc9cc03.jpg",
+      "sha256": "sha256:e38b434727274fa169f00661f8d460bbdd81626c773a3176a10a4167bebd158b",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第23章英国/5827b3c2ae0b4fa4d69bd77f00f155ce869261c281a0986721db89176861ddfd.jpg",
+      "sha256": "sha256:1d3fbe6e1de50b2683907ce63313168b210674c2b372f5da5644c5ff01ac8469",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第23章英国/671689bed4dd26157a5382ad03f07cb8c73a7b3ed64616d6f1d087fdad11e406.jpg",
+      "sha256": "sha256:4ac3d0d6ad6eac0fa99eec11f6ec47e17a048c965f4ca72d913a015cbc4eba55",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第23章英国/77bd2903b757fb22387936576026830779d2948128e37e78e1b5d29eaa0d7620.jpg",
+      "sha256": "sha256:529d009c90cd6671b0ac0b902b847802cf759f19ad5872e243c7cda1edc3cb6a",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第23章英国/865e21458873abeceeb342f8a59279960af70e53ac320da27a98a431160d0c4d.jpg",
+      "sha256": "sha256:b1efe160774efab1cd7734ae08929cb20ee40c5cea37c9d60d7264c76e09c4d5",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第23章英国/b0c7233713c2d5a78e2e281021d2c1192516bb4474ccc01695ebfdb351a9bdb1.jpg",
+      "sha256": "sha256:e4cb04cc61f5dbdc041b9a140f343019554a6b70f0fa563bde74c930a4dd11d6",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第23章英国/c8807073a68c8a6966db68c26f5e9610e1ade4c9642e344050b9427653c1ec0a.jpg",
+      "sha256": "sha256:44219f962b69b4b5bbe3dc7f32fd0314fd38a17ff11362da369a66fbca0a35f5",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第23章英国/d267c0feec1c8bd728001e55bfdea53d53a6a5719cc478e1a25090dfd976d903.jpg",
+      "sha256": "sha256:da294c5633e5f4f12b6618f4d8041453a8dc2f1e1f85bf60e30f6c89c4849d50",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第23章英国/dc44542b096c73be5415e08de01aa566f02fdf96b29fae896a9083ef717cf3d8.jpg",
+      "sha256": "sha256:d54a6ac6fa7859c8670359939e45f33d4c41a44697eaed25cb77235df3590fa4",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第23章英国/ed22d8697d7cd76f2606a7c3c1c1c793dc2f86af168f621490f0a03dae290507.jpg",
+      "sha256": "sha256:6fc0e4c1f938f4bac6d52c7ab825529aafeb5f72e5d128ee03e9c902585adfbe",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第23章英国/f4fa310787c44d5dedb0472ca36f6497f826296860591a7b021d0dc342e5260c.jpg",
+      "sha256": "sha256:950a65bbad24d4a7122722fb3dea0517238396028a35944ca188a02729bd914f",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第24章西欧与南欧/00ddbfef5cfc137b4f2f91620d686db125423dd15ebaea337a3003bc51e75c9a.jpg",
+      "sha256": "sha256:0d84f39c35001268121c378013c8a260c24bf35e7ab90c1d2675fb9f6a4d97bb",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第24章西欧与南欧/0269fa1cdc0020eb70be2216275573a49d484881ca1fc6486327c49364d08383.jpg",
+      "sha256": "sha256:99832d008ee0fe398d25b87d7780fbb387d43900dc8725d0b0f824b58913d756",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第24章西欧与南欧/1b0c8351810222f9a7c59ec51a65c04544750db542aab2bfe071db2374e52068.jpg",
+      "sha256": "sha256:e7812673f13ce1f81a4010f47c784908a5a92cdf175235a283e01b1ff535f6c6",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第24章西欧与南欧/282db9fdb5d59d988dafa10856ffd5850f511587c4cbba7a209bf6243703661e.jpg",
+      "sha256": "sha256:76c4fb87723505e3757977ae8e23cfbbb6101de6a316f46c539229d1fbad596d",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第24章西欧与南欧/2ab0421f421eaa03fc23cf98c19c960da00d09c9505ea8f419097a687abf8d53.jpg",
+      "sha256": "sha256:73af4b5b25f6adaf5dc6d0fb16d0065ec510d6b9d0249f7a69a2191a516a1f6f",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第24章西欧与南欧/340f0852a72ca6a5c64da4e3c13e5832dfb7726c4158f14f28246dc6c3ca3e86.jpg",
+      "sha256": "sha256:21d04afb56389a6fee686fb0ae6b4ca141d9e44314f022af7c9fce9cc365fd22",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第24章西欧与南欧/398e079066e753bee7efea57fe269c0026d510d465a75c244d56c3944ba91038.jpg",
+      "sha256": "sha256:7d8e14e1dcea4b6d5eea50d062c34325db46485ffe8f37bc7ca3c4b158968a92",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第24章西欧与南欧/41b7f66cee6e26aad5d4d89b93f046c20c3b04a322efc709328cdd66e033a320.jpg",
+      "sha256": "sha256:e7f48946c44a389bd473b4457f947509bbdf88e1fd0670c1a1ad772ef4744f4b",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第24章西欧与南欧/540c8b5dc5f7c09ec5173df50741bc2b3e4f822f0c2493d9be05630b550fc6a1.jpg",
+      "sha256": "sha256:fc9d08e8acda7eea841c4f76e1f4aab215306952048cd11409043c8caabc9e8d",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第24章西欧与南欧/56beef2a12c98afa2bafcd1d3b5f6f94845c7a9c228c22ed8e06fba67f33266f.jpg",
+      "sha256": "sha256:8ff6b3b87771661b9165c7216fb674e031fc30e6a5016b1d725e1e426e60952e",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第24章西欧与南欧/5fbde1fe0f8f63fb530b1d6539c0ad49c6e4711715abf3cc2becbaee8af392d3.jpg",
+      "sha256": "sha256:5de9e0d90c90eddd700c227a6ed4b3c12ba6ffcfd18146828a5c379029d14694",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第24章西欧与南欧/64a14b4b985c571f00b0898d38aa533c955e289c88c52b2391a4c35fe2ee8f10.jpg",
+      "sha256": "sha256:7ba13b30f4ec344c4be00f0fb13cdd9962a9107605dd73f3fe59a830e5ccc426",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第24章西欧与南欧/700b570e9ae71501871aa8b8cb5f1ef641952e3cb43acd89ff3eb2bcaee8808a.jpg",
+      "sha256": "sha256:a6cdb180181ed16317dde382be268173c412ea6bd7aaa668a1f6913e7e91e32a",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第24章西欧与南欧/89c19dd54159dada84661c89c87ab0cb73d16315ed236baf4b7b5703448ffab4.jpg",
+      "sha256": "sha256:7d30202d0540c33501ef174151ca3feac6c83d2d056b135e599de2bea9bfc5f4",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第24章西欧与南欧/8a3a6ea34349e7afd0ef54407e2025b1bc8d5b26ce86206c71a30b44e944df4d.jpg",
+      "sha256": "sha256:d81502e151c582048cd0479a5140802393aa17157761362ce47c014bcf84c236",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第24章西欧与南欧/8b78a915ca922f9d6241b1dcfcded19565789ac984b8079e1ac1795e26cfe8fa.jpg",
+      "sha256": "sha256:a58e53d6008438f39166ad5db550578e28a8866050e9c6d470f480a1db8ac0d5",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第24章西欧与南欧/8c7e8d2f8623de74dbf8e730aafc0452556c1ee8090c20d03caa4b5ac6081754.jpg",
+      "sha256": "sha256:0c92e73088321890ccd6919c582d8e1eed081eb4d69a9884f00a5a108d0b5211",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第24章西欧与南欧/92a34a859f4df78333137818485c1f11b507d2fd394f707123839bf0d18070c7.jpg",
+      "sha256": "sha256:3e5a8563d8fef1c4cfa0ffdb61696135abd2cf3a17f737b5c090744cc6c0b728",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第24章西欧与南欧/93c8d485fcbdde04b7b1ad5fe881a8e573fb2a256c2644df8e7ec2357ef88ab4.jpg",
+      "sha256": "sha256:4892ae2d2d4d61aec1f446c108254e371a8b6c2bd60c42c261253c7de520e9a2",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第24章西欧与南欧/97efc3436c502636cfe08ed353555a8177549be9d9ff449ae62b25bccb364a67.jpg",
+      "sha256": "sha256:c32bb57b6d7c82641a0f5036a8a4df5013a6d625e207d1c9d6f969f1e12e5b38",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第24章西欧与南欧/9dc901fccfb618b34e0519e0c0cfda46fe44c08523af2878adf8f09a96747a84.jpg",
+      "sha256": "sha256:8a7743f88d381aa9ed48555680d1f2a77375bf4591ddcb95b8d37bbdc75ebce7",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第24章西欧与南欧/a47efb27938c6297b99b3dbebf79e552bbf0c79a1f6bd21b9e4f6c89caffacb2.jpg",
+      "sha256": "sha256:d1eae2c76f4642ddeec95c050a4dbb2153783e82b34f40ba6af0bc43b1e5404b",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第24章西欧与南欧/c2c9fece89f143f23ae0ad0525716ffbee83db27ffc087ad82dce766275314d7.jpg",
+      "sha256": "sha256:204f87477aada21e21090c9f3388e52d5f31403f11dfbb56231fd7b1b5ebfcac",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第24章西欧与南欧/c51bbd20acdb408269285f92cc71e0511df5f1436ad19d7ea313375522e838e7.jpg",
+      "sha256": "sha256:692260d08dc7722ae9e30faf1ed74967ce0d470bfacdb0908aa0dc7238120d4e",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第24章西欧与南欧/cb1d089f4b7f82c0de14aff7ad0b78df47e3e8070a9b1b07ca55cb22b0b2ff0f.jpg",
+      "sha256": "sha256:50d9a104c4a2b63e9f9438eb51940d14ec5f0f7fe89a7224c1f03dfcc067042f",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第24章西欧与南欧/d29cbd985a641bcf651f25911adbc839eb3747327a62b8c528e5fdb53b341ab9.jpg",
+      "sha256": "sha256:2e44a13f4731f07e77039239232bccdcaefd491c712979092fc12dff38e48e27",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第24章西欧与南欧/d57c7e0cb446d8dbe9d495ea3201ab83dee399cec87cd48429a93076fcb303bd.jpg",
+      "sha256": "sha256:cd5523bc1a050304e436c000e0c11861d335f6cb9404c2bb2919184bfd2e9d2c",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第24章西欧与南欧/da56f667908baa7b9e8c7cabc68ec56ea0cefae19cff3e4752638426fd92d8b7.jpg",
+      "sha256": "sha256:15a61793e556efac74768293c6d8bfef5a8424f6df6df4016d3149e0979b1ec2",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第24章西欧与南欧/e1fa40e95a5135644a5cd3d3c5dcc90b8afc873ef4ca35f8b983dcddbe1cb888.jpg",
+      "sha256": "sha256:01971e588f58f4bdbe1eb71b04bee2aec4460dfd0890110267937469acd388ec",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第24章西欧与南欧/e2f47cbb52d307a25a225367e2fd388f13a05d2d0d321a3ad6a8b8e600b2a65b.jpg",
+      "sha256": "sha256:247048e756ae8a7f6440e548faa3c1017a005e8bffec3c00a125404acdd7d904",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第24章西欧与南欧/f7e1475709c2672763a41ffbe1686d07d53fc3bec2c51c7cb8a0c7259bdec368.jpg",
+      "sha256": "sha256:482135ef05eb586902a87ae15a2b52f9a3a9139a029dca91739f5682200d4dcd",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第24章西欧与南欧/f7eeceda3a707d1891306a890687b638b6f47ff732ce87e2f38bc5e4e69286a8.jpg",
+      "sha256": "sha256:554957874328688c5ebc5a688b8f8d771e8d9c381213edbd29143af2c956d14b",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第24章西欧与南欧/f7f77385660d5f08aaa17ba8b73fe3532922987f7489b7e164c5891b6448f734.jpg",
+      "sha256": "sha256:0d6559940ed09ff5f4df89be4c153f4809f55bab95d70e8e31b277f414822748",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第25章中欧和东欧/00c47405d35d1290d331f30be9be1db18ffb6884a8495bd4cf8abb764afe47c2.jpg",
+      "sha256": "sha256:dcf0e5bf4cc1a7f3228a97efb7e82129103583d81ac131281d4c475811ea8eac",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第25章中欧和东欧/0253619fd3911d124dabd39207b4bed8925256229e066a21132bbed0e2fecfbd.jpg",
+      "sha256": "sha256:19ad0cfe447301454a4e0c31d3bcd7b12cf0da9fd38332356481067b37a0ff52",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第25章中欧和东欧/038c5459404a81f74fbd31d8bd80c5a625c16792d25b8153483407020125c7fc.jpg",
+      "sha256": "sha256:c18154965b22a029ef37809496eb407fc071a24c33767e7ae564ba4c51b36bb5",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第25章中欧和东欧/03e25fcadcdd22a79f5be599c750738a2a36cb3eb137c78a07bb6065d72037c6.jpg",
+      "sha256": "sha256:b578a7508c81bd7c3803b5d5433aefc006e73a444c983ef6bc895a626461b891",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第25章中欧和东欧/06976008817d245ad16e484c7aed4d276ab842feca1735f9cc9f99304313d6bf.jpg",
+      "sha256": "sha256:65e7e55ea7864c0b0d51b975254f113bf2363b878fdc54e49c051f08b93083a3",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第25章中欧和东欧/0baed17b32be95ebb7248579f0335600daca1db28ae888e97b8892439e76cdde.jpg",
+      "sha256": "sha256:acef69410f242b6292fc3f06e4fb184eb12ccf1d26a0665831a37c4a8416a407",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第25章中欧和东欧/0db5355326449fb1d5a679a2143be95240e454af642a01262cfad31550536f0c.jpg",
+      "sha256": "sha256:487bbe143f55c5348db06ff91b92fa65317d35de3713b5b83572d6b20bbf7271",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第25章中欧和东欧/15046f48650c9397befe0ee88855286885ff29e7eab2fc82f824c47d32639df7.jpg",
+      "sha256": "sha256:1e0c35b65f448c99858f6297c822dd246c9f842f2f292cc6a7524986e2fa05b6",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第25章中欧和东欧/18f5b089783c2e9f233284d47ad81db687ceea487033f94c4eda022e97357e7f.jpg",
+      "sha256": "sha256:fef3ef96a528b4d3a3a354d2f881dc6ce096b7f40b3d51a0d2bfe7b5bb8af870",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第25章中欧和东欧/207354be5399d328678b91aacf6c3ee62830620a51cb0afcc7be7125ad9f5eb8.jpg",
+      "sha256": "sha256:5b575169e4a798ba7cd55bb84c2a6097d2b09614ad1539dae157d8376ce93530",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第25章中欧和东欧/3a5ce0fc00cf12061a7cc42816352cb5dc7bb955fd8344bfd4e2409420105146.jpg",
+      "sha256": "sha256:aacee00300a3703433405c34e6eadabd172cc05c9fc2465cbec4949e3e80b1c9",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第25章中欧和东欧/41eaa6a847c2bf3c9f5778391caf1a762fbc052dc0d557e12b8a2e5095040397.jpg",
+      "sha256": "sha256:58180d7034a58da02c16416a2a2b59a1ea16d13090516830da15137fa19feab4",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第25章中欧和东欧/4a0182c5fd92e3890674bafc396ddfbb9831f036054fc20996a725b2bfe60573.jpg",
+      "sha256": "sha256:d28df71a017ae073eb158ec6c795b3b84bd52bb7f2551e35fdbfb10116850075",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第25章中欧和东欧/4aaed6e223b063d9cba37625381f66b83ec84d972917990486680afb478934ee.jpg",
+      "sha256": "sha256:cd65f56d852adce043cbe9e5358ecd2147c9b36dff48ce0676b14b0c252abaa2",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第25章中欧和东欧/7482a3b9d397a40a2934674894e681ab65c1f04be7eee273dbe442c976d43612.jpg",
+      "sha256": "sha256:a4acf69e5537ed39d6c0ee3e494cb79a68136817a859f15683d0636d972f2ccb",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第25章中欧和东欧/8bc2077d23bb0a67148086c4dc2d7099f564999dccb1632c657d5163abc16650.jpg",
+      "sha256": "sha256:d38b4bf77c7795533563380c3156460e9dfe23691b6dcea229adbfbe5fd0a863",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第25章中欧和东欧/9998f3c4fdaed08e01f978b2fd64bca5b3b8e4645a9dc1f9e4a3b3b17bf6bbdd.jpg",
+      "sha256": "sha256:f53faa459ac9ec1a3f73090c4a0a78261f75ed5ead1750421bae63554ef79533",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第25章中欧和东欧/9c1df977f3d0100999ab6a218b4da315dcc9c75f07e478f86bb0754216462688.jpg",
+      "sha256": "sha256:c05d4778d1d5c4b15e2931f797a217632d146794d5d100de942b977b24116a98",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第25章中欧和东欧/9cb8d60ded0f88186371a2198d6da2446876587154705c4b2cf783b4f9dc8eb8.jpg",
+      "sha256": "sha256:e2290d28f072540dd8326419510ca67867bb2623ee84c146a10af3cbff5476ac",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第25章中欧和东欧/9dbda2c51b677ce46e5c705a80d66e5b401ff6f61d97f3510f1469ab387dca23.jpg",
+      "sha256": "sha256:71ffc2590208c45a2d116f318eff6a069144c404d2d66171ffd9d0b8782de844",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第25章中欧和东欧/a11fc3154df3cb2edb05290491a226c6728d6ecac646ccf8e06bf177acab6b1a.jpg",
+      "sha256": "sha256:7b3193c16e34b78d70d2f477f8134592fc2bc5a190ca691260c319feaa042f67",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第25章中欧和东欧/c3458ec63a66c25ecc8296af01b1d1c2c6ffffc4c7d6f19109bd86089516996f.jpg",
+      "sha256": "sha256:83683c79d176fa3aadd88f375e580716f47227c69bed59aa3fc72c370741dabb",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第25章中欧和东欧/e11c8f531539322146912c102fed3fadade0e5257aeec9b505f48a86d2227098.jpg",
+      "sha256": "sha256:287a29761c361ef0eab704d81d4e16aa8bfbf2f62a9c1864c260ad068b41ef4f",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第25章中欧和东欧/e337e7c956b682153afa6ac550c49d551f5051d59c113e9914efdafd1708efaa.jpg",
+      "sha256": "sha256:963a702d3f017761b6f1a8966295f8afb379d0d721991116f9823c251d6c8063",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第25章中欧和东欧/f38e5eeccc54c1193be4de884f812e8b53f4f836e43043f2cbbd35a32e5f146f.jpg",
+      "sha256": "sha256:97538199155d02e9eeb6cc34f76850a6371bdd49f5a0703e1499c4244f30429d",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第25章中欧和东欧/fa204c7d284ef1735b7df1e7d2d18a89dbb877b22235ac0a6b2e1891536ed67a.jpg",
+      "sha256": "sha256:c4fa27f64e998278ca4b78dc454b477459b5c98f5ec4db15a54ce649c6900186",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第25章中欧和东欧/fcfd91666b171540fd5e8bfc55f889577fe617424f9a76030cb230d8f1603603.jpg",
+      "sha256": "sha256:269396953a6a8c9045ca39c2190188d09dd469714aea350043c8cfb4a4afbc93",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第26章 斯堪的纳维亚/0aec0943e242b9a3842bd94438542da54934052d1285af1230f453709f08200f.jpg",
+      "sha256": "sha256:918814140d545abb0cce4125e760d36c92520c15b5b347a14581c3dcd02975b6",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第26章 斯堪的纳维亚/19c2395e2077f92c2266ce4a67351c54aba2af7ee6504b2d00ca1b1c3bd38a77.jpg",
+      "sha256": "sha256:eb43218cfc06355080c96cf6a5c0fd6e484953b0e08c54fe9fc66de2ecf122f0",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第26章 斯堪的纳维亚/29257c8fe60c29ec6d932a061e0fd4aec80e83f161927e4a777cee4095ed92d0.jpg",
+      "sha256": "sha256:305584def275a92005e88674c962f1ae0929d3476b66a3a839152d60e5cadcf8",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第26章 斯堪的纳维亚/29384a80b0ddd6c8c1085855894022ea918661993be4eac34d6687f743048039.jpg",
+      "sha256": "sha256:6304b1d02c4afbae1208e12282eb9c8732d31dc8062920ebe2c8edb627d9d94f",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第26章 斯堪的纳维亚/2a17ed6a1586fe75e17f4d294dafd2a08122531fbd19128e906f334a499f28de.jpg",
+      "sha256": "sha256:b8c36c0dcadcef564d5e4f8b1d48a2190e462f08841070248e9deffe12d4c759",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第26章 斯堪的纳维亚/3ad576ff7a5c2e4d4e0da267ff5c6c83d7c202f569082e1ed4bd3f77ff0d6f2d.jpg",
+      "sha256": "sha256:29792ccf776b9adf527e63315735b53595d175589e4c69e77a9bd045373f0f06",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第26章 斯堪的纳维亚/3f2255e6177068118536606c3813a1604643a486c441d660198aba7d3bce1ecf.jpg",
+      "sha256": "sha256:097bea968c5197f1de5c681da420bcac582486b8e99389b729f5796d52448bce",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第26章 斯堪的纳维亚/48788670ec2acebb7c202b8bfe28c2f2306ec0308eff2b4305b545a45b161a99.jpg",
+      "sha256": "sha256:25442017c7d31b64e031e74a1f29e90207000c926c9ecb57850b8293dfbb5a07",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第26章 斯堪的纳维亚/6bf2f1bdcbd064436d0e28b946e025b185499b81f154df1916ead24e39b41ba4.jpg",
+      "sha256": "sha256:174316cfc48bccf5c7384beffc5af1bafe6b7cca66c4573d70fa873f91447b1d",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第26章 斯堪的纳维亚/72f3939fffa4bf9806e233543bd4f84153a388e2d9ab492f2dc37901fd619404.jpg",
+      "sha256": "sha256:bd979ffbec4c7cf9882b4ebcc72400d0a9a7b34d05f70e33d4819fdf23ccac02",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第26章 斯堪的纳维亚/734c958d41307acba8976b9ce5a61f3682c2ecb94015ad5cb5b9f43fd80d40e4.jpg",
+      "sha256": "sha256:ef3c9efd50e0bf2b21d39c373ba42cc25f1d7916186db15bde2635ee77554665",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第26章 斯堪的纳维亚/7f418681c351f79a3c9e6aa585355dc5b7be677a2de155202f3f55efa2e9ca99.jpg",
+      "sha256": "sha256:bed022c52ad11128cecaa514ad566c7ee4283b1476081330a6736cd1eb975921",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第26章 斯堪的纳维亚/8d3954eec6a16b60dc6028e07c4c945924675060d698eb0ec078a06bf5a9fbc7.jpg",
+      "sha256": "sha256:64049ca14f2a9f54f188df37c34511fcd2d3907564412258ca1726de5bda4a6a",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第26章 斯堪的纳维亚/b1b49334e019bfdd919fb7fde1117b9951458531d70715724c3d5fdf3a3c87e1.jpg",
+      "sha256": "sha256:1d2acc5c97a70259a3937e5a20105e691f735efb42a04b5d58cd266d8ec12cd2",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第26章 斯堪的纳维亚/c234094df1847085bb041e35b9883af65b271a33da97b22860b40fe66ba00d0c.jpg",
+      "sha256": "sha256:0548be6941105c52eaeb74a7ff733bf1c79c7627553739bab2726f63952e1903",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第26章 斯堪的纳维亚/d6d85ca9eaa4c9ce30f5e61c2a582ae658600a2384a544a5f42579935c67ace9.jpg",
+      "sha256": "sha256:10f984283bff83bf61c53344073072502aa97ece58c593728d98db6adf971444",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第26章 斯堪的纳维亚/e669941e037134226caf8f000422b92834a802453e1b59861dbc4bc6ec2a2974.jpg",
+      "sha256": "sha256:e424dc473367b2b449fe8f697c7e843d817bb7e1828a94bf02137d1358207876",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第26章 斯堪的纳维亚/e9874738af110d13c71ac13670e44a3bc4c60ef647e42b14ae2beb3a10b3d0c0.jpg",
+      "sha256": "sha256:9b27316f96fca7f7540ec0a47a48b8bbe3c93db46d47a1a915fa457f55a81bd1",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第26章 斯堪的纳维亚/ebadc89db42291f7b915fbcc0adb69f52ce902dc8d5a31803d4db8b3df4e64e3.jpg",
+      "sha256": "sha256:ae18c1da5a5a69a6fd7df6593b751fd2e51b9d34d4c4b47e1ecc3dc7af033dfb",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第26章 斯堪的纳维亚/f004a0b5d526d29ccf8e96035c70a967489e4a652182cfd26dfaf021cb9f528a.jpg",
+      "sha256": "sha256:3a62b4399fd494cb5a48cf09b5fcf624641cd5ce51b07b937467969634950228",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第27章意大利、德国、苏联和葡萄牙/0d18f49ec10486be592c9807deb4986aec9815210890fa0a1646e1cdf20c24ea.jpg",
+      "sha256": "sha256:eb3ab9d143be26fd9cb1b03d1e9098680beba95c883f80705bcc3bf79e0a06f0",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第27章意大利、德国、苏联和葡萄牙/0ef86fb4eb71a0140476a1960b7c3e2c40a1905390572246529ebad12bac45f9.jpg",
+      "sha256": "sha256:396f6f864b7122ea2816ea2fd54587f8145321ca47c1b1cc21f529325ff236bf",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第27章意大利、德国、苏联和葡萄牙/0fde1843a125183b8cfc5a818b225fab953872ea98d4fed7d8a3a3aa46c2ac92.jpg",
+      "sha256": "sha256:c13298e7aa3332a5ed3c496e605757b3367f468523ffac3f9c78d906e46251e6",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第27章意大利、德国、苏联和葡萄牙/15b8df07db25db2b018e8057ccf50b4d6b5f472b78a1c89d41bdfd7df940f7ac.jpg",
+      "sha256": "sha256:c3583ad466bf7a5fe4bc46f08e52db97c100a8c5f15dba0e81951e6e53a81191",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第27章意大利、德国、苏联和葡萄牙/176f54419f2c932335257900efe36062e86c1b77e8673cb38879c70238848e53.jpg",
+      "sha256": "sha256:859d7e6654febc47a40807a693a912b9c8c358c0d0be2aea27070bf77bae0bbd",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第27章意大利、德国、苏联和葡萄牙/177472d45168ee3ec7d894419f8640f0739f4c778579a06182fff5039c5f3a80.jpg",
+      "sha256": "sha256:e5c8bfa87703d9b9c5b616f55344fe5eabf4712bea5dbb2f5d4ad34a4949ad7c",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第27章意大利、德国、苏联和葡萄牙/22c13bfdf15d2d635e279d371b4adf66540398309bdb4fb3c0f41c310b994ee7.jpg",
+      "sha256": "sha256:24f62fb1657a9cc4be3ab692aa4b885aead07dd2169d1738e5638f3bc83dcda2",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第27章意大利、德国、苏联和葡萄牙/22cfaab7740f8a39221c6de10afab0c6714fdd4f61720bc7a61d6250604f02dc.jpg",
+      "sha256": "sha256:a0e11946aa1a824168f91bc0766592b6fa4cb88df1a25231101b60125879d316",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第27章意大利、德国、苏联和葡萄牙/366579b114d20fb1279e4607dd4d19d43f40d9e99699535a243d2a5037676e85.jpg",
+      "sha256": "sha256:811aca9095a08dc69b658e89d2464ec3469fb2a3234943502da8ce87b27c1b93",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第27章意大利、德国、苏联和葡萄牙/37cc0dabdb490fbfa9198292f0143f404ce0e6b38ac2fd6d115a63c147fdb13b.jpg",
+      "sha256": "sha256:88e6ed382d4ab98eb895d749564ec591a95a35689780369a94254d5f2a8c47ba",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第27章意大利、德国、苏联和葡萄牙/37eb17de448ec0b6b2c60432b3326ad55f23bd194a93e459ac72e0a16eeb486c.jpg",
+      "sha256": "sha256:dbd3d34bde63bb9b01f6e90e27c587898de9a48de31f5b7b64150da28a3cf669",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第27章意大利、德国、苏联和葡萄牙/382299902759b950c9fcf9ecc3c4c9155a7a0b6a0fc2762c88bba47d09cbc40d.jpg",
+      "sha256": "sha256:4fa17bbaaba724576358bd36368d05390a35b39fb0726d3c231e0771715267b4",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第27章意大利、德国、苏联和葡萄牙/3d8e3d76842d2abfdb1b19b47bc9a60834869a5c1ce95c239a1048616234a6e3.jpg",
+      "sha256": "sha256:401df760a6820543a69c401d471d1a0117b47bacf62ef472071d8d2e5a630836",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第27章意大利、德国、苏联和葡萄牙/44fe0a7250e0cc13470d6b784be8d0d32fbe1850956f3331e1cc126fc9c217c9.jpg",
+      "sha256": "sha256:a8eac2591a405948bc34ddd4257690bedc8e80404373a6e0ecf076471455d8a9",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第27章意大利、德国、苏联和葡萄牙/50adc78aba53f589790e9987776a8d4d30213f3aeac4c3542d4112978e81bd64.jpg",
+      "sha256": "sha256:9fe57e519aa69a107a5576cda443a68073442e3f19ecee58e14a7f7ff1d29694",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第27章意大利、德国、苏联和葡萄牙/689adeb1e4315df8ea8fb983255b6ab38efd8c980bc2f79d81097bf88e9d72a9.jpg",
+      "sha256": "sha256:70f10f46e52a934cd40608252ef9ac3c52ec557b24c98726dc8e459d14f2ceda",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第27章意大利、德国、苏联和葡萄牙/6ab4bf71599ce42f6fde85d0907830bb90c4c9520484db6e1a3f8c605c248abd.jpg",
+      "sha256": "sha256:2531cabaae02e3945c83cd6c83338cea3811f1eb0a267963629b75626bb7ec4d",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第27章意大利、德国、苏联和葡萄牙/71fa604d4dd3e24cea755c545335fbbe67d6f6863c44f8dcfe304d9cafb72aed.jpg",
+      "sha256": "sha256:0a7fabee0a86dcc185b3f41ce68a7ed9d0b9786b732caab6a3c1d05cc9a5b033",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第27章意大利、德国、苏联和葡萄牙/73f8abf0b08ff37fe2f8368ec59f05ce2a58282621d39e24d42ec57ffd370a51.jpg",
+      "sha256": "sha256:d5e2329e3c39e40844509e193da1c9c9296c6d6162203f7cdd58ba689161293c",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第27章意大利、德国、苏联和葡萄牙/777eb1396e81abaa677bb6299c192225b4db8d205f1344db3ecff69539c92edf.jpg",
+      "sha256": "sha256:5d1554cabc0ce1754829a11ccdf75fec66efa93ffb4e9602e4169b08b0459f53",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第27章意大利、德国、苏联和葡萄牙/7d68df356272651c8ba8f9cc4052a95c162d027ec55605ab27e6dbcdfc01f352.jpg",
+      "sha256": "sha256:dc48a4c2f9e1d50907ff4a76a9f63c95bb62b164db0f1e51f0b8e83654312f44",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第27章意大利、德国、苏联和葡萄牙/84b9dc36c271af09768a548bc23b2f8032ff89d6fd8cf1b7abad975c3912771e.jpg",
+      "sha256": "sha256:2427e0d06dd355471274094a29dfd399d8a312c8185d92665c735d925b0eb88a",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第27章意大利、德国、苏联和葡萄牙/873447c4ba23b27dd701e853349e1bfc378f401ed6b3059350151d4b140dc21e.jpg",
+      "sha256": "sha256:1882878ca65c86b3d3333ee9e604a47e26349f3014f1c7e1877bd5ded774303e",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第27章意大利、德国、苏联和葡萄牙/8ea72d8856741146393201c3e7774108b175c6341e380b69d614883e970e907c.jpg",
+      "sha256": "sha256:a147d150f20b7450932b2fdde3f4c1ce537e3dfa605ccdaa1452ae9e30a6806b",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第27章意大利、德国、苏联和葡萄牙/8f6d9c9e67bc379a3d39bc978216a11022bfdfd046d0498166c92db25d26d514.jpg",
+      "sha256": "sha256:d2e1d8f88f20550fddbb0baf91686f354502696925ce159b1b4eef977d3f7495",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第27章意大利、德国、苏联和葡萄牙/8fb8e7ac551cbca90f9d365b5e727669d1c40ad3cd3a0a4f0e6e9839a75da7df.jpg",
+      "sha256": "sha256:728ac5d86df941c718118760fa4be295d7cd3225ddd749545d77a80c7448fd94",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第27章意大利、德国、苏联和葡萄牙/9c4f707923f94bb5acab1b6d353d9239ba785d7938db61aa3ec14715a4e1bcc0.jpg",
+      "sha256": "sha256:5b830fe014dc009eb0b45e2526982ff9ff75c7a4ba7b842739e4423627f11d75",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第27章意大利、德国、苏联和葡萄牙/9d3c21cb6452c89819b4ff7d3e56d8910419e0d390abf5bf800f1ac5a00f5649.jpg",
+      "sha256": "sha256:774ec45019d50ea68cb3715ab2f48b892b2a087224704d6ebdf45a712111ffcb",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第27章意大利、德国、苏联和葡萄牙/a60f5bc00770b9fe950f68907af82a9a3eae2ce5b34045e63614012c20c14bd2.jpg",
+      "sha256": "sha256:54f5c3e912a8193a76119f8be5587fa06aed90b55b5d10b62966e3cea6ccdc39",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第27章意大利、德国、苏联和葡萄牙/b26432a76213dc88dd9f5db791b82ff653fb66a5d4917c7ba78715f733c0b6e2.jpg",
+      "sha256": "sha256:a458e918d8ec7da16e724f318da37aa61775ee910aa2d2bc4f5b8d8d834fa527",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第27章意大利、德国、苏联和葡萄牙/b5c4372363fe774dfa203b8395a8ae59ac954e3e349f57cef39f57b8af315e60.jpg",
+      "sha256": "sha256:653d44ca701fa8b692fd83ea487195ee7f330131bc056d374cd0770775978e9d",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第27章意大利、德国、苏联和葡萄牙/c698be8454551256bbe0f824d5eb522db5bf29a3c88217c542bc823097b4c76e.jpg",
+      "sha256": "sha256:63dfc2d7e0c53ced915b85981d32828e5536d0bd888c203ca9dae1c8a694820b",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第27章意大利、德国、苏联和葡萄牙/c71719e99c8284c9d041bf46d9246c45f8f3012628e0a16ca7e7fdd24bc07a42.jpg",
+      "sha256": "sha256:f18b86e390bd8d66dc8e33ecd33c071693dbea7c7b1642479e6809bfd8c0f337",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第27章意大利、德国、苏联和葡萄牙/cb7d8d23ee5fad244694344273878d5a6da4b1198c300c9cafbae70fb6a00a72.jpg",
+      "sha256": "sha256:093e83342e9dd42f858d799651d8809c1332e54d8ca511cf235dc273bba9a6f6",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第27章意大利、德国、苏联和葡萄牙/cd2458badda8c381913f0ed28555e9cad16b67ced4f5e02de21d38f74bed675f.jpg",
+      "sha256": "sha256:bbbe3a7186272a4990ed127dd4003f97c4646af6552612aec23bd35e8dc0cf5b",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第27章意大利、德国、苏联和葡萄牙/d2650998e20d4b58892937b9b1e82e5adca2fdb7f50976505e812fcfa905f7ac.jpg",
+      "sha256": "sha256:36c5cdf7f7b09edbd23465162a6246add7681364bc4c15319bc34b3de501fb10",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第27章意大利、德国、苏联和葡萄牙/dc13d203f10a1258ecd206394e414cf8a023f8434e4761798486e4d8cace822b.jpg",
+      "sha256": "sha256:073411589ab10437a06cda8766f893dc4cff4ddb0a19fbdc1f03cc4694bdb73e",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第27章意大利、德国、苏联和葡萄牙/ebd43bd41b275fb033a1c76d57dad50743c2fb5150318b0cbf72abba45e7be1f.jpg",
+      "sha256": "sha256:a63206fbf7bd52fd577fa6f7ed6e36664659df792f695e8aefa09948c96fa615",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第27章意大利、德国、苏联和葡萄牙/ed66c6a0b7c6571a482f7214ac309752d7f61c650c79b50f22f51ea160b197fd.jpg",
+      "sha256": "sha256:6870a27be0a5d887521c3976338f73dd8c4ab2a2081b64ffc5fa6377060ffdf6",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第27章意大利、德国、苏联和葡萄牙/f163cb838c866e23378e8e1b062a154dfd596ae1de0466a0a289fb734c4d7795.jpg",
+      "sha256": "sha256:e8ecdb9ab23b0872a7f5c3fb5397d2733313a72e4745c9151faf4d7f4e7e7c2c",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第27章意大利、德国、苏联和葡萄牙/f4141ef1345ac8f742c4759ecce30df81a810f4435dd2152c7d79bec4b22c17e.jpg",
+      "sha256": "sha256:8e6b69fd064fbf1a6e3ed1a5ca079807a189b573fd329e1ba2a62aed1a643fc5",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第27章意大利、德国、苏联和葡萄牙/fca609790265063bbd02477609683cc7b08366940f36f570b76ce8d04ca9f7ce.jpg",
+      "sha256": "sha256:ee161a024359d0b144045b39c0a727e1e71523157dedcbddee9b7035ab5304fb",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第28章美国/08225cc5886c29c27a20ebd92336b80f67de0b5afbe5a26e6507318f86d179f9.jpg",
+      "sha256": "sha256:a81420665eb89acc22b4b2458ef0c7cf1cb00182a6c248f604fcf905b2732a62",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第28章美国/162e76991e36aa06406f1a0e9a052a926ce58288a9791f79d1701a61307c6d44.jpg",
+      "sha256": "sha256:8ff43e42f47de57f4d5e434d4e090acf5102332e96295885da92975d7bd76f9f",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第28章美国/2adfc10a1b3cf0f223758dcb0f363287334160be8092daa2041a7bfad80c194f.jpg",
+      "sha256": "sha256:9eb79d2f17dbdf7339bb32491ae99539821760c30f6529fd5eb1b07712950f30",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第28章美国/3f173afb2424dc69c4f2a148f15fa5513c3521b24f16717317d8f15ea35acb19.jpg",
+      "sha256": "sha256:e2880039919d22ada5822a0c377e1b63b935f32c0a0cb6c4c471f00e6aa39384",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第28章美国/449bafb34047a9f9c8f2314ebb297f6f92877c6cc3c2459d62f1a88a6559036c.jpg",
+      "sha256": "sha256:7755d5be154bd5a1421898b3067fa6938cbbd7d1a2c144fbfb990a51f6fda370",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第28章美国/474d6f5b4e806830b8a19ad532a6fa7ba2e9f4f1e5b65c195b9f1ec51171a367.jpg",
+      "sha256": "sha256:986ef8a9fe790d372d2f74e845a6c44490389e74d33745b1d27e037307af5745",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第28章美国/561b4ba8a54e3d43aa47b7adf490967e167755dcb7c20db6077fe3299e78e8d5.jpg",
+      "sha256": "sha256:98439d8322f4a097d6e8f1654d198a4c21fc469ba41931961e69b02ea5da0859",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第28章美国/5845e82f87a285178341d8465d0b82db958695a8d1247e9d2b35babf4c93018f.jpg",
+      "sha256": "sha256:ac0c1ec207e880276276c36626d8e70fc28fbe33d75bb0036935c26c0a5a5691",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第28章美国/5927d41b465b1dcf874b1dccf28b435c54627c6622025fed87b88b3774faed39.jpg",
+      "sha256": "sha256:c886b10f8407d2d784cd64861de7e962a32068f754d70f8807910972537d1662",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第28章美国/5f1e82cefb4c95b3800636f0d68719580a8f290b5202be4a3f5a5bcaf9371e97.jpg",
+      "sha256": "sha256:d20e09dd186d88274ab218686199836eecc3dcf8f3e31bd9e39a638bfd71e2c9",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第28章美国/5ff99a4b02168ebc6b084fe0fc0107255b61c8bf88a780816b308b61100bd9c0.jpg",
+      "sha256": "sha256:e2fa4263153e93f0884d8cbabfe51ffb30bf7d127e75de2e5bc9d67c12659c58",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第28章美国/6663bd23a89157d30cd690a8b72db71afa28085b923c0849e41f9033200b99a5.jpg",
+      "sha256": "sha256:b115dc259fb8d02e5451f70e16ecbc11460dcaf34b90dad6605b645cc2121c5a",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第28章美国/6e6825b143a159eb1b58045ef4211fded7eaa550c03eb9cdee8d45131a7d3b5c.jpg",
+      "sha256": "sha256:e28082c809b64bc21cebdb6559c7fa6b031f1b2946dc1d4a9f2b5c5ae37102e5",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第28章美国/7cf24a325fb471cc0b9a0f9e537ded3b587cb532ccdfd282d8c80d3fc11f1a06.jpg",
+      "sha256": "sha256:f0f429b731b6a3846caa1f7f26c1fcb540951266a7753079898a6e359c406f77",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第28章美国/82d54a8fbef8b8ca608d277d217c8c48d934c9c73fcbfeeb5fdb6e14b280bbc9.jpg",
+      "sha256": "sha256:ac560ac5e48b5915d49ae5bb7b8039741a39c6202f3649dad633c27a25be41ac",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第28章美国/860d416615bf27ce03a1d54551a319e80611c1292ee255378ba83356986b313b.jpg",
+      "sha256": "sha256:0aa260fee6a14ff187907f6f1db2509f1119928d2f4f173f17c1f93e2497f31c",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第28章美国/991873cb16f62dd5fb2465b8e39aae6cfc7740fc33e4e2346b74c505287ab2e4.jpg",
+      "sha256": "sha256:86a9c0a019cbdd1d83dc8366171c1cdcdb0b7e4977f756e5fece9abc3e85ce02",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第28章美国/9eb1c913ae756b77063b263ac38624eb7df4aca6de258dfcced3e426d26b3b3c.jpg",
+      "sha256": "sha256:077d6b2f560c3f7f72868657db9f200883df4ba4c5d2b7ab1ca1e540991ae8ec",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第28章美国/a2841fc8c72efaf65c4532cb4eea42c306ee15f6cbf3a8e1d36f41d13f81faf5.jpg",
+      "sha256": "sha256:ecb43312ad1611aaf5065b937e0b5d0d147b0804c7d7e901fab99053e2054ae0",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第28章美国/a661fdcf1c49d55d0473241623e374a4b5beb83dd0da8ca23fa53876c90ad713.jpg",
+      "sha256": "sha256:105949cf9fa09cda9215bd67173b96dd1f09c79afce136f063703729dfc35826",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第28章美国/aeed060d955670c977771e485e29d3f5f25960d7a17ae1667e81347a3d2562e5.jpg",
+      "sha256": "sha256:8e959822fa362eb4ba5d663d1d21e73ca7031fd30d110a263dfc01b258984399",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第28章美国/b30a3cdaae82dfd1d2d01cf35081a0a3b86563a1f77095fffbced552908e1567.jpg",
+      "sha256": "sha256:3303ae7374166a5859cc69b87cb98b65c87ff428123be5ef988bc05f10b5447b",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第28章美国/b387c1f8a69e39febfb599642d84e5e779648f0f16433683e815e669f8b1f0e7.jpg",
+      "sha256": "sha256:fbe634f37842fc161d48438c8d654387b82650ff4378cb9f26710258f0090251",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第28章美国/b4f559df04a3c913bddf34c8020451ef0536cbcc3239f7d6455913d5eafce594.jpg",
+      "sha256": "sha256:a78ec149b322917a632433ff8f23b0436057ef8d5262c19e4f5ad6f4c4d38597",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第28章美国/b5b2d91b61ec7526bde136a8af9224fcb15cc4b11f318362dad9f32996935723.jpg",
+      "sha256": "sha256:56f5cfba2054e02ab3b6e5b86ed7b99fc1d8925354759a7832758bbaf61d3268",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第28章美国/bedfbf3fe367dd3977183a1c9332b118e31520a95d82a5ba3a59ac7ddb008638.jpg",
+      "sha256": "sha256:0f657a17b880f515c59deb30932c364d12df47379aacf0ad4773d18f40739b6e",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第28章美国/c979372c3ee8d0b488d6544d9afed3733f18be43692fbafefc1792a18c700235.jpg",
+      "sha256": "sha256:88df0a2aa0ef400b61642fd82146e6fe1b0da281630a06eac2cab7f75c664506",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第28章美国/cf359f2252ee57fe09a5661c35f8b0ddf89f772bc1d0fd49ec986b4eaa68723d.jpg",
+      "sha256": "sha256:d673bd4f52bfb8e15cba2ca22abc0e33578aebb14848b880643ed8bdcba9191b",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第28章美国/d38c1347f78f82905a47fd93504d35161eca5300c34052824041d7c5a705ba5e.jpg",
+      "sha256": "sha256:f37673d57fa257d09d64a3faed2ebe34a5231807ec3fc291144aa15fe63dd522",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第28章美国/fb4ddab66f6daf16a693d9215c5e172ba9dbc09fd0b7c5f0a56cf4a9fd7592f2.jpg",
+      "sha256": "sha256:aa276b85c14b9721617c2942a7055a312fd065711baf693d5e026a5e60adec39",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第28章美国/fca13315713d8eda3907a43921bbb33d0be22a300aaeef8431524033b21295d6.jpg",
+      "sha256": "sha256:0b5ac28002f30d280c2da4623ce5353172bf3f1c7df772d2381d914c999e8b19",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第29章 拉丁美洲：古巴、墨西哥和巴西/019064447601aa1f1acc05537dc431ee5c15b6994dc7817613bf2726fc9721b0.jpg",
+      "sha256": "sha256:38b8d61826ee4afd38c78f1aba2d1adccb09d07720b88849c308f7dcc5f34bf3",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第29章 拉丁美洲：古巴、墨西哥和巴西/02840f48b1ef4f45a68ec0839e2755a14952ee61634dbe0f12e9f5147222bba1.jpg",
+      "sha256": "sha256:5cdc4e0a3a2cf68d1ae278ec4a143e5f8222454170bed471acbdc960abd4212a",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第29章 拉丁美洲：古巴、墨西哥和巴西/1245166b9a2e05b7fac63f000781642b3c8d8ec5f054ef786a31b43ffca91741.jpg",
+      "sha256": "sha256:0d4afbdedfddbe02f037d9011c5e4151e5ccf661ac8bdaa1bde440030ab00f63",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第29章 拉丁美洲：古巴、墨西哥和巴西/2f3275801a35564f4b18ae1a74c65092b4d2f8b8606d2f544fbe69e4a659a26b.jpg",
+      "sha256": "sha256:f7a306da7c1e0a7ba384c989934b62d64f9fdf1b022faf8c2140331e6bbd6a52",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第29章 拉丁美洲：古巴、墨西哥和巴西/42b2f6f63b9916dcc7478e8313a19f7fcd87cb0434647c0223d671c942c26ba9.jpg",
+      "sha256": "sha256:7916cce68cfeb8f7d620b9e822418bbb1bdeda6f45cb48fe768354cb31592539",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第29章 拉丁美洲：古巴、墨西哥和巴西/4380ea7b62f00940b9781d7a8bfec22fa594efb0cd95eebdf4fd1edc18371e46.jpg",
+      "sha256": "sha256:fbb7cbd6ec279e0fcf6250088df970a8f0fd159e535489051be0a8a9bf1ae93f",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第29章 拉丁美洲：古巴、墨西哥和巴西/59ed28f52b9636227225ed07bf173e8172413844fb27a75454d17ca92af3ae08.jpg",
+      "sha256": "sha256:0350d20d6b95c30701f765b935017cc6a6abc8e18d40a1b456ac65f3fdcedf91",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第29章 拉丁美洲：古巴、墨西哥和巴西/602fda44160e84817ea1ef533506414f940b6177dc1d42a6c839344c69fb9cb9.jpg",
+      "sha256": "sha256:8c7b49c59530d90f473cb93092d3aae8a2f6868616ffde54e7458290cb454d14",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第29章 拉丁美洲：古巴、墨西哥和巴西/61b4d0408e467286b9649cfe378b113b825322f5e3025dbcba75c77709953dbd.jpg",
+      "sha256": "sha256:a4003a520207b7bee5c8692153c34a144a231ece51ff6aef08d7a758980573f1",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第29章 拉丁美洲：古巴、墨西哥和巴西/67d3f18ab2392d7b4474bfa66fc58a7bab665276d84e62fba34e5c2aa5ad5374.jpg",
+      "sha256": "sha256:fadc9437f4bbe2f7d3613c5f51cfbd2b5f54a88f6162f0bd5286e9571fb0505c",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第29章 拉丁美洲：古巴、墨西哥和巴西/747a4f093e108e88bb9281a0876ee12778fe1fd0f69e978ab0db8c4e4ff00c53.jpg",
+      "sha256": "sha256:f40537889d5dfb94172225f040314ef17e0b8905f82cee04386f35519fa6a8c9",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第29章 拉丁美洲：古巴、墨西哥和巴西/7f4354a5bd8c9d61e1c87428cabe83ed62034c5ef8170a70ac4b13b9f534bc64.jpg",
+      "sha256": "sha256:07f6c8a14adad56590f8875235121c400c41e4d763e5885dae9600d626e49dcb",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第29章 拉丁美洲：古巴、墨西哥和巴西/8251bb70080fe1013116f4fe295ad09db883320cb06c2b2fa7e304cb43bd32a3.jpg",
+      "sha256": "sha256:9dcd10bb7e82ba3b11fe73f0137eb12dfbbe7e2e8effd8fc0f86ab627866b66a",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第29章 拉丁美洲：古巴、墨西哥和巴西/89f058f051b030e65acd285a06d00d66f0bb0ae5a79b9424e22d05c599528834.jpg",
+      "sha256": "sha256:9faeaf77e64cdbe317fb1194c6aa3316796404a2fc6cb69a8f8b86d450e4f61f",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第29章 拉丁美洲：古巴、墨西哥和巴西/90c2559b9cc9edf085f9d5d3dc0c7f27de832eb8625875b2db532801fbd561a3.jpg",
+      "sha256": "sha256:e10c75570b6fe863f7411f459c86e6c1425904fa6828db51e482f06256d0ca8d",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第29章 拉丁美洲：古巴、墨西哥和巴西/d1625b9369ae64ce2b18a2d1906389ad68fcc184480153f863f84e4ea13b6ff2.jpg",
+      "sha256": "sha256:cb6f887c407c4fa4a39223e3a5dc4228d86035990ba10e559d9e609b67bbeee5",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第29章 拉丁美洲：古巴、墨西哥和巴西/e2502313ab411c8e4d64c64fa4ef23277a72f8ded6fa55b3e4c986fe67fa2513.jpg",
+      "sha256": "sha256:8403bc9a5233c80fcccc0bc20b1c1a7d0e59ecfacd9c05bc1c1e1e04bad67a47",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第29章 拉丁美洲：古巴、墨西哥和巴西/e584d38b7d0684b49acc5c9dd6a6e2eeb378e5069f85978f97873a40173000af.jpg",
+      "sha256": "sha256:f5ee5dbe0f2bc8b714c9e745e701aadbd815507bcac1c3823f5921829b0aef97",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第30章 拉丁美洲：智利、阿根廷/4691e47e6413640f8a9413fe3f560f5e6a2e89d888af61d84b5658416aff8685.jpg",
+      "sha256": "sha256:44251418ded7a7d94f2e87afbc18a190adeef00a6058a243845f2c78f30b0b76",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第30章 拉丁美洲：智利、阿根廷/7ae9a0c70fcbd50a0e1e8ef4f1de66055afc43fedebe9b9118793a49338e8d5a.jpg",
+      "sha256": "sha256:f2ce76e0a3e38a7a847127b8bc8983451967755be63c48715c3c425d011b9d39",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第30章 拉丁美洲：智利、阿根廷/81a124a7a5bcd4c894f923056f768ba344a1e9451b65831780e7eba20c2cfab8.jpg",
+      "sha256": "sha256:36195c9e812bf954f6463bba33b672a45ec495740778889cb56175f4993c55d9",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第30章 拉丁美洲：智利、阿根廷/8786389ce323a178c34e1194a31966f9a5f16fb444a14a766fb5d075c839ba79.jpg",
+      "sha256": "sha256:4992cb9f91b328808ffd5f440b2f1c3739c867779ef5660041474f427e9e56a4",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第30章 拉丁美洲：智利、阿根廷/cc83473f8e157f489fad3e7825278b2f2537f2dd51ddc1792b24a8ddd0e56e87.jpg",
+      "sha256": "sha256:019f05469e6b7a40ba7652524b37e5be8d16dfe8649ae40b18957c08b8627643",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第30章 拉丁美洲：智利、阿根廷/d3f6b7881c6f6e20289ffd0fea622ff8872297050402caf6a033c4dc1ddf90eb.jpg",
+      "sha256": "sha256:8dc2771b44ee8158fca2573199e528da412089a57665a176bc6b96eaa7bdf98f",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第30章 拉丁美洲：智利、阿根廷/e9df1cc69440736f6a37b11f3ffd2079b888c4c32ef3fd84396283b656a3c73b.jpg",
+      "sha256": "sha256:8318945d8d564e76a114f975ad1bdd2997a8d69e9570a9a5d0b4a1114cbd7eae",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第31章英联邦国家：加拿大、澳大利亚和新西兰/1aa5349fdc7dbe8e9c497d3cd7ec2cc85fe342b18ecfe258bdbfeb69d138ce29.jpg",
+      "sha256": "sha256:9625ab129e61f4981c824bdc5a8da94d643da4e6b968cd3929277a5323794a7a",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第31章英联邦国家：加拿大、澳大利亚和新西兰/1d43160aa8782e9be1f50db6be09e5e3c748a6cac46eca8823717d7629d92fb9.jpg",
+      "sha256": "sha256:375633a68243544e76d66c592ea58e906314ffa147578e7ef22973f307ab3a8c",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第31章英联邦国家：加拿大、澳大利亚和新西兰/4503101fe42415a3d783256cf82a1bf3596458c29eb48b62c2340ec42bb7aaf2.jpg",
+      "sha256": "sha256:b8be99041872abffd3248e470cbf2ed8029538f2cf1dfb09fe310a5f87826e33",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第31章英联邦国家：加拿大、澳大利亚和新西兰/78f7d387eba935906edf3097028f75c2497a310eb952af021c52d4b705343a5b.jpg",
+      "sha256": "sha256:6735c7481923b0cfeb1238475dbf64dadf96d9a75bd911e1fc21f46d1b8616c6",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第31章英联邦国家：加拿大、澳大利亚和新西兰/7bb35d5390fce01270a4758ca6e5f7536b078786803981b5521dd3dfd0a0d096.jpg",
+      "sha256": "sha256:113b015d6697c0323c4610d52cb9757b8a553963e91bc10329de94721e45871e",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第31章英联邦国家：加拿大、澳大利亚和新西兰/8a1099601a963c9e1cd343b171134b971fdf3c4815b975380a2c6267ec6c1c6a.jpg",
+      "sha256": "sha256:23388bde55a2ee66039f5152ef8ac84d47774a8cbfd902771d7f247b8654638d",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第31章英联邦国家：加拿大、澳大利亚和新西兰/8d404c25ef26251820961ad29d33b9d285b3cc3f6b5fdf2c4b5625029a945c1b.jpg",
+      "sha256": "sha256:6e2d41aa934484b5079d5b78a75fdea17d6eb5a108290ad28fbdb5f54ddb278a",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第31章英联邦国家：加拿大、澳大利亚和新西兰/9dd63f5b88c3dc512f5d72a481cfb848bc37203ed98a7dc92db5aadd6889b719.jpg",
+      "sha256": "sha256:36e75ed78d1957254a7a1c1cc476509c415200a3a8dcf36807cc17a88d98a766",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第31章英联邦国家：加拿大、澳大利亚和新西兰/ac1135220ed6fdeca72c8b0af301053b76eb929e11186dea1e6a7765ccf7b2ef.jpg",
+      "sha256": "sha256:528da0f5a2e8dbfaa428b5705e79c10db01187628ad2355d3bf5ee5812d5059b",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第31章英联邦国家：加拿大、澳大利亚和新西兰/c4e865cbac410d2da4b8c830100f04f28ad0dbb6c6cb1304e05b9096569e513d.jpg",
+      "sha256": "sha256:053caf39523f8bbdc08bd3c58abaead9539e030fed88c99e3fbb89bd086ee042",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第31章英联邦国家：加拿大、澳大利亚和新西兰/c72bd348f170080ecb8aaf95917ccf8827792ff4395e68ec92a7d7245f0793c0.jpg",
+      "sha256": "sha256:23c80a57eec9653f63c003c6cfc23d3130772bc78486ffe827aca3f626cf5073",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第31章英联邦国家：加拿大、澳大利亚和新西兰/ec1481b7aa2c680f301e6ba432fbc78508ae1041ea8f048552500de3ea942c03.jpg",
+      "sha256": "sha256:c42525677491e34dc84a604625f5e6916d0cd28736045e623639ebcd4595c237",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第31章英联邦国家：加拿大、澳大利亚和新西兰/ec18ea076e314d379ced2d6e8362b2bca74ee955efd11bee72ea7c4703777de0.jpg",
+      "sha256": "sha256:d24db71368db8e9a31e851f2071e865e829b0f267fe895e75391d5fe1fdfac30",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第31章英联邦国家：加拿大、澳大利亚和新西兰/f5e7ce823599f6c877eb89cbd4d040b90f42af3cffe8f3d8b0e7c9da39432cb1.jpg",
+      "sha256": "sha256:017785b6defa51a9823553eac45c0ad3a286e165fb7eb85efd73e318a276041f",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第32章 近东及中东地区/0261e75d20c801ed1e00794470442e5c0d0e54da2e1cc0e4b1e004f7bfe56624.jpg",
+      "sha256": "sha256:f24fdb484b6cbb746c0aaa98b80e6c196da352a7ffc585d7471231e8e2b08919",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第32章 近东及中东地区/04e19e15fd895b47efe2ec337b481e9f31731eb9b889a908d8f601b1c6d932bd.jpg",
+      "sha256": "sha256:99c0497ff8728e740498f757277754cc746dcbaead9d48936e25df609bdd2e65",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第32章 近东及中东地区/07171e93f26a732b3864a6f30fbd7e23716a23961251017e40ec208bc51ccc94.jpg",
+      "sha256": "sha256:f2a83c24a30db114aa4b9c3083db14dd0ad66ffd549247bfb5a784fe3d2e06ef",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第32章 近东及中东地区/08810d2149b774e3c28f2c746948983f108b942649b178e454763dae6c7fa4d6.jpg",
+      "sha256": "sha256:eb20b747e31996b0f11be65a586944c1fbcf150d7adc3045161c27b06ee9e95b",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第32章 近东及中东地区/0e0ae5b2736d0072a32c79adefb5b0a0c0c46b060924a3dcb63eedeac0942637.jpg",
+      "sha256": "sha256:340e62d8acf129f51848c4f9227a288e6b7bc7e3660bfc642dc8881fbd6962d2",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第32章 近东及中东地区/13839c0a11564cf9edf0c48ca06596404651f2e0e7ee41f00548db361b06f953.jpg",
+      "sha256": "sha256:a57026d1f4f383deaff22066b9a68c31d7f0cddd6acd369d11eb53c4193a4de7",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第32章 近东及中东地区/1562a9b689f199e7c7d70cc784d87fdb41e2d79d0e1879191422f1429d458dd4.jpg",
+      "sha256": "sha256:afa07484597e8576d09cef9e97f406a7fa6295c4e32211501cc45815c82ea5df",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第32章 近东及中东地区/15a119846814caa0c8921bc75e72998a2bd8078d6f26c5d785392c0556073740.jpg",
+      "sha256": "sha256:daecedb7d391c6302b5493b2b193e6fe4891984aced829c210435de713ff6a94",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第32章 近东及中东地区/1ce961d3d36a2c70c15a7fac1f19dfe536ffa4e30840bdaf8da24905123c70cb.jpg",
+      "sha256": "sha256:89dab72c231c07701bcddc7687f08c07d1457058be6f0282c44ab1231b2b7139",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第32章 近东及中东地区/29c4d5622eb92d0ff82824a632f6427e49e4ef3faccf74b91bd19c10dd173281.jpg",
+      "sha256": "sha256:be5ebf4864cf0e91e430a5376d6e78503cbea44e39e04552b3215cbcc568a3e1",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第32章 近东及中东地区/2f43f1de131bf375c3fdfbcfd1bb85d77927864afee75ea55a6be6fcda9ac4c5.jpg",
+      "sha256": "sha256:3b4f314b77743f32d867b47f80a1fb013f9075e138832942c5f94ea2af2fb3cc",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第32章 近东及中东地区/2f62af37da70683b8434c6d82035c7c911939c3ea2acff286161d0d672f934a1.jpg",
+      "sha256": "sha256:5d7559d83ffa3056d7652c6b7d4fb647ce365a0192916690e2069118b744b154",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第32章 近东及中东地区/31d52ad6220ca8ef435939a6b023a6b8a2f774e04f676b1dc222b7b9256329c4.jpg",
+      "sha256": "sha256:a2b26dbc32583e1429668b532e2088837edb4af0328d763d78fc43b4e6fa80b8",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第32章 近东及中东地区/3a2747f52113c6182e8b8f4dc54a4df37a4f2ad3614bd94dd6573cb2dcd38594.jpg",
+      "sha256": "sha256:ad5ef4205657c263f2ed7f474dbc972bb64369a96d1f3d7ed9f638f1f980736a",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第32章 近东及中东地区/4581dda875b57d4d8ac08c3b7528cc4b5b862bd8b100f832a07a8c9af9496611.jpg",
+      "sha256": "sha256:899e2df2d4ea78eb5c63d3b3a3b66f134be13f1b546806ec72a2d3ddf7b78725",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第32章 近东及中东地区/476f4f5b9ed34d1b272d1a33319b4e46b65f8d3f9beaa24219aa132db00b5fc1.jpg",
+      "sha256": "sha256:7db710248b869d230b7a79da4e04b8235a0739ce4ee8c7772b018579abd84ce5",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第32章 近东及中东地区/4d475143f7c3bbf7eb2ece15774ef0d6f603514636abbeae433bbadcfeee9fb0.jpg",
+      "sha256": "sha256:747d21b7c9961f151bd1161123e1fca02f3dd29c51863298eb6e81cea313e800",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第32章 近东及中东地区/536330c53184c96723135dcec0b76fbbf8cc3d1d790ae046d10808511015f86c.jpg",
+      "sha256": "sha256:35a33c0189a2641aff3714896378d7cc2bfe3ae347f152c1ff1a2d3d2d71c181",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第32章 近东及中东地区/56473b1ebcabb82a8758d5cb3120f65bf6f97208a96d7af53cc9663a85e23dcf.jpg",
+      "sha256": "sha256:1b66fdd63478175afce81ce6209cb7a76e2fd9894d15e6b3e0462c8e100199e8",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第32章 近东及中东地区/59ec861b844a70e5d7965304765ddd3d2295caf275684a694d6ae85272dc42d8.jpg",
+      "sha256": "sha256:251616a39a21681436a69a6ddcfa9d8b38c0c756fc96d1dc01d016344d7f5434",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第32章 近东及中东地区/5d17e6c95d2593639d0066a8cd4463be1f9584bca1c348c1c2bf6c87ee6bcc34.jpg",
+      "sha256": "sha256:a837d6edf950727c4aacfaaf39e42f7489558ab6cda5880f33e797eab54f1415",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第32章 近东及中东地区/63aaff1fbcc8c61827ad23df4c724f5a6b5dcfcec08b12072cc40b5991ef7d79.jpg",
+      "sha256": "sha256:8e7f2282ac0f3d22dd4ee3ceaeb88d650c37ab89445db169d1c524651e7d7f1e",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第32章 近东及中东地区/669bb63ef301052d18f0883ed2380065bec2a3221efb0e84ba7c5e2d946c32fd.jpg",
+      "sha256": "sha256:853a7430df3752c6f9042291d85901ee31830b1898abd0a89d6f7821361d141b",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第32章 近东及中东地区/698fa958aea9da6979daf0b19d3706fc801c54adb5c504caba9ab348e2f4893f.jpg",
+      "sha256": "sha256:40c6d6f72bc1090abb45b40dcc78f5a581ca8ef1f762a41c26e069c877bba5d5",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第32章 近东及中东地区/6f5cdf5bf6b4c6c34cdef7b1944dccdd61e1b9aaa88d029781b0d8b7259ca143.jpg",
+      "sha256": "sha256:8c1055ec0149574f730931c9f919dad2b7abcaed01efc210dc9878aa3a5c5ee8",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第32章 近东及中东地区/6ffb5ba3a27e78985786bd6288b70b4af565d3530990e41676c00f839e358755.jpg",
+      "sha256": "sha256:8c51d721d026f0fcd8569c1d398bc56531d7a8d8586db263b5b0e84923ac6e89",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第32章 近东及中东地区/78f904aa11a719dd9330861e089c1bf45725e30cb93a38e63e7b36fd7ca2f4db.jpg",
+      "sha256": "sha256:4918e32e1be5232c729e54e88f8cf9f93e6ff4481f87a67614d099901f0b78a7",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第32章 近东及中东地区/7b46c585ca4669c7dec46a04473ef596aecb5f5bc60c2235558211cb26bf93ea.jpg",
+      "sha256": "sha256:44b67a03a5d5dae9d1fd2dc75a71a72b4428912c942845328f8759117de753a5",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第32章 近东及中东地区/7bc7173f8ee07ce4f1add2493ae0ea99beb7cad94b76f4a871b5d62fe0ac58ad.jpg",
+      "sha256": "sha256:0e12881af67f8855293ede9073330c41e63c7b33c57352baa06c9d404b33b690",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第32章 近东及中东地区/8ebc994260a87601861e5be26f1888c6a314a5bb4976d3b6e197723198c214b3.jpg",
+      "sha256": "sha256:4079c78a8fb2149698b9771c1bb9b757ec56aa6548a23790127cf64ef00efc71",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第32章 近东及中东地区/8f0ef212c758f6111bd2dc2191e267f0a08d91a2c94cb369ec55fb0f35f15ce8.jpg",
+      "sha256": "sha256:4f74032a8fdf50b2fddff9ebcb2ca773ec6e4e5357e1ff120040862ffb30c969",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第32章 近东及中东地区/9030691e93f3ea341fa696ac937b7a797a95a8865a42d7791b1348d87eb46dcf.jpg",
+      "sha256": "sha256:1b7cf19e07a173b0a5e100ae8858d7f964f144f6641d97946e4fa08229522882",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第32章 近东及中东地区/92a64ab3dd4a86edd3fc967e69a1cddd371d90daaa6bbd5adce5af131e25c658.jpg",
+      "sha256": "sha256:e4c08f6b2ee62795f599fa3c3ef01154ba86ef46978fc3c1a68a39a701c90619",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第32章 近东及中东地区/93656753e2443f5f3d935844e9a36c2db4981cc407efefc50af7ae4b96f2b90d.jpg",
+      "sha256": "sha256:c170b80d68230226ae7e75511aaace432be854ed6f06080eaf02c4bd1e240bb1",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第32章 近东及中东地区/95252f21c611dec5e9a639762303a1119d3a0af924d70c2dc8631f181e3b09fe.jpg",
+      "sha256": "sha256:cede6dfd4b74bd322ee832bf3137c3cb4455117a604f3a496fdd76388b5e4181",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第32章 近东及中东地区/95d4059bc02e44c581878bd2b4b5dc03a4378791ac79331cf51e1acbce81a697.jpg",
+      "sha256": "sha256:88ff7a3ef502e13b989c17244a323f5cba87d93d2aad280bb4570d7a22ad75c2",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第32章 近东及中东地区/98836ba95858cfcdbf1c45f4d561812c6116667101a8d367ea74152d3e6dae88.jpg",
+      "sha256": "sha256:000388694262378058e1f3a34d9cf85987dd051bc963e37b90c21be2daa1bea5",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第32章 近东及中东地区/9a166e52fb8b5fd66b4d127f8a3dbdcb6ae601b82836a1f525f19a10cda9aae0.jpg",
+      "sha256": "sha256:d17eca27dd2efd80c3cfa1745d2b83d01e425749536a18e16a6022321b18c564",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第32章 近东及中东地区/9cfd15c8c5389752a506736407af6a4e66bb5914ba755c90a8d6ef95f8186fb6.jpg",
+      "sha256": "sha256:3fdfa459bccdc51ac45549c698dc32bff3e996a7e4c4a82d0510b66d12f38bb4",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第32章 近东及中东地区/a50a453a54e55d44af879cd4678a6d3528962234e98f5c9d8189ffadcf8dbd9f.jpg",
+      "sha256": "sha256:3cd141fab1db5437d736ca28bbc00a0f6d79ef7ba426de87e31d597409232dfd",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第32章 近东及中东地区/b0917bb04c992c425f8ccf98be6c26e8acd2aba1398f11f243f0f64fd6a4edf0.jpg",
+      "sha256": "sha256:64d23e97910e8e3660adc6f4b7df74105afedb46be60b151d18f2c7beea5ef3d",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第32章 近东及中东地区/b9f1bba18a05c153242f375dd1af28af8a82cacd425a1fb4e47d82db68ae1ec6.jpg",
+      "sha256": "sha256:c17d3219a16d1905a9f4ba2ad8339d01e6d2b449547ca8c644b6f1ec235cbbe8",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第32章 近东及中东地区/cab3ebb033f99918ca61849c5315fb669a96c2b8816bacb7300b71c4da9dc0e5.jpg",
+      "sha256": "sha256:f17900e4df4d5ed1fdef979f4c1d8891ca7d963847a41ce319f8711caa3c13f3",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第32章 近东及中东地区/da86ddb014541a6a3dbb20b64c94a678ac62634e6a98603f34075f04e71b967f.jpg",
+      "sha256": "sha256:c286ec164bd1780e35cf5580e145ca30cfb590b938a3a734ae4114b3a0820828",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第32章 近东及中东地区/dbfedbe30754fa033968db0fcedf3c820f4353cafc95f8eb389095d2cc3b75c6.jpg",
+      "sha256": "sha256:88840fd6a4fe142ace5a95cc50d4fd5c454f7cb110f14515a8708705299fd93c",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第32章 近东及中东地区/df7fa06a759f036c4df62661d92a5b38eecf8ff8d702c69a3c1a0411fba2d1a6.jpg",
+      "sha256": "sha256:f42c2d7652d783b984c15e3917d4d58129cbff4f9cd95ec79c823c36665c760b",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第32章 近东及中东地区/ed46ca7a3654c25b65661333f4546cb2a01bfa6baa6522fe8196d3c18185a1f7.jpg",
+      "sha256": "sha256:39ceb23f379d403d4bb6ba296a234608a7226cde927f5c01c8373966c477e368",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第32章 近东及中东地区/f214d22d3bb3947a842cdf25df8ce3879d915ad0aaa18c3f932ba5d977cf2c53.jpg",
+      "sha256": "sha256:fe04f5d6b6171bc3f0ff6d068b5a328ac25d7c0cc80f27dbbb8a0f5b6103b970",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第32章 近东及中东地区/f496860627efe272cebab693172c8594532ef89836ea0222d00cbe1f679b1ed0.jpg",
+      "sha256": "sha256:51a644730a786e8788661c15d9acf57ab23e70d27e0937b0cfee34ff506261a4",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第33章非洲/03d18b846b89a088b8c838ee479af1f77669cab0fcbf57e378b3675b58065a14.jpg",
+      "sha256": "sha256:a4505151a9a5b5f304f574e40925429cf31d8d8b1e36101c6409a0b8a08369e4",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第33章非洲/0de8bb83a3e13fdb4bed71ebdf2c9d5e45b58bb85c65f72439f731b950170c0b.jpg",
+      "sha256": "sha256:fa3a35f806feca69c82ba326d17e3e7679ce1f561de067a68cb04d593f788e26",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第33章非洲/4aec0b7a8a1017e5fdd5504a4265071602c88bba91332bbbc9f2698857aca634.jpg",
+      "sha256": "sha256:41ad77551d86ad89fd59b4436033b3a72c640037ac8d71ffdaeadddd799ad046",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第33章非洲/59b7a34abf00dd94a5349a42f369c2088015812f8c0a2a6ce96df433d5b0e09c.jpg",
+      "sha256": "sha256:b546601968ef1cb3e21eb9f35052392f1e2e238ffd7ce5f19b7c0eca5b2b49cd",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第33章非洲/5eae5c405d809dd68fa1c3833ea00e0b5cf36c71df802d0d53342c063f7f25f9.jpg",
+      "sha256": "sha256:e48d5e5e5a8ef8ddabecdffbfb3cb191650ec8e8aed3598bf41376c7d51c8d77",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第33章非洲/6603d089e60c095bf73149ea042d0ad974a551a55046f317458ed0a769d490ec.jpg",
+      "sha256": "sha256:177de64afabfaf40b49cc399c009b271b503e312b9f38def7f0f62de89fcf5c0",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第33章非洲/82ce3bb548188117e4b9cdeeeecb940257226a365691e8679d56e707892ef8de.jpg",
+      "sha256": "sha256:79bd8a9886d0afa283446b25af0bf5286c62d7325708390a8ef9d04c59125de4",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第33章非洲/9a6a11ce6ecaf0b155e9e01eab97ee1179dacd4792474640441e6eab6d95b5dd.jpg",
+      "sha256": "sha256:3e2c103c28de1ffde0d286389086b5c8b6df34b6ad8e1c8a1963cf8f9c816a3f",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第33章非洲/b25f124469c59d95be50438727db52a3108d2b0453ae0a77c31461b5fd22ad25.jpg",
+      "sha256": "sha256:0a0ecfabb4f589ab7e56cfd79518c46d9a1eae47fa2369461310cdb84c229258",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第33章非洲/b2762815cec5300033498c8af13b22d22355aad6c3d85718e3bd3f14aff1897b.jpg",
+      "sha256": "sha256:a28329241965c24352d6b538121a357ab346962fbee7fc6dd5b35a76b37f4a96",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第33章非洲/bd32444103af5ac6a498e3f83d5ccb6162505ec046570789a4f06f8102df9741.jpg",
+      "sha256": "sha256:0f7d36f53f73a8c425136f2b6265d5eeb6583ff11d274bcab687cb82d4b013a4",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第33章非洲/c52f81a19897c86f5dbc5360db8e1e1634be92eaaa8c4b4679d892777459d38d.jpg",
+      "sha256": "sha256:2e1372ba42025e3ba124de3bb227f64caf8c181034f93ed3bee9a1e3d69263d3",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第34章 亚洲：印度、缅甸及其他地区/2cd58f44b636af958b8c55d19819314799417b63df8675adb6124015e01c070e.jpg",
+      "sha256": "sha256:b95eef9d15412d5d084d267a99d041eed08da2b60851b28562aaa9c64f6ed232",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第34章 亚洲：印度、缅甸及其他地区/8f83296c87b31a56711981a0a7d61d419fa8eb21b1ff3bce4d15387d5bd865b9.jpg",
+      "sha256": "sha256:d9ea0f03c922b88c49a7db08e0a42fa0f69bd74cb59b811a641777662176de39",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第34章 亚洲：印度、缅甸及其他地区/94ced439ba854407c5bd9229abcadf2dda1d378f53d265ee36b057c0e80e83e6.jpg",
+      "sha256": "sha256:a10fde8731c4d902060e332134976b44c8c4ea04ca7b5b1ae3a222aa5cbb8038",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第34章 亚洲：印度、缅甸及其他地区/9cf2c545a5104d4944e8716dd4f4576fe6ffbfebd1a932c734946da8751c2a0c.jpg",
+      "sha256": "sha256:8f808bceebe717546f64d82836bb823cb34676a2a64684c29660e09095a3a714",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第34章 亚洲：印度、缅甸及其他地区/ccf13cc2ce883ca491c18b6c264c66ae8d619507e1ee004b8c01d7d0259bba5d.jpg",
+      "sha256": "sha256:975e6bee2f372ccda45e771cc671eeee481ead8dfee6d43fc5d8bdcfcf0e3591",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第34章 亚洲：印度、缅甸及其他地区/d2f7e1a285009c70ba5ae99de27df2e08d9e6cb2e87a325b3bbd9cac98750ddf.jpg",
+      "sha256": "sha256:2eaecf2c0278a209ce16048b5c2e6d657717e21502b48ac8d0d050110ef48e38",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第34章 亚洲：印度、缅甸及其他地区/d9b4d6c95697b904b56b0117531bf833dbd8065e2bd8c8600810edf53f978285.jpg",
+      "sha256": "sha256:32582692aaeaafa5b12c65e938e3e810b6d36b40a3bd72d9f895dca9a9cc997e",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第34章 亚洲：印度、缅甸及其他地区/effcea1f179d77c06a3afffe8fda9d6a8eba0cc7f21da8665716c9c994ecc82b.jpg",
+      "sha256": "sha256:721d918a428b73a5fe28f6902c479ce69ce52a4b1f6f5d96ef85eb2f63cc61a1",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第34章 亚洲：印度、缅甸及其他地区/f0315369632ed7ba686aa717d65c67642fe965b464b63671e159dd93c62c0d28.jpg",
+      "sha256": "sha256:743650bfc13de3bb009c20d31711e7ad6767871067fc8b63fbe71960265ece83",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第34章 亚洲：印度、缅甸及其他地区/fb716225699ddb4b4b190ba4d9428e906d9f942e013d45b7a80771dcd1391776.jpg",
+      "sha256": "sha256:7e2f4a04cbb930573c7e554d115497c8aae25bbf8b93ed590d802ac8d729b91e",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第35章亚洲：中国和暹罗/0dffb0c5643095ad24a014984825e6d0ad88712c299c35c6e0259c6b6fd296d2.jpg",
+      "sha256": "sha256:854f24571df967179e295661c3015877a4d27bfcda6a5f2b3ea2cfce465a4614",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第35章亚洲：中国和暹罗/1d3448f8a50e9a61b9092a1fecc28270b15837363537c332755e747bbffac1fb.jpg",
+      "sha256": "sha256:0ee421f11308f657f6602848f2b52b74c9d0770be617b2b38bbe7e6a7d0136db",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第35章亚洲：中国和暹罗/49427285fef4a22c3cab4b8a87fa1252d538ea303743a476f9b88cd05048893d.jpg",
+      "sha256": "sha256:e395b531f517af597ac4c738f8d1db0315714c11ca39ea3a6eea0398bbfb0527",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第35章亚洲：中国和暹罗/516f54ac70a53ca37572e30212b8b155b9830c10a4cde4d900f545c215cafb5e.jpg",
+      "sha256": "sha256:21180534ee472ead481b42d3ae27bd8a0f8542aa63a1071eb8ad1a996b0d9896",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第35章亚洲：中国和暹罗/82dc74a11b8db2f5344337d1806c4963262307210b63160cb3af8c86f08705fa.jpg",
+      "sha256": "sha256:2ddc8d4ac227b72e9328b16140b4aabf902a098374611e63db56f5d90bb61cfa",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第35章亚洲：中国和暹罗/8f4033766e40a851cdf03b06633c66f377a0d847cbf0c9a94fb5515150bf33cd.jpg",
+      "sha256": "sha256:51460983f660947d329ae21cdf392c2632e132da7a6420ca1c204c6308b7d868",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第35章亚洲：中国和暹罗/90ccee099e2b6ad2d392b2777f95ce26a67f2db94d3692d998e4879c6ad62516.jpg",
+      "sha256": "sha256:984423878f39b30af710cb09f985f7e25aff59514cd7ddc139b23cf156afcaab",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第35章亚洲：中国和暹罗/94466cfd9c9b67435647ad87c69f3836c9d56093f1394f588de81a4bca9e3fe7.jpg",
+      "sha256": "sha256:6b998a82f4c5a898f20c0f9a06577cb1d9097d511b90686fa05ce8375acd5920",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第35章亚洲：中国和暹罗/aa1b5b83f251d7ea8a5a93c81e47ee15c21d762d3d4ce838d8b9d1dd0d598ebf.jpg",
+      "sha256": "sha256:b880ec7321abb9fd936174f140de56e5cb55ba962aaca84a2c635f452f44129e",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第35章亚洲：中国和暹罗/bbfe7303281bebe7a8eb4796f8de67a3a7a434d0d2bb8f30d433917e889ca065.jpg",
+      "sha256": "sha256:f5a3aadc85b9c121083ed1112d833fdc1f94891ebdd5daf0d6f50a6c3112c3ab",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第35章亚洲：中国和暹罗/bc5afeaa976be69e231fde3f54cb7634c6ffa1812703ac225a36b52c3db165b8.jpg",
+      "sha256": "sha256:99940d7b14335a071bd6539bf9264d4854bb5948e0812c36ee3a5474f6126153",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第35章亚洲：中国和暹罗/d7d4c6615233b7880bec40ae6e4f39f87f2816e97466018290b20de78ee417a6.jpg",
+      "sha256": "sha256:3012a3cc6d3dd1629826e06f254fd7248e7a157de3f33e0bb474b419d4cb1b74",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第35章亚洲：中国和暹罗/dd14f5fe9d62d2bf8f2b28988255f7e3e339dc40630d3f62ec0c1bce7ff9f893.jpg",
+      "sha256": "sha256:4f212975d286c9d755cd251217b273959defff76dcbb37bfbce025f9832f0922",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第36章亚洲：日本/0ee9e0c9f8bff07382f419b4336587667d989a71b3fc9a357d4057b5b9185311.jpg",
+      "sha256": "sha256:20049e06b074b088fa655b43b5ee84a9c506d5e0074a64cde936ffbbed6bec42",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第36章亚洲：日本/1023098d9daabe99b1ff6e8a49b1916475f0797536cf1d52f5625af89f8e898e.jpg",
+      "sha256": "sha256:ab52b7a841931269771b2a4142158f089edcda338cd26ff957e5037961db4ae7",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第36章亚洲：日本/3320fa0ea1f36fd1d660b787fb7ab3c4eecf7ba81d05bf500a13f9606aca749e.jpg",
+      "sha256": "sha256:e88dadbcef3824f7be7786bb641c4466c2811716b62ef49057115f1a2b3f98da",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第36章亚洲：日本/78726afe66316913d1652e61c4161d8d3a778ff00705c5e856fe5b15e6a29549.jpg",
+      "sha256": "sha256:c51e56df0da605f22022eae8fdc62e2f88af779bd99996215ed3a289c6fb00b5",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第36章亚洲：日本/842b3ae550968e024d133c007153671d090f578c2989effa3c96de6c7d27d145.jpg",
+      "sha256": "sha256:4964a26b93419816392dafb9c0ebcaea3cb20c75b5c236b84bbd7f8334c02ae3",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第36章亚洲：日本/8daad9c9eea9a4e30eb56605218e20ef0bbc05be377cc2fb0ebe461eaa5c1aed.jpg",
+      "sha256": "sha256:9a864ed2d3f2e5bc2ca6f112b07e8637fa22ba401f1fb2b9b7a858f0449f85c7",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第36章亚洲：日本/acf281a29dfa20d79b976e76320924a2d4971793b0e44e2aec75c352c4da81a4.jpg",
+      "sha256": "sha256:dfc474bf4f4b05d112be22e0c821f743a9a03eee9d477a6817f0f36b3d1407c1",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第36章亚洲：日本/af847fe5974e73c4489ce1215eec3093e2eef61667edafad9c0c8d43bd6735cd.jpg",
+      "sha256": "sha256:b781238689d262243512c2a319f949810cf11f7cfe0a31d1d40f08429129c431",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第36章亚洲：日本/b6a632072b32c26b9d19b8aae2eea0a5b31645680472313636d5e495666ea4b5.jpg",
+      "sha256": "sha256:52007ff3b645514770fd5e396c13d61cdfc3fa75f9e03d48f7bc275a244198f5",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第36章亚洲：日本/b7a3af05e70900e47ddf45577ccd30cfa93ea77163ea26da39a2ac924ff55252.jpg",
+      "sha256": "sha256:ad5500b4137f85a04880165e9f7c42bd788c650963ee955476d439144d05cf6f",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第36章亚洲：日本/db0716711c58d2106583fbeea98a6294a1c5f7928aeccdfc8a82ef63febf4d84.jpg",
+      "sha256": "sha256:9828e323aa9f2cc8a5ac8998abe5393bd2b4a54619357f73a9d3d759120bc0c0",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第36章亚洲：日本/ddc6750579fff7ac041f286945fde0ae19a19f53047bb328f015637c4b54b010.jpg",
+      "sha256": "sha256:3ff67c31b0a2c638d4fdaf8bb46fd6755a47e9c6387772f50a463ec78362c09c",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第36章亚洲：日本/e33c181d6ac7601603ad9b7677de30833156f5c1f14233a8c3701156c55e5e05.jpg",
+      "sha256": "sha256:41b375c0ee3ae10a7dc52a972ce6f2370b92edf2a707ce7dec5ef6d786e3365c",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第36章亚洲：日本/faf5da2d36593ed65d54831c2912645aaaddcb160178e6397688fa15cb932cf8.jpg",
+      "sha256": "sha256:65fa1cc54b884724751e564cbefe398b0994a81dbdd3843b80d433849f0e7f07",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第37章二战时期/0bcb6d281914535a0506f0f342f938370831caf89085d3bdf78609ce3466e2a0.jpg",
+      "sha256": "sha256:467cca2ca4026836534b0bd2e6ed42ba3314b21eea129d79aabc1e7493052f53",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第37章二战时期/212cf7950b9bfe8e67e7398aad827c9447310b71a94717b610fd048e61768395.jpg",
+      "sha256": "sha256:5b66a2783b6eb1eda2f3971e20ee29ed0cd449457a8696ea1b502f37bdf1d88d",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第37章二战时期/2922a9d85ff437817a701010cdc987c5913291bc830f653b938337c14bbe764b.jpg",
+      "sha256": "sha256:e7d46cdaeb95086da9dbfedcc3480970002b9276241fb628355f9eb31b50b391",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第37章二战时期/2e2332a4672ed6d9fad57a2c8ded1bcaa63afb72830a9f35429d347ea0a90548.jpg",
+      "sha256": "sha256:04ba5f9f352ff58757f368ef401a0838a4e2d5c59fb19c017ba194fa16fa4576",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第37章二战时期/37a2b4fe25489fc3f0ae045e0a3b1c2f7ec11f734ec6c6089626257c09da7f6f.jpg",
+      "sha256": "sha256:9f1319d892b44384ae7287ededac5a496a6d405f359099273d0adb40acb6bcbf",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第37章二战时期/3b7a7ddd2bbf54c1e81b5bb865b511f543f6caf8e0cf6c600c6f228ecb3fdfe0.jpg",
+      "sha256": "sha256:a159292451c2beed7f163de463590bdeebbd2522bab988fe3fa33bfc888c400c",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第37章二战时期/4510df9092d64318ffd85ef54794bd6b77adde9b602e1941f6ea16fa792bd386.jpg",
+      "sha256": "sha256:61acc3d3824151c961333a054d7af244163b23a8027d3c992418bc79fd060404",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第37章二战时期/504caf7c19217c546161610e3978895a13ec91e2b8dd48bc8384732dded3c23a.jpg",
+      "sha256": "sha256:1570c2f38100502e1772e2c321f145816e11cb07aff8d1a02933034e8d5a1bf6",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第37章二战时期/554a6ba2b9c2f2d26fe0826ac70a6fadf641c0b92849d58893be54cf5fc225d1.jpg",
+      "sha256": "sha256:34c8909ec1ae6dfa733c65f20b276e3d0de8ec23d9601732c4dae371474e5cfd",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第37章二战时期/5cae6066f8983c3873e7ccbcb5da16d69a8bf2faef5eeda405059d5d7352c145.jpg",
+      "sha256": "sha256:90ba48feecfee85ad6aaba1ac35a88b6497089093a06f7206508a21dd291ed22",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第37章二战时期/61eb870b2b03448a14235b969dd358cfacf5e2adca66bb36a262d602511f7e9a.jpg",
+      "sha256": "sha256:3cf377d662d29ea1fd74c7fcd097ce27cf524b0d65bdd91c685bc77554e51f00",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第37章二战时期/6427afed23f65de3d3bad1803212cb1fe1782c981a63b24196fdd78be4007a6e.jpg",
+      "sha256": "sha256:a705434244e7c307e60bad636ce3e271d5587090cc723a2feaed1f5af2a911a1",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第37章二战时期/6511105e4163638ca4cf96050b65db03189890780cdf1e9074c4f67ab107d8ea.jpg",
+      "sha256": "sha256:792b323dfa2863fac1302cd2dff28ec5ac2681f93e97e43ed7f9f0d900b344c3",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第37章二战时期/7715ee82f21a7e1f90b07554279452b97e36e739a4039cd3c1dbd11d8c4dd1da.jpg",
+      "sha256": "sha256:e907677edfa31812ae4f8ddd7e342a24fb06482c921a0213beb11c1b0f42fe69",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第37章二战时期/7ad194a9ad0c2deb8afbec7b95c88c7f4c24e54c4f8bff30930e1780ad7a6a50.jpg",
+      "sha256": "sha256:9dc3eb63ddb5ab8a804be3bf8af03997df0a8665723966ac7075a7f2a07a7739",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第37章二战时期/7db5b55e9ea4bb96b49f5869d8a745b19ee56a90407370cd144dd9e7d0e045e9.jpg",
+      "sha256": "sha256:496295b8870e68fdfeb5b9956340865617d0365be853bb8b338208f7701b626b",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第37章二战时期/7eb69e84e3d7a91ef7639b7100176fcd57f37a91d39f9832b9e15fd908c48723.jpg",
+      "sha256": "sha256:e13066982a40b5a636f473376aa559c5ab1e25b02203dc34cbf2c786dfea93ff",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第37章二战时期/848f54f33cef03e03fe2a97f6171c5ed9d5e547ce770f4ec49a763f09fa3288b.jpg",
+      "sha256": "sha256:d67dd0b7eea289b158268de1b8713dfad9ffb8256f39900ea3cf6eb95ed31709",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第37章二战时期/8926f3aec2b6db00878c330bab9bc6adecfc6a78d76aaa3e612b4bf935ff859a.jpg",
+      "sha256": "sha256:0baded14dde73440a5349eeb263fa3139f5dccb5791079895436bad1d28c90ce",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第37章二战时期/94d591dcabf69933671b3d8fd86422e15c35cb7804f2ae8440cabaab6012cd36.jpg",
+      "sha256": "sha256:12d4d6103c325b1ed0b20747296ddcb3c8f6a3c82713c75873a977135b85dad0",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第37章二战时期/a3a1555630ffa0c572a6b2748dfc40852292b7cf7cc4633173628f22681a76d6.jpg",
+      "sha256": "sha256:b60486f1b67593c8779d61f19be5d9449d35fcd387a3842ad2541fcfbd55c418",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第37章二战时期/aa4c2e9ba4d685cc78b78595cd8ea4b0a2c2a2967029f5a00159c1bced973dde.jpg",
+      "sha256": "sha256:cbdc0e61cbb650d005a030cbf444b51a38cba3677fd5ff792cc04568b859b68f",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第37章二战时期/aa8c3f8fe6847402b47bd66fb367f84ea77f3c8aa730f1d6610c937c84ee7822.jpg",
+      "sha256": "sha256:783dda5f14835c7d713c95d3d57e136496ae5de24974db1d2f99080fb66aa101",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第37章二战时期/b17fdf1300b58123a19f751f6a41203141731527dd137b108afac1478fc7f148.jpg",
+      "sha256": "sha256:2d5a85d71f7c27ea3cefdf7dc7b5fc2f6e6e235cbd8b4c768f8aef9e6716861e",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第37章二战时期/b1be36e00aa9507563120b2c6322564da2af977472f7ae5e79282943acbd1033.jpg",
+      "sha256": "sha256:64895661a91c038acdd263241b658cec900c0d1e2c2eef255ee6236390d33404",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第37章二战时期/ba86c67bc0581ed779328015832866e9cd02a6452403edeb1942639a9965d74c.jpg",
+      "sha256": "sha256:6ab2dfd7c72921567e2eee03ac01f51f9b851d24c8a84ff0ab9e21eb0a4c6aed",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第37章二战时期/c00d7fc72a375eb89fe35aac527b87d56174ad6ca91bc824df8f63ad785a7f95.jpg",
+      "sha256": "sha256:e79afb66ba29dcdb8b1c88766c0bb845f0c45831445962861af10c25a4d97583",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第37章二战时期/c568412b3fb9a442b7098997b72c4d0f4d74879833a5a32c427ac54d594b3f07.jpg",
+      "sha256": "sha256:3b0c7826e5a37ed5f1a543d7850b720d6b5d99968bc067bc80fba078a13cc5d4",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第37章二战时期/ca3dd594e344aa878c48b828debfbbf5283aa1efc459b7792420cdd0d041b8e2.jpg",
+      "sha256": "sha256:39d2693ed34811ccba1e45ede36014f8c3ade108e4a418c1120450cc35962b69",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第37章二战时期/d0c78eb8c0d58d10dcc2b9994a989ee6a0fd77777f43c4a04503bec0c4c578b8.jpg",
+      "sha256": "sha256:3da056b36170cc706974e3ea572d7c95855d255a38f30312101f8dd05c7e5ce8",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第37章二战时期/e54aa702dd53761df9f603df348e2ae9d535f274f6b6bd7392d4686dc5d78256.jpg",
+      "sha256": "sha256:7f01569d49f8bc850eb4ef41b681e199401a6a813ca1fa945324a87297488bfa",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第37章二战时期/ea5501a2822eb8399080462ab276ca3dc45f677ba59734c85596aef88ad95c40.jpg",
+      "sha256": "sha256:ce10e54925f3d52125ddb4b6bc75cefbf45dcabcd5ce010c6611f43b5454c386",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第37章二战时期/f2edf7bb1bc321ae2f31891f24f90f0e47dde0cb2645641dc8b505ffe34d25ab.jpg",
+      "sha256": "sha256:f056985c8d655cf184b99ecfa425871be26dba73c42d5dee48692271a1021897",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-unknown-world-design-history-ch20-ch37/images/第37章二战时期/faa9be4a44be1c754401eb275bc9eae2994565f84f2cb8ac50ba5c35a21b8f6c.jpg",
+      "sha256": "sha256:5181b04fec19f2232eedd896df49c90861fc68612c3c7ac0ad310dcc96b4bc4e",
+      "role": "image"
+    }
+  ],
+  "processing_scope": {
+    "mode": "full_asset",
+    "assets": [
+      "02-sources/2026-unknown-world-design-history-ch20-ch37/参考文献.md",
+      "02-sources/2026-unknown-world-design-history-ch20-ch37/导论.md",
+      "02-sources/2026-unknown-world-design-history-ch20-ch37/目录.md",
+      "02-sources/2026-unknown-world-design-history-ch20-ch37/第20章苏联.md",
+      "02-sources/2026-unknown-world-design-history-ch20-ch37/第21章魏玛德国.md",
+      "02-sources/2026-unknown-world-design-history-ch20-ch37/第22章法国.md",
+      "02-sources/2026-unknown-world-design-history-ch20-ch37/第23章英国.md",
+      "02-sources/2026-unknown-world-design-history-ch20-ch37/第24章西欧与南欧.md",
+      "02-sources/2026-unknown-world-design-history-ch20-ch37/第25章中欧和东欧.md",
+      "02-sources/2026-unknown-world-design-history-ch20-ch37/第26章 斯堪的纳维亚.md",
+      "02-sources/2026-unknown-world-design-history-ch20-ch37/第27章意大利、德国、苏联和葡萄牙.md",
+      "02-sources/2026-unknown-world-design-history-ch20-ch37/第28章美国.md",
+      "02-sources/2026-unknown-world-design-history-ch20-ch37/第29章 拉丁美洲：古巴、墨西哥和巴西.md",
+      "02-sources/2026-unknown-world-design-history-ch20-ch37/第30章 拉丁美洲：智利、阿根廷.md",
+      "02-sources/2026-unknown-world-design-history-ch20-ch37/第31章英联邦国家：加拿大、澳大利亚和新西兰.md",
+      "02-sources/2026-unknown-world-design-history-ch20-ch37/第32章 近东及中东地区.md",
+      "02-sources/2026-unknown-world-design-history-ch20-ch37/第33章非洲.md",
+      "02-sources/2026-unknown-world-design-history-ch20-ch37/第34章 亚洲：印度、缅甸及其他地区.md",
+      "02-sources/2026-unknown-world-design-history-ch20-ch37/第35章亚洲：中国和暹罗.md",
+      "02-sources/2026-unknown-world-design-history-ch20-ch37/第36章亚洲：日本.md",
+      "02-sources/2026-unknown-world-design-history-ch20-ch37/第37章二战时期.md"
+    ],
+    "notes": "Markdown 逐行范围；图像作为版本指纹资产，视觉审查单独记录。"
+  },
+  "coverage": {
+    "source_blocks_total": 436,
+    "source_blocks_reviewed": 436,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 21,
+    "scope_assets_reviewed": 21,
+    "scope_lines_total": 13655,
+    "scope_lines_reviewed": 13655
+  },
+  "actual_review": {
+    "markdown_lines_read": 13655,
+    "markdown_lines_total": 13655,
+    "markdown_assets_fully_read": 21,
+    "images_visually_reviewed": 431,
+    "images_total": 431,
+    "span_counter_note": "coverage.scope_*_reviewed 为映射跨度，不表示实读。"
+  },
+  "candidate_counts": {
+    "applied": 83,
+    "deferred": 2,
+    "no_delta": 1
+  },
+  "output_hashes": {
+    "source-map.jsonl": "sha256:3dd791f955d8a593fe95a4e3ca971d94b20fbc9ba28cf58a73b76844fbf4a2b1",
+    "semantic-units.jsonl": "sha256:6fd194942fbd669e795a9ac5a7e63b0b58abc27650aef72ab910ef42b7da125d",
+    "candidate-ledger.jsonl": "sha256:7a0f0ba85f5e385aa640daa58862e47a79fde284a8a5303aebf44d456e1b16ff",
+    "summary.md": "sha256:328a216db7ec01276eca6ad6bc598d1591329fd5e8435f8b1bc63d87c5773aab"
+  },
+  "baseline": {
+    "head": "f84d37e5fe24039f593f8b02080ebd384608a0be",
+    "unit_markdown_count": 868
+  },
+  "writeback": {
+    "status": "applied_and_verified",
+    "created": 49,
+    "plan": "apply-plan.jsonl",
+    "dry_run": "dry-run.diff",
+    "result": "apply-result.json",
+    "state_transitions": "candidate-decision-ledger.jsonl",
+    "artifact_hashes": {
+      "apply-plan.jsonl": "sha256:637aa0af14178f8282db3965480e213d702f4b60c46e67249e881a672f19a374",
+      "apply-result.json": "sha256:f52b4f27299c21b17be1e730b76329fe57480bb193bde582a255ebd52a6d5e84",
+      "candidate-decision-ledger.jsonl": "sha256:afe44042c8bbc061b72a5f16cf91e7e5483e177d024888ef42beba669c2e9a08",
+      "evidence.jsonl": "sha256:0d2fc7b7c0e0788d13689a17154189d53094bea8fa26104ef4ac962b5764a8d8",
+      "dry-run.diff": "sha256:8184219e3e057be28b1880e465b4e73301832c0c4bb8d9632d682d676f9fbf86"
+    }
+  },
+  "semantic_acceptance": {
+    "reread_status": "accepted_with_findings",
+    "reviewer_kind": "agent",
+    "reviewer_id": "agent:codex",
+    "reviewed_at": "2026-12-13T22:07:26+08:00",
+    "source_version": "sha256:d580830d9d356ffabd4e7e5fa66adc7da87cd8db9f3ae45a1efc66e97dddd38d",
+    "omission_count": 0,
+    "acceptance_boundary": "21份 Markdown 的全文、题注与附录，431张图的概览，原文来源候选与知识卡写回。图像判读以扫描清晰度为限，书目出版项与事实外证未核。"
+  },
+  "repository_closure": {
+    "status": "release_check_failed_on_uncommitted_generated_diff",
+    "failed_step": "check generated snapshots",
+    "log": "full-closure.log",
+    "exit_code": 1
+  },
+  "new_card_audit": {
+    "status": "applied_verified",
+    "ledger": "new-card-audit.jsonl",
+    "decision_counts": {
+      "existing_target": 51,
+      "novel": 34,
+      "potential_duplicate": 1,
+      "needs_evidence": 5,
+      "no_candidate": 345
+    },
+    "review_scope": [
+      {
+        "source_file": "02-sources/2026-unknown-world-design-history-ch20-ch37/参考文献.md",
+        "read_lines": 347,
+        "total_lines": 347,
+        "mapped_slices": 4,
+        "reread_evidence_spans": 0,
+        "coverage_percent": 100.0
+      },
+      {
+        "source_file": "02-sources/2026-unknown-world-design-history-ch20-ch37/导论.md",
+        "read_lines": 27,
+        "total_lines": 27,
+        "mapped_slices": 3,
+        "reread_evidence_spans": 0,
+        "coverage_percent": 100.0
+      },
+      {
+        "source_file": "02-sources/2026-unknown-world-design-history-ch20-ch37/目录.md",
+        "read_lines": 73,
+        "total_lines": 73,
+        "mapped_slices": 1,
+        "reread_evidence_spans": 0,
+        "coverage_percent": 100.0
+      },
+      {
+        "source_file": "02-sources/2026-unknown-world-design-history-ch20-ch37/第20章苏联.md",
+        "read_lines": 429,
+        "total_lines": 429,
+        "mapped_slices": 15,
+        "reread_evidence_spans": 3,
+        "coverage_percent": 100.0
+      },
+      {
+        "source_file": "02-sources/2026-unknown-world-design-history-ch20-ch37/第21章魏玛德国.md",
+        "read_lines": 594,
+        "total_lines": 594,
+        "mapped_slices": 20,
+        "reread_evidence_spans": 6,
+        "coverage_percent": 100.0
+      },
+      {
+        "source_file": "02-sources/2026-unknown-world-design-history-ch20-ch37/第22章法国.md",
+        "read_lines": 421,
+        "total_lines": 421,
+        "mapped_slices": 12,
+        "reread_evidence_spans": 3,
+        "coverage_percent": 100.0
+      },
+      {
+        "source_file": "02-sources/2026-unknown-world-design-history-ch20-ch37/第23章英国.md",
+        "read_lines": 529,
+        "total_lines": 529,
+        "mapped_slices": 14,
+        "reread_evidence_spans": 3,
+        "coverage_percent": 100.0
+      },
+      {
+        "source_file": "02-sources/2026-unknown-world-design-history-ch20-ch37/第24章西欧与南欧.md",
+        "read_lines": 956,
+        "total_lines": 956,
+        "mapped_slices": 26,
+        "reread_evidence_spans": 5,
+        "coverage_percent": 100.0
+      },
+      {
+        "source_file": "02-sources/2026-unknown-world-design-history-ch20-ch37/第25章中欧和东欧.md",
+        "read_lines": 911,
+        "total_lines": 911,
+        "mapped_slices": 24,
+        "reread_evidence_spans": 1,
+        "coverage_percent": 100.0
+      },
+      {
+        "source_file": "02-sources/2026-unknown-world-design-history-ch20-ch37/第26章 斯堪的纳维亚.md",
+        "read_lines": 415,
+        "total_lines": 415,
+        "mapped_slices": 11,
+        "reread_evidence_spans": 3,
+        "coverage_percent": 100.0
+      },
+      {
+        "source_file": "02-sources/2026-unknown-world-design-history-ch20-ch37/第27章意大利、德国、苏联和葡萄牙.md",
+        "read_lines": 923,
+        "total_lines": 923,
+        "mapped_slices": 25,
+        "reread_evidence_spans": 1,
+        "coverage_percent": 100.0
+      },
+      {
+        "source_file": "02-sources/2026-unknown-world-design-history-ch20-ch37/第28章美国.md",
+        "read_lines": 1373,
+        "total_lines": 1373,
+        "mapped_slices": 45,
+        "reread_evidence_spans": 1,
+        "coverage_percent": 100.0
+      },
+      {
+        "source_file": "02-sources/2026-unknown-world-design-history-ch20-ch37/第29章 拉丁美洲：古巴、墨西哥和巴西.md",
+        "read_lines": 885,
+        "total_lines": 885,
+        "mapped_slices": 29,
+        "reread_evidence_spans": 1,
+        "coverage_percent": 100.0
+      },
+      {
+        "source_file": "02-sources/2026-unknown-world-design-history-ch20-ch37/第30章 拉丁美洲：智利、阿根廷.md",
+        "read_lines": 563,
+        "total_lines": 563,
+        "mapped_slices": 19,
+        "reread_evidence_spans": 1,
+        "coverage_percent": 100.0
+      },
+      {
+        "source_file": "02-sources/2026-unknown-world-design-history-ch20-ch37/第31章英联邦国家：加拿大、澳大利亚和新西兰.md",
+        "read_lines": 896,
+        "total_lines": 896,
+        "mapped_slices": 31,
+        "reread_evidence_spans": 1,
+        "coverage_percent": 100.0
+      },
+      {
+        "source_file": "02-sources/2026-unknown-world-design-history-ch20-ch37/第32章 近东及中东地区.md",
+        "read_lines": 1175,
+        "total_lines": 1175,
+        "mapped_slices": 33,
+        "reread_evidence_spans": 6,
+        "coverage_percent": 100.0
+      },
+      {
+        "source_file": "02-sources/2026-unknown-world-design-history-ch20-ch37/第33章非洲.md",
+        "read_lines": 686,
+        "total_lines": 686,
+        "mapped_slices": 18,
+        "reread_evidence_spans": 2,
+        "coverage_percent": 100.0
+      },
+      {
+        "source_file": "02-sources/2026-unknown-world-design-history-ch20-ch37/第34章 亚洲：印度、缅甸及其他地区.md",
+        "read_lines": 425,
+        "total_lines": 425,
+        "mapped_slices": 19,
+        "reread_evidence_spans": 3,
+        "coverage_percent": 100.0
+      },
+      {
+        "source_file": "02-sources/2026-unknown-world-design-history-ch20-ch37/第35章亚洲：中国和暹罗.md",
+        "read_lines": 474,
+        "total_lines": 474,
+        "mapped_slices": 21,
+        "reread_evidence_spans": 3,
+        "coverage_percent": 100.0
+      },
+      {
+        "source_file": "02-sources/2026-unknown-world-design-history-ch20-ch37/第36章亚洲：日本.md",
+        "read_lines": 676,
+        "total_lines": 676,
+        "mapped_slices": 28,
+        "reread_evidence_spans": 2,
+        "coverage_percent": 100.0
+      },
+      {
+        "source_file": "02-sources/2026-unknown-world-design-history-ch20-ch37/第37章二战时期.md",
+        "read_lines": 877,
+        "total_lines": 877,
+        "mapped_slices": 38,
+        "reread_evidence_spans": 6,
+        "coverage_percent": 100.0
+      }
+    ],
+    "prior_card_count": 49,
+    "baseline_plan_sha256": "d823f7e22f3388f60a9adb113ec203efbf6f02ad0dcf7426958f360301bfff49",
+    "ledger_sha256": "sha256:0dc6a55fc83e405c13cb2c7ae7297b483cec57eab928206473f877e077c2c319",
+    "created_count": 34,
+    "report": "new-card-audit-report.md",
+    "release_gate": "blocked_generated_snapshot_diff",
+    "validation": "new-card-audit-validation.json"
+  }
+}

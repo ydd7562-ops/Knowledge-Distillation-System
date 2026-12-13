@@ -1,0 +1,575 @@
+{
+  "status": "applied_and_verified",
+  "plan_sha256": "637aa0af14178f8282db3965480e213d702f4b60c46e67249e881a672f19a374",
+  "created_count": 83,
+  "results": [
+    {
+      "candidate_id": "DH20261213-U-london-underground-diagram-1933",
+      "path": "04-knowledge/units/works/london-underground-diagram-1933.md",
+      "content_sha256": "ff7b47e3f1cc18173de84d19d04cdcad3ec60719db1c5002df740bdbef0749e2",
+      "file_result": "created_and_hash_verified"
+    },
+    {
+      "candidate_id": "DH20261213-U-lawn-road-flats-1934",
+      "path": "04-knowledge/units/architectures/lawn-road-flats-1934.md",
+      "content_sha256": "e61211020e1fd909cf5f74140d4775924e16950f62bbda35b865aacf4be00164",
+      "file_result": "created_and_hash_verified"
+    },
+    {
+      "candidate_id": "DH20261213-U-the-fleuron",
+      "path": "04-knowledge/units/publications/the-fleuron.md",
+      "content_sha256": "7d78bc54d5e79983999af52080a1ca88aa2fbc9cb9078f057ebb7186a7ce0bf7",
+      "file_result": "created_and_hash_verified"
+    },
+    {
+      "candidate_id": "DH20261213-U-bruynzeel-kitchen-1938",
+      "path": "04-knowledge/units/works/bruynzeel-kitchen-1938.md",
+      "content_sha256": "7dba1745288f98b11013cd42c787dee4a0de49dd0a520224558fe1869beb7397",
+      "file_result": "created_and_hash_verified"
+    },
+    {
+      "candidate_id": "DH20261213-U-landi-chair-1938",
+      "path": "04-knowledge/units/works/landi-chair-1938.md",
+      "content_sha256": "44eeb6611b9cd972257a8b44a4206e638f9f115b37c3663011a7ec1d0f562282",
+      "file_result": "created_and_hash_verified"
+    },
+    {
+      "candidate_id": "DH20261213-U-abeceda",
+      "path": "04-knowledge/units/publications/abeceda.md",
+      "content_sha256": "6914898c2dbc7f51b2765703859f6d074b62f7cc04cc64898c2973ac00b6d8b9",
+      "file_result": "created_and_hash_verified"
+    },
+    {
+      "candidate_id": "DH20261213-U-elektrit",
+      "path": "04-knowledge/units/institutions/elektrit.md",
+      "content_sha256": "fa75bd2c013b6159dae6fe4e0a82abbbf08e595decc773d01bb2252faedaf112",
+      "file_result": "created_and_hash_verified"
+    },
+    {
+      "candidate_id": "DH20261213-U-isotype",
+      "path": "04-knowledge/units/terms/isotype.md",
+      "content_sha256": "5fba14c142f98e7123635d55d6bcd7bee4ef039f063a026d1a76cb986bc7e248",
+      "file_result": "created_and_hash_verified"
+    },
+    {
+      "candidate_id": "DH20261213-U-artek",
+      "path": "04-knowledge/units/institutions/artek.md",
+      "content_sha256": "980f0daafdc56e52e4c0b29a8af7817e3ace25744208676b91e3714ef1c8e0c7",
+      "file_result": "created_and_hash_verified"
+    },
+    {
+      "candidate_id": "DH20261213-U-stockholm-exhibition-1930",
+      "path": "04-knowledge/units/events/stockholm-exhibition-1930.md",
+      "content_sha256": "03cdedb7291f622d922b9294e8fda4a9adca391d43a86ccff9ddb4b091b02d24",
+      "file_result": "created_and_hash_verified"
+    },
+    {
+      "candidate_id": "DH20261213-U-depero-futurista",
+      "path": "04-knowledge/units/publications/depero-futurista.md",
+      "content_sha256": "3cbe1e294fda7fafd1d98a53efb4b27ecad3a7af9771c5981f665e18cdaba82a",
+      "file_result": "created_and_hash_verified"
+    },
+    {
+      "candidate_id": "DH20261213-U-studio-boggeri",
+      "path": "04-knowledge/units/institutions/studio-boggeri.md",
+      "content_sha256": "a6305dc4a920ce635d626d702ddbb68a511c04700d0dcc3b9876fc384818c555",
+      "file_result": "created_and_hash_verified"
+    },
+    {
+      "candidate_id": "DH20261213-U-ussr-in-construction",
+      "path": "04-knowledge/units/publications/ussr-in-construction.md",
+      "content_sha256": "284d40de1fd954e912dbb3abca6af7074c39a5fe53295cb59b87136fc9903538",
+      "file_result": "created_and_hash_verified"
+    },
+    {
+      "candidate_id": "DH20261213-U-fiesta-dinnerware-1936",
+      "path": "04-knowledge/units/works/fiesta-dinnerware-1936.md",
+      "content_sha256": "98007ce46f3f848aed25e8c0afdc29579943ec5f816bdfc251e146dcebc84d1d",
+      "file_result": "created_and_hash_verified"
+    },
+    {
+      "candidate_id": "DH20261213-U-buick-y-job-1938",
+      "path": "04-knowledge/units/works/buick-y-job-1938.md",
+      "content_sha256": "730d1111a0f1510393da84d6d52bc414ec8f3b302420246598f9d93f4d4c18ce",
+      "file_result": "created_and_hash_verified"
+    },
+    {
+      "candidate_id": "DH20261213-U-futurama-1939",
+      "path": "04-knowledge/units/events/futurama-1939.md",
+      "content_sha256": "9aac57563cf7764f6dee79e969e5abe61d0000480fff34f96d7cbe4eb6c92817",
+      "file_result": "created_and_hash_verified"
+    },
+    {
+      "candidate_id": "DH20261213-U-pathe-baby",
+      "path": "04-knowledge/units/publications/pathe-baby.md",
+      "content_sha256": "d3f1722f994b5b0d6587012545008f433a0fd3a396def58f972d9204b1305fcd",
+      "file_result": "created_and_hash_verified"
+    },
+    {
+      "candidate_id": "DH20261213-U-klaxon",
+      "path": "04-knowledge/units/publications/klaxon.md",
+      "content_sha256": "5bdad695f5dd233f24180af8efc84b7bb1a7025e9f842c1ca60747f1322ff3b5",
+      "file_result": "created_and_hash_verified"
+    },
+    {
+      "candidate_id": "DH20261213-U-taller-de-grafica-popular",
+      "path": "04-knowledge/units/institutions/taller-de-grafica-popular.md",
+      "content_sha256": "19badb8be2edebeaf0193e7c0d33147f16e529cf045728a31cdd79957bff2e95",
+      "file_result": "created_and_hash_verified"
+    },
+    {
+      "candidate_id": "DH20261213-U-bkf-chair-1938",
+      "path": "04-knowledge/units/works/bkf-chair-1938.md",
+      "content_sha256": "a4209378fd813c3dae54b3747e6054be3090b6411d6f14b2acf6f8e679e5e955",
+      "file_result": "created_and_hash_verified"
+    },
+    {
+      "candidate_id": "DH20261213-U-chilean-school-of-applied-arts",
+      "path": "04-knowledge/units/institutions/chilean-school-of-applied-arts.md",
+      "content_sha256": "9ea0204455a3f36b6c2be2f425d1d38d4c0c477f77258e6e391b8520a5550b9d",
+      "file_result": "created_and_hash_verified"
+    },
+    {
+      "candidate_id": "DH20261213-U-bolivarian-games-poster-1938",
+      "path": "04-knowledge/units/works/bolivarian-games-poster-1938.md",
+      "content_sha256": "62b35c734b374d6d3a14bfe5dafca0906ad428521798ed9a08684f505f30abd2",
+      "file_result": "created_and_hash_verified"
+    },
+    {
+      "candidate_id": "DH20261213-U-ecole-du-meuble",
+      "path": "04-knowledge/units/institutions/ecole-du-meuble.md",
+      "content_sha256": "230cbca52a6f511d2ac2b18988d61560aa11ccdda11bca41320037ccf978c8af",
+      "file_result": "created_and_hash_verified"
+    },
+    {
+      "candidate_id": "DH20261213-U-awa-r52-radio-1936",
+      "path": "04-knowledge/units/works/awa-r52-radio-1936.md",
+      "content_sha256": "d6f0bdab50d83d975a87b70bdd87ccd164ce8f66aa19da8e145fb75e49e9b498",
+      "file_result": "created_and_hash_verified"
+    },
+    {
+      "candidate_id": "DH20261213-U-australian-pavilion-new-york-1939",
+      "path": "04-knowledge/units/architectures/australian-pavilion-new-york-1939.md",
+      "content_sha256": "722ee1819eb8213a21c80e6b5eaa239f49b1dc2e3860b127cab28f9c3fad1f8e",
+      "file_result": "created_and_hash_verified"
+    },
+    {
+      "candidate_id": "DH20261213-U-levant-fair-flying-camel-1932",
+      "path": "04-knowledge/units/works/levant-fair-flying-camel-1932.md",
+      "content_sha256": "958f27af859a23244bb4262911ef1500bae9febd445e0a301bb13c101ee03e3b",
+      "file_result": "created_and_hash_verified"
+    },
+    {
+      "candidate_id": "DH20261213-U-frank-ruhl",
+      "path": "04-knowledge/units/terms/frank-ruhl.md",
+      "content_sha256": "74c526ed2561acf1915af74a293aebdd6371c00bcf2d48d99b539f891cc7ec2c",
+      "file_result": "created_and_hash_verified"
+    },
+    {
+      "candidate_id": "DH20261213-U-american-mission-press-beirut",
+      "path": "04-knowledge/units/institutions/american-mission-press-beirut.md",
+      "content_sha256": "ec552913b61d125bf798f74b998981df8598ca48b7929e6047201eca6c3aeb98",
+      "file_result": "created_and_hash_verified"
+    },
+    {
+      "candidate_id": "DH20261213-U-haim",
+      "path": "04-knowledge/units/terms/haim.md",
+      "content_sha256": "9ae89593e0c3f092bea35c20f8fdb45081f625a8f57e4e289b09fa4c9ac1e1e8",
+      "file_result": "created_and_hash_verified"
+    },
+    {
+      "candidate_id": "DH20261213-U-bamum-script",
+      "path": "04-knowledge/units/terms/bamum-script.md",
+      "content_sha256": "953325614244f1135c13570fd11cd3b51470e1f2d1b09b0af66f1a4875ae38e3",
+      "file_result": "created_and_hash_verified"
+    },
+    {
+      "candidate_id": "DH20261213-U-achimota-college",
+      "path": "04-knowledge/units/institutions/achimota-college.md",
+      "content_sha256": "ca434f436c7389c7a19e45ed9dde51eb462912248b6abe3956e92bc2318b226e",
+      "file_result": "created_and_hash_verified"
+    },
+    {
+      "candidate_id": "DH20261213-U-kali-cigarettes-calendar-1908",
+      "path": "04-knowledge/units/works/kali-cigarettes-calendar-1908.md",
+      "content_sha256": "3927461afb567c8f970310ceeb4bdd7bf2002869a1727d79ecfd6f9306fc1719",
+      "file_result": "created_and_hash_verified"
+    },
+    {
+      "candidate_id": "DH20261213-U-kalyan-khajina-poster-1924",
+      "path": "04-knowledge/units/works/kalyan-khajina-poster-1924.md",
+      "content_sha256": "e91b0d5c8b1e89a24c954449440fdde582cb54361e5d2e30496f930e57dedb18",
+      "file_result": "created_and_hash_verified"
+    },
+    {
+      "candidate_id": "DH20261213-U-tiger-balm-packaging-1909",
+      "path": "04-knowledge/units/works/tiger-balm-packaging-1909.md",
+      "content_sha256": "6126acc695a23e6faf1feec22f766a2e50004928db2cb3d96711030ef8fa3647",
+      "file_result": "created_and_hash_verified"
+    },
+    {
+      "candidate_id": "DH20261213-U-zheng-mantuo",
+      "path": "04-knowledge/units/persons/zheng-mantuo.md",
+      "content_sha256": "6b729b0d588e66c964bad52cba81bf43e5e930d4998623ab7153b95f06f6e1de",
+      "file_result": "created_and_hash_verified"
+    },
+    {
+      "candidate_id": "DH20261213-U-woodcut-world",
+      "path": "04-knowledge/units/publications/woodcut-world.md",
+      "content_sha256": "89d69a61fedb22222263b19073f1150d02624b6b39643136344f9d7ef7065490",
+      "file_result": "created_and_hash_verified"
+    },
+    {
+      "candidate_id": "DH20261213-U-siamese-garuda-insignia",
+      "path": "04-knowledge/units/works/siamese-garuda-insignia.md",
+      "content_sha256": "51c1b58586931328496af18d2ee8433a64512332badb4e70b8163b6a20ca7661",
+      "file_result": "created_and_hash_verified"
+    },
+    {
+      "candidate_id": "DH20261213-U-industrial-arts-research-institute",
+      "path": "04-knowledge/units/institutions/industrial-arts-research-institute.md",
+      "content_sha256": "1a54ab4e90c05ab6504cd90992a0fff67de4a358a81e5ff46e6fb986b20e444e",
+      "file_result": "created_and_hash_verified"
+    },
+    {
+      "candidate_id": "DH20261213-U-mavo",
+      "path": "04-knowledge/units/publications/mavo.md",
+      "content_sha256": "cc620b78ec4091662f95398b6e6f1c2eed5fed8b29700c2f0ed1cd413bfd6aa4",
+      "file_result": "created_and_hash_verified"
+    },
+    {
+      "candidate_id": "DH20261213-U-kao-soap-advertising-campaign-1931",
+      "path": "04-knowledge/units/events/kao-soap-advertising-campaign-1931.md",
+      "content_sha256": "cd9319390ed98e98bf0466a64899cdcc3a94a312a104fb498f9f11ad4b73b859",
+      "file_result": "created_and_hash_verified"
+    },
+    {
+      "candidate_id": "DH20261213-U-nippon-magazine",
+      "path": "04-knowledge/units/publications/nippon-magazine.md",
+      "content_sha256": "b38f1cde78a6f1ce867aaf6ec0be6d17d03c0685c72e798bf284dd8117948668",
+      "file_result": "created_and_hash_verified"
+    },
+    {
+      "candidate_id": "DH20261213-U-uk-utility-furniture-scheme-1942",
+      "path": "04-knowledge/units/events/uk-utility-furniture-scheme-1942.md",
+      "content_sha256": "cb99f7a44f7a3f3b0f15a7473038aefc80d9dee551ac8d10bb4781534b1dbe3b",
+      "file_result": "created_and_hash_verified"
+    },
+    {
+      "candidate_id": "DH20261213-U-perriand-bamboo-chaise-1940",
+      "path": "04-knowledge/units/works/perriand-bamboo-chaise-1940.md",
+      "content_sha256": "725cdf3c4b48409d0876459c654b980ae615e22cd4198b83bb4b709106253dd2",
+      "file_result": "created_and_hash_verified"
+    },
+    {
+      "candidate_id": "DH20261213-U-eames-plywood-leg-splint-1943",
+      "path": "04-knowledge/units/works/eames-plywood-leg-splint-1943.md",
+      "content_sha256": "d357e68ef91f0707a30ba4456ca2a854bd351fe38458447999a2dc05cd14e9da",
+      "file_result": "created_and_hash_verified"
+    },
+    {
+      "candidate_id": "DH20261213-U-road-to-victory-exhibition-1942",
+      "path": "04-knowledge/units/events/road-to-victory-exhibition-1942.md",
+      "content_sha256": "0ccf76c0e878cf9bae0d12a9e2f007b049a8216e4c5e46a347eef9d87a00cac3",
+      "file_result": "created_and_hash_verified"
+    },
+    {
+      "candidate_id": "DH20261213-U-we-can-do-it-1942",
+      "path": "04-knowledge/units/works/we-can-do-it-1942.md",
+      "content_sha256": "f3e44e4b22f50b70aa0009f24766403f3d4dce695fbe01d8341a45d64c83b0ea",
+      "file_result": "created_and_hash_verified"
+    },
+    {
+      "candidate_id": "DH20261213-U-rosta-windows",
+      "path": "04-knowledge/units/terms/rosta-windows.md",
+      "content_sha256": "ead02e5f0dc98e4d0a7e255fddc53247b9903af50f2963c14c7c5fb42089a142",
+      "file_result": "created_and_hash_verified"
+    },
+    {
+      "candidate_id": "DH20261213-U-paris-exposition-1925",
+      "path": "04-knowledge/units/events/paris-exposition-1925.md",
+      "content_sha256": "3552f94e990ed749459024711dc0f2b225146849a6edf8c599111563d3520ceb",
+      "file_result": "created_and_hash_verified"
+    },
+    {
+      "candidate_id": "DH20261213-U-tass-windows-studio",
+      "path": "04-knowledge/units/institutions/tass-windows-studio.md",
+      "content_sha256": "b9b46e70b0f5f0f3049e03ae12e6c386190f7cff9394c590fd6a93dcae3916a4",
+      "file_result": "created_and_hash_verified"
+    },
+    {
+      "candidate_id": "DH20261213-RECALL-vkhutemas",
+      "path": "04-knowledge/units/institutions/vkhutemas.md",
+      "content_sha256": "2b1f2835829e53dafad7a63f0c954fbf031eb2f46e081d12b7d0b494b70396e2",
+      "file_result": "created_and_hash_verified",
+      "batch": "omitted-card-audit"
+    },
+    {
+      "candidate_id": "DH20261213-RECALL-rodchenko-workers-club-1925",
+      "path": "04-knowledge/units/works/rodchenko-workers-club-1925.md",
+      "content_sha256": "5994ae84bd28d6f627460eff194dd79bd792d38eeb320b123300eb834721f9d3",
+      "file_result": "created_and_hash_verified",
+      "batch": "omitted-card-audit"
+    },
+    {
+      "candidate_id": "DH20261213-RECALL-futura-1927",
+      "path": "04-knowledge/units/works/futura-1927.md",
+      "content_sha256": "93868854733177c961b379aa6312dccb03fbf902a5f52b188b33d715805e85bc",
+      "file_result": "created_and_hash_verified",
+      "batch": "omitted-card-audit"
+    },
+    {
+      "candidate_id": "DH20261213-RECALL-die-neue-typographie",
+      "path": "04-knowledge/units/publications/die-neue-typographie.md",
+      "content_sha256": "69935ba9d53c0f80574a684e5fff011e0da0f4da6f1fa1111cd1bfd264edb928",
+      "file_result": "created_and_hash_verified",
+      "batch": "omitted-card-audit"
+    },
+    {
+      "candidate_id": "DH20261213-RECALL-wassily-chair-1925",
+      "path": "04-knowledge/units/works/wassily-chair-1925.md",
+      "content_sha256": "dfdb6505f102c1a4d1b91e9c5811a0c5f21df7b05a84892f00af53bd849fd81d",
+      "file_result": "created_and_hash_verified",
+      "batch": "omitted-card-audit"
+    },
+    {
+      "candidate_id": "DH20261213-RECALL-normandie-grand-salon-1935",
+      "path": "04-knowledge/units/works/normandie-grand-salon-1935.md",
+      "content_sha256": "b7a61f9eeac606d410355ce2108f20817275fa2e6f2a98c141b6001c88982e1e",
+      "file_result": "created_and_hash_verified",
+      "batch": "omitted-card-audit"
+    },
+    {
+      "candidate_id": "DH20261213-RECALL-ekco-ad65-1934",
+      "path": "04-knowledge/units/works/ekco-ad65-1934.md",
+      "content_sha256": "161e38bddb13c3b2e912a1bdd758092684c3b972fd35fa55cbfa19f27c9797a2",
+      "file_result": "created_and_hash_verified",
+      "batch": "omitted-card-audit"
+    },
+    {
+      "candidate_id": "DH20261213-RECALL-anglepoise-lamp-1932",
+      "path": "04-knowledge/units/works/anglepoise-lamp-1932.md",
+      "content_sha256": "f30e073d400a18acdc24e7885bc786ca91c6b8bf1bc7754c1abbcc409049a918",
+      "file_result": "created_and_hash_verified",
+      "batch": "omitted-card-audit"
+    },
+    {
+      "candidate_id": "DH20261213-RECALL-rietveld-red-and-blue-chair-1918",
+      "path": "04-knowledge/units/works/rietveld-red-and-blue-chair-1918.md",
+      "content_sha256": "01c81de6540a5c912f8f20da9af26a7dcdf7472d2da9ff3791188409e94d24f8",
+      "file_result": "created_and_hash_verified",
+      "batch": "omitted-card-audit"
+    },
+    {
+      "candidate_id": "DH20261213-RECALL-rietveld-schroder-house-1924-1925",
+      "path": "04-knowledge/units/architectures/rietveld-schroder-house-1924-1925.md",
+      "content_sha256": "404bb2bfc3519bcbe736660fb7d0fa399784ec1c3f350a93381c0aaf1860f48e",
+      "file_result": "created_and_hash_verified",
+      "batch": "omitted-card-audit"
+    },
+    {
+      "candidate_id": "DH20261213-RECALL-the-minimum-dwelling",
+      "path": "04-knowledge/units/publications/the-minimum-dwelling.md",
+      "content_sha256": "ec243cee16d7feb92bb8aa0653bec054154a43aafa4910bb57f085bcefc94e14",
+      "file_result": "created_and_hash_verified",
+      "batch": "omitted-card-audit"
+    },
+    {
+      "candidate_id": "DH20261213-RECALL-ph-4-3-table-lamp-1927",
+      "path": "04-knowledge/units/works/ph-4-3-table-lamp-1927.md",
+      "content_sha256": "9f3d55151c5734888125e7dd5b9aac458992ac7f237abc13566eba74dc28414a",
+      "file_result": "created_and_hash_verified",
+      "batch": "omitted-card-audit"
+    },
+    {
+      "candidate_id": "DH20261213-RECALL-paimio-sanatorium",
+      "path": "04-knowledge/units/architectures/paimio-sanatorium.md",
+      "content_sha256": "d0d8b5c7790d8f51e114fc082d00a17a34ce36b8865a580b4267dd6b2791f5ab",
+      "file_result": "created_and_hash_verified",
+      "batch": "omitted-card-audit"
+    },
+    {
+      "candidate_id": "DH20261213-RECALL-moka-express-1933",
+      "path": "04-knowledge/units/works/moka-express-1933.md",
+      "content_sha256": "8af7787121e74b43b8095a96d3f34d613e7efd375ebc1b87a0325b5f6cda8a2c",
+      "file_result": "created_and_hash_verified",
+      "batch": "omitted-card-audit"
+    },
+    {
+      "candidate_id": "DH20261213-RECALL-coldspot-refrigerator-1935",
+      "path": "04-knowledge/units/works/coldspot-refrigerator-1935.md",
+      "content_sha256": "f872a35c7118645671e17570b0e5ed7a8ec6bd4379c094ab959dcd4124060e2b",
+      "file_result": "created_and_hash_verified",
+      "batch": "omitted-card-audit"
+    },
+    {
+      "candidate_id": "DH20261213-RECALL-revista-de-antropofagia",
+      "path": "04-knowledge/units/publications/revista-de-antropofagia.md",
+      "content_sha256": "4c252187ca8a4e3f49e436ce7ba73355c898541b170b6f434e310997549f6d28",
+      "file_result": "created_and_hash_verified",
+      "batch": "omitted-card-audit"
+    },
+    {
+      "candidate_id": "DH20261213-RECALL-buenos-aires-colectivo",
+      "path": "04-knowledge/units/terms/buenos-aires-colectivo.md",
+      "content_sha256": "63168ae6a961a4d1769f57399468d42f89e966904f4c2086961c9589486fe0fa",
+      "file_result": "created_and_hash_verified",
+      "batch": "omitted-card-audit"
+    },
+    {
+      "candidate_id": "DH20261213-RECALL-massey-harris-no-20-combine-1937",
+      "path": "04-knowledge/units/works/massey-harris-no-20-combine-1937.md",
+      "content_sha256": "386ac7dfa5b1b33e9c603daa217e8f8566395aeedda0fd3b0f024b9c176eb52a",
+      "file_result": "created_and_hash_verified",
+      "batch": "omitted-card-audit"
+    },
+    {
+      "candidate_id": "DH20261213-RECALL-guffa",
+      "path": "04-knowledge/units/terms/guffa.md",
+      "content_sha256": "b56d81e9068fb5619dbf5e938c171163cdaaa0d0c4029e728195b79a53b64e48",
+      "file_result": "created_and_hash_verified",
+      "batch": "omitted-card-audit"
+    },
+    {
+      "candidate_id": "DH20261213-RECALL-iran-e-emruz",
+      "path": "04-knowledge/units/publications/iran-e-emruz.md",
+      "content_sha256": "bc58ed8e7ea4cc8c4dd3716fe5533a637475444f2bc8ff615248f13f562b991c",
+      "file_result": "created_and_hash_verified",
+      "batch": "omitted-card-audit"
+    },
+    {
+      "candidate_id": "DH20261213-RECALL-bantu-world",
+      "path": "04-knowledge/units/publications/bantu-world.md",
+      "content_sha256": "2e5fd2e7dabf17974f7223a548205dbbc5ce59022e2232b4dd145023f336bf7e",
+      "file_result": "created_and_hash_verified",
+      "batch": "omitted-card-audit"
+    },
+    {
+      "candidate_id": "DH20261213-RECALL-claridade",
+      "path": "04-knowledge/units/publications/claridade.md",
+      "content_sha256": "6323f6fc481b0e70f2b563456f82ad5f9e3323b79217284048cb04141dda279e",
+      "file_result": "created_and_hash_verified",
+      "batch": "omitted-card-audit"
+    },
+    {
+      "candidate_id": "DH20261213-RECALL-manik-bagh",
+      "path": "04-knowledge/units/architectures/manik-bagh.md",
+      "content_sha256": "abe6ac0b7cd9987224feb506e72eef2543c9dc519a4d97d4f024dc3f4ee7b7a9",
+      "file_result": "created_and_hash_verified",
+      "batch": "omitted-card-audit"
+    },
+    {
+      "candidate_id": "DH20261213-RECALL-ta-lung-machinery-works",
+      "path": "04-knowledge/units/institutions/ta-lung-machinery-works.md",
+      "content_sha256": "f38d75e6d43f445169d3dd24f6d747b6f8a29765763899c350781b92bfbbcb60",
+      "file_result": "created_and_hash_verified",
+      "batch": "omitted-card-audit"
+    },
+    {
+      "candidate_id": "DH20261213-RECALL-the-true-record",
+      "path": "04-knowledge/units/publications/the-true-record.md",
+      "content_sha256": "f3131094100bd8d7ce413455743e2e20dab8b5ed399482b63934b74669356ad8",
+      "file_result": "created_and_hash_verified",
+      "batch": "omitted-card-audit"
+    },
+    {
+      "candidate_id": "DH20261213-RECALL-liangyou",
+      "path": "04-knowledge/units/publications/liangyou.md",
+      "content_sha256": "d5b0a2492d8b948d53551e229e6b89a0842d40f2032f9ccc1194d7b65ee9a275",
+      "file_result": "created_and_hash_verified",
+      "batch": "omitted-card-audit"
+    },
+    {
+      "candidate_id": "DH20261213-RECALL-keiji-kobo",
+      "path": "04-knowledge/units/institutions/keiji-kobo.md",
+      "content_sha256": "19b268066702fe9885346847a2de27eeb2290572c5796d3ffb8e81f4e9e1986c",
+      "file_result": "created_and_hash_verified",
+      "batch": "omitted-card-audit"
+    },
+    {
+      "candidate_id": "DH20261213-RECALL-kitchen-planning",
+      "path": "04-knowledge/units/publications/kitchen-planning.md",
+      "content_sha256": "6e519a2fa1747344680d6fbeb44a58c6f6710ad56e4aef8d278b711bdec583bc",
+      "file_result": "created_and_hash_verified",
+      "batch": "omitted-card-audit"
+    },
+    {
+      "candidate_id": "DH20261213-RECALL-picture-post",
+      "path": "04-knowledge/units/publications/picture-post.md",
+      "content_sha256": "2b448470cf462fb11dfc04212818d9bd209418c308b92e9a45bd0a6cabd08d99",
+      "file_result": "created_and_hash_verified",
+      "batch": "omitted-card-audit"
+    },
+    {
+      "candidate_id": "DH20261213-RECALL-front-tohosha",
+      "path": "04-knowledge/units/publications/front-tohosha.md",
+      "content_sha256": "f1088adea8999e12c18ac307a3229459ffe7e8b657481d11f318b2e350c26b12",
+      "file_result": "created_and_hash_verified",
+      "batch": "omitted-card-audit"
+    },
+    {
+      "candidate_id": "DH20261213-RECALL-bauhaus",
+      "path": "04-knowledge/units/institutions/bauhaus.md",
+      "content_sha256": "da7cec5e356cd80beeda3fffaf95880162c9885d3057968b1b4dd47a5479b660",
+      "file_result": "created_and_hash_verified",
+      "batch": "omitted-card-audit"
+    },
+    {
+      "candidate_id": "DH20261213-RECALL-de-stijl",
+      "path": "04-knowledge/units/publications/de-stijl.md",
+      "content_sha256": "49b9908afaa9deb2bc4d9c39ffbca35eb348a144632c81a0d50d8bf33b0ce0d6",
+      "file_result": "created_and_hash_verified",
+      "batch": "omitted-card-audit"
+    },
+    {
+      "candidate_id": "DH20261213-RECALL-frankfurt-kitchen",
+      "path": "04-knowledge/units/works/frankfurt-kitchen.md",
+      "content_sha256": "ab7805dcc30d589c1335359a7316d624bb33862155455711876371ed3eeb6156",
+      "file_result": "created_and_hash_verified",
+      "batch": "omitted-card-audit"
+    },
+    {
+      "candidate_id": "DH20261213-RECALL-kino-fot",
+      "path": "04-knowledge/units/publications/kino-fot.md",
+      "content_sha256": "3f1d5a3279cd505ead096f40b12dcbeb9c0c0aeaf952000c4323316d1c6d3787",
+      "file_result": "created_and_hash_verified",
+      "batch": "omitted-card-audit"
+    }
+  ],
+  "no_delta": [
+    {
+      "candidate_id": "DH20261213-U-morris-and-co-identity",
+      "path": "04-knowledge/units/institutions/morris-and-co.md"
+    }
+  ],
+  "verified_at": "2026-12-13T22:07:26+08:00",
+  "checks": [
+    "card-content-sha256",
+    "normalized-source-span-sha256",
+    "all-relative-links",
+    "source-count",
+    "five-level-membership",
+    "candidate-state-transition"
+  ],
+  "post_audit_card_updates": [
+    "04-knowledge/units/publications/the-fleuron.md",
+    "04-knowledge/units/publications/abeceda.md",
+    "04-knowledge/units/terms/isotype.md",
+    "04-knowledge/units/institutions/artek.md",
+    "04-knowledge/units/publications/depero-futurista.md",
+    "04-knowledge/units/publications/pathe-baby.md",
+    "04-knowledge/units/publications/klaxon.md",
+    "04-knowledge/units/terms/frank-ruhl.md",
+    "04-knowledge/units/terms/haim.md",
+    "04-knowledge/units/terms/bamum-script.md",
+    "04-knowledge/units/publications/nippon-magazine.md",
+    "04-knowledge/units/terms/rosta-windows.md",
+    "04-knowledge/units/events/paris-exposition-1925.md"
+  ],
+  "original_created_count": 49,
+  "supplementary_created_count": 34,
+  "supplementary_validation": "passed",
+  "prior_cards_hash_preserved": 49,
+  "supplementary_release_gate": "blocked_generated_snapshot_diff",
+  "supplementary_validation_ref": "new-card-audit-validation.json"
+}

@@ -1,5 +1,5 @@
-generated: '2026-12-08'
-total: 770
+generated: '2026-12-13'
+total: 842
 index:
 - slug: persons/abd-allah-zakhir
   type: persons
@@ -1885,6 +1885,12 @@ index:
   title: 雅各布·萨努（Yaqub Sanu）
   name_original: ''
   language_original: ''
+- slug: persons/zheng-mantuo
+  type: persons
+  name_en: Zheng Mantuo
+  title: 郑曼陀（Zheng Mantuo）
+  name_original: ''
+  language_original: ''
 - slug: persons/zhou-muqiao
   type: persons
   name_en: ''
@@ -1919,6 +1925,12 @@ index:
   type: terms
   name_en: avant-garde
   title: 先锋派（avant-garde）
+  name_original: ''
+  language_original: ''
+- slug: terms/bamum-script
+  type: terms
+  name_en: Bamum Script
+  title: 巴穆姆文字（Bamum Script）
   name_original: ''
   language_original: ''
 - slug: terms/banausoi
@@ -1961,6 +1973,12 @@ index:
   type: terms
   name_en: Braille
   title: 布莱叶盲文（Braille）
+  name_original: ''
+  language_original: ''
+- slug: terms/buenos-aires-colectivo
+  type: terms
+  name_en: Buenos Aires Colectivo
+  title: 布宜诺斯艾利斯集体小客车（Buenos Aires Colectivo）
   name_original: ''
   language_original: ''
 - slug: terms/calico
@@ -2095,10 +2113,28 @@ index:
   title: 适用性
   name_original: ''
   language_original: ''
+- slug: terms/frank-ruhl
+  type: terms
+  name_en: Frank-Rühl
+  title: 弗兰克–吕尔体（Frank-Rühl）
+  name_original: ''
+  language_original: ''
 - slug: terms/greek-alphabet
   type: terms
   name_en: Greek alphabet
   title: 希腊字母表（Greek Alphabet）
+  name_original: ''
+  language_original: ''
+- slug: terms/guffa
+  type: terms
+  name_en: Guffa
+  title: 库筏圆舟（Guffa）
+  name_original: ''
+  language_original: ''
+- slug: terms/haim
+  type: terms
+  name_en: Haim
+  title: 哈伊姆体（勒维特版）（Haim）
   name_original: ''
   language_original: ''
 - slug: terms/hallstatt-culture
@@ -2141,6 +2177,12 @@ index:
   type: terms
   name_en: Interchangeable parts
   title: 可互换零件（Interchangeable parts）
+  name_original: ''
+  language_original: ''
+- slug: terms/isotype
+  type: terms
+  name_en: ISOTYPE
+  title: 国际图画教育系统（ISOTYPE）
   name_original: ''
   language_original: ''
 - slug: terms/kamon
@@ -2279,6 +2321,12 @@ index:
   type: terms
   name_en: Roman shop signs
   title: 罗马店铺标识（Roman shop signs）
+  name_original: ''
+  language_original: ''
+- slug: terms/rosta-windows
+  type: terms
+  name_en: ROSTA Windows
+  title: 罗斯塔之窗（ROSTA Windows）
   name_original: ''
   language_original: ''
 - slug: terms/russian-civil-type
@@ -2461,6 +2509,12 @@ index:
   title: 《孟加拉语语法》
   name_original: ''
   language_original: ''
+- slug: publications/abeceda
+  type: publications
+  name_en: Abeceda
+  title: 《字母表》（Abeceda）
+  name_original: ''
+  language_original: ''
 - slug: publications/abou-naddara
   type: publications
   name_en: Abou Naddara
@@ -2483,6 +2537,12 @@ index:
   type: publications
   name_en: ''
   title: 《曼谷记录者》
+  name_original: ''
+  language_original: ''
+- slug: publications/bantu-world
+  type: publications
+  name_en: Bantu World
+  title: 《班图世界》（Bantu World）
   name_original: ''
   language_original: ''
 - slug: publications/banu-musa-ingenious-devices
@@ -2563,6 +2623,12 @@ index:
   title: 鲜花遍野（Champ Fleury）
   name_original: ''
   language_original: ''
+- slug: publications/claridade
+  type: publications
+  name_en: Claridade
+  title: 《光》（Claridade）
+  name_original: ''
+  language_original: ''
 - slug: publications/commercial-political-atlas
   type: publications
   name_en: The Commercial and Political Atlas
@@ -2587,6 +2653,18 @@ index:
   title: 《海报》
   name_original: ''
   language_original: ''
+- slug: publications/de-stijl
+  type: publications
+  name_en: De Stijl
+  title: 《风格》（De Stijl）
+  name_original: ''
+  language_original: ''
+- slug: publications/depero-futurista
+  type: publications
+  name_en: Depero Futurista
+  title: 《德佩罗未来主义》（Depero Futurista）
+  name_original: ''
+  language_original: ''
 - slug: publications/der-blaue-reiter-almanac
   type: publications
   name_en: Blaue Reiter Almanach
@@ -2609,6 +2687,12 @@ index:
   type: publications
   name_en: Dianshizhai Pictorial
   title: 《点石斋画报》（Dianshizhai Pictorial）
+  name_original: ''
+  language_original: ''
+- slug: publications/die-neue-typographie
+  type: publications
+  name_en: Die Neue Typographie
+  title: 《新版式》（Die Neue Typographie）
   name_original: ''
   language_original: ''
 - slug: publications/documents-decoratifs
@@ -2651,6 +2735,12 @@ index:
   type: publications
   name_en: Form and Function
   title: 形式与功能（Form and Function）
+  name_original: ''
+  language_original: ''
+- slug: publications/front-tohosha
+  type: publications
+  name_en: FRONT
+  title: 远东社《前线》（FRONT）
   name_original: ''
   language_original: ''
 - slug: publications/gazette-du-bon-ton
@@ -2731,6 +2821,12 @@ index:
   title: 《十九世纪工业艺术》（The Industrial Art of the Nineteenth Century）
   name_original: ''
   language_original: ''
+- slug: publications/iran-e-emruz
+  type: publications
+  name_en: Iran-e Emruz
+  title: 《今日伊朗》（Iran-e Emruz）
+  name_original: ''
+  language_original: ''
 - slug: publications/journal-design-manufactures
   type: publications
   name_en: Journal of Design and Manufactures
@@ -2755,10 +2851,28 @@ index:
   title: 凯尔姆斯科特《乔叟作品集》（The Works of Geoffrey Chaucer (Kelmscott edition)）
   name_original: ''
   language_original: ''
+- slug: publications/kino-fot
+  type: publications
+  name_en: Kino-fot
+  title: 《电影》杂志（Kino-fot）
+  name_original: ''
+  language_original: ''
+- slug: publications/kitchen-planning
+  type: publications
+  name_en: Kitchen Planning
+  title: 《厨房规划》（Kitchen Planning）
+  name_original: ''
+  language_original: ''
 - slug: publications/klange
   type: publications
   name_en: Klänge
   title: 和谐（Klänge）
+  name_original: ''
+  language_original: ''
+- slug: publications/klaxon
+  type: publications
+  name_en: Klaxon
+  title: 《喇叭》（Klaxon）
   name_original: ''
   language_original: ''
 - slug: publications/la-premiere-aventure-celeste
@@ -2779,10 +2893,22 @@ index:
   title: 拉谢巴（Lacerba）
   name_original: ''
   language_original: ''
+- slug: publications/liangyou
+  type: publications
+  name_en: Liangyou Pictorial
+  title: 《良友画报》（Liangyou Pictorial）
+  name_original: ''
+  language_original: ''
 - slug: publications/london-gazette
   type: publications
   name_en: London Gazette
   title: 伦敦宪报（London Gazette）
+  name_original: ''
+  language_original: ''
+- slug: publications/mavo
+  type: publications
+  name_en: MAVO
+  title: 《马沃》（MAVO）
   name_original: ''
   language_original: ''
 - slug: publications/melbourne-punch
@@ -2815,6 +2941,12 @@ index:
   title: 《乌有乡消息》（News from Nowhere）
   name_original: ''
   language_original: ''
+- slug: publications/nippon-magazine
+  type: publications
+  name_en: NIPPON
+  title: 《日本》（NIPPON）
+  name_original: ''
+  language_original: ''
 - slug: publications/north-star-newspaper
   type: publications
   name_en: North Star
@@ -2833,10 +2965,22 @@ index:
   title: 潘杂志（Pan）
   name_original: ''
   language_original: ''
+- slug: publications/pathe-baby
+  type: publications
+  name_en: Pathé-Baby
+  title: 《百代宝贝》（Pathé-Baby）
+  name_original: ''
+  language_original: ''
 - slug: publications/pennsylvania-gazette
   type: publications
   name_en: Pennsylvania Gazette
   title: 宾夕法尼亚公报（Pennsylvania Gazette）
+  name_original: ''
+  language_original: ''
+- slug: publications/picture-post
+  type: publications
+  name_en: Picture Post
+  title: 《图片邮报》（Picture Post）
   name_original: ''
   language_original: ''
 - slug: publications/poesia-magazine
@@ -2861,6 +3005,12 @@ index:
   type: publications
   name_en: Histoire des quatre fils Aymon (Grasset illustrated edition)
   title: 格拉谢特插图版埃蒙四子之史（Histoire des quatre fils Aymon (Grasset illustrated edition)）
+  name_original: ''
+  language_original: ''
+- slug: publications/revista-de-antropofagia
+  type: publications
+  name_en: Revista de Antropofagia
+  title: 《食人族评论》（Revista de Antropofagia）
   name_original: ''
   language_original: ''
 - slug: publications/revista-ilustrada
@@ -3001,6 +3151,12 @@ index:
   title: 手工艺者（The Craftsman）
   name_original: ''
   language_original: ''
+- slug: publications/the-fleuron
+  type: publications
+  name_en: The Fleuron
+  title: 《花饰》（The Fleuron）
+  name_original: ''
+  language_original: ''
 - slug: publications/the-golden-hills-news
   type: publications
   name_en: Golden Hills News
@@ -3013,6 +3169,12 @@ index:
   title: 《印记》
   name_original: ''
   language_original: ''
+- slug: publications/the-minimum-dwelling
+  type: publications
+  name_en: The Minimum Dwelling
+  title: 《最小住宅》（The Minimum Dwelling）
+  name_original: ''
+  language_original: ''
 - slug: publications/the-negro-artisan
   type: publications
   name_en: The Negro Artisan
@@ -3023,6 +3185,12 @@ index:
   type: publications
   name_en: ''
   title: 《广告理论》
+  name_original: ''
+  language_original: ''
+- slug: publications/the-true-record
+  type: publications
+  name_en: The True Record
+  title: 《真相画报》（The True Record）
   name_original: ''
   language_original: ''
 - slug: publications/toronto-art-students-league-calendars
@@ -3061,10 +3229,22 @@ index:
   title: 城市口袋公园研究现状与发展趋势（Research Status and Development Trend of Urban Pocket Parks）
   name_original: 城市口袋公园研究现状与发展趋势
   language_original: zh-Hans
+- slug: publications/ussr-in-construction
+  type: publications
+  name_en: USSR in Construction
+  title: 《苏联建设》（USSR in Construction）
+  name_original: ''
+  language_original: ''
 - slug: publications/ver-sacrum
   type: publications
   name_en: Ver Sacrum
   title: 圣春杂志（Ver Sacrum）
+  name_original: ''
+  language_original: ''
+- slug: publications/woodcut-world
+  type: publications
+  name_en: Woodcut World
+  title: 《木刻界》（Woodcut World）
   name_original: ''
   language_original: ''
 - slug: publications/wrens-city-churches
@@ -3127,6 +3307,12 @@ index:
   title: 阿尔巴雷洛药罐（Albarello）
   name_original: ''
   language_original: ''
+- slug: works/anglepoise-lamp-1932
+  type: works
+  name_en: Anglepoise Lamp
+  title: 安格泡灯（Anglepoise Lamp）
+  name_original: ''
+  language_original: ''
 - slug: works/apolinere-enameled
   type: works
   name_en: Apolinère Enameled
@@ -3155,6 +3341,12 @@ index:
   type: works
   name_en: Auriol type
   title: 奥理奥勒体（Auriol type）
+  name_original: ''
+  language_original: ''
+- slug: works/awa-r52-radio-1936
+  type: works
+  name_en: AWA R52 Radio
+  title: AWA R52 收音机（AWA R52 Radio）
   name_original: ''
   language_original: ''
 - slug: works/aztec-sun-stone
@@ -3199,6 +3391,18 @@ index:
   title: 桦皮独木舟（Birchbark Canoe）
   name_original: ''
   language_original: ''
+- slug: works/bkf-chair-1938
+  type: works
+  name_en: BKF Chair
+  title: BKF 椅（BKF Chair）
+  name_original: ''
+  language_original: ''
+- slug: works/bolivarian-games-poster-1938
+  type: works
+  name_en: Bolivarian Games Poster
+  title: 玻利瓦尔运动会海报（Bolivarian Games Poster）
+  name_original: ''
+  language_original: ''
 - slug: works/boomerang
   type: works
   name_en: Boomerang
@@ -3217,10 +3421,22 @@ index:
   title: 布朗尼相机（Brownie）
   name_original: ''
   language_original: ''
+- slug: works/bruynzeel-kitchen-1938
+  type: works
+  name_en: Bruynzeel Kitchen
+  title: Bruynzeel 厨房（Bruynzeel Kitchen）
+  name_original: ''
+  language_original: ''
 - slug: works/bugatti-type-13
   type: works
   name_en: ''
   title: 布加蒂13型赛车
+  name_original: ''
+  language_original: ''
+- slug: works/buick-y-job-1938
+  type: works
+  name_en: Buick Y-Job
+  title: 别克 Y-Job（Buick Y-Job）
   name_original: ''
   language_original: ''
 - slug: works/calaveras-del-monton
@@ -3269,6 +3485,12 @@ index:
   type: works
   name_en: Clermont steamboat
   title: 克莱蒙特号蒸汽船（Clermont steamboat）
+  name_original: ''
+  language_original: ''
+- slug: works/coldspot-refrigerator-1935
+  type: works
+  name_en: Coldspot Refrigerator
+  title: Coldspot 冰箱（Coldspot Refrigerator）
   name_original: ''
   language_original: ''
 - slug: works/columbia-electric-car
@@ -3349,10 +3571,22 @@ index:
   title: 达尼丁冷冻运输船（Dunedin (refrigerated ship)）
   name_original: ''
   language_original: ''
+- slug: works/eames-plywood-leg-splint-1943
+  type: works
+  name_en: Eames Molded Plywood Leg Splint
+  title: 伊姆斯模压胶合板夹板（Eames Molded Plywood Leg Splint）
+  name_original: ''
+  language_original: ''
 - slug: works/eckmann-type
   type: works
   name_en: Eckmann type
   title: 艾克曼体（Eckmann type）
+  name_original: ''
+  language_original: ''
+- slug: works/ekco-ad65-1934
+  type: works
+  name_en: EKCO AD65 Radio
+  title: EKCO AD65 收音机（EKCO AD65 Radio）
   name_original: ''
   language_original: ''
 - slug: works/ericsson-telephone
@@ -3365,6 +3599,12 @@ index:
   type: works
   name_en: Fell types
   title: 菲尔字体（Fell types）
+  name_original: ''
+  language_original: ''
+- slug: works/fiesta-dinnerware-1936
+  type: works
+  name_en: Fiesta Dinnerware
+  title: Fiesta 餐具（Fiesta Dinnerware）
   name_original: ''
   language_original: ''
 - slug: works/fluyt
@@ -3391,6 +3631,12 @@ index:
   title: 福特森F型拖拉机
   name_original: ''
   language_original: ''
+- slug: works/frankfurt-kitchen
+  type: works
+  name_en: Frankfurt Kitchen
+  title: 法兰克福厨房（Frankfurt Kitchen）
+  name_original: ''
+  language_original: ''
 - slug: works/franklin-gothic
   type: works
   name_en: ''
@@ -3407,6 +3653,12 @@ index:
   type: works
   name_en: Furphy water cart
   title: 弗菲水车（Furphy water cart）
+  name_original: ''
+  language_original: ''
+- slug: works/futura-1927
+  type: works
+  name_en: Futura
+  title: 未来体（Futura）
   name_original: ''
   language_original: ''
 - slug: works/gibson-girl
@@ -3499,6 +3751,18 @@ index:
   title: 威廉大帝号远洋客轮（Kaiser Wilhelm der Grosse）
   name_original: ''
   language_original: ''
+- slug: works/kali-cigarettes-calendar-1908
+  type: works
+  name_en: Kali Cigarettes Calendar
+  title: 卡莉香烟月份牌（Kali Cigarettes Calendar）
+  name_original: ''
+  language_original: ''
+- slug: works/kalyan-khajina-poster-1924
+  type: works
+  name_en: Kalyan Khajina Poster
+  title: 《卡利安的珍宝》海报（Kalyan Khajina Poster）
+  name_original: ''
+  language_original: ''
 - slug: works/kanban
   type: works
   name_en: kanban
@@ -3541,6 +3805,18 @@ index:
   title: 消毒牛奶广告海报（Lait pur stérilisé Poster）
   name_original: ''
   language_original: ''
+- slug: works/landi-chair-1938
+  type: works
+  name_en: Landi Chair
+  title: 兰迪椅（Landi Chair）
+  name_original: ''
+  language_original: ''
+- slug: works/levant-fair-flying-camel-1932
+  type: works
+  name_en: Flying Camel emblem of the Levant Fair
+  title: 黎凡特博览会飞骆驼标志（Flying Camel emblem of the Levant Fair）
+  name_original: ''
+  language_original: ''
 - slug: works/levha
   type: works
   name_en: levha
@@ -3563,6 +3839,12 @@ index:
   type: works
   name_en: Little Wanzer
   title: 小万纳缝纫机（Little Wanzer）
+  name_original: ''
+  language_original: ''
+- slug: works/london-underground-diagram-1933
+  type: works
+  name_en: London Underground Diagram
+  title: 伦敦地铁线路图（London Underground Diagram）
   name_original: ''
   language_original: ''
 - slug: works/london-underground-roundel
@@ -3589,6 +3871,12 @@ index:
   title: 机器家具系列（Maschinenmöbel）
   name_original: ''
   language_original: ''
+- slug: works/massey-harris-no-20-combine-1937
+  type: works
+  name_en: Massey-Harris Number 20 Combine
+  title: 马西–哈里斯20号联合收割机（Massey-Harris Number 20 Combine）
+  name_original: ''
+  language_original: ''
 - slug: works/maya-polychrome-vase
   type: works
   name_en: Maya polychrome vase
@@ -3613,6 +3901,12 @@ index:
   title: 莫切肖像容器（Moche portrait vessel）
   name_original: ''
   language_original: ''
+- slug: works/moka-express-1933
+  type: works
+  name_en: Moka Express
+  title: 比亚乐堤摩卡壶（Moka Express）
+  name_original: ''
+  language_original: ''
 - slug: works/moulin-rouge-poster-1891
   type: works
   name_en: Moulin Rouge Poster 1891
@@ -3635,6 +3929,12 @@ index:
   type: works
   name_en: Nok terracotta
   title: 诺克陶塑（Nok terracotta）
+  name_original: ''
+  language_original: ''
+- slug: works/normandie-grand-salon-1935
+  type: works
+  name_en: Normandie Grand Salon
+  title: 诺曼底号主沙龙室内（Normandie Grand Salon）
   name_original: ''
   language_original: ''
 - slug: works/officials-hat-chair
@@ -3671,6 +3971,18 @@ index:
   type: works
   name_en: Pears Bubbles Advertisement
   title: 皮尔斯《泡泡》肥皂广告（Pears Bubbles Advertisement）
+  name_original: ''
+  language_original: ''
+- slug: works/perriand-bamboo-chaise-1940
+  type: works
+  name_en: Charlotte Perriand’s Bamboo Chaise Longue
+  title: 佩里安竹躺椅（Charlotte Perriand’s Bamboo Chaise Longue）
+  name_original: ''
+  language_original: ''
+- slug: works/ph-4-3-table-lamp-1927
+  type: works
+  name_en: PH 4-3 Table Lamp
+  title: PH 4-3 台灯（PH 4-3 Table Lamp）
   name_original: ''
   language_original: ''
 - slug: works/pneumatic-bicycle-tyre
@@ -3751,6 +4063,18 @@ index:
   title: 里德利小麦剥离机（Ridley stripper）
   name_original: ''
   language_original: ''
+- slug: works/rietveld-red-and-blue-chair-1918
+  type: works
+  name_en: Red and Blue Chair
+  title: 里特维德红蓝椅（Red and Blue Chair）
+  name_original: ''
+  language_original: ''
+- slug: works/rodchenko-workers-club-1925
+  type: works
+  name_en: Rodchenko’s Workers’ Club
+  title: 罗德琴科工人俱乐部展陈（Rodchenko’s Workers’ Club）
+  name_original: ''
+  language_original: ''
 - slug: works/rolls-royce-silver-ghost
   type: works
   name_en: ''
@@ -3785,6 +4109,12 @@ index:
   type: works
   name_en: Sella curulis
   title: 克尔利斯椅（Sella Curulis）
+  name_original: ''
+  language_original: ''
+- slug: works/siamese-garuda-insignia
+  type: works
+  name_en: Siamese Garuda Insignia
+  title: 暹罗金翅鸟官服标志（Siamese Garuda Insignia）
   name_original: ''
   language_original: ''
 - slug: works/sitzmaschine
@@ -3845,6 +4175,12 @@ index:
   type: works
   name_en: Thonet Chair No. 14
   title: 索耐特第14号椅（Thonet Chair No. 14）
+  name_original: ''
+  language_original: ''
+- slug: works/tiger-balm-packaging-1909
+  type: works
+  name_en: Tiger Balm Trademark and Packaging
+  title: 虎标万金油商标与包装（Tiger Balm Trademark and Packaging）
   name_original: ''
   language_original: ''
 - slug: works/trellis-wallpaper
@@ -3913,6 +4249,18 @@ index:
   title: 沃伦鞋油猫倒影广告（Warren’s blacking advertisement）
   name_original: ''
   language_original: ''
+- slug: works/wassily-chair-1925
+  type: works
+  name_en: Wassily Chair
+  title: 瓦西里椅（Wassily Chair）
+  name_original: ''
+  language_original: ''
+- slug: works/we-can-do-it-1942
+  type: works
+  name_en: We Can Do It!
+  title: 《我们能做到！》海报（We Can Do It!）
+  name_original: ''
+  language_original: ''
 - slug: works/weiss-fraktur
   type: works
   name_en: ''
@@ -3961,6 +4309,12 @@ index:
   title: 阿布拉姆采沃工艺工作室（Abramtsevo workshops）
   name_original: ''
   language_original: ''
+- slug: institutions/achimota-college
+  type: institutions
+  name_en: Achimota College
+  title: 阿奇莫塔学院（Achimota College）
+  name_original: ''
+  language_original: ''
 - slug: institutions/ah-andrews-company
   type: institutions
   name_en: A.H.Andrews & Co.
@@ -3971,6 +4325,12 @@ index:
   type: institutions
   name_en: ''
   title: 美国平面艺术协会
+  name_original: ''
+  language_original: ''
+- slug: institutions/american-mission-press-beirut
+  type: institutions
+  name_en: American Mission Press, Beirut
+  title: 贝鲁特美国传教印刷所（American Mission Press, Beirut）
   name_original: ''
   language_original: ''
 - slug: institutions/american-type-founders
@@ -3995,6 +4355,12 @@ index:
   type: institutions
   name_en: Art Workers' Guild
   title: 艺术工作者协会（Art Workers' Guild）
+  name_original: ''
+  language_original: ''
+- slug: institutions/artek
+  type: institutions
+  name_en: Artek
+  title: 阿尔泰克（Artek）
   name_original: ''
   language_original: ''
 - slug: institutions/artel-cooperative
@@ -4031,6 +4397,12 @@ index:
   type: institutions
   name_en: Ballets Russes
   title: 俄罗斯芭蕾舞团（Ballets Russes）
+  name_original: ''
+  language_original: ''
+- slug: institutions/bauhaus
+  type: institutions
+  name_en: Bauhaus
+  title: 包豪斯（Bauhaus）
   name_original: ''
   language_original: ''
 - slug: institutions/bon-marche
@@ -4073,6 +4445,12 @@ index:
   type: institutions
   name_en: Century Guild
   title: 世纪行会（Century Guild）
+  name_original: ''
+  language_original: ''
+- slug: institutions/chilean-school-of-applied-arts
+  type: institutions
+  name_en: School of Applied Arts, Chile
+  title: 智利应用艺术学校（School of Applied Arts, Chile）
   name_original: ''
   language_original: ''
 - slug: institutions/committee-on-public-information
@@ -4159,10 +4537,22 @@ index:
   title: 南锡学派（École de Nancy）
   name_original: ''
   language_original: ''
+- slug: institutions/ecole-du-meuble
+  type: institutions
+  name_en: École du Meuble
+  title: 蒙特利尔家具学校（École du Meuble）
+  name_original: ''
+  language_original: ''
 - slug: institutions/ehl-i-hiref
   type: institutions
   name_en: Ehl-i-Hiref
   title: 奥斯曼宫廷艺匠团体（Ehl-i-Hiref）
+  name_original: ''
+  language_original: ''
+- slug: institutions/elektrit
+  type: institutions
+  name_en: Elektrit
+  title: Elektrit 无线电制造企业（Elektrit）
   name_original: ''
   language_original: ''
 - slug: institutions/elzevir-press
@@ -4273,6 +4663,12 @@ index:
   title: 伊塔拉玻璃企业（Iittala）
   name_original: ''
   language_original: ''
+- slug: institutions/industrial-arts-research-institute
+  type: institutions
+  name_en: Industrial Arts Research Institute
+  title: 日本工业艺术研究所（Industrial Arts Research Institute）
+  name_original: ''
+  language_original: ''
 - slug: institutions/insel-verlag
   type: institutions
   name_en: Insel Verlag
@@ -4307,6 +4703,12 @@ index:
   type: institutions
   name_en: ''
   title: 金泽工业学校
+  name_original: ''
+  language_original: ''
+- slug: institutions/keiji-kobo
+  type: institutions
+  name_en: Keiji Kobo
+  title: 形而工坊（Keiji Kobo）
   name_original: ''
   language_original: ''
 - slug: institutions/kelmscott-press
@@ -4555,16 +4957,40 @@ index:
   title: 斯通和金博尔公司（Stone & Kimball）
   name_original: ''
   language_original: ''
+- slug: institutions/studio-boggeri
+  type: institutions
+  name_en: Studio Boggeri
+  title: 博盖里工作室（Studio Boggeri）
+  name_original: ''
+  language_original: ''
 - slug: institutions/summerly-art-manufactures
   type: institutions
   name_en: Summerly's Art Manufactures
   title: 萨默利艺术产品公司（Summerly's Art Manufactures）
   name_original: ''
   language_original: ''
+- slug: institutions/ta-lung-machinery-works
+  type: institutions
+  name_en: Ta-lung Machinery Works
+  title: 大隆铁工厂（Ta-lung Machinery Works）
+  name_original: ''
+  language_original: ''
 - slug: institutions/talashkino
   type: institutions
   name_en: Talashkino workshops
   title: 塔拉什基诺工艺工作室（Talashkino workshops）
+  name_original: ''
+  language_original: ''
+- slug: institutions/taller-de-grafica-popular
+  type: institutions
+  name_en: Taller de Gráfica Popular
+  title: 大众版画工作室（Taller de Gráfica Popular）
+  name_original: ''
+  language_original: ''
+- slug: institutions/tass-windows-studio
+  type: institutions
+  name_en: TASS Windows Studio
+  title: 塔斯窗口海报工作室（TASS Windows Studio）
   name_original: ''
   language_original: ''
 - slug: institutions/thames-ironworks
@@ -4589,6 +5015,12 @@ index:
   type: institutions
   name_en: Vienna Secession
   title: 维也纳分离派（Vienna Secession）
+  name_original: ''
+  language_original: ''
+- slug: institutions/vkhutemas
+  type: institutions
+  name_en: Vkhutemas
+  title: 莫斯科高等艺术暨技术学院（Vkhutemas）
   name_original: ''
   language_original: ''
 - slug: institutions/whitcombe-and-tombs

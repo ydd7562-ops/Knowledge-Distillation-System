@@ -2,13 +2,14 @@
   "schema_version": "1.1",
   "generator": "scripts/build_discovery_index.py",
   "parameters": [],
-  "baseline_input_fingerprint": "sha256:5fd044bfd3182f12351f7f1a6db81236ce0052d70be86f58a4650e823164ae34",
+  "baseline_input_fingerprint": "sha256:5ff9c523862a0cda9ce978ea12208de2855d6026026adda46c25ff2d679ba5f4",
   "input_state": {
     "03-processing/2023-wu-urban-pocket-parks/candidate-ledger.jsonl": "sha256:72fadf6462351220fee43a8821a53c4fc6a1c45942edc8b92cd6ab6bfa05b3b6",
     "03-processing/2023-wu-urban-pocket-parks/continuation/candidate-ledger.jsonl": "sha256:451d622aeab297631573366cf275fc0cfa03ed6932f57ae975541401c2ff07c5",
     "03-processing/2025-design-history-ch01-prehistoric/candidate-ledger.jsonl": "sha256:c2da66b085ca7129a95df5397507b51b5b38c7d331c08b972d9100fa5cf64611",
     "03-processing/2026-design-history-ch02-early-civilizations/candidate-ledger.jsonl": "sha256:550ac6045f9469db739230c061a2a52c4445885b623afff83fb09e53d9a8690d",
     "03-processing/2026-unknown-world-design-history-ch03-ch19/candidate-ledger.jsonl": "sha256:489c2288c043aecc651d2154c090fb2730cec764e4160b5400d3768290695b4a",
+    "03-processing/2026-unknown-world-design-history-ch20-ch37/candidate-ledger.jsonl": "sha256:7a0f0ba85f5e385aa640daa58862e47a79fde284a8a5303aebf44d456e1b16ff",
     "03-processing/web-2026-design-history-continuation-2/candidate-ledger.jsonl": "sha256:767f6277321ad3ea39952be5c93c39e19920931e1550f7917ed4912797a8691f",
     "03-processing/web-2026-design-history-continuation-3/candidate-ledger.jsonl": "sha256:8b5d95217ad0d01a4a44a5d4c3581841065c61f4055b0165a1dd75ed9e001e6d",
     "03-processing/web-2026-design-history-recheck/candidate-ledger.jsonl": "sha256:45f107cf56ee3325de3c6cbfc443fa33f13a52a61b2c24782be33492277a9cf8",
@@ -17,6 +18,7 @@
     "06-runtime/automation/2026-12-04-design-history-md-intake/candidate-ledger.jsonl": "sha256:33020836e6dcbd00cdd0ad1c5bd5ce10bcaed9664a8f368a08eeb62dcd1e3345",
     "03-processing/2023-wu-urban-pocket-parks/continuation/candidate-decision-ledger.jsonl": "sha256:9a698a35f330e6e2fcb4840f47d2f929867aa8cd5556d65f18a00ae2663eb363",
     "03-processing/2023-wu-urban-pocket-parks/continuation/evidence-followup/candidate-decision-ledger.jsonl": "sha256:9e6c9fc1d51bc82fae016d16f7e5d1de099e23e401d86c833b0171f18d1d5fa9",
+    "03-processing/2026-unknown-world-design-history-ch20-ch37/candidate-decision-ledger.jsonl": "sha256:afe44042c8bbc061b72a5f16cf91e7e5483e177d024888ef42beba669c2e9a08",
     "06-runtime/automation/2026-12-04-design-history-md-intake/candidate-decision-ledger.jsonl": "sha256:4e3b0e2dd34372da8ecaeb72a9d5204605a8a23b8fcd5dc3363abc0ae7c76e31",
     "06-runtime/automation/2026-12-07-thin-context-upgrade/candidate-decision-ledger.jsonl": "sha256:227826ef3dc809e2d72e75ede5b1ddf17665480855024263d963a3fb8b4f7a4c",
     "06-runtime/automation/2026-12-08-unit-197/candidate-decision-ledger.jsonl": "sha256:44f659fde68090fbe5f7ed8dba5e24338ab66334cf6776fba897b61660e04f7b",
@@ -28,6 +30,7 @@
     "03-processing/2025-design-history-ch01-prehistoric/candidate-ledger.jsonl": 6,
     "03-processing/2026-design-history-ch02-early-civilizations/candidate-ledger.jsonl": 20,
     "03-processing/2026-unknown-world-design-history-ch03-ch19/candidate-ledger.jsonl": 1112,
+    "03-processing/2026-unknown-world-design-history-ch20-ch37/candidate-ledger.jsonl": 86,
     "03-processing/web-2026-design-history-continuation-2/candidate-ledger.jsonl": 13,
     "03-processing/web-2026-design-history-continuation-3/candidate-ledger.jsonl": 28,
     "03-processing/web-2026-design-history-recheck/candidate-ledger.jsonl": 9,
@@ -38,13 +41,14 @@
   "candidate_transition_source_counts": {
     "03-processing/2023-wu-urban-pocket-parks/continuation/candidate-decision-ledger.jsonl": 80,
     "03-processing/2023-wu-urban-pocket-parks/continuation/evidence-followup/candidate-decision-ledger.jsonl": 5,
+    "03-processing/2026-unknown-world-design-history-ch20-ch37/candidate-decision-ledger.jsonl": 83,
     "06-runtime/automation/2026-12-04-design-history-md-intake/candidate-decision-ledger.jsonl": 454,
     "06-runtime/automation/2026-12-07-thin-context-upgrade/candidate-decision-ledger.jsonl": 1584,
     "06-runtime/automation/2026-12-08-unit-197/candidate-decision-ledger.jsonl": 317
   },
   "applied_candidate_transition_counts": {
     "applied->applied": 537,
-    "approved->applied": 919,
+    "approved->applied": 1002,
     "approved->no_delta": 5,
     "deferred->approved": 818,
     "deferred->deferred": 10,
@@ -55,42 +59,45 @@
     "ready_for_review->approved": 28
   },
   "candidate_counts": {
-    "total": 1227,
+    "total": 1313,
     "by_origin_type": {
-      "source": 1227
+      "source": 1313
     },
     "by_candidate_type": {
-      "claim": 17,
+      "claim": 18,
       "evidence": 238,
       "hierarchy_change": 2,
+      "relation": 1,
       "topic": 5,
-      "unit": 965
+      "unit": 1049
     },
     "by_state": {
-      "applied": 939,
+      "applied": 1022,
       "candidate": 5,
-      "deferred": 178,
+      "deferred": 180,
       "needs_evidence": 82,
-      "no_delta": 11,
+      "no_delta": 12,
       "rejected": 12
     },
     "by_lifecycle_class": {
-      "active": 265,
-      "terminal": 962
+      "active": 267,
+      "terminal": 1046
     }
   },
   "actionable_candidate_counts": {
-    "total": 265,
+    "total": 267,
     "by_origin_type": {
-      "source": 265
+      "source": 267
     },
     "by_candidate_type": {
+      "claim": 1,
       "evidence": 183,
+      "relation": 1,
       "unit": 82
     },
     "by_state": {
       "candidate": 5,
-      "deferred": 178,
+      "deferred": 180,
       "needs_evidence": 82
     }
   },
@@ -101,6 +108,6 @@
   },
   "issues": [],
   "output_hashes": {
-    "06-runtime/state/candidate-index.jsonl": "sha256:c2fe5c12859a3ce9e03a3d47c8ed769076d1d6d08f5367918643e5fef85d017c"
+    "06-runtime/state/candidate-index.jsonl": "sha256:4a009a19cc098d00709d7dc1290c5e37297ac184d371f9883b1b566f3d3cefd9"
   }
 }

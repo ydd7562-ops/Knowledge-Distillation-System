@@ -6,9 +6,9 @@
 
 | 指标 | 数值 | 说明 |
 |---|---|---|
-| 知识元总数 | **868**（以 `current-health.json` 当前快照为准） | 以 `current-health.json` 当前快照为准 |
+| 知识元总数 | **951**（以 `current-health.json` 当前快照为准） | 以 `current-health.json` 当前快照为准 |
 | claim 数 | **41** | 断言与证据层 |
-| relation 数 | **1422** | 正式关系索引 |
+| relation 数 | **1578** | 正式关系索引 |
 | structural_health | **108/130** | 结构契约分 |
 | traceability | **15/15** | 可追溯性分 |
 

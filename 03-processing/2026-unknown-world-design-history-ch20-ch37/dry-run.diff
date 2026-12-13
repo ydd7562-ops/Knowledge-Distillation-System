@@ -1,0 +1,5513 @@
+--- /dev/null
++++ b/04-knowledge/units/works/london-underground-diagram-1933.md
+@@ -0,0 +1,63 @@
++---
++title: 伦敦地铁线路图（London Underground Diagram）
++name_en: London Underground Diagram
++type: work
++sources:
++- citation: 《世界设计史》。第23章。用户提供的中文 Markdown 转写，作者及出版项待核。
++  location: Markdown 第55–56行
++  evidence_ref:
++    evidence_id: DH20261213-U-london-underground-diagram-1933-e1
++    doc_id: 2026-unknown-world-design-history-ch20-ch37
++    source_file: 02-sources/2026-unknown-world-design-history-ch20-ch37/第23章英国.md
++    chapter_id: ch23
++    line_start: 55
++    line_end: 56
++tags:
++- 世界设计史
++- 两战之间与二战
++- 来源支持
++primary_domain: design-history
++primary_dimension: C
++primary_theme: C.2
++role_in_theme: representative_work
++topic_memberships:
++- topic: topics/public-images-and-audience-construction.md
++  role: representative_work
++  primary: true
++  scope_note: 映射的核心是网络连通性，真实地理距离被概括。
++hierarchy_scope_note: 映射的核心是网络连通性，真实地理距离被概括。
++created: '2026-12-13'
++updated: '2026-12-13'
++confidence: medium
++consensus: tentative
++source_count: 1
++last_verified: '2026-12-13'
++review_due: '2027-03-13'
++version: 1
++evidence_status: source_backed
++translation_note: 名称由所列转写文献整理。英文为资料名称、规范化名称或题名译写。线路图、地铁圆标与约翰斯顿字型是不同对象。
++---
++
++## 描述
++
++贝克以水平、竖直与斜向线条梳理线路，以车站和换乘关系组织版面。
++
++## 核心内容
++
++映射的核心是网络连通性，真实地理距离被概括。
++
++线路图、地铁圆标与约翰斯顿字型是不同对象。
++
++## 在层级体系中的位置
++
++设计史 → C → C.2 → [所属议题](../../structure/topics/public-images-and-audience-construction.md)。
++
++## 相关知识元
++
++本卡暂无登记的正式关系。
++
++## 参考文献
++
++1. 《世界设计史》。第23章。用户提供的中文 Markdown 转写，作者及出版项待核。 [原文第55–56行](<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第23章英国.md#L55>)。
++
++[摄入与裁决记录](../../../03-processing/2026-unknown-world-design-history-ch20-ch37/summary.md)。候选 DH20261213-U-london-underground-diagram-1933。
+--- /dev/null
++++ b/04-knowledge/units/architectures/lawn-road-flats-1934.md
+@@ -0,0 +1,62 @@
++---
++title: 朗街公寓（Lawn Road Flats）
++name_en: Lawn Road Flats
++type: architecture
++sub_type: dwelling
++sources:
++- citation: 《世界设计史》。第23章。用户提供的中文 Markdown 转写，作者及出版项待核。
++  location: Markdown 第93–99行
++  evidence_ref:
++    evidence_id: DH20261213-U-lawn-road-flats-1934-e1
++    doc_id: 2026-unknown-world-design-history-ch20-ch37
++    source_file: 02-sources/2026-unknown-world-design-history-ch20-ch37/第23章英国.md
++    chapter_id: ch23
++    line_start: 93
++    line_end: 99
++tags:
++- 世界设计史
++- 两战之间与二战
++- 来源支持
++primary_domain: design-history
++primary_dimension: B
++primary_theme: B.2
++role_in_theme: representative_work
++topic_memberships:
++- topic: topics/design-knowledge-and-labor-organization.md
++  role: representative_work
++  primary: true
++  scope_note: 建筑、居住标准与家具实验通过项目协作形成联系。
++hierarchy_scope_note: 建筑、居住标准与家具实验通过项目协作形成联系。
++created: '2026-12-13'
++updated: '2026-12-13'
++confidence: medium
++consensus: tentative
++source_count: 1
++last_verified: '2026-12-13'
++review_due: '2027-03-13'
++version: 1
++evidence_status: source_backed
++translation_note: 名称由所列转写文献整理。英文为资料名称、规范化名称或题名译写。
++---
++
++## 描述
++
++科茨与普里查德的住宅项目把内置储物与标准设施布置进紧凑公寓，设计网络延伸至胶合板家具。
++
++## 核心内容
++
++建筑、居住标准与家具实验通过项目协作形成联系。
++
++## 在层级体系中的位置
++
++设计史 → B → B.2 → [所属议题](../../structure/topics/design-knowledge-and-labor-organization.md)。
++
++## 相关知识元
++
++本卡暂无登记的正式关系。
++
++## 参考文献
++
++1. 《世界设计史》。第23章。用户提供的中文 Markdown 转写，作者及出版项待核。 [原文第93–99行](<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第23章英国.md#L93>)。
++
++[摄入与裁决记录](../../../03-processing/2026-unknown-world-design-history-ch20-ch37/summary.md)。候选 DH20261213-U-lawn-road-flats-1934。
+--- /dev/null
++++ b/04-knowledge/units/publications/the-fleuron.md
+@@ -0,0 +1,62 @@
++---
++title: 《花饰》（The Fleuron）
++name_en: The Fleuron
++type: publication
++sub_type: serial_publication
++sources:
++- citation: 《世界设计史》。第23章。用户提供的中文 Markdown 转写，作者及出版项待核。
++  location: Markdown 第283–288行
++  evidence_ref:
++    evidence_id: DH20261213-U-the-fleuron-e1
++    doc_id: 2026-unknown-world-design-history-ch20-ch37
++    source_file: 02-sources/2026-unknown-world-design-history-ch20-ch37/第23章英国.md
++    chapter_id: ch23
++    line_start: 283
++    line_end: 288
++tags:
++- 世界设计史
++- 两战之间与二战
++- 来源支持
++primary_domain: design-history
++primary_dimension: C
++primary_theme: C.1
++role_in_theme: source_publication
++topic_memberships:
++- topic: topics/writing-and-reproduction-systems.md
++  role: source_publication
++  primary: true
++  scope_note: 本章以莫里森的参与展示字体研究怎样跨越手工印刷和机器排印。
++hierarchy_scope_note: 本章以莫里森的参与展示字体研究怎样跨越手工印刷和机器排印。
++created: '2026-12-13'
++updated: '2026-12-13'
++confidence: medium
++consensus: tentative
++source_count: 1
++last_verified: '2026-12-13'
++review_due: '2027-03-13'
++version: 1
++evidence_status: source_backed
++translation_note: 名称由所列转写文献整理。英文为资料名称、规范化名称或题名译写。
++---
++
++## 描述
++
++英国排印刊物，为私营印坊、历史字体研究与现代商业印刷提供交流平台。
++
++## 核心内容
++
++本章以莫里森的参与展示字体研究怎样跨越手工印刷和机器排印。
++
++## 在层级体系中的位置
++
++设计史 → C → C.1 → [所属议题](../../structure/topics/writing-and-reproduction-systems.md)。
++
++## 相关知识元
++
++本卡暂无登记的正式关系。
++
++## 参考文献
++
++1. 《世界设计史》。第23章。用户提供的中文 Markdown 转写，作者及出版项待核。 [原文第283–288行](<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第23章英国.md#L283>)。
++
++[摄入与裁决记录](../../../03-processing/2026-unknown-world-design-history-ch20-ch37/summary.md)。候选 DH20261213-U-the-fleuron。
+--- /dev/null
++++ b/04-knowledge/units/works/bruynzeel-kitchen-1938.md
+@@ -0,0 +1,61 @@
++---
++title: Bruynzeel 厨房（Bruynzeel Kitchen）
++name_en: Bruynzeel Kitchen
++type: work
++sources:
++- citation: 《世界设计史》。第24章。用户提供的中文 Markdown 转写，作者及出版项待核。
++  location: Markdown 第131–136行
++  evidence_ref:
++    evidence_id: DH20261213-U-bruynzeel-kitchen-1938-e1
++    doc_id: 2026-unknown-world-design-history-ch20-ch37
++    source_file: 02-sources/2026-unknown-world-design-history-ch20-ch37/第24章西欧与南欧.md
++    chapter_id: ch24
++    line_start: 131
++    line_end: 136
++tags:
++- 世界设计史
++- 两战之间与二战
++- 来源支持
++primary_domain: design-history
++primary_dimension: B
++primary_theme: B.1
++role_in_theme: representative_work
++topic_memberships:
++- topic: topics/materials-components-and-distribution.md
++  role: representative_work
++  primary: true
++  scope_note: 此例将使用布局与可重复生产的部件合在同一设计问题。
++hierarchy_scope_note: 此例将使用布局与可重复生产的部件合在同一设计问题。
++created: '2026-12-13'
++updated: '2026-12-13'
++confidence: medium
++consensus: tentative
++source_count: 1
++last_verified: '2026-12-13'
++review_due: '2027-03-13'
++version: 1
++evidence_status: source_backed
++translation_note: 名称由所列转写文献整理。英文为资料名称、规范化名称或题名译写。
++---
++
++## 描述
++
++皮特·兹瓦特的厨房方案以厂制标准部件组合，可按家庭空间装配。
++
++## 核心内容
++
++此例将使用布局与可重复生产的部件合在同一设计问题。
++
++## 在层级体系中的位置
++
++设计史 → B → B.1 → [所属议题](../../structure/topics/materials-components-and-distribution.md)。
++
++## 相关知识元
++
++本卡暂无登记的正式关系。
++
++## 参考文献
++
++1. 《世界设计史》。第24章。用户提供的中文 Markdown 转写，作者及出版项待核。 [原文第131–136行](<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第24章西欧与南欧.md#L131>)。
++
++[摄入与裁决记录](../../../03-processing/2026-unknown-world-design-history-ch20-ch37/summary.md)。候选 DH20261213-U-bruynzeel-kitchen-1938。
+--- /dev/null
++++ b/04-knowledge/units/works/landi-chair-1938.md
+@@ -0,0 +1,63 @@
++---
++title: 兰迪椅（Landi Chair）
++name_en: Landi Chair
++type: work
++sources:
++- citation: 《世界设计史》。第24章。用户提供的中文 Markdown 转写，作者及出版项待核。
++  location: Markdown 第414–421行
++  evidence_ref:
++    evidence_id: DH20261213-U-landi-chair-1938-e1
++    doc_id: 2026-unknown-world-design-history-ch20-ch37
++    source_file: 02-sources/2026-unknown-world-design-history-ch20-ch37/第24章西欧与南欧.md
++    chapter_id: ch24
++    line_start: 414
++    line_end: 421
++tags:
++- 世界设计史
++- 两战之间与二战
++- 来源支持
++primary_domain: design-history
++primary_dimension: B
++primary_theme: B.1
++role_in_theme: representative_work
++topic_memberships:
++- topic: topics/materials-components-and-distribution.md
++  role: representative_work
++  primary: true
++  scope_note: 展览为工业材料进入公共家具场景提供了一次可定位的委托。
++hierarchy_scope_note: 展览为工业材料进入公共家具场景提供了一次可定位的委托。
++created: '2026-12-13'
++updated: '2026-12-13'
++confidence: medium
++consensus: tentative
++source_count: 1
++last_verified: '2026-12-13'
++review_due: '2027-03-13'
++version: 1
++evidence_status: source_backed
++translation_note: 名称由所列转写文献整理。英文为资料名称、规范化名称或题名译写。1938为图24.18标年，1939为展览年份。
++---
++
++## 描述
++
++与1939年瑞士国家展览相连的座椅，以成形轻金属构造出简明的座背与支架。
++
++## 核心内容
++
++展览为工业材料进入公共家具场景提供了一次可定位的委托。
++
++1938为图24.18标年，1939为展览年份。
++
++## 在层级体系中的位置
++
++设计史 → B → B.1 → [所属议题](../../structure/topics/materials-components-and-distribution.md)。
++
++## 相关知识元
++
++本卡暂无登记的正式关系。
++
++## 参考文献
++
++1. 《世界设计史》。第24章。用户提供的中文 Markdown 转写，作者及出版项待核。 [原文第414–421行](<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第24章西欧与南欧.md#L414>)。
++
++[摄入与裁决记录](../../../03-processing/2026-unknown-world-design-history-ch20-ch37/summary.md)。候选 DH20261213-U-landi-chair-1938。
+--- /dev/null
++++ b/04-knowledge/units/publications/abeceda.md
+@@ -0,0 +1,62 @@
++---
++title: 《字母表》（Abeceda）
++name_en: Abeceda
++type: publication
++sub_type: other
++sources:
++- citation: 《世界设计史》。第25章。用户提供的中文 Markdown 转写，作者及出版项待核。
++  location: Markdown 第187–195行
++  evidence_ref:
++    evidence_id: DH20261213-U-abeceda-e1
++    doc_id: 2026-unknown-world-design-history-ch20-ch37
++    source_file: 02-sources/2026-unknown-world-design-history-ch20-ch37/第25章中欧和东欧.md
++    chapter_id: ch25
++    line_start: 187
++    line_end: 195
++tags:
++- 世界设计史
++- 两战之间与二战
++- 来源支持
++primary_domain: design-history
++primary_dimension: C
++primary_theme: C.1
++role_in_theme: source_publication
++topic_memberships:
++- topic: topics/writing-and-reproduction-systems.md
++  role: source_publication
++  primary: true
++  scope_note: 连续页面把表演和字母形态转化为可比较的图文结构。
++hierarchy_scope_note: 连续页面把表演和字母形态转化为可比较的图文结构。
++created: '2026-12-13'
++updated: '2026-12-13'
++confidence: medium
++consensus: tentative
++source_count: 1
++last_verified: '2026-12-13'
++review_due: '2027-03-13'
++version: 1
++evidence_status: source_backed
++translation_note: 名称由所列转写文献整理。英文为资料名称、规范化名称或题名译写。
++---
++
++## 描述
++
++捷克先锋派字母书把舞者的身体动作、摄影和大字母相配，卡雷尔·泰格参与版面设计。
++
++## 核心内容
++
++连续页面把表演和字母形态转化为可比较的图文结构。
++
++## 在层级体系中的位置
++
++设计史 → C → C.1 → [所属议题](../../structure/topics/writing-and-reproduction-systems.md)。
++
++## 相关知识元
++
++本卡暂无登记的正式关系。
++
++## 参考文献
++
++1. 《世界设计史》。第25章。用户提供的中文 Markdown 转写，作者及出版项待核。 [原文第187–195行](<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第25章中欧和东欧.md#L187>)。
++
++[摄入与裁决记录](../../../03-processing/2026-unknown-world-design-history-ch20-ch37/summary.md)。候选 DH20261213-U-abeceda。
+--- /dev/null
++++ b/04-knowledge/units/institutions/elektrit.md
+@@ -0,0 +1,62 @@
++---
++title: Elektrit 无线电制造企业（Elektrit）
++name_en: Elektrit
++type: institution
++sub_type: other
++sources:
++- citation: 《世界设计史》。第25章。用户提供的中文 Markdown 转写，作者及出版项待核。
++  location: Markdown 第327–330行
++  evidence_ref:
++    evidence_id: DH20261213-U-elektrit-e1
++    doc_id: 2026-unknown-world-design-history-ch20-ch37
++    source_file: 02-sources/2026-unknown-world-design-history-ch20-ch37/第25章中欧和东欧.md
++    chapter_id: ch25
++    line_start: 327
++    line_end: 330
++tags:
++- 世界设计史
++- 两战之间与二战
++- 来源支持
++primary_domain: design-history
++primary_dimension: B
++primary_theme: B.1
++role_in_theme: key_institution
++topic_memberships:
++- topic: topics/materials-components-and-distribution.md
++  role: key_institution
++  primary: true
++  scope_note: 此例连接无线电制造能力与消费家电市场。
++hierarchy_scope_note: 此例连接无线电制造能力与消费家电市场。
++created: '2026-12-13'
++updated: '2026-12-13'
++confidence: medium
++consensus: tentative
++source_count: 1
++last_verified: '2026-12-13'
++review_due: '2027-03-13'
++version: 1
++evidence_status: source_backed
++translation_note: 名称由所列转写文献整理。英文为资料名称、规范化名称或题名译写。
++---
++
++## 描述
++
++本章将 Elektrit 作为波兰两战之间无线电生产和收音机设计的实例。
++
++## 核心内容
++
++此例连接无线电制造能力与消费家电市场。
++
++## 在层级体系中的位置
++
++设计史 → B → B.1 → [所属议题](../../structure/topics/materials-components-and-distribution.md)。
++
++## 相关知识元
++
++本卡暂无登记的正式关系。
++
++## 参考文献
++
++1. 《世界设计史》。第25章。用户提供的中文 Markdown 转写，作者及出版项待核。 [原文第327–330行](<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第25章中欧和东欧.md#L327>)。
++
++[摄入与裁决记录](../../../03-processing/2026-unknown-world-design-history-ch20-ch37/summary.md)。候选 DH20261213-U-elektrit。
+--- /dev/null
++++ b/04-knowledge/units/terms/isotype.md
+@@ -0,0 +1,64 @@
++---
++title: 国际图画教育系统（ISOTYPE）
++name_en: ISOTYPE
++type: term
++sub_type: methodology
++sources:
++- citation: 《世界设计史》。第25章。用户提供的中文 Markdown 转写，作者及出版项待核。
++  location: Markdown 第444–456行
++  evidence_ref:
++    evidence_id: DH20261213-U-isotype-e1
++    doc_id: 2026-unknown-world-design-history-ch20-ch37
++    source_file: 02-sources/2026-unknown-world-design-history-ch20-ch37/第25章中欧和东欧.md
++    chapter_id: ch25
++    line_start: 444
++    line_end: 456
++tags:
++- 世界设计史
++- 两战之间与二战
++- 来源支持
++primary_domain: design-history
++primary_dimension: C
++primary_theme: C.2
++role_in_theme: term_anchor
++topic_memberships:
++- topic: topics/public-images-and-audience-construction.md
++  role: term_anchor
++  primary: true
++  scope_note: 界定的是历史视觉系统，团队工作分工与1930年图集提供使用证据。
++hierarchy_scope_note: 界定的是历史视觉系统，团队工作分工与1930年图集提供使用证据。
++created: '2026-12-13'
++updated: '2026-12-13'
++confidence: medium
++consensus: tentative
++source_count: 1
++last_verified: '2026-12-13'
++review_due: '2027-03-13'
++version: 1
++evidence_status: source_backed
++translation_note: 名称由所列转写文献整理。英文为资料名称、规范化名称或题名译写。英文简称对应章中“同形像教育国际体系”的通行英文写法。
++---
++
++## 描述
++
++由维也纳图形统计发展而来的图像教育系统。本章说明数量由等大的重复图符表达，类别借图形及颜色区分。
++
++## 核心内容
++
++界定的是历史视觉系统，团队工作分工与1930年图集提供使用证据。
++
++英文简称对应章中“同形像教育国际体系”的通行英文写法。
++
++## 在层级体系中的位置
++
++设计史 → C → C.2 → [所属议题](../../structure/topics/public-images-and-audience-construction.md)。
++
++## 相关知识元
++
++本卡暂无登记的正式关系。
++
++## 参考文献
++
++1. 《世界设计史》。第25章。用户提供的中文 Markdown 转写，作者及出版项待核。 [原文第444–456行](<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第25章中欧和东欧.md#L444>)。
++
++[摄入与裁决记录](../../../03-processing/2026-unknown-world-design-history-ch20-ch37/summary.md)。候选 DH20261213-U-isotype。
+--- /dev/null
++++ b/04-knowledge/units/institutions/artek.md
+@@ -0,0 +1,62 @@
++---
++title: 阿尔泰克（Artek）
++name_en: Artek
++type: institution
++sub_type: other
++sources:
++- citation: 《世界设计史》。第26章。用户提供的中文 Markdown 转写，作者及出版项待核。
++  location: Markdown 第253–259行
++  evidence_ref:
++    evidence_id: DH20261213-U-artek-e1
++    doc_id: 2026-unknown-world-design-history-ch20-ch37
++    source_file: 02-sources/2026-unknown-world-design-history-ch20-ch37/第26章 斯堪的纳维亚.md
++    chapter_id: ch26
++    line_start: 253
++    line_end: 259
++tags:
++- 世界设计史
++- 两战之间与二战
++- 来源支持
++primary_domain: design-history
++primary_dimension: B
++primary_theme: B.2
++role_in_theme: key_institution
++topic_memberships:
++- topic: topics/design-knowledge-and-labor-organization.md
++  role: key_institution
++  primary: true
++  scope_note: 这一组织把制造、流通和公众教育纳入同一运营体系。
++hierarchy_scope_note: 这一组织把制造、流通和公众教育纳入同一运营体系。
++created: '2026-12-13'
++updated: '2026-12-13'
++confidence: medium
++consensus: tentative
++source_count: 1
++last_verified: '2026-12-13'
++review_due: '2027-03-13'
++version: 1
++evidence_status: source_backed
++translation_note: 名称由所列转写文献整理。英文为资料名称、规范化名称或题名译写。
++---
++
++## 描述
++
++芬兰的 Artek 以家具经销、展览和室内项目推广现代设计，与艾诺和阿尔瓦·阿尔托的实践相连。
++
++## 核心内容
++
++这一组织把制造、流通和公众教育纳入同一运营体系。
++
++## 在层级体系中的位置
++
++设计史 → B → B.2 → [所属议题](../../structure/topics/design-knowledge-and-labor-organization.md)。
++
++## 相关知识元
++
++本卡暂无登记的正式关系。
++
++## 参考文献
++
++1. 《世界设计史》。第26章。用户提供的中文 Markdown 转写，作者及出版项待核。 [原文第253–259行](<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第26章 斯堪的纳维亚.md#L253>)。
++
++[摄入与裁决记录](../../../03-processing/2026-unknown-world-design-history-ch20-ch37/summary.md)。候选 DH20261213-U-artek。
+--- /dev/null
++++ b/04-knowledge/units/events/stockholm-exhibition-1930.md
+@@ -0,0 +1,62 @@
++---
++title: 1930年斯德哥尔摩展（Stockholm Exhibition）
++name_en: Stockholm Exhibition
++type: event
++sub_type: exhibition
++sources:
++- citation: 《世界设计史》。第26章。用户提供的中文 Markdown 转写，作者及出版项待核。
++  location: Markdown 第78–86行
++  evidence_ref:
++    evidence_id: DH20261213-U-stockholm-exhibition-1930-e1
++    doc_id: 2026-unknown-world-design-history-ch20-ch37
++    source_file: 02-sources/2026-unknown-world-design-history-ch20-ch37/第26章 斯堪的纳维亚.md
++    chapter_id: ch26
++    line_start: 78
++    line_end: 86
++tags:
++- 世界设计史
++- 两战之间与二战
++- 来源支持
++primary_domain: design-history
++primary_dimension: B
++primary_theme: B.2
++role_in_theme: evidence_event
++topic_memberships:
++- topic: topics/design-knowledge-and-labor-organization.md
++  role: evidence_event
++  primary: true
++  scope_note: 展会把居住改革和可负担的产品纳入同一公共议程。
++hierarchy_scope_note: 展会把居住改革和可负担的产品纳入同一公共议程。
++created: '2026-12-13'
++updated: '2026-12-13'
++confidence: medium
++consensus: tentative
++source_count: 1
++last_verified: '2026-12-13'
++review_due: '2027-03-13'
++version: 1
++evidence_status: source_backed
++translation_note: 名称由所列转写文献整理。英文为资料名称、规范化名称或题名译写。
++---
++
++## 描述
++
++展览并置功能主义建筑、批量生产和大众家庭用品。
++
++## 核心内容
++
++展会把居住改革和可负担的产品纳入同一公共议程。
++
++## 在层级体系中的位置
++
++设计史 → B → B.2 → [所属议题](../../structure/topics/design-knowledge-and-labor-organization.md)。
++
++## 相关知识元
++
++本卡暂无登记的正式关系。
++
++## 参考文献
++
++1. 《世界设计史》。第26章。用户提供的中文 Markdown 转写，作者及出版项待核。 [原文第78–86行](<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第26章 斯堪的纳维亚.md#L78>)。
++
++[摄入与裁决记录](../../../03-processing/2026-unknown-world-design-history-ch20-ch37/summary.md)。候选 DH20261213-U-stockholm-exhibition-1930。
+--- /dev/null
++++ b/04-knowledge/units/publications/depero-futurista.md
+@@ -0,0 +1,62 @@
++---
++title: 《德佩罗未来主义》（Depero Futurista）
++name_en: Depero Futurista
++type: publication
++sub_type: monograph
++sources:
++- citation: 《世界设计史》。第27章。用户提供的中文 Markdown 转写，作者及出版项待核。
++  location: Markdown 第72–77行
++  evidence_ref:
++    evidence_id: DH20261213-U-depero-futurista-e1
++    doc_id: 2026-unknown-world-design-history-ch20-ch37
++    source_file: 02-sources/2026-unknown-world-design-history-ch20-ch37/第27章意大利、德国、苏联和葡萄牙.md
++    chapter_id: ch27
++    line_start: 72
++    line_end: 77
++tags:
++- 世界设计史
++- 两战之间与二战
++- 来源支持
++primary_domain: design-history
++primary_dimension: C
++primary_theme: C.1
++role_in_theme: source_publication
++topic_memberships:
++- topic: topics/writing-and-reproduction-systems.md
++  role: source_publication
++  primary: true
++  scope_note: 装订结构和字形同为阅读形式的一部分。
++hierarchy_scope_note: 装订结构和字形同为阅读形式的一部分。
++created: '2026-12-13'
++updated: '2026-12-13'
++confidence: medium
++consensus: tentative
++source_count: 1
++last_verified: '2026-12-13'
++review_due: '2027-03-13'
++version: 1
++evidence_status: source_backed
++translation_note: 名称由所列转写文献整理。英文为资料名称、规范化名称或题名译写。
++---
++
++## 描述
++
++德佩罗以螺栓装订、变向文字和变化的字形组织个人作品展示。
++
++## 核心内容
++
++装订结构和字形同为阅读形式的一部分。
++
++## 在层级体系中的位置
++
++设计史 → C → C.1 → [所属议题](../../structure/topics/writing-and-reproduction-systems.md)。
++
++## 相关知识元
++
++本卡暂无登记的正式关系。
++
++## 参考文献
++
++1. 《世界设计史》。第27章。用户提供的中文 Markdown 转写，作者及出版项待核。 [原文第72–77行](<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第27章意大利、德国、苏联和葡萄牙.md#L72>)。
++
++[摄入与裁决记录](../../../03-processing/2026-unknown-world-design-history-ch20-ch37/summary.md)。候选 DH20261213-U-depero-futurista。
+--- /dev/null
++++ b/04-knowledge/units/institutions/studio-boggeri.md
+@@ -0,0 +1,62 @@
++---
++title: 博盖里工作室（Studio Boggeri）
++name_en: Studio Boggeri
++type: institution
++sub_type: other
++sources:
++- citation: 《世界设计史》。第27章。用户提供的中文 Markdown 转写，作者及出版项待核。
++  location: Markdown 第374–382行
++  evidence_ref:
++    evidence_id: DH20261213-U-studio-boggeri-e1
++    doc_id: 2026-unknown-world-design-history-ch20-ch37
++    source_file: 02-sources/2026-unknown-world-design-history-ch20-ch37/第27章意大利、德国、苏联和葡萄牙.md
++    chapter_id: ch27
++    line_start: 374
++    line_end: 382
++tags:
++- 世界设计史
++- 两战之间与二战
++- 来源支持
++primary_domain: design-history
++primary_dimension: B
++primary_theme: B.2
++role_in_theme: key_institution
++topic_memberships:
++- topic: topics/design-knowledge-and-labor-organization.md
++  role: key_institution
++  primary: true
++  scope_note: 用于观察先锋平面语言在商业团队中的运用。
++hierarchy_scope_note: 用于观察先锋平面语言在商业团队中的运用。
++created: '2026-12-13'
++updated: '2026-12-13'
++confidence: medium
++consensus: tentative
++source_count: 1
++last_verified: '2026-12-13'
++review_due: '2027-03-13'
++version: 1
++evidence_status: source_backed
++translation_note: 名称由所列转写文献整理。英文为资料名称、规范化名称或题名译写。
++---
++
++## 描述
++
++意大利商业图形工作室将摄影、现代版式和跨国协作纳入委托流程。
++
++## 核心内容
++
++用于观察先锋平面语言在商业团队中的运用。
++
++## 在层级体系中的位置
++
++设计史 → B → B.2 → [所属议题](../../structure/topics/design-knowledge-and-labor-organization.md)。
++
++## 相关知识元
++
++本卡暂无登记的正式关系。
++
++## 参考文献
++
++1. 《世界设计史》。第27章。用户提供的中文 Markdown 转写，作者及出版项待核。 [原文第374–382行](<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第27章意大利、德国、苏联和葡萄牙.md#L374>)。
++
++[摄入与裁决记录](../../../03-processing/2026-unknown-world-design-history-ch20-ch37/summary.md)。候选 DH20261213-U-studio-boggeri。
+--- /dev/null
++++ b/04-knowledge/units/publications/ussr-in-construction.md
+@@ -0,0 +1,84 @@
++---
++title: 《苏联建设》（USSR in Construction）
++name_en: USSR in Construction
++type: publication
++sub_type: serial_publication
++sources:
++- citation: 《世界设计史》。第27章。用户提供的中文 Markdown 转写，作者及出版项待核。
++  location: Markdown 第536–557行
++  evidence_ref:
++    evidence_id: DH20261213-U-ussr-in-construction-e1
++    doc_id: 2026-unknown-world-design-history-ch20-ch37
++    source_file: 02-sources/2026-unknown-world-design-history-ch20-ch37/第27章意大利、德国、苏联和葡萄牙.md
++    chapter_id: ch27
++    line_start: 536
++    line_end: 557
++- citation: 《世界设计史》。第36章。用户提供的中文 Markdown 转写，作者及出版项待核。
++  location: Markdown 第387–390行
++  evidence_ref:
++    evidence_id: DH20261213-U-ussr-in-construction-e2
++    doc_id: 2026-unknown-world-design-history-ch20-ch37
++    source_file: 02-sources/2026-unknown-world-design-history-ch20-ch37/第36章亚洲：日本.md
++    chapter_id: ch36
++    line_start: 387
++    line_end: 390
++- citation: 《世界设计史》。第37章。用户提供的中文 Markdown 转写，作者及出版项待核。
++  location: Markdown 第764–767行
++  evidence_ref:
++    evidence_id: DH20261213-U-ussr-in-construction-e3
++    doc_id: 2026-unknown-world-design-history-ch20-ch37
++    source_file: 02-sources/2026-unknown-world-design-history-ch20-ch37/第37章二战时期.md
++    chapter_id: ch37
++    line_start: 764
++    line_end: 767
++tags:
++- 世界设计史
++- 两战之间与二战
++- 来源支持
++primary_domain: design-history
++primary_dimension: C
++primary_theme: C.2
++role_in_theme: source_publication
++topic_memberships:
++- topic: topics/public-images-and-audience-construction.md
++  role: source_publication
++  primary: true
++  scope_note: 结合发行受众和物质版面，分析工业化形象如何形成。
++hierarchy_scope_note: 结合发行受众和物质版面，分析工业化形象如何形成。
++created: '2026-12-13'
++updated: '2026-12-13'
++confidence: medium
++consensus: tentative
++source_count: 3
++last_verified: '2026-12-13'
++review_due: '2027-03-13'
++version: 1
++evidence_status: source_backed
++translation_note: 名称由所列转写文献整理。英文为资料名称、规范化名称或题名译写。第36、37章用该刊比照日本对外画报，三处提到的刊物归为同一对象。
++---
++
++## 描述
++
++该多语国家画报用凹版、跨页与折页报道建设项目。
++
++## 核心内容
++
++结合发行受众和物质版面，分析工业化形象如何形成。
++
++第36、37章用该刊比照日本对外画报，三处提到的刊物归为同一对象。
++
++## 在层级体系中的位置
++
++设计史 → C → C.2 → [所属议题](../../structure/topics/public-images-and-audience-construction.md)。
++
++## 相关知识元
++
++本卡暂无登记的正式关系。
++
++## 参考文献
++
++1. 《世界设计史》。第27章。用户提供的中文 Markdown 转写，作者及出版项待核。 [原文第536–557行](<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第27章意大利、德国、苏联和葡萄牙.md#L536>)。
++2. 《世界设计史》。第36章。用户提供的中文 Markdown 转写，作者及出版项待核。 [原文第387–390行](<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第36章亚洲：日本.md#L387>)。
++3. 《世界设计史》。第37章。用户提供的中文 Markdown 转写，作者及出版项待核。 [原文第764–767行](<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第37章二战时期.md#L764>)。
++
++[摄入与裁决记录](../../../03-processing/2026-unknown-world-design-history-ch20-ch37/summary.md)。候选 DH20261213-U-ussr-in-construction。
+--- /dev/null
++++ b/04-knowledge/units/works/fiesta-dinnerware-1936.md
+@@ -0,0 +1,63 @@
++---
++title: Fiesta 餐具（Fiesta Dinnerware）
++name_en: Fiesta Dinnerware
++type: work
++sources:
++- citation: 《世界设计史》。第28章。用户提供的中文 Markdown 转写，作者及出版项待核。
++  location: Markdown 第214–219行
++  evidence_ref:
++    evidence_id: DH20261213-U-fiesta-dinnerware-1936-e1
++    doc_id: 2026-unknown-world-design-history-ch20-ch37
++    source_file: 02-sources/2026-unknown-world-design-history-ch20-ch37/第28章美国.md
++    chapter_id: ch28
++    line_start: 214
++    line_end: 219
++tags:
++- 世界设计史
++- 两战之间与二战
++- 来源支持
++primary_domain: design-history
++primary_dimension: B
++primary_theme: B.1
++role_in_theme: representative_work
++topic_memberships:
++- topic: topics/materials-components-and-distribution.md
++  role: representative_work
++  primary: true
++  scope_note: 销售单位和形态的一致性共同扩大使用组合。
++hierarchy_scope_note: 销售单位和形态的一致性共同扩大使用组合。
++created: '2026-12-13'
++updated: '2026-12-13'
++confidence: medium
++consensus: tentative
++source_count: 1
++last_verified: '2026-12-13'
++review_due: '2027-03-13'
++version: 1
++evidence_status: source_backed
++translation_note: 名称由所列转写文献整理。英文为资料名称、规范化名称或题名译写。标题年份为正文所载上市年。图28.08标1930，图中实物版本待核。
++---
++
++## 描述
++
++雷德设计的系列餐具以重复圈纹和多种颜色组织产品，可按单件混搭。
++
++## 核心内容
++
++销售单位和形态的一致性共同扩大使用组合。
++
++标题年份为正文所载上市年。图28.08标1930，图中实物版本待核。
++
++## 在层级体系中的位置
++
++设计史 → B → B.1 → [所属议题](../../structure/topics/materials-components-and-distribution.md)。
++
++## 相关知识元
++
++本卡暂无登记的正式关系。
++
++## 参考文献
++
++1. 《世界设计史》。第28章。用户提供的中文 Markdown 转写，作者及出版项待核。 [原文第214–219行](<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第28章美国.md#L214>)。
++
++[摄入与裁决记录](../../../03-processing/2026-unknown-world-design-history-ch20-ch37/summary.md)。候选 DH20261213-U-fiesta-dinnerware-1936。
+--- /dev/null
++++ b/04-knowledge/units/works/buick-y-job-1938.md
+@@ -0,0 +1,61 @@
++---
++title: 别克 Y-Job（Buick Y-Job）
++name_en: Buick Y-Job
++type: work
++sources:
++- citation: 《世界设计史》。第28章。用户提供的中文 Markdown 转写，作者及出版项待核。
++  location: Markdown 第461–467行
++  evidence_ref:
++    evidence_id: DH20261213-U-buick-y-job-1938-e1
++    doc_id: 2026-unknown-world-design-history-ch20-ch37
++    source_file: 02-sources/2026-unknown-world-design-history-ch20-ch37/第28章美国.md
++    chapter_id: ch28
++    line_start: 461
++    line_end: 467
++tags:
++- 世界设计史
++- 两战之间与二战
++- 来源支持
++primary_domain: design-history
++primary_dimension: B
++primary_theme: B.1
++role_in_theme: representative_work
++topic_memberships:
++- topic: topics/materials-components-and-distribution.md
++  role: representative_work
++  primary: true
++  scope_note: 其角色属于概念试验，超出例行年度改款。
++hierarchy_scope_note: 其角色属于概念试验，超出例行年度改款。
++created: '2026-12-13'
++updated: '2026-12-13'
++confidence: medium
++consensus: tentative
++source_count: 1
++last_verified: '2026-12-13'
++review_due: '2027-03-13'
++version: 1
++evidence_status: source_backed
++translation_note: 名称由所列转写文献整理。英文为资料名称、规范化名称或题名译写。
++---
++
++## 描述
++
++哈利·厄尔的试验车把新造型特征集中到一件整车中，作为公众反应的试验对象。
++
++## 核心内容
++
++其角色属于概念试验，超出例行年度改款。
++
++## 在层级体系中的位置
++
++设计史 → B → B.1 → [所属议题](../../structure/topics/materials-components-and-distribution.md)。
++
++## 相关知识元
++
++本卡暂无登记的正式关系。
++
++## 参考文献
++
++1. 《世界设计史》。第28章。用户提供的中文 Markdown 转写，作者及出版项待核。 [原文第461–467行](<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第28章美国.md#L461>)。
++
++[摄入与裁决记录](../../../03-processing/2026-unknown-world-design-history-ch20-ch37/summary.md)。候选 DH20261213-U-buick-y-job-1938。
+--- /dev/null
++++ b/04-knowledge/units/events/futurama-1939.md
+@@ -0,0 +1,62 @@
++---
++title: 1939年世博会 Futurama 展项（Futurama）
++name_en: Futurama
++type: event
++sub_type: exhibition
++sources:
++- citation: 《世界设计史》。第28章。用户提供的中文 Markdown 转写，作者及出版项待核。
++  location: Markdown 第699–712行
++  evidence_ref:
++    evidence_id: DH20261213-U-futurama-1939-e1
++    doc_id: 2026-unknown-world-design-history-ch20-ch37
++    source_file: 02-sources/2026-unknown-world-design-history-ch20-ch37/第28章美国.md
++    chapter_id: ch28
++    line_start: 699
++    line_end: 712
++tags:
++- 世界设计史
++- 两战之间与二战
++- 来源支持
++primary_domain: design-history
++primary_dimension: C
++primary_theme: C.2
++role_in_theme: evidence_event
++topic_memberships:
++- topic: topics/public-images-and-audience-construction.md
++  role: evidence_event
++  primary: true
++  scope_note: 设计把观看顺序和企业关于未来的叙事连接起来。
++hierarchy_scope_note: 设计把观看顺序和企业关于未来的叙事连接起来。
++created: '2026-12-13'
++updated: '2026-12-13'
++confidence: medium
++consensus: tentative
++source_count: 1
++last_verified: '2026-12-13'
++review_due: '2027-03-13'
++version: 1
++evidence_status: source_backed
++translation_note: 名称由所列转写文献整理。英文为资料名称、规范化名称或题名译写。
++---
++
++## 描述
++
++通用汽车委托贝尔·盖迪斯的展项以移动座席和模型呈现高速公路及未来交通。
++
++## 核心内容
++
++设计把观看顺序和企业关于未来的叙事连接起来。
++
++## 在层级体系中的位置
++
++设计史 → C → C.2 → [所属议题](../../structure/topics/public-images-and-audience-construction.md)。
++
++## 相关知识元
++
++本卡暂无登记的正式关系。
++
++## 参考文献
++
++1. 《世界设计史》。第28章。用户提供的中文 Markdown 转写，作者及出版项待核。 [原文第699–712行](<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第28章美国.md#L699>)。
++
++[摄入与裁决记录](../../../03-processing/2026-unknown-world-design-history-ch20-ch37/summary.md)。候选 DH20261213-U-futurama-1939。
+--- /dev/null
++++ b/04-knowledge/units/publications/pathe-baby.md
+@@ -0,0 +1,62 @@
++---
++title: 《百代宝贝》（Pathé-Baby）
++name_en: Pathé-Baby
++type: publication
++sub_type: monograph
++sources:
++- citation: 《世界设计史》。第29章。用户提供的中文 Markdown 转写，作者及出版项待核。
++  location: Markdown 第513–521行
++  evidence_ref:
++    evidence_id: DH20261213-U-pathe-baby-e1
++    doc_id: 2026-unknown-world-design-history-ch20-ch37
++    source_file: 02-sources/2026-unknown-world-design-history-ch20-ch37/第29章 拉丁美洲：古巴、墨西哥和巴西.md
++    chapter_id: ch29
++    line_start: 513
++    line_end: 521
++tags:
++- 世界设计史
++- 两战之间与二战
++- 来源支持
++primary_domain: design-history
++primary_dimension: C
++primary_theme: C.1
++role_in_theme: source_publication
++topic_memberships:
++- topic: topics/writing-and-reproduction-systems.md
++  role: source_publication
++  primary: true
++  scope_note: 图文顺序和折页给静态印件提供移动与时间感。
++hierarchy_scope_note: 图文顺序和折页给静态印件提供移动与时间感。
++created: '2026-12-13'
++updated: '2026-12-13'
++confidence: medium
++consensus: tentative
++source_count: 1
++last_verified: '2026-12-13'
++review_due: '2027-03-13'
++version: 1
++evidence_status: source_backed
++translation_note: 名称由所列转写文献整理。英文为资料名称、规范化名称或题名译写。
++---
++
++## 描述
++
++巴西书籍借用连续图像与展开页面组织近似电影帧序的阅读。
++
++## 核心内容
++
++图文顺序和折页给静态印件提供移动与时间感。
++
++## 在层级体系中的位置
++
++设计史 → C → C.1 → [所属议题](../../structure/topics/writing-and-reproduction-systems.md)。
++
++## 相关知识元
++
++本卡暂无登记的正式关系。
++
++## 参考文献
++
++1. 《世界设计史》。第29章。用户提供的中文 Markdown 转写，作者及出版项待核。 [原文第513–521行](<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第29章 拉丁美洲：古巴、墨西哥和巴西.md#L513>)。
++
++[摄入与裁决记录](../../../03-processing/2026-unknown-world-design-history-ch20-ch37/summary.md)。候选 DH20261213-U-pathe-baby。
+--- /dev/null
++++ b/04-knowledge/units/publications/klaxon.md
+@@ -0,0 +1,62 @@
++---
++title: 《喇叭》（Klaxon）
++name_en: Klaxon
++type: publication
++sub_type: serial_publication
++sources:
++- citation: 《世界设计史》。第29章。用户提供的中文 Markdown 转写，作者及出版项待核。
++  location: Markdown 第487–494行
++  evidence_ref:
++    evidence_id: DH20261213-U-klaxon-e1
++    doc_id: 2026-unknown-world-design-history-ch20-ch37
++    source_file: 02-sources/2026-unknown-world-design-history-ch20-ch37/第29章 拉丁美洲：古巴、墨西哥和巴西.md
++    chapter_id: ch29
++    line_start: 487
++    line_end: 494
++tags:
++- 世界设计史
++- 两战之间与二战
++- 来源支持
++primary_domain: design-history
++primary_dimension: C
++primary_theme: C.1
++role_in_theme: source_publication
++topic_memberships:
++- topic: topics/writing-and-reproduction-systems.md
++  role: source_publication
++  primary: true
++  scope_note: 把排印实验与印刷厂和铅字的生产条件放在同一案例。
++hierarchy_scope_note: 把排印实验与印刷厂和铅字的生产条件放在同一案例。
++created: '2026-12-13'
++updated: '2026-12-13'
++confidence: medium
++consensus: tentative
++source_count: 1
++last_verified: '2026-12-13'
++review_due: '2027-03-13'
++version: 1
++evidence_status: source_backed
++translation_note: 名称由所列转写文献整理。英文为资料名称、规范化名称或题名译写。
++---
++
++## 描述
++
++圣保罗现代艺术活动催生的刊物用试验排版和跨语交流表达先锋文学与艺术。
++
++## 核心内容
++
++把排印实验与印刷厂和铅字的生产条件放在同一案例。
++
++## 在层级体系中的位置
++
++设计史 → C → C.1 → [所属议题](../../structure/topics/writing-and-reproduction-systems.md)。
++
++## 相关知识元
++
++本卡暂无登记的正式关系。
++
++## 参考文献
++
++1. 《世界设计史》。第29章。用户提供的中文 Markdown 转写，作者及出版项待核。 [原文第487–494行](<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第29章 拉丁美洲：古巴、墨西哥和巴西.md#L487>)。
++
++[摄入与裁决记录](../../../03-processing/2026-unknown-world-design-history-ch20-ch37/summary.md)。候选 DH20261213-U-klaxon。
+--- /dev/null
++++ b/04-knowledge/units/institutions/taller-de-grafica-popular.md
+@@ -0,0 +1,74 @@
++---
++title: 大众版画工作室（Taller de Gráfica Popular）
++name_en: Taller de Gráfica Popular
++type: institution
++sub_type: other
++sources:
++- citation: 《世界设计史》。第29章。用户提供的中文 Markdown 转写，作者及出版项待核。
++  location: Markdown 第394–399行
++  evidence_ref:
++    evidence_id: DH20261213-U-taller-de-grafica-popular-e1
++    doc_id: 2026-unknown-world-design-history-ch20-ch37
++    source_file: 02-sources/2026-unknown-world-design-history-ch20-ch37/第29章 拉丁美洲：古巴、墨西哥和巴西.md
++    chapter_id: ch29
++    line_start: 394
++    line_end: 399
++- citation: 《世界设计史》。第37章。用户提供的中文 Markdown 转写，作者及出版项待核。
++  location: Markdown 第849–856行
++  evidence_ref:
++    evidence_id: DH20261213-U-taller-de-grafica-popular-e2
++    doc_id: 2026-unknown-world-design-history-ch20-ch37
++    source_file: 02-sources/2026-unknown-world-design-history-ch20-ch37/第37章二战时期.md
++    chapter_id: ch37
++    line_start: 849
++    line_end: 856
++tags:
++- 世界设计史
++- 两战之间与二战
++- 来源支持
++primary_domain: design-history
++primary_dimension: C
++primary_theme: C.2
++role_in_theme: key_institution
++topic_memberships:
++- topic: topics/public-images-and-audience-construction.md
++  role: key_institution
++  primary: true
++  scope_note: 用以观察跨机构合作和公共印件发行。
++hierarchy_scope_note: 用以观察跨机构合作和公共印件发行。
++created: '2026-12-13'
++updated: '2026-12-13'
++confidence: medium
++consensus: tentative
++source_count: 2
++last_verified: '2026-12-13'
++review_due: '2027-03-13'
++version: 1
++evidence_status: source_backed
++translation_note: 名称由所列转写文献整理。英文为资料名称、规范化名称或题名译写。第29章组织本体与第37章战时活动归入同一候选的两处证据。
++---
++
++## 描述
++
++墨西哥集体把版画用于书刊、海报及公共活动。第37章记载其成员与德国流亡反法西斯人士合作。
++
++## 核心内容
++
++用以观察跨机构合作和公共印件发行。
++
++第29章组织本体与第37章战时活动归入同一候选的两处证据。
++
++## 在层级体系中的位置
++
++设计史 → C → C.2 → [所属议题](../../structure/topics/public-images-and-audience-construction.md)。
++
++## 相关知识元
++
++本卡暂无登记的正式关系。
++
++## 参考文献
++
++1. 《世界设计史》。第29章。用户提供的中文 Markdown 转写，作者及出版项待核。 [原文第394–399行](<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第29章 拉丁美洲：古巴、墨西哥和巴西.md#L394>)。
++2. 《世界设计史》。第37章。用户提供的中文 Markdown 转写，作者及出版项待核。 [原文第849–856行](<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第37章二战时期.md#L849>)。
++
++[摄入与裁决记录](../../../03-processing/2026-unknown-world-design-history-ch20-ch37/summary.md)。候选 DH20261213-U-taller-de-grafica-popular。
+--- /dev/null
++++ b/04-knowledge/units/works/bkf-chair-1938.md
+@@ -0,0 +1,63 @@
++---
++title: BKF 椅（BKF Chair）
++name_en: BKF Chair
++type: work
++sources:
++- citation: 《世界设计史》。第30章。用户提供的中文 Markdown 转写，作者及出版项待核。
++  location: Markdown 第211–220行
++  evidence_ref:
++    evidence_id: DH20261213-U-bkf-chair-1938-e1
++    doc_id: 2026-unknown-world-design-history-ch20-ch37
++    source_file: 02-sources/2026-unknown-world-design-history-ch20-ch37/第30章 拉丁美洲：智利、阿根廷.md
++    chapter_id: ch30
++    line_start: 211
++    line_end: 220
++tags:
++- 世界设计史
++- 两战之间与二战
++- 来源支持
++primary_domain: design-history
++primary_dimension: B
++primary_theme: B.1
++role_in_theme: representative_work
++topic_memberships:
++- topic: topics/materials-components-and-distribution.md
++  role: representative_work
++  primary: true
++  scope_note: 框架和座面的清晰分工形成可识别的产品构造。
++hierarchy_scope_note: 框架和座面的清晰分工形成可识别的产品构造。
++created: '2026-12-13'
++updated: '2026-12-13'
++confidence: medium
++consensus: tentative
++source_count: 1
++last_verified: '2026-12-13'
++review_due: '2027-03-13'
++version: 1
++evidence_status: source_backed
++translation_note: 名称由所列转写文献整理。英文为资料名称、规范化名称或题名译写。文件名据图30.05标年；正文给出1938–1939年设计区间。
++---
++
++## 描述
++
++Grupo Austral 三位设计者用细金属框架承托悬挂的皮革座面。
++
++## 核心内容
++
++框架和座面的清晰分工形成可识别的产品构造。
++
++文件名据图30.05标年；正文给出1938–1939年设计区间。
++
++## 在层级体系中的位置
++
++设计史 → B → B.1 → [所属议题](../../structure/topics/materials-components-and-distribution.md)。
++
++## 相关知识元
++
++本卡暂无登记的正式关系。
++
++## 参考文献
++
++1. 《世界设计史》。第30章。用户提供的中文 Markdown 转写，作者及出版项待核。 [原文第211–220行](<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第30章 拉丁美洲：智利、阿根廷.md#L211>)。
++
++[摄入与裁决记录](../../../03-processing/2026-unknown-world-design-history-ch20-ch37/summary.md)。候选 DH20261213-U-bkf-chair-1938。
+--- /dev/null
++++ b/04-knowledge/units/institutions/chilean-school-of-applied-arts.md
+@@ -0,0 +1,62 @@
++---
++title: 智利应用艺术学校（School of Applied Arts, Chile）
++name_en: School of Applied Arts, Chile
++type: institution
++sub_type: other
++sources:
++- citation: 《世界设计史》。第30章。用户提供的中文 Markdown 转写，作者及出版项待核。
++  location: Markdown 第68–86行
++  evidence_ref:
++    evidence_id: DH20261213-U-chilean-school-of-applied-arts-e1
++    doc_id: 2026-unknown-world-design-history-ch20-ch37
++    source_file: 02-sources/2026-unknown-world-design-history-ch20-ch37/第30章 拉丁美洲：智利、阿根廷.md
++    chapter_id: ch30
++    line_start: 68
++    line_end: 86
++tags:
++- 世界设计史
++- 两战之间与二战
++- 来源支持
++primary_domain: design-history
++primary_dimension: B
++primary_theme: B.2
++role_in_theme: key_institution
++topic_memberships:
++- topic: topics/design-knowledge-and-labor-organization.md
++  role: key_institution
++  primary: true
++  scope_note: 课程和图案教材为马普切图样进入现代应用艺术提供实例。
++hierarchy_scope_note: 课程和图案教材为马普切图样进入现代应用艺术提供实例。
++created: '2026-12-13'
++updated: '2026-12-13'
++confidence: medium
++consensus: tentative
++source_count: 1
++last_verified: '2026-12-13'
++review_due: '2027-03-13'
++version: 1
++evidence_status: source_backed
++translation_note: 名称由所列转写文献整理。英文为资料名称、规范化名称或题名译写。
++---
++
++## 描述
++
++1928年成立的应用艺术学校以装饰和制作训练为背景，引入对地方文化与传统图样的研究。
++
++## 核心内容
++
++课程和图案教材为马普切图样进入现代应用艺术提供实例。
++
++## 在层级体系中的位置
++
++设计史 → B → B.2 → [所属议题](../../structure/topics/design-knowledge-and-labor-organization.md)。
++
++## 相关知识元
++
++本卡暂无登记的正式关系。
++
++## 参考文献
++
++1. 《世界设计史》。第30章。用户提供的中文 Markdown 转写，作者及出版项待核。 [原文第68–86行](<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第30章 拉丁美洲：智利、阿根廷.md#L68>)。
++
++[摄入与裁决记录](../../../03-processing/2026-unknown-world-design-history-ch20-ch37/summary.md)。候选 DH20261213-U-chilean-school-of-applied-arts。
+--- /dev/null
++++ b/04-knowledge/units/works/bolivarian-games-poster-1938.md
+@@ -0,0 +1,61 @@
++---
++title: 玻利瓦尔运动会海报（Bolivarian Games Poster）
++name_en: Bolivarian Games Poster
++type: work
++sources:
++- citation: 《世界设计史》。第30章。用户提供的中文 Markdown 转写，作者及出版项待核。
++  location: Markdown 第341–346行
++  evidence_ref:
++    evidence_id: DH20261213-U-bolivarian-games-poster-1938-e1
++    doc_id: 2026-unknown-world-design-history-ch20-ch37
++    source_file: 02-sources/2026-unknown-world-design-history-ch20-ch37/第30章 拉丁美洲：智利、阿根廷.md
++    chapter_id: ch30
++    line_start: 341
++    line_end: 346
++tags:
++- 世界设计史
++- 两战之间与二战
++- 来源支持
++primary_domain: design-history
++primary_dimension: C
++primary_theme: C.2
++role_in_theme: representative_work
++topic_memberships:
++- topic: topics/public-images-and-audience-construction.md
++  role: representative_work
++  primary: true
++  scope_note: 一件可定位的赛事公共传播委托，也是设计师商业图形与教育作品之外的案例。
++hierarchy_scope_note: 一件可定位的赛事公共传播委托，也是设计师商业图形与教育作品之外的案例。
++created: '2026-12-13'
++updated: '2026-12-13'
++confidence: medium
++consensus: tentative
++source_count: 1
++last_verified: '2026-12-13'
++review_due: '2027-03-13'
++version: 1
++evidence_status: source_backed
++translation_note: 名称由所列转写文献整理。英文为资料名称、规范化名称或题名译写。
++---
++
++## 描述
++
++Trujillo Magnenat 为1938年波哥大运动会设计海报。
++
++## 核心内容
++
++一件可定位的赛事公共传播委托，也是设计师商业图形与教育作品之外的案例。
++
++## 在层级体系中的位置
++
++设计史 → C → C.2 → [所属议题](../../structure/topics/public-images-and-audience-construction.md)。
++
++## 相关知识元
++
++本卡暂无登记的正式关系。
++
++## 参考文献
++
++1. 《世界设计史》。第30章。用户提供的中文 Markdown 转写，作者及出版项待核。 [原文第341–346行](<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第30章 拉丁美洲：智利、阿根廷.md#L341>)。
++
++[摄入与裁决记录](../../../03-processing/2026-unknown-world-design-history-ch20-ch37/summary.md)。候选 DH20261213-U-bolivarian-games-poster-1938。
+--- /dev/null
++++ b/04-knowledge/units/institutions/ecole-du-meuble.md
+@@ -0,0 +1,62 @@
++---
++title: 蒙特利尔家具学校（École du Meuble）
++name_en: École du Meuble
++type: institution
++sub_type: other
++sources:
++- citation: 《世界设计史》。第31章。用户提供的中文 Markdown 转写，作者及出版项待核。
++  location: Markdown 第43–55行
++  evidence_ref:
++    evidence_id: DH20261213-U-ecole-du-meuble-e1
++    doc_id: 2026-unknown-world-design-history-ch20-ch37
++    source_file: 02-sources/2026-unknown-world-design-history-ch20-ch37/第31章英联邦国家：加拿大、澳大利亚和新西兰.md
++    chapter_id: ch31
++    line_start: 43
++    line_end: 55
++tags:
++- 世界设计史
++- 两战之间与二战
++- 来源支持
++primary_domain: design-history
++primary_dimension: B
++primary_theme: B.2
++role_in_theme: key_institution
++topic_memberships:
++- topic: topics/design-knowledge-and-labor-organization.md
++  role: key_institution
++  primary: true
++  scope_note: 将法国工作室训练经验引入本地制造与教学。
++hierarchy_scope_note: 将法国工作室训练经验引入本地制造与教学。
++created: '2026-12-13'
++updated: '2026-12-13'
++confidence: medium
++consensus: tentative
++source_count: 1
++last_verified: '2026-12-13'
++review_due: '2027-03-13'
++version: 1
++evidence_status: source_backed
++translation_note: 名称由所列转写文献整理。英文为资料名称、规范化名称或题名译写。
++---
++
++## 描述
++
++Gauvreau 在魁北克组织的家具和装饰艺术教育并置细木作、室内以及视觉训练。
++
++## 核心内容
++
++将法国工作室训练经验引入本地制造与教学。
++
++## 在层级体系中的位置
++
++设计史 → B → B.2 → [所属议题](../../structure/topics/design-knowledge-and-labor-organization.md)。
++
++## 相关知识元
++
++本卡暂无登记的正式关系。
++
++## 参考文献
++
++1. 《世界设计史》。第31章。用户提供的中文 Markdown 转写，作者及出版项待核。 [原文第43–55行](<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第31章英联邦国家：加拿大、澳大利亚和新西兰.md#L43>)。
++
++[摄入与裁决记录](../../../03-processing/2026-unknown-world-design-history-ch20-ch37/summary.md)。候选 DH20261213-U-ecole-du-meuble。
+--- /dev/null
++++ b/04-knowledge/units/works/awa-r52-radio-1936.md
+@@ -0,0 +1,61 @@
++---
++title: AWA R52 收音机（AWA R52 Radio）
++name_en: AWA R52 Radio
++type: work
++sources:
++- citation: 《世界设计史》。第31章。用户提供的中文 Markdown 转写，作者及出版项待核。
++  location: Markdown 第280–287行
++  evidence_ref:
++    evidence_id: DH20261213-U-awa-r52-radio-1936-e1
++    doc_id: 2026-unknown-world-design-history-ch20-ch37
++    source_file: 02-sources/2026-unknown-world-design-history-ch20-ch37/第31章英联邦国家：加拿大、澳大利亚和新西兰.md
++    chapter_id: ch31
++    line_start: 280
++    line_end: 287
++tags:
++- 世界设计史
++- 两战之间与二战
++- 来源支持
++primary_domain: design-history
++primary_dimension: B
++primary_theme: B.1
++role_in_theme: representative_work
++topic_memberships:
++- topic: topics/materials-components-and-distribution.md
++  role: representative_work
++  primary: true
++  scope_note: 将当地广播消费和家电外观的变化落到具体对象。
++hierarchy_scope_note: 将当地广播消费和家电外观的变化落到具体对象。
++created: '2026-12-13'
++updated: '2026-12-13'
++confidence: medium
++consensus: tentative
++source_count: 1
++last_verified: '2026-12-13'
++review_due: '2027-03-13'
++version: 1
++evidence_status: source_backed
++translation_note: 名称由所列转写文献整理。英文为资料名称、规范化名称或题名译写。
++---
++
++## 描述
++
++澳大利亚 AWA 的家用收音机以纵向层累的机柜造型让人联想到摩天大楼。
++
++## 核心内容
++
++将当地广播消费和家电外观的变化落到具体对象。
++
++## 在层级体系中的位置
++
++设计史 → B → B.1 → [所属议题](../../structure/topics/materials-components-and-distribution.md)。
++
++## 相关知识元
++
++本卡暂无登记的正式关系。
++
++## 参考文献
++
++1. 《世界设计史》。第31章。用户提供的中文 Markdown 转写，作者及出版项待核。 [原文第280–287行](<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第31章英联邦国家：加拿大、澳大利亚和新西兰.md#L280>)。
++
++[摄入与裁决记录](../../../03-processing/2026-unknown-world-design-history-ch20-ch37/summary.md)。候选 DH20261213-U-awa-r52-radio-1936。
+--- /dev/null
++++ b/04-knowledge/units/architectures/australian-pavilion-new-york-1939.md
+@@ -0,0 +1,62 @@
++---
++title: 1939年纽约世博会澳大利亚馆（Australian Pavilion at the New York World's Fair）
++name_en: Australian Pavilion at the New York World's Fair
++type: architecture
++sub_type: other
++sources:
++- citation: 《世界设计史》。第31章。用户提供的中文 Markdown 转写，作者及出版项待核。
++  location: Markdown 第519–532行
++  evidence_ref:
++    evidence_id: DH20261213-U-australian-pavilion-new-york-1939-e1
++    doc_id: 2026-unknown-world-design-history-ch20-ch37
++    source_file: 02-sources/2026-unknown-world-design-history-ch20-ch37/第31章英联邦国家：加拿大、澳大利亚和新西兰.md
++    chapter_id: ch31
++    line_start: 519
++    line_end: 532
++tags:
++- 世界设计史
++- 两战之间与二战
++- 来源支持
++primary_domain: design-history
++primary_dimension: C
++primary_theme: C.2
++role_in_theme: representative_work
++topic_memberships:
++- topic: topics/public-images-and-audience-construction.md
++  role: representative_work
++  primary: true
++  scope_note: 展览可以从观众的行进、观看媒介和国家形象三个角度重读。
++hierarchy_scope_note: 展览可以从观众的行进、观看媒介和国家形象三个角度重读。
++created: '2026-12-13'
++updated: '2026-12-13'
++confidence: medium
++consensus: tentative
++source_count: 1
++last_verified: '2026-12-13'
++review_due: '2027-03-13'
++version: 1
++evidence_status: source_backed
++translation_note: 名称由所列转写文献整理。英文为资料名称、规范化名称或题名译写。
++---
++
++## 描述
++
++展馆以大型摄影蒙太奇、连续动线和 Illuvision 装置向海外观众展示澳大利亚。
++
++## 核心内容
++
++展览可以从观众的行进、观看媒介和国家形象三个角度重读。
++
++## 在层级体系中的位置
++
++设计史 → C → C.2 → [所属议题](../../structure/topics/public-images-and-audience-construction.md)。
++
++## 相关知识元
++
++本卡暂无登记的正式关系。
++
++## 参考文献
++
++1. 《世界设计史》。第31章。用户提供的中文 Markdown 转写，作者及出版项待核。 [原文第519–532行](<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第31章英联邦国家：加拿大、澳大利亚和新西兰.md#L519>)。
++
++[摄入与裁决记录](../../../03-processing/2026-unknown-world-design-history-ch20-ch37/summary.md)。候选 DH20261213-U-australian-pavilion-new-york-1939。
+--- /dev/null
++++ b/04-knowledge/units/works/levant-fair-flying-camel-1932.md
+@@ -0,0 +1,61 @@
++---
++title: 黎凡特博览会飞骆驼标志（Flying Camel emblem of the Levant Fair）
++name_en: Flying Camel emblem of the Levant Fair
++type: work
++sources:
++- citation: 《世界设计史》。第32章。用户提供的中文 Markdown 转写，作者及出版项待核。
++  location: Markdown 第443–454行
++  evidence_ref:
++    evidence_id: DH20261213-U-levant-fair-flying-camel-1932-e1
++    doc_id: 2026-unknown-world-design-history-ch20-ch37
++    source_file: 02-sources/2026-unknown-world-design-history-ch20-ch37/第32章 近东及中东地区.md
++    chapter_id: ch32
++    line_start: 443
++    line_end: 454
++tags:
++- 世界设计史
++- 两战之间与二战
++- 来源支持
++primary_domain: design-history
++primary_dimension: C
++primary_theme: C.2
++role_in_theme: representative_work
++topic_memberships:
++- topic: topics/public-images-and-audience-construction.md
++  role: representative_work
++  primary: true
++  scope_note: 标志将本地动物意象与飞行形式相接。
++hierarchy_scope_note: 标志将本地动物意象与飞行形式相接。
++created: '2026-12-13'
++updated: '2026-12-13'
++confidence: medium
++consensus: tentative
++source_count: 1
++last_verified: '2026-12-13'
++review_due: '2027-03-13'
++version: 1
++evidence_status: source_backed
++translation_note: 名称由所列转写文献整理。英文为资料名称、规范化名称或题名译写。
++---
++
++## 描述
++
++阿里耶·埃尔-哈纳尼为1932年黎凡特博览会设计飞骆驼标志。它与现代展馆及印件共同承担展会识别。
++
++## 核心内容
++
++标志将本地动物意象与飞行形式相接。
++
++## 在层级体系中的位置
++
++设计史 → C → C.2 → [所属议题](../../structure/topics/public-images-and-audience-construction.md)。
++
++## 相关知识元
++
++本卡暂无登记的正式关系。
++
++## 参考文献
++
++1. 《世界设计史》。第32章。用户提供的中文 Markdown 转写，作者及出版项待核。 [原文第443–454行](<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第32章 近东及中东地区.md#L443>)。
++
++[摄入与裁决记录](../../../03-processing/2026-unknown-world-design-history-ch20-ch37/summary.md)。候选 DH20261213-U-levant-fair-flying-camel-1932。
+--- /dev/null
++++ b/04-knowledge/units/terms/frank-ruhl.md
+@@ -0,0 +1,62 @@
++---
++title: 弗兰克–吕尔体（Frank-Rühl）
++name_en: Frank-Rühl
++type: term
++sub_type: concept_name
++sources:
++- citation: 《世界设计史》。第32章。用户提供的中文 Markdown 转写，作者及出版项待核。
++  location: Markdown 第632–641行
++  evidence_ref:
++    evidence_id: DH20261213-U-frank-ruhl-e1
++    doc_id: 2026-unknown-world-design-history-ch20-ch37
++    source_file: 02-sources/2026-unknown-world-design-history-ch20-ch37/第32章 近东及中东地区.md
++    chapter_id: ch32
++    line_start: 632
++    line_end: 641
++tags:
++- 世界设计史
++- 两战之间与二战
++- 来源支持
++primary_domain: design-history
++primary_dimension: C
++primary_theme: C.1
++role_in_theme: term_anchor
++topic_memberships:
++- topic: topics/writing-and-reproduction-systems.md
++  role: term_anchor
++  primary: true
++  scope_note: 可与同章讨论的其他商业字型比较。
++hierarchy_scope_note: 可与同章讨论的其他商业字型比较。
++created: '2026-12-13'
++updated: '2026-12-13'
++confidence: medium
++consensus: tentative
++source_count: 1
++last_verified: '2026-12-13'
++review_due: '2027-03-13'
++version: 1
++evidence_status: source_backed
++translation_note: 名称由所列转写文献整理。英文为资料名称、规范化名称或题名译写。
++---
++
++## 描述
++
++本章讨论的希伯来印刷字体，以有别于早期字样的笔画反差参与现代排印。
++
++## 核心内容
++
++可与同章讨论的其他商业字型比较。
++
++## 在层级体系中的位置
++
++设计史 → C → C.1 → [所属议题](../../structure/topics/writing-and-reproduction-systems.md)。
++
++## 相关知识元
++
++本卡暂无登记的正式关系。
++
++## 参考文献
++
++1. 《世界设计史》。第32章。用户提供的中文 Markdown 转写，作者及出版项待核。 [原文第632–641行](<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第32章 近东及中东地区.md#L632>)。
++
++[摄入与裁决记录](../../../03-processing/2026-unknown-world-design-history-ch20-ch37/summary.md)。候选 DH20261213-U-frank-ruhl。
+--- /dev/null
++++ b/04-knowledge/units/institutions/american-mission-press-beirut.md
+@@ -0,0 +1,62 @@
++---
++title: 贝鲁特美国传教印刷所（American Mission Press, Beirut）
++name_en: American Mission Press, Beirut
++type: institution
++sub_type: publisher
++sources:
++- citation: 《世界设计史》。第32章。用户提供的中文 Markdown 转写，作者及出版项待核。
++  location: Markdown 第707–720行
++  evidence_ref:
++    evidence_id: DH20261213-U-american-mission-press-beirut-e1
++    doc_id: 2026-unknown-world-design-history-ch20-ch37
++    source_file: 02-sources/2026-unknown-world-design-history-ch20-ch37/第32章 近东及中东地区.md
++    chapter_id: ch32
++    line_start: 707
++    line_end: 720
++tags:
++- 世界设计史
++- 两战之间与二战
++- 来源支持
++primary_domain: design-history
++primary_dimension: C
++primary_theme: C.1
++role_in_theme: key_institution
++topic_memberships:
++- topic: topics/writing-and-reproduction-systems.md
++  role: key_institution
++  primary: true
++  scope_note: 在阿拉伯印刷史中指认一处具体生产机构。
++hierarchy_scope_note: 在阿拉伯印刷史中指认一处具体生产机构。
++created: '2026-12-13'
++updated: '2026-12-13'
++confidence: medium
++consensus: tentative
++source_count: 1
++last_verified: '2026-12-13'
++review_due: '2027-03-13'
++version: 1
++evidence_status: source_backed
++translation_note: 名称由所列转写文献整理。英文为资料名称、规范化名称或题名译写。
++---
++
++## 描述
++
++该印刷所参与贝鲁特阿拉伯文活字和书籍生产，与 Americani 字型的流通相连。
++
++## 核心内容
++
++在阿拉伯印刷史中指认一处具体生产机构。
++
++## 在层级体系中的位置
++
++设计史 → C → C.1 → [所属议题](../../structure/topics/writing-and-reproduction-systems.md)。
++
++## 相关知识元
++
++本卡暂无登记的正式关系。
++
++## 参考文献
++
++1. 《世界设计史》。第32章。用户提供的中文 Markdown 转写，作者及出版项待核。 [原文第707–720行](<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第32章 近东及中东地区.md#L707>)。
++
++[摄入与裁决记录](../../../03-processing/2026-unknown-world-design-history-ch20-ch37/summary.md)。候选 DH20261213-U-american-mission-press-beirut。
+--- /dev/null
++++ b/04-knowledge/units/terms/haim.md
+@@ -0,0 +1,62 @@
++---
++title: 哈伊姆体（勒维特版）（Haim）
++name_en: Haim
++type: term
++sub_type: concept_name
++sources:
++- citation: 《世界设计史》。第32章。用户提供的中文 Markdown 转写，作者及出版项待核。
++  location: Markdown 第645–659行
++  evidence_ref:
++    evidence_id: DH20261213-U-haim-e1
++    doc_id: 2026-unknown-world-design-history-ch20-ch37
++    source_file: 02-sources/2026-unknown-world-design-history-ch20-ch37/第32章 近东及中东地区.md
++    chapter_id: ch32
++    line_start: 645
++    line_end: 659
++tags:
++- 世界设计史
++- 两战之间与二战
++- 来源支持
++primary_domain: design-history
++primary_dimension: C
++primary_theme: C.1
++role_in_theme: term_anchor
++topic_memberships:
++- topic: topics/writing-and-reproduction-systems.md
++  role: term_anchor
++  primary: true
++  scope_note: 另有伊尔沙伊的同名手绘字母方案，证据不足以合并或把可能影响写成事实。
++hierarchy_scope_note: 另有伊尔沙伊的同名手绘字母方案，证据不足以合并或把可能影响写成事实。
++created: '2026-12-13'
++updated: '2026-12-13'
++confidence: medium
++consensus: tentative
++source_count: 1
++last_verified: '2026-12-13'
++review_due: '2027-03-13'
++version: 1
++evidence_status: source_backed
++translation_note: 名称由所列转写文献整理。英文为资料名称、规范化名称或题名译写。
++---
++
++## 描述
++
++本章图32.40为扬·勒维特于1929年设计的希伯来字体。横竖与斜向笔画支撑其几何形态。
++
++## 核心内容
++
++另有伊尔沙伊的同名手绘字母方案，证据不足以合并或把可能影响写成事实。
++
++## 在层级体系中的位置
++
++设计史 → C → C.1 → [所属议题](../../structure/topics/writing-and-reproduction-systems.md)。
++
++## 相关知识元
++
++本卡暂无登记的正式关系。
++
++## 参考文献
++
++1. 《世界设计史》。第32章。用户提供的中文 Markdown 转写，作者及出版项待核。 [原文第645–659行](<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第32章 近东及中东地区.md#L645>)。
++
++[摄入与裁决记录](../../../03-processing/2026-unknown-world-design-history-ch20-ch37/summary.md)。候选 DH20261213-U-haim。
+--- /dev/null
++++ b/04-knowledge/units/terms/bamum-script.md
+@@ -0,0 +1,62 @@
++---
++title: 巴穆姆文字（Bamum Script）
++name_en: Bamum Script
++type: term
++sub_type: concept_name
++sources:
++- citation: 《世界设计史》。第33章。用户提供的中文 Markdown 转写，作者及出版项待核。
++  location: Markdown 第310–317行
++  evidence_ref:
++    evidence_id: DH20261213-U-bamum-script-e1
++    doc_id: 2026-unknown-world-design-history-ch20-ch37
++    source_file: 02-sources/2026-unknown-world-design-history-ch20-ch37/第33章非洲.md
++    chapter_id: ch33
++    line_start: 310
++    line_end: 317
++tags:
++- 世界设计史
++- 两战之间与二战
++- 来源支持
++primary_domain: design-history
++primary_dimension: C
++primary_theme: C.1
++role_in_theme: term_anchor
++topic_memberships:
++- topic: topics/writing-and-reproduction-systems.md
++  role: term_anchor
++  primary: true
++  scope_note: 与章内传教印刷并列，展示本地书写形成的路径。
++hierarchy_scope_note: 与章内传教印刷并列，展示本地书写形成的路径。
++created: '2026-12-13'
++updated: '2026-12-13'
++confidence: medium
++consensus: tentative
++source_count: 1
++last_verified: '2026-12-13'
++review_due: '2027-03-13'
++version: 1
++evidence_status: source_backed
++translation_note: 名称由所列转写文献整理。英文为资料名称、规范化名称或题名译写。
++---
++
++## 描述
++
++恩乔亚相关的本地文字用于历史、行政及历法记录，章中还讨论插图制作。
++
++## 核心内容
++
++与章内传教印刷并列，展示本地书写形成的路径。
++
++## 在层级体系中的位置
++
++设计史 → C → C.1 → [所属议题](../../structure/topics/writing-and-reproduction-systems.md)。
++
++## 相关知识元
++
++本卡暂无登记的正式关系。
++
++## 参考文献
++
++1. 《世界设计史》。第33章。用户提供的中文 Markdown 转写，作者及出版项待核。 [原文第310–317行](<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第33章非洲.md#L310>)。
++
++[摄入与裁决记录](../../../03-processing/2026-unknown-world-design-history-ch20-ch37/summary.md)。候选 DH20261213-U-bamum-script。
+--- /dev/null
++++ b/04-knowledge/units/institutions/achimota-college.md
+@@ -0,0 +1,62 @@
++---
++title: 阿奇莫塔学院（Achimota College）
++name_en: Achimota College
++type: institution
++sub_type: other
++sources:
++- citation: 《世界设计史》。第33章。用户提供的中文 Markdown 转写，作者及出版项待核。
++  location: Markdown 第94–108行
++  evidence_ref:
++    evidence_id: DH20261213-U-achimota-college-e1
++    doc_id: 2026-unknown-world-design-history-ch20-ch37
++    source_file: 02-sources/2026-unknown-world-design-history-ch20-ch37/第33章非洲.md
++    chapter_id: ch33
++    line_start: 94
++    line_end: 108
++tags:
++- 世界设计史
++- 两战之间与二战
++- 来源支持
++primary_domain: design-history
++primary_dimension: B
++primary_theme: B.2
++role_in_theme: key_institution
++topic_memberships:
++- topic: topics/design-knowledge-and-labor-organization.md
++  role: key_institution
++  primary: true
++  scope_note: 章内以迈耶罗维茨、戴维斯和卡迪尤等人的教学活动提供定位。
++hierarchy_scope_note: 章内以迈耶罗维茨、戴维斯和卡迪尤等人的教学活动提供定位。
++created: '2026-12-13'
++updated: '2026-12-13'
++confidence: medium
++consensus: tentative
++source_count: 1
++last_verified: '2026-12-13'
++review_due: '2027-03-13'
++version: 1
++evidence_status: source_backed
++translation_note: 名称由所列转写文献整理。英文为资料名称、规范化名称或题名译写。
++---
++
++## 描述
++
++阿奇莫塔的陶瓷教学将陶土、作坊实践与当地生产相连。
++
++## 核心内容
++
++章内以迈耶罗维茨、戴维斯和卡迪尤等人的教学活动提供定位。
++
++## 在层级体系中的位置
++
++设计史 → B → B.2 → [所属议题](../../structure/topics/design-knowledge-and-labor-organization.md)。
++
++## 相关知识元
++
++本卡暂无登记的正式关系。
++
++## 参考文献
++
++1. 《世界设计史》。第33章。用户提供的中文 Markdown 转写，作者及出版项待核。 [原文第94–108行](<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第33章非洲.md#L94>)。
++
++[摄入与裁决记录](../../../03-processing/2026-unknown-world-design-history-ch20-ch37/summary.md)。候选 DH20261213-U-achimota-college。
+--- /dev/null
++++ b/04-knowledge/units/works/kali-cigarettes-calendar-1908.md
+@@ -0,0 +1,61 @@
++---
++title: 卡莉香烟月份牌（Kali Cigarettes Calendar）
++name_en: Kali Cigarettes Calendar
++type: work
++sources:
++- citation: 《世界设计史》。第34章。用户提供的中文 Markdown 转写，作者及出版项待核。
++  location: Markdown 第171–190行
++  evidence_ref:
++    evidence_id: DH20261213-U-kali-cigarettes-calendar-1908-e1
++    doc_id: 2026-unknown-world-design-history-ch20-ch37
++    source_file: 02-sources/2026-unknown-world-design-history-ch20-ch37/第34章 亚洲：印度、缅甸及其他地区.md
++    chapter_id: ch34
++    line_start: 171
++    line_end: 190
++tags:
++- 世界设计史
++- 两战之间与二战
++- 来源支持
++primary_domain: design-history
++primary_dimension: C
++primary_theme: C.2
++role_in_theme: representative_work
++topic_memberships:
++- topic: topics/public-images-and-audience-construction.md
++  role: representative_work
++  primary: true
++  scope_note: 图34.04支持主构图，细小符号需回查图注和原件。
++hierarchy_scope_note: 图34.04支持主构图，细小符号需回查图注和原件。
++created: '2026-12-13'
++updated: '2026-12-13'
++confidence: medium
++consensus: tentative
++source_count: 1
++last_verified: '2026-12-13'
++review_due: '2027-03-13'
++version: 1
++evidence_status: source_backed
++translation_note: 名称由所列转写文献整理。英文为资料名称、规范化名称或题名译写。
++---
++
++## 描述
++
++1908年的卷烟月份牌在同一印件上并置卡莉女神和制造商标识，作者将图像置于印度抵制进口货的语境。
++
++## 核心内容
++
++图34.04支持主构图，细小符号需回查图注和原件。
++
++## 在层级体系中的位置
++
++设计史 → C → C.2 → [所属议题](../../structure/topics/public-images-and-audience-construction.md)。
++
++## 相关知识元
++
++本卡暂无登记的正式关系。
++
++## 参考文献
++
++1. 《世界设计史》。第34章。用户提供的中文 Markdown 转写，作者及出版项待核。 [原文第171–190行](<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第34章 亚洲：印度、缅甸及其他地区.md#L171>)。
++
++[摄入与裁决记录](../../../03-processing/2026-unknown-world-design-history-ch20-ch37/summary.md)。候选 DH20261213-U-kali-cigarettes-calendar-1908。
+--- /dev/null
++++ b/04-knowledge/units/works/kalyan-khajina-poster-1924.md
+@@ -0,0 +1,61 @@
++---
++title: 《卡利安的珍宝》海报（Kalyan Khajina Poster）
++name_en: Kalyan Khajina Poster
++type: work
++sources:
++- citation: 《世界设计史》。第34章。用户提供的中文 Markdown 转写，作者及出版项待核。
++  location: Markdown 第227–238行
++  evidence_ref:
++    evidence_id: DH20261213-U-kalyan-khajina-poster-1924-e1
++    doc_id: 2026-unknown-world-design-history-ch20-ch37
++    source_file: 02-sources/2026-unknown-world-design-history-ch20-ch37/第34章 亚洲：印度、缅甸及其他地区.md
++    chapter_id: ch34
++    line_start: 227
++    line_end: 238
++tags:
++- 世界设计史
++- 两战之间与二战
++- 来源支持
++primary_domain: design-history
++primary_dimension: C
++primary_theme: C.2
++role_in_theme: representative_work
++topic_memberships:
++- topic: topics/public-images-and-audience-construction.md
++  role: representative_work
++  primary: true
++  scope_note: 可见关键场景取自电影但延续了戏剧海报策略。
++hierarchy_scope_note: 可见关键场景取自电影但延续了戏剧海报策略。
++created: '2026-12-13'
++updated: '2026-12-13'
++confidence: medium
++consensus: tentative
++source_count: 1
++last_verified: '2026-12-13'
++review_due: '2027-03-13'
++version: 1
++evidence_status: source_backed
++translation_note: 名称由所列转写文献整理。英文为资料名称、规范化名称或题名译写。
++---
++
++## 描述
++
++巴伯拉·佩因特以希瓦吉发现宝藏的戏剧场景组织1924年海报，主要人物和片名集中呈现。
++
++## 核心内容
++
++可见关键场景取自电影但延续了戏剧海报策略。
++
++## 在层级体系中的位置
++
++设计史 → C → C.2 → [所属议题](../../structure/topics/public-images-and-audience-construction.md)。
++
++## 相关知识元
++
++本卡暂无登记的正式关系。
++
++## 参考文献
++
++1. 《世界设计史》。第34章。用户提供的中文 Markdown 转写，作者及出版项待核。 [原文第227–238行](<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第34章 亚洲：印度、缅甸及其他地区.md#L227>)。
++
++[摄入与裁决记录](../../../03-processing/2026-unknown-world-design-history-ch20-ch37/summary.md)。候选 DH20261213-U-kalyan-khajina-poster-1924。
+--- /dev/null
++++ b/04-knowledge/units/works/tiger-balm-packaging-1909.md
+@@ -0,0 +1,61 @@
++---
++title: 虎标万金油商标与包装（Tiger Balm Trademark and Packaging）
++name_en: Tiger Balm Trademark and Packaging
++type: work
++sources:
++- citation: 《世界设计史》。第34章。用户提供的中文 Markdown 转写，作者及出版项待核。
++  location: Markdown 第244–249行
++  evidence_ref:
++    evidence_id: DH20261213-U-tiger-balm-packaging-1909-e1
++    doc_id: 2026-unknown-world-design-history-ch20-ch37
++    source_file: 02-sources/2026-unknown-world-design-history-ch20-ch37/第34章 亚洲：印度、缅甸及其他地区.md
++    chapter_id: ch34
++    line_start: 244
++    line_end: 249
++tags:
++- 世界设计史
++- 两战之间与二战
++- 来源支持
++primary_domain: design-history
++primary_dimension: C
++primary_theme: C.2
++role_in_theme: representative_work
++topic_memberships:
++- topic: topics/public-images-and-audience-construction.md
++  role: representative_work
++  primary: true
++  scope_note: 图34.09作为具体包装实例，支持比较图像识别与市场在地化。
++hierarchy_scope_note: 图34.09作为具体包装实例，支持比较图像识别与市场在地化。
++created: '2026-12-13'
++updated: '2026-12-13'
++confidence: medium
++consensus: tentative
++source_count: 1
++last_verified: '2026-12-13'
++review_due: '2027-03-13'
++version: 1
++evidence_status: source_backed
++translation_note: 名称由所列转写文献整理。英文为资料名称、规范化名称或题名译写。
++---
++
++## 描述
++
++虎标以跃虎维持不同市场的产品识别，罐及外盒提供共同形式，而广告语言随市场更换。
++
++## 核心内容
++
++图34.09作为具体包装实例，支持比较图像识别与市场在地化。
++
++## 在层级体系中的位置
++
++设计史 → C → C.2 → [所属议题](../../structure/topics/public-images-and-audience-construction.md)。
++
++## 相关知识元
++
++本卡暂无登记的正式关系。
++
++## 参考文献
++
++1. 《世界设计史》。第34章。用户提供的中文 Markdown 转写，作者及出版项待核。 [原文第244–249行](<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第34章 亚洲：印度、缅甸及其他地区.md#L244>)。
++
++[摄入与裁决记录](../../../03-processing/2026-unknown-world-design-history-ch20-ch37/summary.md)。候选 DH20261213-U-tiger-balm-packaging-1909。
+--- /dev/null
++++ b/04-knowledge/units/persons/zheng-mantuo.md
+@@ -0,0 +1,72 @@
++---
++title: 郑曼陀（Zheng Mantuo）
++name_en: Zheng Mantuo
++type: person
++sub_type: artist
++sources:
++- citation: 《世界设计史》。第35章。用户提供的中文 Markdown 转写，作者及出版项待核。
++  location: Markdown 第131–138行
++  evidence_ref:
++    evidence_id: DH20261213-U-zheng-mantuo-e1
++    doc_id: 2026-unknown-world-design-history-ch20-ch37
++    source_file: 02-sources/2026-unknown-world-design-history-ch20-ch37/第35章亚洲：中国和暹罗.md
++    chapter_id: ch35
++    line_start: 131
++    line_end: 138
++- citation: 《世界设计史》。第35章。用户提供的中文 Markdown 转写，作者及出版项待核。
++  location: Markdown 第148–149行
++  evidence_ref:
++    evidence_id: DH20261213-U-zheng-mantuo-e2
++    doc_id: 2026-unknown-world-design-history-ch20-ch37
++    source_file: 02-sources/2026-unknown-world-design-history-ch20-ch37/第35章亚洲：中国和暹罗.md
++    chapter_id: ch35
++    line_start: 148
++    line_end: 149
++tags:
++- 世界设计史
++- 两战之间与二战
++- 来源支持
++primary_domain: design-history
++primary_dimension: C
++primary_theme: C.2
++role_in_theme: key_person
++topic_memberships:
++- topic: topics/public-images-and-audience-construction.md
++  role: key_person
++  primary: true
++  scope_note: 图35.06及35.07展示不同委托中人物、边框和广告文字的组合。
++hierarchy_scope_note: 图35.06及35.07展示不同委托中人物、边框和广告文字的组合。
++created: '2026-12-13'
++updated: '2026-12-13'
++confidence: medium
++consensus: tentative
++source_count: 2
++last_verified: '2026-12-13'
++review_due: '2027-03-13'
++version: 1
++evidence_status: source_backed
++translation_note: 名称由所列转写文献整理。英文为资料名称、规范化名称或题名译写。
++---
++
++## 描述
++
++民国月份牌画家，用擦笔水彩和近距离肖像增强画面层次，表现都市生活姿态。
++
++## 核心内容
++
++图35.06及35.07展示不同委托中人物、边框和广告文字的组合。
++
++## 在层级体系中的位置
++
++设计史 → C → C.2 → [所属议题](../../structure/topics/public-images-and-audience-construction.md)。
++
++## 相关知识元
++
++本卡暂无登记的正式关系。
++
++## 参考文献
++
++1. 《世界设计史》。第35章。用户提供的中文 Markdown 转写，作者及出版项待核。 [原文第131–138行](<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第35章亚洲：中国和暹罗.md#L131>)。
++2. 《世界设计史》。第35章。用户提供的中文 Markdown 转写，作者及出版项待核。 [原文第148–149行](<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第35章亚洲：中国和暹罗.md#L148>)。
++
++[摄入与裁决记录](../../../03-processing/2026-unknown-world-design-history-ch20-ch37/summary.md)。候选 DH20261213-U-zheng-mantuo。
+--- /dev/null
++++ b/04-knowledge/units/publications/woodcut-world.md
+@@ -0,0 +1,74 @@
++---
++title: 《木刻界》（Woodcut World）
++name_en: Woodcut World
++type: publication
++sub_type: serial_publication
++sources:
++- citation: 《世界设计史》。第35章。用户提供的中文 Markdown 转写，作者及出版项待核。
++  location: Markdown 第279–281行
++  evidence_ref:
++    evidence_id: DH20261213-U-woodcut-world-e1
++    doc_id: 2026-unknown-world-design-history-ch20-ch37
++    source_file: 02-sources/2026-unknown-world-design-history-ch20-ch37/第35章亚洲：中国和暹罗.md
++    chapter_id: ch35
++    line_start: 279
++    line_end: 281
++- citation: 《世界设计史》。第35章。用户提供的中文 Markdown 转写，作者及出版项待核。
++  location: Markdown 第293–302行
++  evidence_ref:
++    evidence_id: DH20261213-U-woodcut-world-e2
++    doc_id: 2026-unknown-world-design-history-ch20-ch37
++    source_file: 02-sources/2026-unknown-world-design-history-ch20-ch37/第35章亚洲：中国和暹罗.md
++    chapter_id: ch35
++    line_start: 293
++    line_end: 302
++tags:
++- 世界设计史
++- 两战之间与二战
++- 来源支持
++primary_domain: design-history
++primary_dimension: C
++primary_theme: C.1
++role_in_theme: source_publication
++topic_memberships:
++- topic: topics/writing-and-reproduction-systems.md
++  role: source_publication
++  primary: true
++  scope_note: 图35.12保留可辨认的版面，但仅据缩图不判定为正文所举第四期。
++hierarchy_scope_note: 图35.12保留可辨认的版面，但仅据缩图不判定为正文所举第四期。
++created: '2026-12-13'
++updated: '2026-12-13'
++confidence: medium
++consensus: tentative
++source_count: 2
++last_verified: '2026-12-13'
++review_due: '2027-03-13'
++version: 1
++evidence_status: source_backed
++translation_note: 名称由所列转写文献整理。英文为资料名称、规范化名称或题名译写。图35.12插排在暹罗部分，其图题和正文所在段均已绑定。
++---
++
++## 描述
++
++广州现代版画会1936年创办的刊物，由唐英伟主编，以图像、刊名及目录组成封面。
++
++## 核心内容
++
++图35.12保留可辨认的版面，但仅据缩图不判定为正文所举第四期。
++
++图35.12插排在暹罗部分，其图题和正文所在段均已绑定。
++
++## 在层级体系中的位置
++
++设计史 → C → C.1 → [所属议题](../../structure/topics/writing-and-reproduction-systems.md)。
++
++## 相关知识元
++
++本卡暂无登记的正式关系。
++
++## 参考文献
++
++1. 《世界设计史》。第35章。用户提供的中文 Markdown 转写，作者及出版项待核。 [原文第279–281行](<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第35章亚洲：中国和暹罗.md#L279>)。
++2. 《世界设计史》。第35章。用户提供的中文 Markdown 转写，作者及出版项待核。 [原文第293–302行](<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第35章亚洲：中国和暹罗.md#L293>)。
++
++[摄入与裁决记录](../../../03-processing/2026-unknown-world-design-history-ch20-ch37/summary.md)。候选 DH20261213-U-woodcut-world。
+--- /dev/null
++++ b/04-knowledge/units/works/siamese-garuda-insignia.md
+@@ -0,0 +1,61 @@
++---
++title: 暹罗金翅鸟官服标志（Siamese Garuda Insignia）
++name_en: Siamese Garuda Insignia
++type: work
++sources:
++- citation: 《世界设计史》。第35章。用户提供的中文 Markdown 转写，作者及出版项待核。
++  location: Markdown 第312–316行
++  evidence_ref:
++    evidence_id: DH20261213-U-siamese-garuda-insignia-e1
++    doc_id: 2026-unknown-world-design-history-ch20-ch37
++    source_file: 02-sources/2026-unknown-world-design-history-ch20-ch37/第35章亚洲：中国和暹罗.md
++    chapter_id: ch35
++    line_start: 312
++    line_end: 316
++tags:
++- 世界设计史
++- 两战之间与二战
++- 来源支持
++primary_domain: design-history
++primary_dimension: C
++primary_theme: C.2
++role_in_theme: representative_work
++topic_memberships:
++- topic: topics/public-images-and-audience-construction.md
++  role: representative_work
++  primary: true
++  scope_note: 可定位为官方服章图形，显示宗教意象怎样进入近代国家识别。
++hierarchy_scope_note: 可定位为官方服章图形，显示宗教意象怎样进入近代国家识别。
++created: '2026-12-13'
++updated: '2026-12-13'
++confidence: medium
++consensus: tentative
++source_count: 1
++last_verified: '2026-12-13'
++review_due: '2027-03-13'
++version: 1
++evidence_status: source_backed
++translation_note: 名称由所列转写文献整理。英文为资料名称、规范化名称或题名译写。
++---
++
++## 描述
++
++本章记载拉利斯王子将官服标志中多神图式减为金翅鸟。
++
++## 核心内容
++
++可定位为官方服章图形，显示宗教意象怎样进入近代国家识别。
++
++## 在层级体系中的位置
++
++设计史 → C → C.2 → [所属议题](../../structure/topics/public-images-and-audience-construction.md)。
++
++## 相关知识元
++
++本卡暂无登记的正式关系。
++
++## 参考文献
++
++1. 《世界设计史》。第35章。用户提供的中文 Markdown 转写，作者及出版项待核。 [原文第312–316行](<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第35章亚洲：中国和暹罗.md#L312>)。
++
++[摄入与裁决记录](../../../03-processing/2026-unknown-world-design-history-ch20-ch37/summary.md)。候选 DH20261213-U-siamese-garuda-insignia。
+--- /dev/null
++++ b/04-knowledge/units/institutions/industrial-arts-research-institute.md
+@@ -0,0 +1,62 @@
++---
++title: 日本工业艺术研究所（Industrial Arts Research Institute）
++name_en: Industrial Arts Research Institute
++type: institution
++sub_type: research_institute
++sources:
++- citation: 《世界设计史》。第36章。用户提供的中文 Markdown 转写，作者及出版项待核。
++  location: Markdown 第49–55行
++  evidence_ref:
++    evidence_id: DH20261213-U-industrial-arts-research-institute-e1
++    doc_id: 2026-unknown-world-design-history-ch20-ch37
++    source_file: 02-sources/2026-unknown-world-design-history-ch20-ch37/第36章亚洲：日本.md
++    chapter_id: ch36
++    line_start: 49
++    line_end: 55
++tags:
++- 世界设计史
++- 两战之间与二战
++- 来源支持
++primary_domain: design-history
++primary_dimension: B
++primary_theme: B.2
++role_in_theme: key_institution
++topic_memberships:
++- topic: topics/design-knowledge-and-labor-organization.md
++  role: key_institution
++  primary: true
++  scope_note: 通过同一机构将设计研究与生产者、学校和地方工匠相连。
++hierarchy_scope_note: 通过同一机构将设计研究与生产者、学校和地方工匠相连。
++created: '2026-12-13'
++updated: '2026-12-13'
++confidence: medium
++consensus: tentative
++source_count: 1
++last_verified: '2026-12-13'
++review_due: '2027-03-13'
++version: 1
++evidence_status: source_backed
++translation_note: 名称由所列转写文献整理。英文为资料名称、规范化名称或题名译写。
++---
++
++## 描述
++
++商工部在1928年组织研究所，以原型、材料研究、训练和出版改善工业工艺与出口产品。
++
++## 核心内容
++
++通过同一机构将设计研究与生产者、学校和地方工匠相连。
++
++## 在层级体系中的位置
++
++设计史 → B → B.2 → [所属议题](../../structure/topics/design-knowledge-and-labor-organization.md)。
++
++## 相关知识元
++
++本卡暂无登记的正式关系。
++
++## 参考文献
++
++1. 《世界设计史》。第36章。用户提供的中文 Markdown 转写，作者及出版项待核。 [原文第49–55行](<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第36章亚洲：日本.md#L49>)。
++
++[摄入与裁决记录](../../../03-processing/2026-unknown-world-design-history-ch20-ch37/summary.md)。候选 DH20261213-U-industrial-arts-research-institute。
+--- /dev/null
++++ b/04-knowledge/units/publications/mavo.md
+@@ -0,0 +1,62 @@
++---
++title: 《马沃》（MAVO）
++name_en: MAVO
++type: publication
++sub_type: serial_publication
++sources:
++- citation: 《世界设计史》。第36章。用户提供的中文 Markdown 转写，作者及出版项待核。
++  location: Markdown 第316–326行
++  evidence_ref:
++    evidence_id: DH20261213-U-mavo-e1
++    doc_id: 2026-unknown-world-design-history-ch20-ch37
++    source_file: 02-sources/2026-unknown-world-design-history-ch20-ch37/第36章亚洲：日本.md
++    chapter_id: ch36
++    line_start: 316
++    line_end: 326
++tags:
++- 世界设计史
++- 两战之间与二战
++- 来源支持
++primary_domain: design-history
++primary_dimension: C
++primary_theme: C.1
++role_in_theme: source_publication
++topic_memberships:
++- topic: topics/writing-and-reproduction-systems.md
++  role: source_publication
++  primary: true
++  scope_note: 图36.09支持首期版面辨认，收录对象为刊物。
++hierarchy_scope_note: 图36.09支持首期版面辨认，收录对象为刊物。
++created: '2026-12-13'
++updated: '2026-12-13'
++confidence: medium
++consensus: tentative
++source_count: 1
++last_verified: '2026-12-13'
++review_due: '2027-03-13'
++version: 1
++evidence_status: source_backed
++translation_note: 名称由所列转写文献整理。英文为资料名称、规范化名称或题名译写。
++---
++
++## 描述
++
++日本马沃团体刊物以粗栏线、罗马字与片假名及拼贴试验封面。
++
++## 核心内容
++
++图36.09支持首期版面辨认，收录对象为刊物。
++
++## 在层级体系中的位置
++
++设计史 → C → C.1 → [所属议题](../../structure/topics/writing-and-reproduction-systems.md)。
++
++## 相关知识元
++
++本卡暂无登记的正式关系。
++
++## 参考文献
++
++1. 《世界设计史》。第36章。用户提供的中文 Markdown 转写，作者及出版项待核。 [原文第316–326行](<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第36章亚洲：日本.md#L316>)。
++
++[摄入与裁决记录](../../../03-processing/2026-unknown-world-design-history-ch20-ch37/summary.md)。候选 DH20261213-U-mavo。
+--- /dev/null
++++ b/04-knowledge/units/events/kao-soap-advertising-campaign-1931.md
+@@ -0,0 +1,62 @@
++---
++title: 1931年花王肥皂广告推广（Kao Soap Advertising Campaign）
++name_en: Kao Soap Advertising Campaign
++type: event
++sub_type: other
++sources:
++- citation: 《世界设计史》。第36章。用户提供的中文 Markdown 转写，作者及出版项待核。
++  location: Markdown 第354–367行
++  evidence_ref:
++    evidence_id: DH20261213-U-kao-soap-advertising-campaign-1931-e1
++    doc_id: 2026-unknown-world-design-history-ch20-ch37
++    source_file: 02-sources/2026-unknown-world-design-history-ch20-ch37/第36章亚洲：日本.md
++    chapter_id: ch36
++    line_start: 354
++    line_end: 367
++tags:
++- 世界设计史
++- 两战之间与二战
++- 来源支持
++primary_domain: design-history
++primary_dimension: C
++primary_theme: C.2
++role_in_theme: evidence_event
++topic_memberships:
++- topic: topics/public-images-and-audience-construction.md
++  role: evidence_event
++  primary: true
++  scope_note: 以当年全国性推广为案例，比较广告的商品信息与社会观察。
++hierarchy_scope_note: 以当年全国性推广为案例，比较广告的商品信息与社会观察。
++created: '2026-12-13'
++updated: '2026-12-13'
++confidence: medium
++consensus: tentative
++source_count: 1
++last_verified: '2026-12-13'
++review_due: '2027-03-13'
++version: 1
++evidence_status: source_backed
++translation_note: 名称由所列转写文献整理。英文为资料名称、规范化名称或题名译写。
++---
++
++## 描述
++
++广告团队以蒙太奇和纪实摄影构造花王肥皂的生活与使用情境，作品进入报纸和橱窗。
++
++## 核心内容
++
++以当年全国性推广为案例，比较广告的商品信息与社会观察。
++
++## 在层级体系中的位置
++
++设计史 → C → C.2 → [所属议题](../../structure/topics/public-images-and-audience-construction.md)。
++
++## 相关知识元
++
++本卡暂无登记的正式关系。
++
++## 参考文献
++
++1. 《世界设计史》。第36章。用户提供的中文 Markdown 转写，作者及出版项待核。 [原文第354–367行](<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第36章亚洲：日本.md#L354>)。
++
++[摄入与裁决记录](../../../03-processing/2026-unknown-world-design-history-ch20-ch37/summary.md)。候选 DH20261213-U-kao-soap-advertising-campaign-1931。
+--- /dev/null
++++ b/04-knowledge/units/publications/nippon-magazine.md
+@@ -0,0 +1,62 @@
++---
++title: 《日本》（NIPPON）
++name_en: NIPPON
++type: publication
++sub_type: serial_publication
++sources:
++- citation: 《世界设计史》。第36章。用户提供的中文 Markdown 转写，作者及出版项待核。
++  location: Markdown 第382–393行
++  evidence_ref:
++    evidence_id: DH20261213-U-nippon-magazine-e1
++    doc_id: 2026-unknown-world-design-history-ch20-ch37
++    source_file: 02-sources/2026-unknown-world-design-history-ch20-ch37/第36章亚洲：日本.md
++    chapter_id: ch36
++    line_start: 382
++    line_end: 393
++tags:
++- 世界设计史
++- 两战之间与二战
++- 来源支持
++primary_domain: design-history
++primary_dimension: C
++primary_theme: C.2
++role_in_theme: source_publication
++topic_memberships:
++- topic: topics/public-images-and-audience-construction.md
++  role: source_publication
++  primary: true
++  scope_note: 出版目标、海外公众和现代摄影在一项传播实践中相连。
++hierarchy_scope_note: 出版目标、海外公众和现代摄影在一项传播实践中相连。
++created: '2026-12-13'
++updated: '2026-12-13'
++confidence: medium
++consensus: tentative
++source_count: 1
++last_verified: '2026-12-13'
++review_due: '2027-03-13'
++version: 1
++evidence_status: source_backed
++translation_note: 名称由所列转写文献整理。英文为资料名称、规范化名称或题名译写。
++---
++
++## 描述
++
++日本工房的多语画刊把传统景观、工业化和帝国形象置于同一连续版面。
++
++## 核心内容
++
++出版目标、海外公众和现代摄影在一项传播实践中相连。
++
++## 在层级体系中的位置
++
++设计史 → C → C.2 → [所属议题](../../structure/topics/public-images-and-audience-construction.md)。
++
++## 相关知识元
++
++本卡暂无登记的正式关系。
++
++## 参考文献
++
++1. 《世界设计史》。第36章。用户提供的中文 Markdown 转写，作者及出版项待核。 [原文第382–393行](<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第36章亚洲：日本.md#L382>)。
++
++[摄入与裁决记录](../../../03-processing/2026-unknown-world-design-history-ch20-ch37/summary.md)。候选 DH20261213-U-nippon-magazine。
+--- /dev/null
++++ b/04-knowledge/units/events/uk-utility-furniture-scheme-1942.md
+@@ -0,0 +1,62 @@
++---
++title: 英国实用家具方案（Utility Furniture Scheme）
++name_en: Utility Furniture Scheme
++type: event
++sub_type: other
++sources:
++- citation: 《世界设计史》。第37章。用户提供的中文 Markdown 转写，作者及出版项待核。
++  location: Markdown 第230–246行
++  evidence_ref:
++    evidence_id: DH20261213-U-uk-utility-furniture-scheme-1942-e1
++    doc_id: 2026-unknown-world-design-history-ch20-ch37
++    source_file: 02-sources/2026-unknown-world-design-history-ch20-ch37/第37章二战时期.md
++    chapter_id: ch37
++    line_start: 230
++    line_end: 246
++tags:
++- 世界设计史
++- 两战之间与二战
++- 来源支持
++primary_domain: design-history
++primary_dimension: B
++primary_theme: B.2
++role_in_theme: evidence_event
++topic_memberships:
++- topic: topics/design-knowledge-and-labor-organization.md
++  role: evidence_event
++  primary: true
++  scope_note: 公开图册和顾问组织提供研究战时设计治理的材料。
++hierarchy_scope_note: 公开图册和顾问组织提供研究战时设计治理的材料。
++created: '2026-12-13'
++updated: '2026-12-13'
++confidence: medium
++consensus: tentative
++source_count: 1
++last_verified: '2026-12-13'
++review_due: '2027-03-13'
++version: 1
++evidence_status: source_backed
++translation_note: 名称由所列转写文献整理。英文为资料名称、规范化名称或题名译写。
++---
++
++## 描述
++
++1942年起以简明家具方案协调定额、材料、供应和多厂生产。
++
++## 核心内容
++
++公开图册和顾问组织提供研究战时设计治理的材料。
++
++## 在层级体系中的位置
++
++设计史 → B → B.2 → [所属议题](../../structure/topics/design-knowledge-and-labor-organization.md)。
++
++## 相关知识元
++
++本卡暂无登记的正式关系。
++
++## 参考文献
++
++1. 《世界设计史》。第37章。用户提供的中文 Markdown 转写，作者及出版项待核。 [原文第230–246行](<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第37章二战时期.md#L230>)。
++
++[摄入与裁决记录](../../../03-processing/2026-unknown-world-design-history-ch20-ch37/summary.md)。候选 DH20261213-U-uk-utility-furniture-scheme-1942。
+--- /dev/null
++++ b/04-knowledge/units/works/perriand-bamboo-chaise-1940.md
+@@ -0,0 +1,61 @@
++---
++title: 佩里安竹躺椅（Charlotte Perriand’s Bamboo Chaise Longue）
++name_en: Charlotte Perriand’s Bamboo Chaise Longue
++type: work
++sources:
++- citation: 《世界设计史》。第37章。用户提供的中文 Markdown 转写，作者及出版项待核。
++  location: Markdown 第354–361行
++  evidence_ref:
++    evidence_id: DH20261213-U-perriand-bamboo-chaise-1940-e1
++    doc_id: 2026-unknown-world-design-history-ch20-ch37
++    source_file: 02-sources/2026-unknown-world-design-history-ch20-ch37/第37章二战时期.md
++    chapter_id: ch37
++    line_start: 354
++    line_end: 361
++tags:
++- 世界设计史
++- 两战之间与二战
++- 来源支持
++primary_domain: design-history
++primary_dimension: B
++primary_theme: B.1
++role_in_theme: representative_work
++topic_memberships:
++- topic: topics/materials-components-and-distribution.md
++  role: representative_work
++  primary: true
++  scope_note: 与次年高岛屋《传统—选择—创造》的材料与工艺讨论相连。
++hierarchy_scope_note: 与次年高岛屋《传统—选择—创造》的材料与工艺讨论相连。
++created: '2026-12-13'
++updated: '2026-12-13'
++confidence: medium
++consensus: tentative
++source_count: 1
++last_verified: '2026-12-13'
++review_due: '2027-03-13'
++version: 1
++evidence_status: source_backed
++translation_note: 名称由所列转写文献整理。英文为资料名称、规范化名称或题名译写。
++---
++
++## 描述
++
++佩里安在日本的设计样品以竹条与底架构成连续弧面，图37.11标为1940年。
++
++## 核心内容
++
++与次年高岛屋《传统—选择—创造》的材料与工艺讨论相连。
++
++## 在层级体系中的位置
++
++设计史 → B → B.1 → [所属议题](../../structure/topics/materials-components-and-distribution.md)。
++
++## 相关知识元
++
++本卡暂无登记的正式关系。
++
++## 参考文献
++
++1. 《世界设计史》。第37章。用户提供的中文 Markdown 转写，作者及出版项待核。 [原文第354–361行](<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第37章二战时期.md#L354>)。
++
++[摄入与裁决记录](../../../03-processing/2026-unknown-world-design-history-ch20-ch37/summary.md)。候选 DH20261213-U-perriand-bamboo-chaise-1940。
+--- /dev/null
++++ b/04-knowledge/units/works/eames-plywood-leg-splint-1943.md
+@@ -0,0 +1,61 @@
++---
++title: 伊姆斯模压胶合板夹板（Eames Molded Plywood Leg Splint）
++name_en: Eames Molded Plywood Leg Splint
++type: work
++sources:
++- citation: 《世界设计史》。第37章。用户提供的中文 Markdown 转写，作者及出版项待核。
++  location: Markdown 第461–468行
++  evidence_ref:
++    evidence_id: DH20261213-U-eames-plywood-leg-splint-1943-e1
++    doc_id: 2026-unknown-world-design-history-ch20-ch37
++    source_file: 02-sources/2026-unknown-world-design-history-ch20-ch37/第37章二战时期.md
++    chapter_id: ch37
++    line_start: 461
++    line_end: 468
++tags:
++- 世界设计史
++- 两战之间与二战
++- 来源支持
++primary_domain: design-history
++primary_dimension: B
++primary_theme: B.1
++role_in_theme: representative_work
++topic_memberships:
++- topic: topics/materials-components-and-distribution.md
++  role: representative_work
++  primary: true
++  scope_note: 图37.17提供可辨认的侧面轮廓，重点在材料成形和生产协作。
++hierarchy_scope_note: 图37.17提供可辨认的侧面轮廓，重点在材料成形和生产协作。
++created: '2026-12-13'
++updated: '2026-12-13'
++confidence: medium
++consensus: tentative
++source_count: 1
++last_verified: '2026-12-13'
++review_due: '2027-03-13'
++version: 1
++evidence_status: source_backed
++translation_note: 名称由所列转写文献整理。英文为资料名称、规范化名称或题名译写。
++---
++
++## 描述
++
++伊姆斯夫妇将模压胶合板用于轻量腿夹，随后由伊文斯体系组织生产。
++
++## 核心内容
++
++图37.17提供可辨认的侧面轮廓，重点在材料成形和生产协作。
++
++## 在层级体系中的位置
++
++设计史 → B → B.1 → [所属议题](../../structure/topics/materials-components-and-distribution.md)。
++
++## 相关知识元
++
++本卡暂无登记的正式关系。
++
++## 参考文献
++
++1. 《世界设计史》。第37章。用户提供的中文 Markdown 转写，作者及出版项待核。 [原文第461–468行](<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第37章二战时期.md#L461>)。
++
++[摄入与裁决记录](../../../03-processing/2026-unknown-world-design-history-ch20-ch37/summary.md)。候选 DH20261213-U-eames-plywood-leg-splint-1943。
+--- /dev/null
++++ b/04-knowledge/units/events/road-to-victory-exhibition-1942.md
+@@ -0,0 +1,62 @@
++---
++title: 《胜利之路》摄影展（Road to Victory）
++name_en: Road to Victory
++type: event
++sub_type: exhibition
++sources:
++- citation: 《世界设计史》。第37章。用户提供的中文 Markdown 转写，作者及出版项待核。
++  location: Markdown 第839–846行
++  evidence_ref:
++    evidence_id: DH20261213-U-road-to-victory-exhibition-1942-e1
++    doc_id: 2026-unknown-world-design-history-ch20-ch37
++    source_file: 02-sources/2026-unknown-world-design-history-ch20-ch37/第37章二战时期.md
++    chapter_id: ch37
++    line_start: 839
++    line_end: 846
++tags:
++- 世界设计史
++- 两战之间与二战
++- 来源支持
++primary_domain: design-history
++primary_dimension: C
++primary_theme: C.2
++role_in_theme: evidence_event
++topic_memberships:
++- topic: topics/public-images-and-audience-construction.md
++  role: evidence_event
++  primary: true
++  scope_note: 随行进动线发生的观看顺序是展览设计的一部分。
++hierarchy_scope_note: 随行进动线发生的观看顺序是展览设计的一部分。
++created: '2026-12-13'
++updated: '2026-12-13'
++confidence: medium
++consensus: tentative
++source_count: 1
++last_verified: '2026-12-13'
++review_due: '2027-03-13'
++version: 1
++evidence_status: source_backed
++translation_note: 名称由所列转写文献整理。英文为资料名称、规范化名称或题名译写。
++---
++
++## 描述
++
++1942年纽约现代艺术博物馆展览由史泰钦制作、桑德堡撰文，拜耶以不同角度、尺度和灯光陈列大型照片。
++
++## 核心内容
++
++随行进动线发生的观看顺序是展览设计的一部分。
++
++## 在层级体系中的位置
++
++设计史 → C → C.2 → [所属议题](../../structure/topics/public-images-and-audience-construction.md)。
++
++## 相关知识元
++
++本卡暂无登记的正式关系。
++
++## 参考文献
++
++1. 《世界设计史》。第37章。用户提供的中文 Markdown 转写，作者及出版项待核。 [原文第839–846行](<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第37章二战时期.md#L839>)。
++
++[摄入与裁决记录](../../../03-processing/2026-unknown-world-design-history-ch20-ch37/summary.md)。候选 DH20261213-U-road-to-victory-exhibition-1942。
+--- /dev/null
++++ b/04-knowledge/units/works/we-can-do-it-1942.md
+@@ -0,0 +1,63 @@
++---
++title: 《我们能做到！》海报（We Can Do It!）
++name_en: We Can Do It!
++type: work
++sources:
++- citation: 《世界设计史》。第37章。用户提供的中文 Markdown 转写，作者及出版项待核。
++  location: Markdown 第811–814行
++  evidence_ref:
++    evidence_id: DH20261213-U-we-can-do-it-1942-e1
++    doc_id: 2026-unknown-world-design-history-ch20-ch37
++    source_file: 02-sources/2026-unknown-world-design-history-ch20-ch37/第37章二战时期.md
++    chapter_id: ch37
++    line_start: 811
++    line_end: 814
++tags:
++- 世界设计史
++- 两战之间与二战
++- 来源支持
++primary_domain: design-history
++primary_dimension: C
++primary_theme: C.2
++role_in_theme: representative_work
++topic_memberships:
++- topic: topics/public-images-and-audience-construction.md
++  role: representative_work
++  primary: true
++  scope_note: 第37章记述其战时传播范围主要在公司内部。
++hierarchy_scope_note: 第37章记述其战时传播范围主要在公司内部。
++created: '2026-12-13'
++updated: '2026-12-13'
++confidence: medium
++consensus: tentative
++source_count: 1
++last_verified: '2026-12-13'
++review_due: '2027-03-13'
++version: 1
++evidence_status: source_backed
++translation_note: 名称由所列转写文献整理。英文为资料名称、规范化名称或题名译写。文件名依图37.29标年。实际印制批次与张贴时间仍待独立核对。
++---
++
++## 描述
++
++霍华德·米勒为西屋厂内推广制作的海报，由女性工人形象、屈臂姿势与对话标题构成画面。
++
++## 核心内容
++
++第37章记述其战时传播范围主要在公司内部。
++
++文件名依图37.29标年。实际印制批次与张贴时间仍待独立核对。
++
++## 在层级体系中的位置
++
++设计史 → C → C.2 → [所属议题](../../structure/topics/public-images-and-audience-construction.md)。
++
++## 相关知识元
++
++本卡暂无登记的正式关系。
++
++## 参考文献
++
++1. 《世界设计史》。第37章。用户提供的中文 Markdown 转写，作者及出版项待核。 [原文第811–814行](<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第37章二战时期.md#L811>)。
++
++[摄入与裁决记录](../../../03-processing/2026-unknown-world-design-history-ch20-ch37/summary.md)。候选 DH20261213-U-we-can-do-it-1942。
+--- /dev/null
++++ b/04-knowledge/units/terms/rosta-windows.md
+@@ -0,0 +1,72 @@
++---
++title: 罗斯塔之窗（ROSTA Windows）
++name_en: ROSTA Windows
++type: term
++sub_type: concept_name
++sources:
++- citation: 《世界设计史》。第20章。用户提供的中文 Markdown 转写，作者及出版项待核。
++  location: Markdown 第54–62行
++  evidence_ref:
++    evidence_id: DH20261213-U-rosta-windows-e1
++    doc_id: 2026-unknown-world-design-history-ch20-ch37
++    source_file: 02-sources/2026-unknown-world-design-history-ch20-ch37/第20章苏联.md
++    chapter_id: ch20
++    line_start: 54
++    line_end: 62
++- citation: 《世界设计史》。第37章。用户提供的中文 Markdown 转写，作者及出版项待核。
++  location: Markdown 第730–735行
++  evidence_ref:
++    evidence_id: DH20261213-U-rosta-windows-e2
++    doc_id: 2026-unknown-world-design-history-ch20-ch37
++    source_file: 02-sources/2026-unknown-world-design-history-ch20-ch37/第37章二战时期.md
++    chapter_id: ch37
++    line_start: 730
++    line_end: 735
++tags:
++- 世界设计史
++- 两战之间与二战
++- 来源支持
++primary_domain: design-history
++primary_dimension: C
++primary_theme: C.2
++role_in_theme: term_anchor
++topic_memberships:
++- topic: topics/public-images-and-audience-construction.md
++  role: term_anchor
++  primary: true
++  scope_note: 第37章的塔斯案例采用另一战时机构及出版安排。
++hierarchy_scope_note: 第37章的塔斯案例采用另一战时机构及出版安排。
++created: '2026-12-13'
++updated: '2026-12-13'
++confidence: medium
++consensus: tentative
++source_count: 2
++last_verified: '2026-12-13'
++review_due: '2027-03-13'
++version: 1
++evidence_status: source_backed
++translation_note: 名称由所列转写文献整理。英文为资料名称、规范化名称或题名译写。
++---
++
++## 描述
++
++俄国革命时期通讯社陈列的系列化图文宣传，以连续画面、短诗和窗橱展示组织时事叙述。
++
++## 核心内容
++
++第37章的塔斯案例采用另一战时机构及出版安排。
++
++## 在层级体系中的位置
++
++设计史 → C → C.2 → [所属议题](../../structure/topics/public-images-and-audience-construction.md)。
++
++## 相关知识元
++
++本卡暂无登记的正式关系。
++
++## 参考文献
++
++1. 《世界设计史》。第20章。用户提供的中文 Markdown 转写，作者及出版项待核。 [原文第54–62行](<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第20章苏联.md#L54>)。
++2. 《世界设计史》。第37章。用户提供的中文 Markdown 转写，作者及出版项待核。 [原文第730–735行](<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第37章二战时期.md#L730>)。
++
++[摄入与裁决记录](../../../03-processing/2026-unknown-world-design-history-ch20-ch37/summary.md)。候选 DH20261213-U-rosta-windows。
+--- /dev/null
++++ b/04-knowledge/units/events/paris-exposition-1925.md
+@@ -0,0 +1,82 @@
++---
++title: 1925年巴黎国际装饰艺术与现代工业博览会（Paris Exhibition of 1925）
++name_en: International Exhibition of Modern Decorative and Industrial Arts
++type: event
++sub_type: exhibition
++sources:
++- citation: 《世界设计史》。第22章。用户提供的中文 Markdown 转写，作者及出版项待核。
++  location: Markdown 第11–25行
++  evidence_ref:
++    evidence_id: DH20261213-U-paris-exposition-1925-e1
++    doc_id: 2026-unknown-world-design-history-ch20-ch37
++    source_file: 02-sources/2026-unknown-world-design-history-ch20-ch37/第22章法国.md
++    chapter_id: ch22
++    line_start: 11
++    line_end: 25
++- citation: 《世界设计史》。第35章。用户提供的中文 Markdown 转写，作者及出版项待核。
++  location: Markdown 第67–73行
++  evidence_ref:
++    evidence_id: DH20261213-U-paris-exposition-1925-e2
++    doc_id: 2026-unknown-world-design-history-ch20-ch37
++    source_file: 02-sources/2026-unknown-world-design-history-ch20-ch37/第35章亚洲：中国和暹罗.md
++    chapter_id: ch35
++    line_start: 67
++    line_end: 73
++- citation: 《世界设计史》。第36章。用户提供的中文 Markdown 转写，作者及出版项待核。
++  location: Markdown 第35–35行
++  evidence_ref:
++    evidence_id: DH20261213-U-paris-exposition-1925-e3
++    doc_id: 2026-unknown-world-design-history-ch20-ch37
++    source_file: 02-sources/2026-unknown-world-design-history-ch20-ch37/第36章亚洲：日本.md
++    chapter_id: ch36
++    line_start: 35
++    line_end: 35
++tags:
++- 世界设计史
++- 两战之间与二战
++- 来源支持
++primary_domain: design-history
++primary_dimension: C
++primary_theme: C.2
++role_in_theme: evidence_event
++topic_memberships:
++- topic: topics/public-images-and-audience-construction.md
++  role: evidence_event
++  primary: true
++  scope_note: 法国展品与苏联及其他国家不同取向同场，适合比较现代性如何通过展陈被界定。
++hierarchy_scope_note: 法国展品与苏联及其他国家不同取向同场，适合比较现代性如何通过展陈被界定。
++created: '2026-12-13'
++updated: '2026-12-13'
++confidence: medium
++consensus: tentative
++source_count: 3
++last_verified: '2026-12-13'
++review_due: '2027-03-13'
++version: 1
++evidence_status: source_backed
++translation_note: 名称由所列转写文献整理。英文为资料名称、规范化名称或题名译写。
++---
++
++## 描述
++
++博览会以现代装饰与工业为题，法国百货公司和装饰工作室以展馆、家具及室内组织展示。
++
++## 核心内容
++
++法国展品与苏联及其他国家不同取向同场，适合比较现代性如何通过展陈被界定。
++
++## 在层级体系中的位置
++
++设计史 → C → C.2 → [所属议题](../../structure/topics/public-images-and-audience-construction.md)。
++
++## 相关知识元
++
++本卡暂无登记的正式关系。
++
++## 参考文献
++
++1. 《世界设计史》。第22章。用户提供的中文 Markdown 转写，作者及出版项待核。 [原文第11–25行](<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第22章法国.md#L11>)。
++2. 《世界设计史》。第35章。用户提供的中文 Markdown 转写，作者及出版项待核。 [原文第67–73行](<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第35章亚洲：中国和暹罗.md#L67>)。
++3. 《世界设计史》。第36章。用户提供的中文 Markdown 转写，作者及出版项待核。 [原文第35–35行](<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第36章亚洲：日本.md#L35>)。
++
++[摄入与裁决记录](../../../03-processing/2026-unknown-world-design-history-ch20-ch37/summary.md)。候选 DH20261213-U-paris-exposition-1925。
+--- /dev/null
++++ b/04-knowledge/units/institutions/tass-windows-studio.md
+@@ -0,0 +1,64 @@
++---
++title: 塔斯窗口海报工作室（TASS Windows Studio）
++name_en: TASS Windows Studio
++type: institution
++sub_type: other
++sources:
++- citation: 《世界设计史》。第37章。用户提供的中文 Markdown 转写，作者及出版项待核。
++  location: Markdown 第732–746行
++  evidence_ref:
++    evidence_id: DH20261213-U-tass-windows-studio-e1
++    doc_id: 2026-unknown-world-design-history-ch20-ch37
++    source_file: 02-sources/2026-unknown-world-design-history-ch20-ch37/第37章二战时期.md
++    chapter_id: ch37
++    line_start: 732
++    line_end: 746
++tags:
++- 世界设计史
++- 两战之间与二战
++- 来源支持
++primary_domain: design-history
++primary_dimension: C
++primary_theme: C.2
++role_in_theme: key_institution
++topic_memberships:
++- topic: topics/public-images-and-audience-construction.md
++  role: key_institution
++  primary: true
++  scope_note: 第20章的罗斯塔海报提供历史参照，本卡范围是二战工作室。
++hierarchy_scope_note: 第20章的罗斯塔海报提供历史参照，本卡范围是二战工作室。
++created: '2026-12-13'
++updated: '2026-12-13'
++confidence: medium
++consensus: tentative
++source_count: 1
++last_verified: '2026-12-13'
++review_due: '2027-03-13'
++version: 1
++evidence_status: source_backed
++translation_note: 名称由所列转写文献整理。英文为资料名称、规范化名称或题名译写。二战塔斯工作室与第20章罗斯塔是两个历史组织。
++---
++
++## 描述
++
++二战时期苏联工作室把艺术家和诗人的合作草稿转为手工套印海报，使用写实与讽刺两种图像表达。
++
++## 核心内容
++
++第20章的罗斯塔海报提供历史参照，本卡范围是二战工作室。
++
++二战塔斯工作室与第20章罗斯塔是两个历史组织。
++
++## 在层级体系中的位置
++
++设计史 → C → C.2 → [所属议题](../../structure/topics/public-images-and-audience-construction.md)。
++
++## 相关知识元
++
++本卡暂无登记的正式关系。
++
++## 参考文献
++
++1. 《世界设计史》。第37章。用户提供的中文 Markdown 转写，作者及出版项待核。 [原文第732–746行](<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第37章二战时期.md#L732>)。
++
++[摄入与裁决记录](../../../03-processing/2026-unknown-world-design-history-ch20-ch37/summary.md)。候选 DH20261213-U-tass-windows-studio。
+--- /dev/null
++++ b/04-knowledge/units/institutions/vkhutemas.md
+@@ -0,0 +1,61 @@
++---
++title: 莫斯科高等艺术暨技术学院（Vkhutemas）
++name_en: Vkhutemas
++type: institution
++sub_type: other
++sources:
++- citation: 《世界设计史》。第20章。用户提供的中文 Markdown 转写。作者及出版项待核。
++  location: Markdown 第137–147行
++  evidence_ref:
++    evidence_id: DH20261213-RECALL-vkhutemas-e1
++    doc_id: 2026-unknown-world-design-history-ch20-ch37
++    source_file: 02-sources/2026-unknown-world-design-history-ch20-ch37/第20章苏联.md
++    chapter_id: ch20
++    line_start: 137
++    line_end: 147
++tags:
++- 世界设计史
++- 遗漏卡复核
++primary_domain: design-history
++primary_dimension: B
++primary_theme: B.2
++role_in_theme: key_institution
++topic_memberships:
++- topic: topics/design-knowledge-and-labor-organization.md
++  role: key_institution
++  primary: true
++  scope_note: 基础训练与专业工坊并置，教学目标涉及工业生产。
++hierarchy_scope_note: 基础训练与专业工坊并置，教学目标涉及工业生产。
++created: '2026-12-13'
++updated: '2026-12-13'
++confidence: medium
++consensus: tentative
++source_count: 1
++last_verified: '2026-12-13'
++review_due: '2027-03-13'
++version: 1
++evidence_status: source_backed
++translation_note: 中英文名称以绑定来源为依据整理，通行称呼或英文题名译写用于检索。
++---
++
++## 描述
++
++1920年成立的苏维埃设计与工业艺术教学机构，由此前的自由艺术工作室发展而来。
++
++## 核心内容
++
++基础训练与专业工坊并置，教学目标涉及工业生产。
++
++## 在层级体系中的位置
++
++设计史 → B → B.2 → [所属议题](../../structure/topics/design-knowledge-and-labor-organization.md)。
++
++## 相关知识元
++
++本卡暂无登记的正式关系。
++
++## 参考文献
++
++1. 《世界设计史》。第20章。用户提供的中文 Markdown 转写。作者及出版项待核。 [原文第137–147行](<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第20章苏联.md#L137>)。
++
++[本轮复核报告](../../../03-processing/2026-unknown-world-design-history-ch20-ch37/new-card-audit-report.md)。候选 DH20261213-RECALL-vkhutemas。
+--- /dev/null
++++ b/04-knowledge/units/works/rodchenko-workers-club-1925.md
+@@ -0,0 +1,70 @@
++---
++title: 罗德琴科工人俱乐部展陈（Rodchenko’s Workers’ Club）
++name_en: Rodchenko’s Workers’ Club
++type: work
++sources:
++- citation: 《世界设计史》。第20章。用户提供的中文 Markdown 转写。作者及出版项待核。
++  location: Markdown 第149–155行
++  evidence_ref:
++    evidence_id: DH20261213-RECALL-rodchenko-workers-club-1925-e1
++    doc_id: 2026-unknown-world-design-history-ch20-ch37
++    source_file: 02-sources/2026-unknown-world-design-history-ch20-ch37/第20章苏联.md
++    chapter_id: ch20
++    line_start: 149
++    line_end: 155
++- citation: 《世界设计史》。第22章。用户提供的中文 Markdown 转写。作者及出版项待核。
++  location: Markdown 第25–25行
++  evidence_ref:
++    evidence_id: DH20261213-RECALL-rodchenko-workers-club-1925-e2
++    doc_id: 2026-unknown-world-design-history-ch20-ch37
++    source_file: 02-sources/2026-unknown-world-design-history-ch20-ch37/第22章法国.md
++    chapter_id: ch22
++    line_start: 25
++    line_end: 25
++tags:
++- 世界设计史
++- 遗漏卡复核
++primary_domain: design-history
++primary_dimension: B
++primary_theme: B.2
++role_in_theme: representative_work
++topic_memberships:
++- topic: topics/design-knowledge-and-labor-organization.md
++  role: representative_work
++  primary: true
++  scope_note: 阅读、观影、游戏及讨论有相应的空间和家具配置，可观察展陈如何表达集体使用。
++hierarchy_scope_note: 阅读、观影、游戏及讨论有相应的空间和家具配置，可观察展陈如何表达集体使用。
++created: '2026-12-13'
++updated: '2026-12-13'
++confidence: medium
++consensus: tentative
++source_count: 2
++last_verified: '2026-12-13'
++review_due: '2027-03-13'
++version: 1
++evidence_status: source_backed
++translation_note: 中英文名称以绑定来源为依据整理，通行称呼或英文题名译写用于检索。
++---
++
++## 描述
++
++为1925年巴黎博览会苏联展馆设计的工人俱乐部陈设。
++
++## 核心内容
++
++阅读、观影、游戏及讨论有相应的空间和家具配置，可观察展陈如何表达集体使用。
++
++## 在层级体系中的位置
++
++设计史 → B → B.2 → [所属议题](../../structure/topics/design-knowledge-and-labor-organization.md)。
++
++## 相关知识元
++
++本卡暂无登记的正式关系。
++
++## 参考文献
++
++1. 《世界设计史》。第20章。用户提供的中文 Markdown 转写。作者及出版项待核。 [原文第149–155行](<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第20章苏联.md#L149>)。
++2. 《世界设计史》。第22章。用户提供的中文 Markdown 转写。作者及出版项待核。 [原文第25–25行](<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第22章法国.md#L25>)。
++
++[本轮复核报告](../../../03-processing/2026-unknown-world-design-history-ch20-ch37/new-card-audit-report.md)。候选 DH20261213-RECALL-rodchenko-workers-club-1925。
+--- /dev/null
++++ b/04-knowledge/units/works/futura-1927.md
+@@ -0,0 +1,60 @@
++---
++title: 未来体（Futura）
++name_en: Futura
++type: work
++sources:
++- citation: 《世界设计史》。第21章。用户提供的中文 Markdown 转写。作者及出版项待核。
++  location: Markdown 第397–407行
++  evidence_ref:
++    evidence_id: DH20261213-RECALL-futura-1927-e1
++    doc_id: 2026-unknown-world-design-history-ch20-ch37
++    source_file: 02-sources/2026-unknown-world-design-history-ch20-ch37/第21章魏玛德国.md
++    chapter_id: ch21
++    line_start: 397
++    line_end: 407
++tags:
++- 世界设计史
++- 遗漏卡复核
++primary_domain: design-history
++primary_dimension: C
++primary_theme: C.1
++role_in_theme: representative_work
++topic_memberships:
++- topic: topics/writing-and-reproduction-systems.md
++  role: representative_work
++  primary: true
++  scope_note: 设计兼顾面向广告的大号字样与用于连续文字的小号字样。
++hierarchy_scope_note: 设计兼顾面向广告的大号字样与用于连续文字的小号字样。
++created: '2026-12-13'
++updated: '2026-12-13'
++confidence: medium
++consensus: tentative
++source_count: 1
++last_verified: '2026-12-13'
++review_due: '2027-03-13'
++version: 1
++evidence_status: source_backed
++translation_note: 中英文名称以绑定来源为依据整理，通行称呼或英文题名译写用于检索。
++---
++
++## 描述
++
++保罗·伦纳设计的几何无衬线字系，1927年由鲍尔铸字厂采用。
++
++## 核心内容
++
++设计兼顾面向广告的大号字样与用于连续文字的小号字样。
++
++## 在层级体系中的位置
++
++设计史 → C → C.1 → [所属议题](../../structure/topics/writing-and-reproduction-systems.md)。
++
++## 相关知识元
++
++本卡暂无登记的正式关系。
++
++## 参考文献
++
++1. 《世界设计史》。第21章。用户提供的中文 Markdown 转写。作者及出版项待核。 [原文第397–407行](<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第21章魏玛德国.md#L397>)。
++
++[本轮复核报告](../../../03-processing/2026-unknown-world-design-history-ch20-ch37/new-card-audit-report.md)。候选 DH20261213-RECALL-futura-1927。
+--- /dev/null
++++ b/04-knowledge/units/publications/die-neue-typographie.md
+@@ -0,0 +1,61 @@
++---
++title: 《新版式》（Die Neue Typographie）
++name_en: Die Neue Typographie
++type: publication
++sub_type: monograph
++sources:
++- citation: 《世界设计史》。第21章。用户提供的中文 Markdown 转写。作者及出版项待核。
++  location: Markdown 第415–425行
++  evidence_ref:
++    evidence_id: DH20261213-RECALL-die-neue-typographie-e1
++    doc_id: 2026-unknown-world-design-history-ch20-ch37
++    source_file: 02-sources/2026-unknown-world-design-history-ch20-ch37/第21章魏玛德国.md
++    chapter_id: ch21
++    line_start: 415
++    line_end: 425
++tags:
++- 世界设计史
++- 遗漏卡复核
++primary_domain: design-history
++primary_dimension: C
++primary_theme: C.1
++role_in_theme: source_publication
++topic_memberships:
++- topic: topics/writing-and-reproduction-systems.md
++  role: source_publication
++  primary: true
++  scope_note: 书中从海报到商务文具讨论排版组织，出版物本身为该设计主张的可定位载体。
++hierarchy_scope_note: 书中从海报到商务文具讨论排版组织，出版物本身为该设计主张的可定位载体。
++created: '2026-12-13'
++updated: '2026-12-13'
++confidence: medium
++consensus: tentative
++source_count: 1
++last_verified: '2026-12-13'
++review_due: '2027-03-13'
++version: 1
++evidence_status: source_backed
++translation_note: 中英文名称以绑定来源为依据整理，通行称呼或英文题名译写用于检索。
++---
++
++## 描述
++
++扬·奇肖尔德把新版式的主张整理成适用于印刷品的著作。
++
++## 核心内容
++
++书中从海报到商务文具讨论排版组织，出版物本身为该设计主张的可定位载体。
++
++## 在层级体系中的位置
++
++设计史 → C → C.1 → [所属议题](../../structure/topics/writing-and-reproduction-systems.md)。
++
++## 相关知识元
++
++本卡暂无登记的正式关系。
++
++## 参考文献
++
++1. 《世界设计史》。第21章。用户提供的中文 Markdown 转写。作者及出版项待核。 [原文第415–425行](<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第21章魏玛德国.md#L415>)。
++
++[本轮复核报告](../../../03-processing/2026-unknown-world-design-history-ch20-ch37/new-card-audit-report.md)。候选 DH20261213-RECALL-die-neue-typographie。
+--- /dev/null
++++ b/04-knowledge/units/works/wassily-chair-1925.md
+@@ -0,0 +1,60 @@
++---
++title: 瓦西里椅（Wassily Chair）
++name_en: Wassily Chair
++type: work
++sources:
++- citation: 《世界设计史》。第21章。用户提供的中文 Markdown 转写。作者及出版项待核。
++  location: Markdown 第236–245行
++  evidence_ref:
++    evidence_id: DH20261213-RECALL-wassily-chair-1925-e1
++    doc_id: 2026-unknown-world-design-history-ch20-ch37
++    source_file: 02-sources/2026-unknown-world-design-history-ch20-ch37/第21章魏玛德国.md
++    chapter_id: ch21
++    line_start: 236
++    line_end: 245
++tags:
++- 世界设计史
++- 遗漏卡复核
++primary_domain: design-history
++primary_dimension: B
++primary_theme: B.1
++role_in_theme: representative_work
++topic_memberships:
++- topic: topics/materials-components-and-distribution.md
++  role: representative_work
++  primary: true
++  scope_note: 框架、座面和靠背的材料分工清楚，织物与后续皮革版本可区分。
++hierarchy_scope_note: 框架、座面和靠背的材料分工清楚，织物与后续皮革版本可区分。
++created: '2026-12-13'
++updated: '2026-12-13'
++confidence: medium
++consensus: tentative
++source_count: 1
++last_verified: '2026-12-13'
++review_due: '2027-03-13'
++version: 1
++evidence_status: source_backed
++translation_note: 中英文名称以绑定来源为依据整理，通行称呼或英文题名译写用于检索。
++---
++
++## 描述
++
++马塞尔·布劳耶1925年的钢管座椅，早期方案用镀镍管材和织物。
++
++## 核心内容
++
++框架、座面和靠背的材料分工清楚，织物与后续皮革版本可区分。
++
++## 在层级体系中的位置
++
++设计史 → B → B.1 → [所属议题](../../structure/topics/materials-components-and-distribution.md)。
++
++## 相关知识元
++
++本卡暂无登记的正式关系。
++
++## 参考文献
++
++1. 《世界设计史》。第21章。用户提供的中文 Markdown 转写。作者及出版项待核。 [原文第236–245行](<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第21章魏玛德国.md#L236>)。
++
++[本轮复核报告](../../../03-processing/2026-unknown-world-design-history-ch20-ch37/new-card-audit-report.md)。候选 DH20261213-RECALL-wassily-chair-1925。
+--- /dev/null
++++ b/04-knowledge/units/works/normandie-grand-salon-1935.md
+@@ -0,0 +1,60 @@
++---
++title: 诺曼底号主沙龙室内（Normandie Grand Salon）
++name_en: Normandie Grand Salon
++type: work
++sources:
++- citation: 《世界设计史》。第22章。用户提供的中文 Markdown 转写。作者及出版项待核。
++  location: Markdown 第206–216行
++  evidence_ref:
++    evidence_id: DH20261213-RECALL-normandie-grand-salon-1935-e1
++    doc_id: 2026-unknown-world-design-history-ch20-ch37
++    source_file: 02-sources/2026-unknown-world-design-history-ch20-ch37/第22章法国.md
++    chapter_id: ch22
++    line_start: 206
++    line_end: 216
++tags:
++- 世界设计史
++- 遗漏卡复核
++primary_domain: design-history
++primary_dimension: B
++primary_theme: B.1
++role_in_theme: representative_work
++topic_memberships:
++- topic: topics/materials-components-and-distribution.md
++  role: representative_work
++  primary: true
++  scope_note: 室内把建筑布置、装饰墙面和家具纳入多方制作委托。
++hierarchy_scope_note: 室内把建筑布置、装饰墙面和家具纳入多方制作委托。
++created: '2026-12-13'
++updated: '2026-12-13'
++confidence: medium
++consensus: tentative
++source_count: 1
++last_verified: '2026-12-13'
++review_due: '2027-03-13'
++version: 1
++evidence_status: source_backed
++translation_note: 中英文名称以绑定来源为依据整理，通行称呼或英文题名译写用于检索。
++---
++
++## 描述
++
++1935年图注所示的远洋客轮主沙龙由罗杰-亨利·艾斯珀特主持设计。
++
++## 核心内容
++
++室内把建筑布置、装饰墙面和家具纳入多方制作委托。
++
++## 在层级体系中的位置
++
++设计史 → B → B.1 → [所属议题](../../structure/topics/materials-components-and-distribution.md)。
++
++## 相关知识元
++
++本卡暂无登记的正式关系。
++
++## 参考文献
++
++1. 《世界设计史》。第22章。用户提供的中文 Markdown 转写。作者及出版项待核。 [原文第206–216行](<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第22章法国.md#L206>)。
++
++[本轮复核报告](../../../03-processing/2026-unknown-world-design-history-ch20-ch37/new-card-audit-report.md)。候选 DH20261213-RECALL-normandie-grand-salon-1935。
+--- /dev/null
++++ b/04-knowledge/units/works/ekco-ad65-1934.md
+@@ -0,0 +1,60 @@
++---
++title: EKCO AD65 收音机（EKCO AD65 Radio）
++name_en: EKCO AD65 Radio
++type: work
++sources:
++- citation: 《世界设计史》。第23章。用户提供的中文 Markdown 转写。作者及出版项待核。
++  location: Markdown 第147–149行
++  evidence_ref:
++    evidence_id: DH20261213-RECALL-ekco-ad65-1934-e1
++    doc_id: 2026-unknown-world-design-history-ch20-ch37
++    source_file: 02-sources/2026-unknown-world-design-history-ch20-ch37/第23章英国.md
++    chapter_id: ch23
++    line_start: 147
++    line_end: 149
++tags:
++- 世界设计史
++- 遗漏卡复核
++primary_domain: design-history
++primary_dimension: B
++primary_theme: B.1
++role_in_theme: representative_work
++topic_memberships:
++- topic: topics/materials-components-and-distribution.md
++  role: representative_work
++  primary: true
++  scope_note: 圆形壳体及简化的小部件在家用产品中结合了造型与制造条件。
++hierarchy_scope_note: 圆形壳体及简化的小部件在家用产品中结合了造型与制造条件。
++created: '2026-12-13'
++updated: '2026-12-13'
++confidence: medium
++consensus: tentative
++source_count: 1
++last_verified: '2026-12-13'
++review_due: '2027-03-13'
++version: 1
++evidence_status: source_backed
++translation_note: 中英文名称以绑定来源为依据整理，通行称呼或英文题名译写用于检索。
++---
++
++## 描述
++
++威尔斯·科茨设计的圆形外壳收音机，正文记首版于1934年问世。
++
++## 核心内容
++
++圆形壳体及简化的小部件在家用产品中结合了造型与制造条件。
++
++## 在层级体系中的位置
++
++设计史 → B → B.1 → [所属议题](../../structure/topics/materials-components-and-distribution.md)。
++
++## 相关知识元
++
++本卡暂无登记的正式关系。
++
++## 参考文献
++
++1. 《世界设计史》。第23章。用户提供的中文 Markdown 转写。作者及出版项待核。 [原文第147–149行](<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第23章英国.md#L147>)。
++
++[本轮复核报告](../../../03-processing/2026-unknown-world-design-history-ch20-ch37/new-card-audit-report.md)。候选 DH20261213-RECALL-ekco-ad65-1934。
+--- /dev/null
++++ b/04-knowledge/units/works/anglepoise-lamp-1932.md
+@@ -0,0 +1,70 @@
++---
++title: 安格泡灯（Anglepoise Lamp）
++name_en: Anglepoise Lamp
++type: work
++sources:
++- citation: 《世界设计史》。第23章。用户提供的中文 Markdown 转写。作者及出版项待核。
++  location: Markdown 第151–153行
++  evidence_ref:
++    evidence_id: DH20261213-RECALL-anglepoise-lamp-1932-e1
++    doc_id: 2026-unknown-world-design-history-ch20-ch37
++    source_file: 02-sources/2026-unknown-world-design-history-ch20-ch37/第23章英国.md
++    chapter_id: ch23
++    line_start: 151
++    line_end: 153
++- citation: 《世界设计史》。第26章。用户提供的中文 Markdown 转写。作者及出版项待核。
++  location: Markdown 第160–166行
++  evidence_ref:
++    evidence_id: DH20261213-RECALL-anglepoise-lamp-1932-e2
++    doc_id: 2026-unknown-world-design-history-ch20-ch37
++    source_file: 02-sources/2026-unknown-world-design-history-ch20-ch37/第26章 斯堪的纳维亚.md
++    chapter_id: ch26
++    line_start: 160
++    line_end: 166
++tags:
++- 世界设计史
++- 遗漏卡复核
++primary_domain: design-history
++primary_dimension: B
++primary_theme: B.1
++role_in_theme: representative_work
++topic_memberships:
++- topic: topics/materials-components-and-distribution.md
++  role: representative_work
++  primary: true
++  scope_note: 弹簧平衡使灯体可移动并保持所设位置，用于工业、办公和家庭。1932为第23章所载发明年，第26章提到1934年的参考设计，所指具体型号未明。
++hierarchy_scope_note: 弹簧平衡使灯体可移动并保持所设位置，用于工业、办公和家庭。1932为第23章所载发明年，第26章提到1934年的参考设计，所指具体型号未明。
++created: '2026-12-13'
++updated: '2026-12-13'
++confidence: medium
++consensus: tentative
++source_count: 2
++last_verified: '2026-12-13'
++review_due: '2027-03-13'
++version: 1
++evidence_status: source_backed
++translation_note: 中英文名称以绑定来源为依据整理，通行称呼或英文题名译写用于检索。
++---
++
++## 描述
++
++乔治·卡沃丹于1932年发明的可调工作灯。
++
++## 核心内容
++
++弹簧平衡使灯体可移动并保持所设位置，用于工业、办公和家庭。1932为第23章所载发明年，第26章提到1934年的参考设计，所指具体型号未明。
++
++## 在层级体系中的位置
++
++设计史 → B → B.1 → [所属议题](../../structure/topics/materials-components-and-distribution.md)。
++
++## 相关知识元
++
++本卡暂无登记的正式关系。
++
++## 参考文献
++
++1. 《世界设计史》。第23章。用户提供的中文 Markdown 转写。作者及出版项待核。 [原文第151–153行](<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第23章英国.md#L151>)。
++2. 《世界设计史》。第26章。用户提供的中文 Markdown 转写。作者及出版项待核。 [原文第160–166行](<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第26章 斯堪的纳维亚.md#L160>)。
++
++[本轮复核报告](../../../03-processing/2026-unknown-world-design-history-ch20-ch37/new-card-audit-report.md)。候选 DH20261213-RECALL-anglepoise-lamp-1932。
+--- /dev/null
++++ b/04-knowledge/units/works/rietveld-red-and-blue-chair-1918.md
+@@ -0,0 +1,60 @@
++---
++title: 里特维德红蓝椅（Red and Blue Chair）
++name_en: Red and Blue Chair
++type: work
++sources:
++- citation: 《世界设计史》。第24章。用户提供的中文 Markdown 转写。作者及出版项待核。
++  location: Markdown 第81–94行
++  evidence_ref:
++    evidence_id: DH20261213-RECALL-rietveld-red-and-blue-chair-1918-e1
++    doc_id: 2026-unknown-world-design-history-ch20-ch37
++    source_file: 02-sources/2026-unknown-world-design-history-ch20-ch37/第24章西欧与南欧.md
++    chapter_id: ch24
++    line_start: 81
++    line_end: 94
++tags:
++- 世界设计史
++- 遗漏卡复核
++primary_domain: design-history
++primary_dimension: B
++primary_theme: B.1
++role_in_theme: representative_work
++topic_memberships:
++- topic: topics/materials-components-and-distribution.md
++  role: representative_work
++  primary: true
++  scope_note: 条杆和木板构成同一件家具，名称中的配色属于其后版本的发展。
++hierarchy_scope_note: 条杆和木板构成同一件家具，名称中的配色属于其后版本的发展。
++created: '2026-12-13'
++updated: '2026-12-13'
++confidence: medium
++consensus: tentative
++source_count: 1
++last_verified: '2026-12-13'
++review_due: '2027-03-13'
++version: 1
++evidence_status: source_backed
++translation_note: 中英文名称以绑定来源为依据整理，通行称呼或英文题名译写用于检索。
++---
++
++## 描述
++
++格里特·里特维德于1918年设计后来被称为红蓝椅的座椅。
++
++## 核心内容
++
++条杆和木板构成同一件家具，名称中的配色属于其后版本的发展。
++
++## 在层级体系中的位置
++
++设计史 → B → B.1 → [所属议题](../../structure/topics/materials-components-and-distribution.md)。
++
++## 相关知识元
++
++本卡暂无登记的正式关系。
++
++## 参考文献
++
++1. 《世界设计史》。第24章。用户提供的中文 Markdown 转写。作者及出版项待核。 [原文第81–94行](<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第24章西欧与南欧.md#L81>)。
++
++[本轮复核报告](../../../03-processing/2026-unknown-world-design-history-ch20-ch37/new-card-audit-report.md)。候选 DH20261213-RECALL-rietveld-red-and-blue-chair-1918。
+--- /dev/null
++++ b/04-knowledge/units/architectures/rietveld-schroder-house-1924-1925.md
+@@ -0,0 +1,61 @@
++---
++title: 施罗德住宅（Rietveld Schröder House）
++name_en: Rietveld Schröder House
++type: architecture
++sub_type: dwelling
++sources:
++- citation: 《世界设计史》。第24章。用户提供的中文 Markdown 转写。作者及出版项待核。
++  location: Markdown 第84–98行
++  evidence_ref:
++    evidence_id: DH20261213-RECALL-rietveld-schroder-house-1924-1925-e1
++    doc_id: 2026-unknown-world-design-history-ch20-ch37
++    source_file: 02-sources/2026-unknown-world-design-history-ch20-ch37/第24章西欧与南欧.md
++    chapter_id: ch24
++    line_start: 84
++    line_end: 98
++tags:
++- 世界设计史
++- 遗漏卡复核
++primary_domain: design-history
++primary_dimension: B
++primary_theme: B.2
++role_in_theme: representative_work
++topic_memberships:
++- topic: topics/design-knowledge-and-labor-organization.md
++  role: representative_work
++  primary: true
++  scope_note: 水平面、竖直面和线性构件形成外部，二层活动隔板组织室内变动。
++hierarchy_scope_note: 水平面、竖直面和线性构件形成外部，二层活动隔板组织室内变动。
++created: '2026-12-13'
++updated: '2026-12-13'
++confidence: medium
++consensus: tentative
++source_count: 1
++last_verified: '2026-12-13'
++review_due: '2027-03-13'
++version: 1
++evidence_status: source_backed
++translation_note: 中英文名称以绑定来源为依据整理，通行称呼或英文题名译写用于检索。
++---
++
++## 描述
++
++里特维德与特鲁斯·施罗德合作设计的乌得勒支住宅。
++
++## 核心内容
++
++水平面、竖直面和线性构件形成外部，二层活动隔板组织室内变动。
++
++## 在层级体系中的位置
++
++设计史 → B → B.2 → [所属议题](../../structure/topics/design-knowledge-and-labor-organization.md)。
++
++## 相关知识元
++
++本卡暂无登记的正式关系。
++
++## 参考文献
++
++1. 《世界设计史》。第24章。用户提供的中文 Markdown 转写。作者及出版项待核。 [原文第84–98行](<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第24章西欧与南欧.md#L84>)。
++
++[本轮复核报告](../../../03-processing/2026-unknown-world-design-history-ch20-ch37/new-card-audit-report.md)。候选 DH20261213-RECALL-rietveld-schroder-house-1924-1925。
+--- /dev/null
++++ b/04-knowledge/units/publications/the-minimum-dwelling.md
+@@ -0,0 +1,61 @@
++---
++title: 《最小住宅》（The Minimum Dwelling）
++name_en: The Minimum Dwelling
++type: publication
++sub_type: monograph
++sources:
++- citation: 《世界设计史》。第25章。用户提供的中文 Markdown 转写。作者及出版项待核。
++  location: Markdown 第62–67行
++  evidence_ref:
++    evidence_id: DH20261213-RECALL-the-minimum-dwelling-e1
++    doc_id: 2026-unknown-world-design-history-ch20-ch37
++    source_file: 02-sources/2026-unknown-world-design-history-ch20-ch37/第25章中欧和东欧.md
++    chapter_id: ch25
++    line_start: 62
++    line_end: 67
++tags:
++- 世界设计史
++- 遗漏卡复核
++primary_domain: design-history
++primary_dimension: B
++primary_theme: B.2
++role_in_theme: source_publication
++topic_memberships:
++- topic: topics/design-knowledge-and-labor-organization.md
++  role: source_publication
++  primary: true
++  scope_note: 以公共设施和家庭劳动的重新组织讨论最小住宅。
++hierarchy_scope_note: 以公共设施和家庭劳动的重新组织讨论最小住宅。
++created: '2026-12-13'
++updated: '2026-12-13'
++confidence: medium
++consensus: tentative
++source_count: 1
++last_verified: '2026-12-13'
++review_due: '2027-03-13'
++version: 1
++evidence_status: source_backed
++translation_note: 中英文名称以绑定来源为依据整理，通行称呼或英文题名译写用于检索。
++---
++
++## 描述
++
++卡雷尔·泰格1932年出版的住宅设计著作。
++
++## 核心内容
++
++以公共设施和家庭劳动的重新组织讨论最小住宅。
++
++## 在层级体系中的位置
++
++设计史 → B → B.2 → [所属议题](../../structure/topics/design-knowledge-and-labor-organization.md)。
++
++## 相关知识元
++
++本卡暂无登记的正式关系。
++
++## 参考文献
++
++1. 《世界设计史》。第25章。用户提供的中文 Markdown 转写。作者及出版项待核。 [原文第62–67行](<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第25章中欧和东欧.md#L62>)。
++
++[本轮复核报告](../../../03-processing/2026-unknown-world-design-history-ch20-ch37/new-card-audit-report.md)。候选 DH20261213-RECALL-the-minimum-dwelling。
+--- /dev/null
++++ b/04-knowledge/units/works/ph-4-3-table-lamp-1927.md
+@@ -0,0 +1,60 @@
++---
++title: PH 4-3 台灯（PH 4-3 Table Lamp）
++name_en: PH 4-3 Table Lamp
++type: work
++sources:
++- citation: 《世界设计史》。第26章。用户提供的中文 Markdown 转写。作者及出版项待核。
++  location: Markdown 第110–118行
++  evidence_ref:
++    evidence_id: DH20261213-RECALL-ph-4-3-table-lamp-1927-e1
++    doc_id: 2026-unknown-world-design-history-ch20-ch37
++    source_file: 02-sources/2026-unknown-world-design-history-ch20-ch37/第26章 斯堪的纳维亚.md
++    chapter_id: ch26
++    line_start: 110
++    line_end: 118
++tags:
++- 世界设计史
++- 遗漏卡复核
++primary_domain: design-history
++primary_dimension: B
++primary_theme: B.1
++role_in_theme: representative_work
++topic_memberships:
++- topic: topics/materials-components-and-distribution.md
++  role: representative_work
++  primary: true
++  scope_note: 用多层灯罩控制灯泡眩光，本卡范围为图注所指的台灯款。
++hierarchy_scope_note: 用多层灯罩控制灯泡眩光，本卡范围为图注所指的台灯款。
++created: '2026-12-13'
++updated: '2026-12-13'
++confidence: medium
++consensus: tentative
++source_count: 1
++last_verified: '2026-12-13'
++review_due: '2027-03-13'
++version: 1
++evidence_status: source_backed
++translation_note: 中英文名称以绑定来源为依据整理，通行称呼或英文题名译写用于检索。
++---
++
++## 描述
++
++章中图26.09标示的波尔·亨宁森台灯，标年1927。
++
++## 核心内容
++
++用多层灯罩控制灯泡眩光，本卡范围为图注所指的台灯款。
++
++## 在层级体系中的位置
++
++设计史 → B → B.1 → [所属议题](../../structure/topics/materials-components-and-distribution.md)。
++
++## 相关知识元
++
++本卡暂无登记的正式关系。
++
++## 参考文献
++
++1. 《世界设计史》。第26章。用户提供的中文 Markdown 转写。作者及出版项待核。 [原文第110–118行](<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第26章 斯堪的纳维亚.md#L110>)。
++
++[本轮复核报告](../../../03-processing/2026-unknown-world-design-history-ch20-ch37/new-card-audit-report.md)。候选 DH20261213-RECALL-ph-4-3-table-lamp-1927。
+--- /dev/null
++++ b/04-knowledge/units/architectures/paimio-sanatorium.md
+@@ -0,0 +1,61 @@
++---
++title: 拜米欧疗养院（Paimio Sanatorium）
++name_en: Paimio Sanatorium
++type: architecture
++sub_type: other
++sources:
++- citation: 《世界设计史》。第26章。用户提供的中文 Markdown 转写。作者及出版项待核。
++  location: Markdown 第229–246行
++  evidence_ref:
++    evidence_id: DH20261213-RECALL-paimio-sanatorium-e1
++    doc_id: 2026-unknown-world-design-history-ch20-ch37
++    source_file: 02-sources/2026-unknown-world-design-history-ch20-ch37/第26章 斯堪的纳维亚.md
++    chapter_id: ch26
++    line_start: 229
++    line_end: 246
++tags:
++- 世界设计史
++- 遗漏卡复核
++primary_domain: design-history
++primary_dimension: B
++primary_theme: B.2
++role_in_theme: representative_work
++topic_memberships:
++- topic: topics/design-knowledge-and-labor-organization.md
++  role: representative_work
++  primary: true
++  scope_note: 疗养设施和配套造物为理解同一项目的多尺度设计提供材料。
++hierarchy_scope_note: 疗养设施和配套造物为理解同一项目的多尺度设计提供材料。
++created: '2026-12-13'
++updated: '2026-12-13'
++confidence: medium
++consensus: tentative
++source_count: 1
++last_verified: '2026-12-13'
++review_due: '2027-03-13'
++version: 1
++evidence_status: source_backed
++translation_note: 中英文名称以绑定来源为依据整理，通行称呼或英文题名译写用于检索。
++---
++
++## 描述
++
++阿尔托参与设计的芬兰疗养院，章节同时讨论建筑、室内与家具。
++
++## 核心内容
++
++疗养设施和配套造物为理解同一项目的多尺度设计提供材料。
++
++## 在层级体系中的位置
++
++设计史 → B → B.2 → [所属议题](../../structure/topics/design-knowledge-and-labor-organization.md)。
++
++## 相关知识元
++
++本卡暂无登记的正式关系。
++
++## 参考文献
++
++1. 《世界设计史》。第26章。用户提供的中文 Markdown 转写。作者及出版项待核。 [原文第229–246行](<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第26章 斯堪的纳维亚.md#L229>)。
++
++[本轮复核报告](../../../03-processing/2026-unknown-world-design-history-ch20-ch37/new-card-audit-report.md)。候选 DH20261213-RECALL-paimio-sanatorium。
+--- /dev/null
++++ b/04-knowledge/units/works/moka-express-1933.md
+@@ -0,0 +1,60 @@
++---
++title: 比亚乐堤摩卡壶（Moka Express）
++name_en: Moka Express
++type: work
++sources:
++- citation: 《世界设计史》。第27章。用户提供的中文 Markdown 转写。作者及出版项待核。
++  location: Markdown 第216–223行
++  evidence_ref:
++    evidence_id: DH20261213-RECALL-moka-express-1933-e1
++    doc_id: 2026-unknown-world-design-history-ch20-ch37
++    source_file: 02-sources/2026-unknown-world-design-history-ch20-ch37/第27章意大利、德国、苏联和葡萄牙.md
++    chapter_id: ch27
++    line_start: 216
++    line_end: 223
++tags:
++- 世界设计史
++- 遗漏卡复核
++primary_domain: design-history
++primary_dimension: B
++primary_theme: B.1
++role_in_theme: representative_work
++topic_memberships:
++- topic: topics/materials-components-and-distribution.md
++  role: representative_work
++  primary: true
++  scope_note: 铝制多面体壶身将工业材料与家用器皿造型相连。
++hierarchy_scope_note: 铝制多面体壶身将工业材料与家用器皿造型相连。
++created: '2026-12-13'
++updated: '2026-12-13'
++confidence: medium
++consensus: tentative
++source_count: 1
++last_verified: '2026-12-13'
++review_due: '2027-03-13'
++version: 1
++evidence_status: source_backed
++translation_note: 中英文名称以绑定来源为依据整理，通行称呼或英文题名译写用于检索。
++---
++
++## 描述
++
++阿方索·比亚乐堤于1933年开始销售的炉面咖啡器。
++
++## 核心内容
++
++铝制多面体壶身将工业材料与家用器皿造型相连。
++
++## 在层级体系中的位置
++
++设计史 → B → B.1 → [所属议题](../../structure/topics/materials-components-and-distribution.md)。
++
++## 相关知识元
++
++本卡暂无登记的正式关系。
++
++## 参考文献
++
++1. 《世界设计史》。第27章。用户提供的中文 Markdown 转写。作者及出版项待核。 [原文第216–223行](<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第27章意大利、德国、苏联和葡萄牙.md#L216>)。
++
++[本轮复核报告](../../../03-processing/2026-unknown-world-design-history-ch20-ch37/new-card-audit-report.md)。候选 DH20261213-RECALL-moka-express-1933。
+--- /dev/null
++++ b/04-knowledge/units/works/coldspot-refrigerator-1935.md
+@@ -0,0 +1,60 @@
++---
++title: Coldspot 冰箱（Coldspot Refrigerator）
++name_en: Coldspot Refrigerator
++type: work
++sources:
++- citation: 《世界设计史》。第28章。用户提供的中文 Markdown 转写。作者及出版项待核。
++  location: Markdown 第298–306行
++  evidence_ref:
++    evidence_id: DH20261213-RECALL-coldspot-refrigerator-1935-e1
++    doc_id: 2026-unknown-world-design-history-ch20-ch37
++    source_file: 02-sources/2026-unknown-world-design-history-ch20-ch37/第28章美国.md
++    chapter_id: ch28
++    line_start: 298
++    line_end: 306
++tags:
++- 世界设计史
++- 遗漏卡复核
++primary_domain: design-history
++primary_dimension: B
++primary_theme: B.1
++role_in_theme: representative_work
++topic_memberships:
++- topic: topics/materials-components-and-distribution.md
++  role: representative_work
++  primary: true
++  scope_note: 圆化外壳、竖向棱条与镀铬细节用于组织家用商品外观，保留两位设计者的署名。
++hierarchy_scope_note: 圆化外壳、竖向棱条与镀铬细节用于组织家用商品外观，保留两位设计者的署名。
++created: '2026-12-13'
++updated: '2026-12-13'
++confidence: medium
++consensus: tentative
++source_count: 1
++last_verified: '2026-12-13'
++review_due: '2027-03-13'
++version: 1
++evidence_status: source_backed
++translation_note: 中英文名称以绑定来源为依据整理，通行称呼或英文题名译写用于检索。
++---
++
++## 描述
++
++Sears 的冰箱改型项目，图注将1935年款归于罗维和克莱尔·霍奇曼。
++
++## 核心内容
++
++圆化外壳、竖向棱条与镀铬细节用于组织家用商品外观，保留两位设计者的署名。
++
++## 在层级体系中的位置
++
++设计史 → B → B.1 → [所属议题](../../structure/topics/materials-components-and-distribution.md)。
++
++## 相关知识元
++
++本卡暂无登记的正式关系。
++
++## 参考文献
++
++1. 《世界设计史》。第28章。用户提供的中文 Markdown 转写。作者及出版项待核。 [原文第298–306行](<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第28章美国.md#L298>)。
++
++[本轮复核报告](../../../03-processing/2026-unknown-world-design-history-ch20-ch37/new-card-audit-report.md)。候选 DH20261213-RECALL-coldspot-refrigerator-1935。
+--- /dev/null
++++ b/04-knowledge/units/publications/revista-de-antropofagia.md
+@@ -0,0 +1,61 @@
++---
++title: 《食人族评论》（Revista de Antropofagia）
++name_en: Revista de Antropofagia
++type: publication
++sub_type: serial_publication
++sources:
++- citation: 《世界设计史》。第29章。用户提供的中文 Markdown 转写。作者及出版项待核。
++  location: Markdown 第494–500行
++  evidence_ref:
++    evidence_id: DH20261213-RECALL-revista-de-antropofagia-e1
++    doc_id: 2026-unknown-world-design-history-ch20-ch37
++    source_file: 02-sources/2026-unknown-world-design-history-ch20-ch37/第29章 拉丁美洲：古巴、墨西哥和巴西.md
++    chapter_id: ch29
++    line_start: 494
++    line_end: 500
++tags:
++- 世界设计史
++- 遗漏卡复核
++primary_domain: design-history
++primary_dimension: C
++primary_theme: C.1
++role_in_theme: source_publication
++topic_memberships:
++- topic: topics/writing-and-reproduction-systems.md
++  role: source_publication
++  primary: true
++  scope_note: 其刊行形态后来改变，编辑继续进行排字和版面实验。
++hierarchy_scope_note: 其刊行形态后来改变，编辑继续进行排字和版面实验。
++created: '2026-12-13'
++updated: '2026-12-13'
++confidence: medium
++consensus: tentative
++source_count: 1
++last_verified: '2026-12-13'
++review_due: '2027-03-13'
++version: 1
++evidence_status: source_backed
++translation_note: 中英文名称以绑定来源为依据整理，通行称呼或英文题名译写用于检索。
++---
++
++## 描述
++
++1928年创刊的巴西先锋刊物，刊发《食人族宣言》。
++
++## 核心内容
++
++其刊行形态后来改变，编辑继续进行排字和版面实验。
++
++## 在层级体系中的位置
++
++设计史 → C → C.1 → [所属议题](../../structure/topics/writing-and-reproduction-systems.md)。
++
++## 相关知识元
++
++本卡暂无登记的正式关系。
++
++## 参考文献
++
++1. 《世界设计史》。第29章。用户提供的中文 Markdown 转写。作者及出版项待核。 [原文第494–500行](<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第29章 拉丁美洲：古巴、墨西哥和巴西.md#L494>)。
++
++[本轮复核报告](../../../03-processing/2026-unknown-world-design-history-ch20-ch37/new-card-audit-report.md)。候选 DH20261213-RECALL-revista-de-antropofagia。
+--- /dev/null
++++ b/04-knowledge/units/terms/buenos-aires-colectivo.md
+@@ -0,0 +1,61 @@
++---
++title: 布宜诺斯艾利斯集体小客车（Buenos Aires Colectivo）
++name_en: Buenos Aires Colectivo
++type: term
++sub_type: concept_name
++sources:
++- citation: 《世界设计史》。第30章。用户提供的中文 Markdown 转写。作者及出版项待核。
++  location: Markdown 第195–200行
++  evidence_ref:
++    evidence_id: DH20261213-RECALL-buenos-aires-colectivo-e1
++    doc_id: 2026-unknown-world-design-history-ch20-ch37
++    source_file: 02-sources/2026-unknown-world-design-history-ch20-ch37/第30章 拉丁美洲：智利、阿根廷.md
++    chapter_id: ch30
++    line_start: 195
++    line_end: 200
++tags:
++- 世界设计史
++- 遗漏卡复核
++primary_domain: design-history
++primary_dimension: B
++primary_theme: B.1
++role_in_theme: term_anchor
++topic_memberships:
++- topic: topics/materials-components-and-distribution.md
++  role: term_anchor
++  primary: true
++  scope_note: 客车从已有汽车部件及本地车身制作发展，服务与当时电车形成竞争。
++hierarchy_scope_note: 客车从已有汽车部件及本地车身制作发展，服务与当时电车形成竞争。
++created: '2026-12-13'
++updated: '2026-12-13'
++confidence: medium
++consensus: tentative
++source_count: 1
++last_verified: '2026-12-13'
++review_due: '2027-03-13'
++version: 1
++evidence_status: source_backed
++translation_note: 中英文名称以绑定来源为依据整理，通行称呼或英文题名译写用于检索。
++---
++
++## 描述
++
++两战之间在布宜诺斯艾利斯使用的小型公共交通工具类型。
++
++## 核心内容
++
++客车从已有汽车部件及本地车身制作发展，服务与当时电车形成竞争。
++
++## 在层级体系中的位置
++
++设计史 → B → B.1 → [所属议题](../../structure/topics/materials-components-and-distribution.md)。
++
++## 相关知识元
++
++本卡暂无登记的正式关系。
++
++## 参考文献
++
++1. 《世界设计史》。第30章。用户提供的中文 Markdown 转写。作者及出版项待核。 [原文第195–200行](<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第30章 拉丁美洲：智利、阿根廷.md#L195>)。
++
++[本轮复核报告](../../../03-processing/2026-unknown-world-design-history-ch20-ch37/new-card-audit-report.md)。候选 DH20261213-RECALL-buenos-aires-colectivo。
+--- /dev/null
++++ b/04-knowledge/units/works/massey-harris-no-20-combine-1937.md
+@@ -0,0 +1,60 @@
++---
++title: 马西–哈里斯20号联合收割机（Massey-Harris Number 20 Combine）
++name_en: Massey-Harris Number 20 Combine
++type: work
++sources:
++- citation: 《世界设计史》。第31章。用户提供的中文 Markdown 转写。作者及出版项待核。
++  location: Markdown 第113–118行
++  evidence_ref:
++    evidence_id: DH20261213-RECALL-massey-harris-no-20-combine-1937-e1
++    doc_id: 2026-unknown-world-design-history-ch20-ch37
++    source_file: 02-sources/2026-unknown-world-design-history-ch20-ch37/第31章英联邦国家：加拿大、澳大利亚和新西兰.md
++    chapter_id: ch31
++    line_start: 113
++    line_end: 118
++tags:
++- 世界设计史
++- 遗漏卡复核
++primary_domain: design-history
++primary_dimension: B
++primary_theme: B.1
++role_in_theme: representative_work
++topic_memberships:
++- topic: topics/materials-components-and-distribution.md
++  role: representative_work
++  primary: true
++  scope_note: 同一机器集成收割、脱粒和谷物输送，可由单人操作。
++hierarchy_scope_note: 同一机器集成收割、脱粒和谷物输送，可由单人操作。
++created: '2026-12-13'
++updated: '2026-12-13'
++confidence: medium
++consensus: tentative
++source_count: 1
++last_verified: '2026-12-13'
++review_due: '2027-03-13'
++version: 1
++evidence_status: source_backed
++translation_note: 中英文名称以绑定来源为依据整理，通行称呼或英文题名译写用于检索。
++---
++
++## 描述
++
++由汤姆·卡罗尔领衔团队在1937年完成的加拿大自走式联合收割机。
++
++## 核心内容
++
++同一机器集成收割、脱粒和谷物输送，可由单人操作。
++
++## 在层级体系中的位置
++
++设计史 → B → B.1 → [所属议题](../../structure/topics/materials-components-and-distribution.md)。
++
++## 相关知识元
++
++本卡暂无登记的正式关系。
++
++## 参考文献
++
++1. 《世界设计史》。第31章。用户提供的中文 Markdown 转写。作者及出版项待核。 [原文第113–118行](<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第31章英联邦国家：加拿大、澳大利亚和新西兰.md#L113>)。
++
++[本轮复核报告](../../../03-processing/2026-unknown-world-design-history-ch20-ch37/new-card-audit-report.md)。候选 DH20261213-RECALL-massey-harris-no-20-combine-1937。
+--- /dev/null
++++ b/04-knowledge/units/terms/guffa.md
+@@ -0,0 +1,61 @@
++---
++title: 库筏圆舟（Guffa）
++name_en: Guffa
++type: term
++sub_type: concept_name
++sources:
++- citation: 《世界设计史》。第32章。用户提供的中文 Markdown 转写。作者及出版项待核。
++  location: Markdown 第280–290行
++  evidence_ref:
++    evidence_id: DH20261213-RECALL-guffa-e1
++    doc_id: 2026-unknown-world-design-history-ch20-ch37
++    source_file: 02-sources/2026-unknown-world-design-history-ch20-ch37/第32章 近东及中东地区.md
++    chapter_id: ch32
++    line_start: 280
++    line_end: 290
++tags:
++- 世界设计史
++- 遗漏卡复核
++primary_domain: design-history
++primary_dimension: B
++primary_theme: B.1
++role_in_theme: term_anchor
++topic_memberships:
++- topic: topics/materials-components-and-distribution.md
++  role: term_anchor
++  primary: true
++  scope_note: 以河运用途、地方案例和用材特征界定舟型。
++hierarchy_scope_note: 以河运用途、地方案例和用材特征界定舟型。
++created: '2026-12-13'
++updated: '2026-12-13'
++confidence: medium
++consensus: tentative
++source_count: 1
++last_verified: '2026-12-13'
++review_due: '2027-03-13'
++version: 1
++evidence_status: source_backed
++translation_note: 中英文名称以绑定来源为依据整理，通行称呼或英文题名译写用于检索。
++---
++
++## 描述
++
++章节记载的伊拉克河运圆形舟，采用编织结构。
++
++## 核心内容
++
++以河运用途、地方案例和用材特征界定舟型。
++
++## 在层级体系中的位置
++
++设计史 → B → B.1 → [所属议题](../../structure/topics/materials-components-and-distribution.md)。
++
++## 相关知识元
++
++本卡暂无登记的正式关系。
++
++## 参考文献
++
++1. 《世界设计史》。第32章。用户提供的中文 Markdown 转写。作者及出版项待核。 [原文第280–290行](<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第32章 近东及中东地区.md#L280>)。
++
++[本轮复核报告](../../../03-processing/2026-unknown-world-design-history-ch20-ch37/new-card-audit-report.md)。候选 DH20261213-RECALL-guffa。
+--- /dev/null
++++ b/04-knowledge/units/publications/iran-e-emruz.md
+@@ -0,0 +1,71 @@
++---
++title: 《今日伊朗》（Iran-e Emruz）
++name_en: Iran-e Emruz
++type: publication
++sub_type: serial_publication
++sources:
++- citation: 《世界设计史》。第32章。用户提供的中文 Markdown 转写。作者及出版项待核。
++  location: Markdown 第878–886行
++  evidence_ref:
++    evidence_id: DH20261213-RECALL-iran-e-emruz-e1
++    doc_id: 2026-unknown-world-design-history-ch20-ch37
++    source_file: 02-sources/2026-unknown-world-design-history-ch20-ch37/第32章 近东及中东地区.md
++    chapter_id: ch32
++    line_start: 878
++    line_end: 886
++- citation: 《世界设计史》。第32章。用户提供的中文 Markdown 转写。作者及出版项待核。
++  location: Markdown 第915–924行
++  evidence_ref:
++    evidence_id: DH20261213-RECALL-iran-e-emruz-e2
++    doc_id: 2026-unknown-world-design-history-ch20-ch37
++    source_file: 02-sources/2026-unknown-world-design-history-ch20-ch37/第32章 近东及中东地区.md
++    chapter_id: ch32
++    line_start: 915
++    line_end: 924
++tags:
++- 世界设计史
++- 遗漏卡复核
++primary_domain: design-history
++primary_dimension: C
++primary_theme: C.2
++role_in_theme: source_publication
++topic_memberships:
++- topic: topics/public-images-and-audience-construction.md
++  role: source_publication
++  primary: true
++  scope_note: 排版和摄影组合呈现现代生活的主题，图32.46是可定位的内页实例。
++hierarchy_scope_note: 排版和摄影组合呈现现代生活的主题，图32.46是可定位的内页实例。
++created: '2026-12-13'
++updated: '2026-12-13'
++confidence: medium
++consensus: tentative
++source_count: 2
++last_verified: '2026-12-13'
++review_due: '2027-03-13'
++version: 1
++evidence_status: source_backed
++translation_note: 中英文名称以绑定来源为依据整理，通行称呼或英文题名译写用于检索。
++---
++
++## 描述
++
++礼萨时期刊行的伊朗图文杂志，章节记1939年开始发行。
++
++## 核心内容
++
++排版和摄影组合呈现现代生活的主题，图32.46是可定位的内页实例。
++
++## 在层级体系中的位置
++
++设计史 → C → C.2 → [所属议题](../../structure/topics/public-images-and-audience-construction.md)。
++
++## 相关知识元
++
++本卡暂无登记的正式关系。
++
++## 参考文献
++
++1. 《世界设计史》。第32章。用户提供的中文 Markdown 转写。作者及出版项待核。 [原文第878–886行](<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第32章 近东及中东地区.md#L878>)。
++2. 《世界设计史》。第32章。用户提供的中文 Markdown 转写。作者及出版项待核。 [原文第915–924行](<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第32章 近东及中东地区.md#L915>)。
++
++[本轮复核报告](../../../03-processing/2026-unknown-world-design-history-ch20-ch37/new-card-audit-report.md)。候选 DH20261213-RECALL-iran-e-emruz。
+--- /dev/null
++++ b/04-knowledge/units/publications/bantu-world.md
+@@ -0,0 +1,61 @@
++---
++title: 《班图世界》（Bantu World）
++name_en: Bantu World
++type: publication
++sub_type: serial_publication
++sources:
++- citation: 《世界设计史》。第33章。用户提供的中文 Markdown 转写。作者及出版项待核。
++  location: Markdown 第326–334行
++  evidence_ref:
++    evidence_id: DH20261213-RECALL-bantu-world-e1
++    doc_id: 2026-unknown-world-design-history-ch20-ch37
++    source_file: 02-sources/2026-unknown-world-design-history-ch20-ch37/第33章非洲.md
++    chapter_id: ch33
++    line_start: 326
++    line_end: 334
++tags:
++- 世界设计史
++- 遗漏卡复核
++primary_domain: design-history
++primary_dimension: C
++primary_theme: C.2
++role_in_theme: source_publication
++topic_memberships:
++- topic: topics/public-images-and-audience-construction.md
++  role: source_publication
++  primary: true
++  scope_note: 报纸的版面和语言服务于读者市场，置于当时的出版集团与商业广告环境中。
++hierarchy_scope_note: 报纸的版面和语言服务于读者市场，置于当时的出版集团与商业广告环境中。
++created: '2026-12-13'
++updated: '2026-12-13'
++confidence: medium
++consensus: tentative
++source_count: 1
++last_verified: '2026-12-13'
++review_due: '2027-03-13'
++version: 1
++evidence_status: source_backed
++translation_note: 中英文名称以绑定来源为依据整理，通行称呼或英文题名译写用于检索。
++---
++
++## 描述
++
++1932年创刊的南非报纸，面向中产黑人读者。
++
++## 核心内容
++
++报纸的版面和语言服务于读者市场，置于当时的出版集团与商业广告环境中。
++
++## 在层级体系中的位置
++
++设计史 → C → C.2 → [所属议题](../../structure/topics/public-images-and-audience-construction.md)。
++
++## 相关知识元
++
++本卡暂无登记的正式关系。
++
++## 参考文献
++
++1. 《世界设计史》。第33章。用户提供的中文 Markdown 转写。作者及出版项待核。 [原文第326–334行](<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第33章非洲.md#L326>)。
++
++[本轮复核报告](../../../03-processing/2026-unknown-world-design-history-ch20-ch37/new-card-audit-report.md)。候选 DH20261213-RECALL-bantu-world。
+--- /dev/null
++++ b/04-knowledge/units/publications/claridade.md
+@@ -0,0 +1,61 @@
++---
++title: 《光》（Claridade）
++name_en: Claridade
++type: publication
++sub_type: serial_publication
++sources:
++- citation: 《世界设计史》。第33章。用户提供的中文 Markdown 转写。作者及出版项待核。
++  location: Markdown 第342–347行
++  evidence_ref:
++    evidence_id: DH20261213-RECALL-claridade-e1
++    doc_id: 2026-unknown-world-design-history-ch20-ch37
++    source_file: 02-sources/2026-unknown-world-design-history-ch20-ch37/第33章非洲.md
++    chapter_id: ch33
++    line_start: 342
++    line_end: 347
++tags:
++- 世界设计史
++- 遗漏卡复核
++primary_domain: design-history
++primary_dimension: C
++primary_theme: C.1
++role_in_theme: source_publication
++topic_memberships:
++- topic: topics/writing-and-reproduction-systems.md
++  role: source_publication
++  primary: true
++  scope_note: 当地创作者借刊物促进现代文学与文化表达。
++hierarchy_scope_note: 当地创作者借刊物促进现代文学与文化表达。
++created: '2026-12-13'
++updated: '2026-12-13'
++confidence: medium
++consensus: tentative
++source_count: 1
++last_verified: '2026-12-13'
++review_due: '2027-03-13'
++version: 1
++evidence_status: source_backed
++translation_note: 中英文名称以绑定来源为依据整理，通行称呼或英文题名译写用于检索。
++---
++
++## 描述
++
++1936年在佛得角创刊的文学期刊。
++
++## 核心内容
++
++当地创作者借刊物促进现代文学与文化表达。
++
++## 在层级体系中的位置
++
++设计史 → C → C.1 → [所属议题](../../structure/topics/writing-and-reproduction-systems.md)。
++
++## 相关知识元
++
++本卡暂无登记的正式关系。
++
++## 参考文献
++
++1. 《世界设计史》。第33章。用户提供的中文 Markdown 转写。作者及出版项待核。 [原文第342–347行](<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第33章非洲.md#L342>)。
++
++[本轮复核报告](../../../03-processing/2026-unknown-world-design-history-ch20-ch37/new-card-audit-report.md)。候选 DH20261213-RECALL-claridade。
+--- /dev/null
++++ b/04-knowledge/units/architectures/manik-bagh.md
+@@ -0,0 +1,61 @@
++---
++title: 马尼克巴格宫（Manik Bagh）
++name_en: Manik Bagh
++type: architecture
++sub_type: dwelling
++sources:
++- citation: 《世界设计史》。第34章。用户提供的中文 Markdown 转写。作者及出版项待核。
++  location: Markdown 第77–85行
++  evidence_ref:
++    evidence_id: DH20261213-RECALL-manik-bagh-e1
++    doc_id: 2026-unknown-world-design-history-ch20-ch37
++    source_file: 02-sources/2026-unknown-world-design-history-ch20-ch37/第34章 亚洲：印度、缅甸及其他地区.md
++    chapter_id: ch34
++    line_start: 77
++    line_end: 85
++tags:
++- 世界设计史
++- 遗漏卡复核
++primary_domain: design-history
++primary_dimension: B
++primary_theme: B.2
++role_in_theme: representative_work
++topic_memberships:
++- topic: topics/design-knowledge-and-labor-organization.md
++  role: representative_work
++  primary: true
++  scope_note: 项目把建筑、家具和来自多地的装饰委托连为一体。
++hierarchy_scope_note: 项目把建筑、家具和来自多地的装饰委托连为一体。
++created: '2026-12-13'
++updated: '2026-12-13'
++confidence: medium
++consensus: tentative
++source_count: 1
++last_verified: '2026-12-13'
++review_due: '2027-03-13'
++version: 1
++evidence_status: source_backed
++translation_note: 中英文名称以绑定来源为依据整理，通行称呼或英文题名译写用于检索。
++---
++
++## 描述
++
++印多尔王公夫妇的居所，由埃卡特·穆特修斯设计。
++
++## 核心内容
++
++项目把建筑、家具和来自多地的装饰委托连为一体。
++
++## 在层级体系中的位置
++
++设计史 → B → B.2 → [所属议题](../../structure/topics/design-knowledge-and-labor-organization.md)。
++
++## 相关知识元
++
++本卡暂无登记的正式关系。
++
++## 参考文献
++
++1. 《世界设计史》。第34章。用户提供的中文 Markdown 转写。作者及出版项待核。 [原文第77–85行](<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第34章 亚洲：印度、缅甸及其他地区.md#L77>)。
++
++[本轮复核报告](../../../03-processing/2026-unknown-world-design-history-ch20-ch37/new-card-audit-report.md)。候选 DH20261213-RECALL-manik-bagh。
+--- /dev/null
++++ b/04-knowledge/units/institutions/ta-lung-machinery-works.md
+@@ -0,0 +1,61 @@
++---
++title: 大隆铁工厂（Ta-lung Machinery Works）
++name_en: Ta-lung Machinery Works
++type: institution
++sub_type: other
++sources:
++- citation: 《世界设计史》。第35章。用户提供的中文 Markdown 转写。作者及出版项待核。
++  location: Markdown 第38–44行
++  evidence_ref:
++    evidence_id: DH20261213-RECALL-ta-lung-machinery-works-e1
++    doc_id: 2026-unknown-world-design-history-ch20-ch37
++    source_file: 02-sources/2026-unknown-world-design-history-ch20-ch37/第35章亚洲：中国和暹罗.md
++    chapter_id: ch35
++    line_start: 38
++    line_end: 44
++tags:
++- 世界设计史
++- 遗漏卡复核
++primary_domain: design-history
++primary_dimension: B
++primary_theme: B.1
++role_in_theme: key_institution
++topic_memberships:
++- topic: topics/materials-components-and-distribution.md
++  role: key_institution
++  primary: true
++  scope_note: 本地工程师对进口机械进行改良，技术服务、制造和纺织厂形成业务链。
++hierarchy_scope_note: 本地工程师对进口机械进行改良，技术服务、制造和纺织厂形成业务链。
++created: '2026-12-13'
++updated: '2026-12-13'
++confidence: medium
++consensus: tentative
++source_count: 1
++last_verified: '2026-12-13'
++review_due: '2027-03-13'
++version: 1
++evidence_status: source_backed
++translation_note: 中英文名称以绑定来源为依据整理，通行称呼或英文题名译写用于检索。
++---
++
++## 描述
++
++1902年创办的机械企业，由蒸汽船维修转入纺织机械服务和制造。
++
++## 核心内容
++
++本地工程师对进口机械进行改良，技术服务、制造和纺织厂形成业务链。
++
++## 在层级体系中的位置
++
++设计史 → B → B.1 → [所属议题](../../structure/topics/materials-components-and-distribution.md)。
++
++## 相关知识元
++
++本卡暂无登记的正式关系。
++
++## 参考文献
++
++1. 《世界设计史》。第35章。用户提供的中文 Markdown 转写。作者及出版项待核。 [原文第38–44行](<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第35章亚洲：中国和暹罗.md#L38>)。
++
++[本轮复核报告](../../../03-processing/2026-unknown-world-design-history-ch20-ch37/new-card-audit-report.md)。候选 DH20261213-RECALL-ta-lung-machinery-works。
+--- /dev/null
++++ b/04-knowledge/units/publications/the-true-record.md
+@@ -0,0 +1,71 @@
++---
++title: 《真相画报》（The True Record）
++name_en: The True Record
++type: publication
++sub_type: serial_publication
++sources:
++- citation: 《世界设计史》。第35章。用户提供的中文 Markdown 转写。作者及出版项待核。
++  location: Markdown 第188–195行
++  evidence_ref:
++    evidence_id: DH20261213-RECALL-the-true-record-e1
++    doc_id: 2026-unknown-world-design-history-ch20-ch37
++    source_file: 02-sources/2026-unknown-world-design-history-ch20-ch37/第35章亚洲：中国和暹罗.md
++    chapter_id: ch35
++    line_start: 188
++    line_end: 195
++- citation: 《世界设计史》。第34章。用户提供的中文 Markdown 转写。作者及出版项待核。
++  location: Markdown 第257–260行
++  evidence_ref:
++    evidence_id: DH20261213-RECALL-the-true-record-e2
++    doc_id: 2026-unknown-world-design-history-ch20-ch37
++    source_file: 02-sources/2026-unknown-world-design-history-ch20-ch37/第34章 亚洲：印度、缅甸及其他地区.md
++    chapter_id: ch34
++    line_start: 257
++    line_end: 260
++tags:
++- 世界设计史
++- 遗漏卡复核
++primary_domain: design-history
++primary_dimension: C
++primary_theme: C.2
++role_in_theme: source_publication
++topic_memberships:
++- topic: topics/public-images-and-audience-construction.md
++  role: source_publication
++  primary: true
++  scope_note: 封面、漫画和新闻摄影是其显著的视觉构成，图35.09可回查。
++hierarchy_scope_note: 封面、漫画和新闻摄影是其显著的视觉构成，图35.09可回查。
++created: '2026-12-13'
++updated: '2026-12-13'
++confidence: medium
++consensus: tentative
++source_count: 2
++last_verified: '2026-12-13'
++review_due: '2027-03-13'
++version: 1
++evidence_status: source_backed
++translation_note: 中英文名称以绑定来源为依据整理，通行称呼或英文题名译写用于检索。
++---
++
++## 描述
++
++1912年在上海发行的图文期刊，高氏兄弟参与创办。
++
++## 核心内容
++
++封面、漫画和新闻摄影是其显著的视觉构成，图35.09可回查。
++
++## 在层级体系中的位置
++
++设计史 → C → C.2 → [所属议题](../../structure/topics/public-images-and-audience-construction.md)。
++
++## 相关知识元
++
++本卡暂无登记的正式关系。
++
++## 参考文献
++
++1. 《世界设计史》。第35章。用户提供的中文 Markdown 转写。作者及出版项待核。 [原文第188–195行](<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第35章亚洲：中国和暹罗.md#L188>)。
++2. 《世界设计史》。第34章。用户提供的中文 Markdown 转写。作者及出版项待核。 [原文第257–260行](<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第34章 亚洲：印度、缅甸及其他地区.md#L257>)。
++
++[本轮复核报告](../../../03-processing/2026-unknown-world-design-history-ch20-ch37/new-card-audit-report.md)。候选 DH20261213-RECALL-the-true-record。
+--- /dev/null
++++ b/04-knowledge/units/publications/liangyou.md
+@@ -0,0 +1,61 @@
++---
++title: 《良友画报》（Liangyou Pictorial）
++name_en: Liangyou Pictorial
++type: publication
++sub_type: serial_publication
++sources:
++- citation: 《世界设计史》。第35章。用户提供的中文 Markdown 转写。作者及出版项待核。
++  location: Markdown 第197–205行
++  evidence_ref:
++    evidence_id: DH20261213-RECALL-liangyou-e1
++    doc_id: 2026-unknown-world-design-history-ch20-ch37
++    source_file: 02-sources/2026-unknown-world-design-history-ch20-ch37/第35章亚洲：中国和暹罗.md
++    chapter_id: ch35
++    line_start: 197
++    line_end: 205
++tags:
++- 世界设计史
++- 遗漏卡复核
++primary_domain: design-history
++primary_dimension: C
++primary_theme: C.2
++role_in_theme: source_publication
++topic_memberships:
++- topic: topics/public-images-and-audience-construction.md
++  role: source_publication
++  primary: true
++  scope_note: 用人物封面、都市图片故事及蒙太奇营造阅读体验，创刊确年暂不作卡片断言。
++hierarchy_scope_note: 用人物封面、都市图片故事及蒙太奇营造阅读体验，创刊确年暂不作卡片断言。
++created: '2026-12-13'
++updated: '2026-12-13'
++confidence: medium
++consensus: tentative
++source_count: 1
++last_verified: '2026-12-13'
++review_due: '2027-03-13'
++version: 1
++evidence_status: source_backed
++translation_note: 中英文名称以绑定来源为依据整理，通行称呼或英文题名译写用于检索。
++---
++
++## 描述
++
++上海的生活画报，由伍联德创办，广用摄影。
++
++## 核心内容
++
++用人物封面、都市图片故事及蒙太奇营造阅读体验，创刊确年暂不作卡片断言。
++
++## 在层级体系中的位置
++
++设计史 → C → C.2 → [所属议题](../../structure/topics/public-images-and-audience-construction.md)。
++
++## 相关知识元
++
++本卡暂无登记的正式关系。
++
++## 参考文献
++
++1. 《世界设计史》。第35章。用户提供的中文 Markdown 转写。作者及出版项待核。 [原文第197–205行](<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第35章亚洲：中国和暹罗.md#L197>)。
++
++[本轮复核报告](../../../03-processing/2026-unknown-world-design-history-ch20-ch37/new-card-audit-report.md)。候选 DH20261213-RECALL-liangyou。
+--- /dev/null
++++ b/04-knowledge/units/institutions/keiji-kobo.md
+@@ -0,0 +1,61 @@
++---
++title: 形而工坊（Keiji Kobo）
++name_en: Keiji Kobo
++type: institution
++sub_type: other
++sources:
++- citation: 《世界设计史》。第36章。用户提供的中文 Markdown 转写。作者及出版项待核。
++  location: Markdown 第68–73行
++  evidence_ref:
++    evidence_id: DH20261213-RECALL-keiji-kobo-e1
++    doc_id: 2026-unknown-world-design-history-ch20-ch37
++    source_file: 02-sources/2026-unknown-world-design-history-ch20-ch37/第36章亚洲：日本.md
++    chapter_id: ch36
++    line_start: 68
++    line_end: 73
++tags:
++- 世界设计史
++- 遗漏卡复核
++primary_domain: design-history
++primary_dimension: B
++primary_theme: B.2
++role_in_theme: key_institution
++topic_memberships:
++- topic: topics/design-knowledge-and-labor-organization.md
++  role: key_institution
++  primary: true
++  scope_note: 团队通过展示和邮购推广探讨标准家具，分销与市场制约量产。
++hierarchy_scope_note: 团队通过展示和邮购推广探讨标准家具，分销与市场制约量产。
++created: '2026-12-13'
++updated: '2026-12-13'
++confidence: medium
++consensus: tentative
++source_count: 1
++last_verified: '2026-12-13'
++review_due: '2027-03-13'
++version: 1
++evidence_status: source_backed
++translation_note: 中英文名称以绑定来源为依据整理，通行称呼或英文题名译写用于检索。
++---
++
++## 描述
++
++藏田周忠于1928年主持建立的现代家具工作室。
++
++## 核心内容
++
++团队通过展示和邮购推广探讨标准家具，分销与市场制约量产。
++
++## 在层级体系中的位置
++
++设计史 → B → B.2 → [所属议题](../../structure/topics/design-knowledge-and-labor-organization.md)。
++
++## 相关知识元
++
++本卡暂无登记的正式关系。
++
++## 参考文献
++
++1. 《世界设计史》。第36章。用户提供的中文 Markdown 转写。作者及出版项待核。 [原文第68–73行](<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第36章亚洲：日本.md#L68>)。
++
++[本轮复核报告](../../../03-processing/2026-unknown-world-design-history-ch20-ch37/new-card-audit-report.md)。候选 DH20261213-RECALL-keiji-kobo。
+--- /dev/null
++++ b/04-knowledge/units/publications/kitchen-planning.md
+@@ -0,0 +1,61 @@
++---
++title: 《厨房规划》（Kitchen Planning）
++name_en: Kitchen Planning
++type: publication
++sub_type: other
++sources:
++- citation: 《世界设计史》。第37章。用户提供的中文 Markdown 转写。作者及出版项待核。
++  location: Markdown 第246–252行
++  evidence_ref:
++    evidence_id: DH20261213-RECALL-kitchen-planning-e1
++    doc_id: 2026-unknown-world-design-history-ch20-ch37
++    source_file: 02-sources/2026-unknown-world-design-history-ch20-ch37/第37章二战时期.md
++    chapter_id: ch37
++    line_start: 246
++    line_end: 252
++tags:
++- 世界设计史
++- 遗漏卡复核
++primary_domain: design-history
++primary_dimension: B
++primary_theme: B.2
++role_in_theme: source_publication
++topic_memberships:
++- topic: topics/design-knowledge-and-labor-organization.md
++  role: source_publication
++  primary: true
++  scope_note: 以不同厨房空间和设备摆放实例处理工作流程与燃气设备需求。
++hierarchy_scope_note: 以不同厨房空间和设备摆放实例处理工作流程与燃气设备需求。
++created: '2026-12-13'
++updated: '2026-12-13'
++confidence: medium
++consensus: tentative
++source_count: 1
++last_verified: '2026-12-13'
++review_due: '2027-03-13'
++version: 1
++evidence_status: source_backed
++translation_note: 中英文名称以绑定来源为依据整理，通行称呼或英文题名译写用于检索。
++---
++
++## 描述
++
++简·德鲁参与编制的1944年厨房方案书册。
++
++## 核心内容
++
++以不同厨房空间和设备摆放实例处理工作流程与燃气设备需求。
++
++## 在层级体系中的位置
++
++设计史 → B → B.2 → [所属议题](../../structure/topics/design-knowledge-and-labor-organization.md)。
++
++## 相关知识元
++
++本卡暂无登记的正式关系。
++
++## 参考文献
++
++1. 《世界设计史》。第37章。用户提供的中文 Markdown 转写。作者及出版项待核。 [原文第246–252行](<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第37章二战时期.md#L246>)。
++
++[本轮复核报告](../../../03-processing/2026-unknown-world-design-history-ch20-ch37/new-card-audit-report.md)。候选 DH20261213-RECALL-kitchen-planning。
+--- /dev/null
++++ b/04-knowledge/units/publications/picture-post.md
+@@ -0,0 +1,71 @@
++---
++title: 《图片邮报》（Picture Post）
++name_en: Picture Post
++type: publication
++sub_type: serial_publication
++sources:
++- citation: 《世界设计史》。第37章。用户提供的中文 Markdown 转写。作者及出版项待核。
++  location: Markdown 第698–705行
++  evidence_ref:
++    evidence_id: DH20261213-RECALL-picture-post-e1
++    doc_id: 2026-unknown-world-design-history-ch20-ch37
++    source_file: 02-sources/2026-unknown-world-design-history-ch20-ch37/第37章二战时期.md
++    chapter_id: ch37
++    line_start: 698
++    line_end: 705
++- citation: 《世界设计史》。第37章。用户提供的中文 Markdown 转写。作者及出版项待核。
++  location: Markdown 第711–725行
++  evidence_ref:
++    evidence_id: DH20261213-RECALL-picture-post-e2
++    doc_id: 2026-unknown-world-design-history-ch20-ch37
++    source_file: 02-sources/2026-unknown-world-design-history-ch20-ch37/第37章二战时期.md
++    chapter_id: ch37
++    line_start: 711
++    line_end: 725
++tags:
++- 世界设计史
++- 遗漏卡复核
++primary_domain: design-history
++primary_dimension: C
++primary_theme: C.2
++role_in_theme: source_publication
++topic_memberships:
++- topic: topics/public-images-and-audience-construction.md
++  role: source_publication
++  primary: true
++  scope_note: 以图片故事和连续版式呈现战时生活，图37.26为1940年封面实例。
++hierarchy_scope_note: 以图片故事和连续版式呈现战时生活，图37.26为1940年封面实例。
++created: '2026-12-13'
++updated: '2026-12-13'
++confidence: medium
++consensus: tentative
++source_count: 2
++last_verified: '2026-12-13'
++review_due: '2027-03-13'
++version: 1
++evidence_status: source_backed
++translation_note: 中英文名称以绑定来源为依据整理，通行称呼或英文题名译写用于检索。
++---
++
++## 描述
++
++由斯蒂芬·劳伦特创办的英国摄影周刊，源文记1938年面世。
++
++## 核心内容
++
++以图片故事和连续版式呈现战时生活，图37.26为1940年封面实例。
++
++## 在层级体系中的位置
++
++设计史 → C → C.2 → [所属议题](../../structure/topics/public-images-and-audience-construction.md)。
++
++## 相关知识元
++
++本卡暂无登记的正式关系。
++
++## 参考文献
++
++1. 《世界设计史》。第37章。用户提供的中文 Markdown 转写。作者及出版项待核。 [原文第698–705行](<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第37章二战时期.md#L698>)。
++2. 《世界设计史》。第37章。用户提供的中文 Markdown 转写。作者及出版项待核。 [原文第711–725行](<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第37章二战时期.md#L711>)。
++
++[本轮复核报告](../../../03-processing/2026-unknown-world-design-history-ch20-ch37/new-card-audit-report.md)。候选 DH20261213-RECALL-picture-post。
+--- /dev/null
++++ b/04-knowledge/units/publications/front-tohosha.md
+@@ -0,0 +1,61 @@
++---
++title: 远东社《前线》（FRONT）
++name_en: FRONT
++type: publication
++sub_type: serial_publication
++sources:
++- citation: 《世界设计史》。第37章。用户提供的中文 Markdown 转写。作者及出版项待核。
++  location: Markdown 第764–769行
++  evidence_ref:
++    evidence_id: DH20261213-RECALL-front-tohosha-e1
++    doc_id: 2026-unknown-world-design-history-ch20-ch37
++    source_file: 02-sources/2026-unknown-world-design-history-ch20-ch37/第37章二战时期.md
++    chapter_id: ch37
++    line_start: 764
++    line_end: 769
++tags:
++- 世界设计史
++- 遗漏卡复核
++primary_domain: design-history
++primary_dimension: C
++primary_theme: C.2
++role_in_theme: source_publication
++topic_memberships:
++- topic: topics/public-images-and-audience-construction.md
++  role: source_publication
++  primary: true
++  scope_note: 用分期主题、纪实摄影、凹印与蒙太奇面向帝国海外读者。
++hierarchy_scope_note: 用分期主题、纪实摄影、凹印与蒙太奇面向帝国海外读者。
++created: '2026-12-13'
++updated: '2026-12-13'
++confidence: medium
++consensus: tentative
++source_count: 1
++last_verified: '2026-12-13'
++review_due: '2027-03-13'
++version: 1
++evidence_status: source_backed
++translation_note: 中英文名称以绑定来源为依据整理，通行称呼或英文题名译写用于检索。
++---
++
++## 描述
++
++二战期间远东社编辑的日本多语宣传画报。
++
++## 核心内容
++
++用分期主题、纪实摄影、凹印与蒙太奇面向帝国海外读者。
++
++## 在层级体系中的位置
++
++设计史 → C → C.2 → [所属议题](../../structure/topics/public-images-and-audience-construction.md)。
++
++## 相关知识元
++
++本卡暂无登记的正式关系。
++
++## 参考文献
++
++1. 《世界设计史》。第37章。用户提供的中文 Markdown 转写。作者及出版项待核。 [原文第764–769行](<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第37章二战时期.md#L764>)。
++
++[本轮复核报告](../../../03-processing/2026-unknown-world-design-history-ch20-ch37/new-card-audit-report.md)。候选 DH20261213-RECALL-front-tohosha。
+--- /dev/null
++++ b/04-knowledge/units/institutions/bauhaus.md
+@@ -0,0 +1,71 @@
++---
++title: 包豪斯（Bauhaus）
++name_en: Bauhaus
++type: institution
++sub_type: other
++sources:
++- citation: 《世界设计史》。第21章。用户提供的中文 Markdown 转写。作者及出版项待核。
++  location: Markdown 第106–113行
++  evidence_ref:
++    evidence_id: DH20261213-RECALL-bauhaus-e1
++    doc_id: 2026-unknown-world-design-history-ch20-ch37
++    source_file: 02-sources/2026-unknown-world-design-history-ch20-ch37/第21章魏玛德国.md
++    chapter_id: ch21
++    line_start: 106
++    line_end: 113
++- citation: 《世界设计史》。第21章。用户提供的中文 Markdown 转写。作者及出版项待核。
++  location: Markdown 第224–236行
++  evidence_ref:
++    evidence_id: DH20261213-RECALL-bauhaus-e2
++    doc_id: 2026-unknown-world-design-history-ch20-ch37
++    source_file: 02-sources/2026-unknown-world-design-history-ch20-ch37/第21章魏玛德国.md
++    chapter_id: ch21
++    line_start: 224
++    line_end: 236
++tags:
++- 世界设计史
++- 遗漏卡复核
++primary_domain: design-history
++primary_dimension: B
++primary_theme: B.2
++role_in_theme: key_institution
++topic_memberships:
++- topic: topics/design-knowledge-and-labor-organization.md
++  role: key_institution
++  primary: true
++  scope_note: 格罗皮乌斯时期通过艺术导师与工艺导师协作组织工作坊，德绍校舍进一步承载教学与制作。
++hierarchy_scope_note: 格罗皮乌斯时期通过艺术导师与工艺导师协作组织工作坊，德绍校舍进一步承载教学与制作。
++created: '2026-12-13'
++updated: '2026-12-13'
++confidence: medium
++consensus: tentative
++source_count: 2
++last_verified: '2026-12-13'
++review_due: '2027-03-13'
++version: 1
++evidence_status: source_backed
++translation_note: 中英文名称以绑定来源为依据整理，通行称呼或英文题名译写用于检索。
++---
++
++## 描述
++
++从魏玛时期发展至德绍的设计教学机构。
++
++## 核心内容
++
++格罗皮乌斯时期通过艺术导师与工艺导师协作组织工作坊，德绍校舍进一步承载教学与制作。
++
++## 在层级体系中的位置
++
++设计史 → B → B.2 → [所属议题](../../structure/topics/design-knowledge-and-labor-organization.md)。
++
++## 相关知识元
++
++本卡暂无登记的正式关系。
++
++## 参考文献
++
++1. 《世界设计史》。第21章。用户提供的中文 Markdown 转写。作者及出版项待核。 [原文第106–113行](<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第21章魏玛德国.md#L106>)。
++2. 《世界设计史》。第21章。用户提供的中文 Markdown 转写。作者及出版项待核。 [原文第224–236行](<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第21章魏玛德国.md#L224>)。
++
++[本轮复核报告](../../../03-processing/2026-unknown-world-design-history-ch20-ch37/new-card-audit-report.md)。候选 DH20261213-RECALL-bauhaus。
+--- /dev/null
++++ b/04-knowledge/units/publications/de-stijl.md
+@@ -0,0 +1,71 @@
++---
++title: 《风格》（De Stijl）
++name_en: De Stijl
++type: publication
++sub_type: serial_publication
++sources:
++- citation: 《世界设计史》。第24章。用户提供的中文 Markdown 转写。作者及出版项待核。
++  location: Markdown 第71–79行
++  evidence_ref:
++    evidence_id: DH20261213-RECALL-de-stijl-e1
++    doc_id: 2026-unknown-world-design-history-ch20-ch37
++    source_file: 02-sources/2026-unknown-world-design-history-ch20-ch37/第24章西欧与南欧.md
++    chapter_id: ch24
++    line_start: 71
++    line_end: 79
++- citation: 《世界设计史》。第24章。用户提供的中文 Markdown 转写。作者及出版项待核。
++  location: Markdown 第157–165行
++  evidence_ref:
++    evidence_id: DH20261213-RECALL-de-stijl-e2
++    doc_id: 2026-unknown-world-design-history-ch20-ch37
++    source_file: 02-sources/2026-unknown-world-design-history-ch20-ch37/第24章西欧与南欧.md
++    chapter_id: ch24
++    line_start: 157
++    line_end: 165
++tags:
++- 世界设计史
++- 遗漏卡复核
++primary_domain: design-history
++primary_dimension: C
++primary_theme: C.1
++role_in_theme: source_publication
++topic_memberships:
++- topic: topics/writing-and-reproduction-systems.md
++  role: source_publication
++  primary: true
++  scope_note: 创刊号刊登蒙德里安的理论文章，刊头及字形把几何形式用于印件。
++hierarchy_scope_note: 创刊号刊登蒙德里安的理论文章，刊头及字形把几何形式用于印件。
++created: '2026-12-13'
++updated: '2026-12-13'
++confidence: medium
++consensus: tentative
++source_count: 2
++last_verified: '2026-12-13'
++review_due: '2027-03-13'
++version: 1
++evidence_status: source_backed
++translation_note: 中英文名称以绑定来源为依据整理，通行称呼或英文题名译写用于检索。
++---
++
++## 描述
++
++凡·杜斯伯格创办的先锋期刊，以刊物传播风格派主张。
++
++## 核心内容
++
++创刊号刊登蒙德里安的理论文章，刊头及字形把几何形式用于印件。
++
++## 在层级体系中的位置
++
++设计史 → C → C.1 → [所属议题](../../structure/topics/writing-and-reproduction-systems.md)。
++
++## 相关知识元
++
++本卡暂无登记的正式关系。
++
++## 参考文献
++
++1. 《世界设计史》。第24章。用户提供的中文 Markdown 转写。作者及出版项待核。 [原文第71–79行](<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第24章西欧与南欧.md#L71>)。
++2. 《世界设计史》。第24章。用户提供的中文 Markdown 转写。作者及出版项待核。 [原文第157–165行](<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第24章西欧与南欧.md#L157>)。
++
++[本轮复核报告](../../../03-processing/2026-unknown-world-design-history-ch20-ch37/new-card-audit-report.md)。候选 DH20261213-RECALL-de-stijl。
+--- /dev/null
++++ b/04-knowledge/units/works/frankfurt-kitchen.md
+@@ -0,0 +1,70 @@
++---
++title: 法兰克福厨房（Frankfurt Kitchen）
++name_en: Frankfurt Kitchen
++type: work
++sources:
++- citation: 《世界设计史》。第24章。用户提供的中文 Markdown 转写。作者及出版项待核。
++  location: Markdown 第129–131行
++  evidence_ref:
++    evidence_id: DH20261213-RECALL-frankfurt-kitchen-e1
++    doc_id: 2026-unknown-world-design-history-ch20-ch37
++    source_file: 02-sources/2026-unknown-world-design-history-ch20-ch37/第24章西欧与南欧.md
++    chapter_id: ch24
++    line_start: 129
++    line_end: 131
++- citation: 《世界设计史》。第37章。用户提供的中文 Markdown 转写。作者及出版项待核。
++  location: Markdown 第248–250行
++  evidence_ref:
++    evidence_id: DH20261213-RECALL-frankfurt-kitchen-e2
++    doc_id: 2026-unknown-world-design-history-ch20-ch37
++    source_file: 02-sources/2026-unknown-world-design-history-ch20-ch37/第37章二战时期.md
++    chapter_id: ch37
++    line_start: 248
++    line_end: 250
++tags:
++- 世界设计史
++- 遗漏卡复核
++primary_domain: design-history
++primary_dimension: B
++primary_theme: B.1
++role_in_theme: representative_work
++topic_memberships:
++- topic: topics/materials-components-and-distribution.md
++  role: representative_work
++  primary: true
++  scope_note: 第24章用其布局与荷兰住户条件的差异讨论设计移植。第37章将其放入设备与空间的厨房规划谱系。
++hierarchy_scope_note: 第24章用其布局与荷兰住户条件的差异讨论设计移植。第37章将其放入设备与空间的厨房规划谱系。
++created: '2026-12-13'
++updated: '2026-12-13'
++confidence: medium
++consensus: tentative
++source_count: 2
++last_verified: '2026-12-13'
++review_due: '2027-03-13'
++version: 1
++evidence_status: source_backed
++translation_note: 中英文名称以绑定来源为依据整理，通行称呼或英文题名译写用于检索。
++---
++
++## 描述
++
++格蕾特·舒特–利霍茨基设计的家务效率方案。
++
++## 核心内容
++
++第24章用其布局与荷兰住户条件的差异讨论设计移植。第37章将其放入设备与空间的厨房规划谱系。
++
++## 在层级体系中的位置
++
++设计史 → B → B.1 → [所属议题](../../structure/topics/materials-components-and-distribution.md)。
++
++## 相关知识元
++
++本卡暂无登记的正式关系。
++
++## 参考文献
++
++1. 《世界设计史》。第24章。用户提供的中文 Markdown 转写。作者及出版项待核。 [原文第129–131行](<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第24章西欧与南欧.md#L129>)。
++2. 《世界设计史》。第37章。用户提供的中文 Markdown 转写。作者及出版项待核。 [原文第248–250行](<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第37章二战时期.md#L248>)。
++
++[本轮复核报告](../../../03-processing/2026-unknown-world-design-history-ch20-ch37/new-card-audit-report.md)。候选 DH20261213-RECALL-frankfurt-kitchen。
+--- /dev/null
++++ b/04-knowledge/units/publications/kino-fot.md
+@@ -0,0 +1,61 @@
++---
++title: 《电影》杂志（Kino-fot）
++name_en: Kino-fot
++type: publication
++sub_type: serial_publication
++sources:
++- citation: 《世界设计史》。第20章。用户提供的中文 Markdown 转写。作者及出版项待核。
++  location: Markdown 第276–280行
++  evidence_ref:
++    evidence_id: DH20261213-RECALL-kino-fot-e1
++    doc_id: 2026-unknown-world-design-history-ch20-ch37
++    source_file: 02-sources/2026-unknown-world-design-history-ch20-ch37/第20章苏联.md
++    chapter_id: ch20
++    line_start: 276
++    line_end: 280
++tags:
++- 世界设计史
++- 遗漏卡复核
++primary_domain: design-history
++primary_dimension: C
++primary_theme: C.1
++role_in_theme: source_publication
++topic_memberships:
++- topic: topics/writing-and-reproduction-systems.md
++  role: source_publication
++  primary: true
++  scope_note: 粗体刊名和放大的期号把封面组织成连续系列。
++hierarchy_scope_note: 粗体刊名和放大的期号把封面组织成连续系列。
++created: '2026-12-13'
++updated: '2026-12-13'
++confidence: medium
++consensus: tentative
++source_count: 1
++last_verified: '2026-12-13'
++review_due: '2027-03-13'
++version: 1
++evidence_status: source_backed
++translation_note: 中英文名称以绑定来源为依据整理，通行称呼或英文题名译写用于检索。
++---
++
++## 描述
++
++苏俄构成主义电影刊物，罗德琴科参与封面设计。
++
++## 核心内容
++
++粗体刊名和放大的期号把封面组织成连续系列。
++
++## 在层级体系中的位置
++
++设计史 → C → C.1 → [所属议题](../../structure/topics/writing-and-reproduction-systems.md)。
++
++## 相关知识元
++
++本卡暂无登记的正式关系。
++
++## 参考文献
++
++1. 《世界设计史》。第20章。用户提供的中文 Markdown 转写。作者及出版项待核。 [原文第276–280行](<../../../02-sources/2026-unknown-world-design-history-ch20-ch37/第20章苏联.md#L276>)。
++
++[本轮复核报告](../../../03-processing/2026-unknown-world-design-history-ch20-ch37/new-card-audit-report.md)。候选 DH20261213-RECALL-kino-fot。

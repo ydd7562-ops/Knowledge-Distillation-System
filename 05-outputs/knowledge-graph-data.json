@@ -67,6 +67,39 @@
       "hierarchy_scope_note": "既有逐项Agent审阅明确的单源pilot位置；本次不批准正式关系。"
     },
     {
+      "id": "architectures:australian-pavilion-new-york-1939",
+      "title": "1939年纽约世博会澳大利亚馆（Australian Pavilion at the New York World's Fair）",
+      "name_en": "Australian Pavilion at the New York World's Fair",
+      "type": "architecture",
+      "type_zh": "建筑",
+      "color": "#64748B",
+      "tags": [
+        "世界设计史",
+        "两战之间与二战",
+        "来源支持"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "other",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "展馆以大型摄影蒙太奇、连续动线和 Illuvision 装置向海外观众展示澳大利亚。",
+      "path": "architectures/australian-pavilion-new-york-1939.md",
+      "primary_domain": "design-history",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.2",
+      "secondary_themes": [],
+      "role_in_theme": "representative_work",
+      "topic_memberships": [
+        {
+          "topic": "topics/public-images-and-audience-construction.md",
+          "role": "representative_work"
+        }
+      ],
+      "hierarchy_scope_note": "展览可以从观众的行进、观看媒介和国家形象三个角度重读。"
+    },
+    {
       "id": "architectures:beurs-van-berlage",
       "title": "贝尔拉格交易所（Beurs van Berlage）",
       "name_en": "Beurs van Berlage",
@@ -448,6 +481,39 @@
       "hierarchy_scope_note": "当前材料不足以自然适配既有议题，暂保留未组织；不硬挂topic。"
     },
     {
+      "id": "architectures:lawn-road-flats-1934",
+      "title": "朗街公寓（Lawn Road Flats）",
+      "name_en": "Lawn Road Flats",
+      "type": "architecture",
+      "type_zh": "建筑",
+      "color": "#64748B",
+      "tags": [
+        "世界设计史",
+        "两战之间与二战",
+        "来源支持"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "dwelling",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "科茨与普里查德的住宅项目把内置储物与标准设施布置进紧凑公寓，设计网络延伸至胶合板家具。",
+      "path": "architectures/lawn-road-flats-1934.md",
+      "primary_domain": "design-history",
+      "secondary_domains": [],
+      "primary_dimension": "B",
+      "primary_theme": "B.2",
+      "secondary_themes": [],
+      "role_in_theme": "representative_work",
+      "topic_memberships": [
+        {
+          "topic": "topics/design-knowledge-and-labor-organization.md",
+          "role": "representative_work"
+        }
+      ],
+      "hierarchy_scope_note": "建筑、居住标准与家具实验通过项目协作形成联系。"
+    },
+    {
       "id": "architectures:maison-cubiste",
       "title": "立体派住宅展陈",
       "name_en": "立体派住宅展陈",
@@ -479,6 +545,38 @@
         }
       ],
       "hierarchy_scope_note": "沿用逐项语义审阅的单源pilot归属，不代表跨源成熟分类。"
+    },
+    {
+      "id": "architectures:manik-bagh",
+      "title": "马尼克巴格宫（Manik Bagh）",
+      "name_en": "Manik Bagh",
+      "type": "architecture",
+      "type_zh": "建筑",
+      "color": "#64748B",
+      "tags": [
+        "世界设计史",
+        "遗漏卡复核"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "dwelling",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "印多尔王公夫妇的居所，由埃卡特·穆特修斯设计。",
+      "path": "architectures/manik-bagh.md",
+      "primary_domain": "design-history",
+      "secondary_domains": [],
+      "primary_dimension": "B",
+      "primary_theme": "B.2",
+      "secondary_themes": [],
+      "role_in_theme": "representative_work",
+      "topic_memberships": [
+        {
+          "topic": "topics/design-knowledge-and-labor-organization.md",
+          "role": "representative_work"
+        }
+      ],
+      "hierarchy_scope_note": "项目把建筑、家具和来自多地的装饰委托连为一体。"
     },
     {
       "id": "architectures:morris-green-dining-room",
@@ -536,6 +634,38 @@
       "role_in_theme": "",
       "topic_memberships": [],
       "hierarchy_scope_note": ""
+    },
+    {
+      "id": "architectures:paimio-sanatorium",
+      "title": "拜米欧疗养院（Paimio Sanatorium）",
+      "name_en": "Paimio Sanatorium",
+      "type": "architecture",
+      "type_zh": "建筑",
+      "color": "#64748B",
+      "tags": [
+        "世界设计史",
+        "遗漏卡复核"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "other",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "阿尔托参与设计的芬兰疗养院，章节同时讨论建筑、室内与家具。",
+      "path": "architectures/paimio-sanatorium.md",
+      "primary_domain": "design-history",
+      "secondary_domains": [],
+      "primary_dimension": "B",
+      "primary_theme": "B.2",
+      "secondary_themes": [],
+      "role_in_theme": "representative_work",
+      "topic_memberships": [
+        {
+          "topic": "topics/design-knowledge-and-labor-organization.md",
+          "role": "representative_work"
+        }
+      ],
+      "hierarchy_scope_note": "疗养设施和配套造物为理解同一项目的多尺度设计提供材料。"
     },
     {
       "id": "architectures:palace-of-westminster",
@@ -762,6 +892,38 @@
         }
       ],
       "hierarchy_scope_note": "本段具体材料的单源pilot归属；不建立正式因果或影响关系。"
+    },
+    {
+      "id": "architectures:rietveld-schroder-house-1924-1925",
+      "title": "施罗德住宅（Rietveld Schröder House）",
+      "name_en": "Rietveld Schröder House",
+      "type": "architecture",
+      "type_zh": "建筑",
+      "color": "#64748B",
+      "tags": [
+        "世界设计史",
+        "遗漏卡复核"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "dwelling",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "里特维德与特鲁斯·施罗德合作设计的乌得勒支住宅。",
+      "path": "architectures/rietveld-schroder-house-1924-1925.md",
+      "primary_domain": "design-history",
+      "secondary_domains": [],
+      "primary_dimension": "B",
+      "primary_theme": "B.2",
+      "secondary_themes": [],
+      "role_in_theme": "representative_work",
+      "topic_memberships": [
+        {
+          "topic": "topics/design-knowledge-and-labor-organization.md",
+          "role": "representative_work"
+        }
+      ],
+      "hierarchy_scope_note": "水平面、竖直面和线性构件形成外部，二层活动隔板组织室内变动。"
     },
     {
       "id": "architectures:sagrada-familia",
@@ -1476,6 +1638,39 @@
       "hierarchy_scope_note": ""
     },
     {
+      "id": "events:futurama-1939",
+      "title": "1939年世博会 Futurama 展项（Futurama）",
+      "name_en": "Futurama",
+      "type": "event",
+      "type_zh": "事件",
+      "color": "#EF4444",
+      "tags": [
+        "世界设计史",
+        "两战之间与二战",
+        "来源支持"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "exhibition",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "通用汽车委托贝尔·盖迪斯的展项以移动座席和模型呈现高速公路及未来交通。",
+      "path": "events/futurama-1939.md",
+      "primary_domain": "design-history",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.2",
+      "secondary_themes": [],
+      "role_in_theme": "evidence_event",
+      "topic_memberships": [
+        {
+          "topic": "topics/public-images-and-audience-construction.md",
+          "role": "evidence_event"
+        }
+      ],
+      "hierarchy_scope_note": "设计把观看顺序和企业关于未来的叙事连接起来。"
+    },
+    {
       "id": "events:great-exhibition-1851",
       "title": "1851年伦敦万国工业博览会（Great Exhibition of 1851）",
       "name_en": "Great Exhibition of 1851",
@@ -1606,6 +1801,39 @@
         }
       ],
       "hierarchy_scope_note": "延续既有逐项语义审阅的单源pilot归属，不表示跨源成熟分类。"
+    },
+    {
+      "id": "events:kao-soap-advertising-campaign-1931",
+      "title": "1931年花王肥皂广告推广（Kao Soap Advertising Campaign）",
+      "name_en": "Kao Soap Advertising Campaign",
+      "type": "event",
+      "type_zh": "事件",
+      "color": "#EF4444",
+      "tags": [
+        "世界设计史",
+        "两战之间与二战",
+        "来源支持"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "other",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "广告团队以蒙太奇和纪实摄影构造花王肥皂的生活与使用情境，作品进入报纸和橱窗。",
+      "path": "events/kao-soap-advertising-campaign-1931.md",
+      "primary_domain": "design-history",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.2",
+      "secondary_themes": [],
+      "role_in_theme": "evidence_event",
+      "topic_memberships": [
+        {
+          "topic": "topics/public-images-and-audience-construction.md",
+          "role": "evidence_event"
+        }
+      ],
+      "hierarchy_scope_note": "以当年全国性推广为案例，比较广告的商品信息与社会观察。"
     },
     {
       "id": "events:modern-german-applied-arts-1912",
@@ -1740,6 +1968,72 @@
       "hierarchy_scope_note": "沿用既有逐项Agent语义审阅的单源pilot位置；本次不批准正式关系。"
     },
     {
+      "id": "events:paris-exposition-1925",
+      "title": "1925年巴黎国际装饰艺术与现代工业博览会（Paris Exhibition of 1925）",
+      "name_en": "International Exhibition of Modern Decorative and Industrial Arts",
+      "type": "event",
+      "type_zh": "事件",
+      "color": "#EF4444",
+      "tags": [
+        "世界设计史",
+        "两战之间与二战",
+        "来源支持"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "exhibition",
+      "source_count": "3",
+      "evidence_status": "source_backed",
+      "description": "博览会以现代装饰与工业为题，法国百货公司和装饰工作室以展馆、家具及室内组织展示。",
+      "path": "events/paris-exposition-1925.md",
+      "primary_domain": "design-history",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.2",
+      "secondary_themes": [],
+      "role_in_theme": "evidence_event",
+      "topic_memberships": [
+        {
+          "topic": "topics/public-images-and-audience-construction.md",
+          "role": "evidence_event"
+        }
+      ],
+      "hierarchy_scope_note": "法国展品与苏联及其他国家不同取向同场，适合比较现代性如何通过展陈被界定。"
+    },
+    {
+      "id": "events:road-to-victory-exhibition-1942",
+      "title": "《胜利之路》摄影展（Road to Victory）",
+      "name_en": "Road to Victory",
+      "type": "event",
+      "type_zh": "事件",
+      "color": "#EF4444",
+      "tags": [
+        "世界设计史",
+        "两战之间与二战",
+        "来源支持"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "exhibition",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1942年纽约现代艺术博物馆展览由史泰钦制作、桑德堡撰文，拜耶以不同角度、尺度和灯光陈列大型照片。",
+      "path": "events/road-to-victory-exhibition-1942.md",
+      "primary_domain": "design-history",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.2",
+      "secondary_themes": [],
+      "role_in_theme": "evidence_event",
+      "topic_memberships": [
+        {
+          "topic": "topics/public-images-and-audience-construction.md",
+          "role": "evidence_event"
+        }
+      ],
+      "hierarchy_scope_note": "随行进动线发生的观看顺序是展览设计的一部分。"
+    },
+    {
       "id": "events:self-strengthening-movement",
       "title": "洋务运动",
       "name_en": "洋务运动",
@@ -1804,6 +2098,72 @@
         }
       ],
       "hierarchy_scope_note": "延续既有逐项语义审阅的单源pilot归属，不表示跨源成熟分类。"
+    },
+    {
+      "id": "events:stockholm-exhibition-1930",
+      "title": "1930年斯德哥尔摩展（Stockholm Exhibition）",
+      "name_en": "Stockholm Exhibition",
+      "type": "event",
+      "type_zh": "事件",
+      "color": "#EF4444",
+      "tags": [
+        "世界设计史",
+        "两战之间与二战",
+        "来源支持"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "exhibition",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "展览并置功能主义建筑、批量生产和大众家庭用品。",
+      "path": "events/stockholm-exhibition-1930.md",
+      "primary_domain": "design-history",
+      "secondary_domains": [],
+      "primary_dimension": "B",
+      "primary_theme": "B.2",
+      "secondary_themes": [],
+      "role_in_theme": "evidence_event",
+      "topic_memberships": [
+        {
+          "topic": "topics/design-knowledge-and-labor-organization.md",
+          "role": "evidence_event"
+        }
+      ],
+      "hierarchy_scope_note": "展会把居住改革和可负担的产品纳入同一公共议程。"
+    },
+    {
+      "id": "events:uk-utility-furniture-scheme-1942",
+      "title": "英国实用家具方案（Utility Furniture Scheme）",
+      "name_en": "Utility Furniture Scheme",
+      "type": "event",
+      "type_zh": "事件",
+      "color": "#EF4444",
+      "tags": [
+        "世界设计史",
+        "两战之间与二战",
+        "来源支持"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "other",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1942年起以简明家具方案协调定额、材料、供应和多厂生产。",
+      "path": "events/uk-utility-furniture-scheme-1942.md",
+      "primary_domain": "design-history",
+      "secondary_domains": [],
+      "primary_dimension": "B",
+      "primary_theme": "B.2",
+      "secondary_themes": [],
+      "role_in_theme": "evidence_event",
+      "topic_memberships": [
+        {
+          "topic": "topics/design-knowledge-and-labor-organization.md",
+          "role": "evidence_event"
+        }
+      ],
+      "hierarchy_scope_note": "公开图册和顾问组织提供研究战时设计治理的材料。"
     },
     {
       "id": "events:werkbund-exhibition-cologne-1914",
@@ -1905,6 +2265,39 @@
       "hierarchy_scope_note": "既有逐项Agent审阅明确的单源pilot位置；本次不批准正式关系。"
     },
     {
+      "id": "institutions:achimota-college",
+      "title": "阿奇莫塔学院（Achimota College）",
+      "name_en": "Achimota College",
+      "type": "institution",
+      "type_zh": "机构",
+      "color": "#8B5CF6",
+      "tags": [
+        "世界设计史",
+        "两战之间与二战",
+        "来源支持"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "other",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "阿奇莫塔的陶瓷教学将陶土、作坊实践与当地生产相连。",
+      "path": "institutions/achimota-college.md",
+      "primary_domain": "design-history",
+      "secondary_domains": [],
+      "primary_dimension": "B",
+      "primary_theme": "B.2",
+      "secondary_themes": [],
+      "role_in_theme": "key_institution",
+      "topic_memberships": [
+        {
+          "topic": "topics/design-knowledge-and-labor-organization.md",
+          "role": "key_institution"
+        }
+      ],
+      "hierarchy_scope_note": "章内以迈耶罗维茨、戴维斯和卡迪尤等人的教学活动提供定位。"
+    },
+    {
       "id": "institutions:ah-andrews-company",
       "title": "A.H.安德鲁有限公司（A.H.Andrews & Co.）",
       "name_en": "A.H.Andrews & Co.",
@@ -1963,6 +2356,39 @@
         }
       ],
       "hierarchy_scope_note": "延续逐项审阅的单源pilot归属，不代表跨源成熟分类。"
+    },
+    {
+      "id": "institutions:american-mission-press-beirut",
+      "title": "贝鲁特美国传教印刷所（American Mission Press, Beirut）",
+      "name_en": "American Mission Press, Beirut",
+      "type": "institution",
+      "type_zh": "机构",
+      "color": "#8B5CF6",
+      "tags": [
+        "世界设计史",
+        "两战之间与二战",
+        "来源支持"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "publisher",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "该印刷所参与贝鲁特阿拉伯文活字和书籍生产，与 Americani 字型的流通相连。",
+      "path": "institutions/american-mission-press-beirut.md",
+      "primary_domain": "design-history",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_institution",
+      "topic_memberships": [
+        {
+          "topic": "topics/writing-and-reproduction-systems.md",
+          "role": "key_institution"
+        }
+      ],
+      "hierarchy_scope_note": "在阿拉伯印刷史中指认一处具体生产机构。"
     },
     {
       "id": "institutions:american-type-founders",
@@ -2095,6 +2521,39 @@
         }
       ],
       "hierarchy_scope_note": "本段具体材料的单源pilot归属；不建立正式因果或影响关系。"
+    },
+    {
+      "id": "institutions:artek",
+      "title": "阿尔泰克（Artek）",
+      "name_en": "Artek",
+      "type": "institution",
+      "type_zh": "机构",
+      "color": "#8B5CF6",
+      "tags": [
+        "世界设计史",
+        "两战之间与二战",
+        "来源支持"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "other",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "芬兰的 Artek 以家具经销、展览和室内项目推广现代设计，与艾诺和阿尔瓦·阿尔托的实践相连。",
+      "path": "institutions/artek.md",
+      "primary_domain": "design-history",
+      "secondary_domains": [],
+      "primary_dimension": "B",
+      "primary_theme": "B.2",
+      "secondary_themes": [],
+      "role_in_theme": "key_institution",
+      "topic_memberships": [
+        {
+          "topic": "topics/design-knowledge-and-labor-organization.md",
+          "role": "key_institution"
+        }
+      ],
+      "hierarchy_scope_note": "这一组织把制造、流通和公众教育纳入同一运营体系。"
     },
     {
       "id": "institutions:artel-cooperative",
@@ -2293,6 +2752,38 @@
         }
       ],
       "hierarchy_scope_note": "既有逐项Agent审阅明确的单源pilot位置；本次不批准正式关系。"
+    },
+    {
+      "id": "institutions:bauhaus",
+      "title": "包豪斯（Bauhaus）",
+      "name_en": "Bauhaus",
+      "type": "institution",
+      "type_zh": "机构",
+      "color": "#8B5CF6",
+      "tags": [
+        "世界设计史",
+        "遗漏卡复核"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "other",
+      "source_count": "2",
+      "evidence_status": "source_backed",
+      "description": "从魏玛时期发展至德绍的设计教学机构。",
+      "path": "institutions/bauhaus.md",
+      "primary_domain": "design-history",
+      "secondary_domains": [],
+      "primary_dimension": "B",
+      "primary_theme": "B.2",
+      "secondary_themes": [],
+      "role_in_theme": "key_institution",
+      "topic_memberships": [
+        {
+          "topic": "topics/design-knowledge-and-labor-organization.md",
+          "role": "key_institution"
+        }
+      ],
+      "hierarchy_scope_note": "格罗皮乌斯时期通过艺术导师与工艺导师协作组织工作坊，德绍校舍进一步承载教学与制作。"
     },
     {
       "id": "institutions:bon-marche",
@@ -2518,6 +3009,39 @@
         }
       ],
       "hierarchy_scope_note": "本段具体材料的单源pilot归属；不建立正式因果或影响关系。"
+    },
+    {
+      "id": "institutions:chilean-school-of-applied-arts",
+      "title": "智利应用艺术学校（School of Applied Arts, Chile）",
+      "name_en": "School of Applied Arts, Chile",
+      "type": "institution",
+      "type_zh": "机构",
+      "color": "#8B5CF6",
+      "tags": [
+        "世界设计史",
+        "两战之间与二战",
+        "来源支持"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "other",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1928年成立的应用艺术学校以装饰和制作训练为背景，引入对地方文化与传统图样的研究。",
+      "path": "institutions/chilean-school-of-applied-arts.md",
+      "primary_domain": "design-history",
+      "secondary_domains": [],
+      "primary_dimension": "B",
+      "primary_theme": "B.2",
+      "secondary_themes": [],
+      "role_in_theme": "key_institution",
+      "topic_memberships": [
+        {
+          "topic": "topics/design-knowledge-and-labor-organization.md",
+          "role": "key_institution"
+        }
+      ],
+      "hierarchy_scope_note": "课程和图案教材为马普切图样进入现代应用艺术提供实例。"
     },
     {
       "id": "institutions:committee-on-public-information",
@@ -2952,6 +3476,39 @@
       "hierarchy_scope_note": "沿用既有逐项Agent语义审阅的单源pilot位置；本次不批准正式关系。"
     },
     {
+      "id": "institutions:ecole-du-meuble",
+      "title": "蒙特利尔家具学校（École du Meuble）",
+      "name_en": "École du Meuble",
+      "type": "institution",
+      "type_zh": "机构",
+      "color": "#8B5CF6",
+      "tags": [
+        "世界设计史",
+        "两战之间与二战",
+        "来源支持"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "other",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "Gauvreau 在魁北克组织的家具和装饰艺术教育并置细木作、室内以及视觉训练。",
+      "path": "institutions/ecole-du-meuble.md",
+      "primary_domain": "design-history",
+      "secondary_domains": [],
+      "primary_dimension": "B",
+      "primary_theme": "B.2",
+      "secondary_themes": [],
+      "role_in_theme": "key_institution",
+      "topic_memberships": [
+        {
+          "topic": "topics/design-knowledge-and-labor-organization.md",
+          "role": "key_institution"
+        }
+      ],
+      "hierarchy_scope_note": "将法国工作室训练经验引入本地制造与教学。"
+    },
+    {
       "id": "institutions:ehl-i-hiref",
       "title": "奥斯曼宫廷艺匠团体（Ehl-i-Hiref）",
       "name_en": "Ehl-i-Hiref",
@@ -2983,6 +3540,39 @@
         }
       ],
       "hierarchy_scope_note": "按逐项语义裁决挂载的单源pilot位置；本次不改议题成员文件、不生成正式关系，跨来源成熟度待研究。"
+    },
+    {
+      "id": "institutions:elektrit",
+      "title": "Elektrit 无线电制造企业（Elektrit）",
+      "name_en": "Elektrit",
+      "type": "institution",
+      "type_zh": "机构",
+      "color": "#8B5CF6",
+      "tags": [
+        "世界设计史",
+        "两战之间与二战",
+        "来源支持"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "other",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "本章将 Elektrit 作为波兰两战之间无线电生产和收音机设计的实例。",
+      "path": "institutions/elektrit.md",
+      "primary_domain": "design-history",
+      "secondary_domains": [],
+      "primary_dimension": "B",
+      "primary_theme": "B.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_institution",
+      "topic_memberships": [
+        {
+          "topic": "topics/materials-components-and-distribution.md",
+          "role": "key_institution"
+        }
+      ],
+      "hierarchy_scope_note": "此例连接无线电制造能力与消费家电市场。"
     },
     {
       "id": "institutions:elzevir-press",
@@ -3567,6 +4157,39 @@
       "hierarchy_scope_note": "沿用既有逐项Agent语义审阅的单源pilot位置；本次不批准正式关系。"
     },
     {
+      "id": "institutions:industrial-arts-research-institute",
+      "title": "日本工业艺术研究所（Industrial Arts Research Institute）",
+      "name_en": "Industrial Arts Research Institute",
+      "type": "institution",
+      "type_zh": "机构",
+      "color": "#8B5CF6",
+      "tags": [
+        "世界设计史",
+        "两战之间与二战",
+        "来源支持"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "research_institute",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "商工部在1928年组织研究所，以原型、材料研究、训练和出版改善工业工艺与出口产品。",
+      "path": "institutions/industrial-arts-research-institute.md",
+      "primary_domain": "design-history",
+      "secondary_domains": [],
+      "primary_dimension": "B",
+      "primary_theme": "B.2",
+      "secondary_themes": [],
+      "role_in_theme": "key_institution",
+      "topic_memberships": [
+        {
+          "topic": "topics/design-knowledge-and-labor-organization.md",
+          "role": "key_institution"
+        }
+      ],
+      "hierarchy_scope_note": "通过同一机构将设计研究与生产者、学校和地方工匠相连。"
+    },
+    {
       "id": "institutions:insel-verlag",
       "title": "岛出版社（Insel Verlag）",
       "name_en": "Insel Verlag",
@@ -3758,6 +4381,38 @@
         }
       ],
       "hierarchy_scope_note": "延续既有逐项语义审阅的单源pilot归属，不表示跨源成熟分类。"
+    },
+    {
+      "id": "institutions:keiji-kobo",
+      "title": "形而工坊（Keiji Kobo）",
+      "name_en": "Keiji Kobo",
+      "type": "institution",
+      "type_zh": "机构",
+      "color": "#8B5CF6",
+      "tags": [
+        "世界设计史",
+        "遗漏卡复核"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "other",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "藏田周忠于1928年主持建立的现代家具工作室。",
+      "path": "institutions/keiji-kobo.md",
+      "primary_domain": "design-history",
+      "secondary_domains": [],
+      "primary_dimension": "B",
+      "primary_theme": "B.2",
+      "secondary_themes": [],
+      "role_in_theme": "key_institution",
+      "topic_memberships": [
+        {
+          "topic": "topics/design-knowledge-and-labor-organization.md",
+          "role": "key_institution"
+        }
+      ],
+      "hierarchy_scope_note": "团队通过展示和邮购推广探讨标准家具，分销与市场制约量产。"
     },
     {
       "id": "institutions:kelmscott-press",
@@ -5084,6 +5739,39 @@
       "hierarchy_scope_note": ""
     },
     {
+      "id": "institutions:studio-boggeri",
+      "title": "博盖里工作室（Studio Boggeri）",
+      "name_en": "Studio Boggeri",
+      "type": "institution",
+      "type_zh": "机构",
+      "color": "#8B5CF6",
+      "tags": [
+        "世界设计史",
+        "两战之间与二战",
+        "来源支持"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "other",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "意大利商业图形工作室将摄影、现代版式和跨国协作纳入委托流程。",
+      "path": "institutions/studio-boggeri.md",
+      "primary_domain": "design-history",
+      "secondary_domains": [],
+      "primary_dimension": "B",
+      "primary_theme": "B.2",
+      "secondary_themes": [],
+      "role_in_theme": "key_institution",
+      "topic_memberships": [
+        {
+          "topic": "topics/design-knowledge-and-labor-organization.md",
+          "role": "key_institution"
+        }
+      ],
+      "hierarchy_scope_note": "用于观察先锋平面语言在商业团队中的运用。"
+    },
+    {
       "id": "institutions:summerly-art-manufactures",
       "title": "萨默利艺术产品公司（Summerly's Art Manufactures）",
       "name_en": "Summerly's Art Manufactures",
@@ -5117,6 +5805,38 @@
       "hierarchy_scope_note": "单源pilot议题材料，基于本段具体语义；不视为影响或因果关系。"
     },
     {
+      "id": "institutions:ta-lung-machinery-works",
+      "title": "大隆铁工厂（Ta-lung Machinery Works）",
+      "name_en": "Ta-lung Machinery Works",
+      "type": "institution",
+      "type_zh": "机构",
+      "color": "#8B5CF6",
+      "tags": [
+        "世界设计史",
+        "遗漏卡复核"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "other",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1902年创办的机械企业，由蒸汽船维修转入纺织机械服务和制造。",
+      "path": "institutions/ta-lung-machinery-works.md",
+      "primary_domain": "design-history",
+      "secondary_domains": [],
+      "primary_dimension": "B",
+      "primary_theme": "B.1",
+      "secondary_themes": [],
+      "role_in_theme": "key_institution",
+      "topic_memberships": [
+        {
+          "topic": "topics/materials-components-and-distribution.md",
+          "role": "key_institution"
+        }
+      ],
+      "hierarchy_scope_note": "本地工程师对进口机械进行改良，技术服务、制造和纺织厂形成业务链。"
+    },
+    {
       "id": "institutions:talashkino",
       "title": "塔拉什基诺工艺工作室（Talashkino workshops）",
       "name_en": "Talashkino workshops",
@@ -5148,6 +5868,72 @@
         }
       ],
       "hierarchy_scope_note": "既有逐项Agent审阅明确的单源pilot位置；本次不批准正式关系。"
+    },
+    {
+      "id": "institutions:taller-de-grafica-popular",
+      "title": "大众版画工作室（Taller de Gráfica Popular）",
+      "name_en": "Taller de Gráfica Popular",
+      "type": "institution",
+      "type_zh": "机构",
+      "color": "#8B5CF6",
+      "tags": [
+        "世界设计史",
+        "两战之间与二战",
+        "来源支持"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "other",
+      "source_count": "2",
+      "evidence_status": "source_backed",
+      "description": "墨西哥集体把版画用于书刊、海报及公共活动。第37章记载其成员与德国流亡反法西斯人士合作。",
+      "path": "institutions/taller-de-grafica-popular.md",
+      "primary_domain": "design-history",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.2",
+      "secondary_themes": [],
+      "role_in_theme": "key_institution",
+      "topic_memberships": [
+        {
+          "topic": "topics/public-images-and-audience-construction.md",
+          "role": "key_institution"
+        }
+      ],
+      "hierarchy_scope_note": "用以观察跨机构合作和公共印件发行。"
+    },
+    {
+      "id": "institutions:tass-windows-studio",
+      "title": "塔斯窗口海报工作室（TASS Windows Studio）",
+      "name_en": "TASS Windows Studio",
+      "type": "institution",
+      "type_zh": "机构",
+      "color": "#8B5CF6",
+      "tags": [
+        "世界设计史",
+        "两战之间与二战",
+        "来源支持"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "other",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "二战时期苏联工作室把艺术家和诗人的合作草稿转为手工套印海报，使用写实与讽刺两种图像表达。",
+      "path": "institutions/tass-windows-studio.md",
+      "primary_domain": "design-history",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.2",
+      "secondary_themes": [],
+      "role_in_theme": "key_institution",
+      "topic_memberships": [
+        {
+          "topic": "topics/public-images-and-audience-construction.md",
+          "role": "key_institution"
+        }
+      ],
+      "hierarchy_scope_note": "第20章的罗斯塔海报提供历史参照，本卡范围是二战工作室。"
     },
     {
       "id": "institutions:thames-ironworks",
@@ -5280,6 +6066,38 @@
         }
       ],
       "hierarchy_scope_note": "既有逐项Agent审阅明确的单源pilot位置；本次不批准正式关系。"
+    },
+    {
+      "id": "institutions:vkhutemas",
+      "title": "莫斯科高等艺术暨技术学院（Vkhutemas）",
+      "name_en": "Vkhutemas",
+      "type": "institution",
+      "type_zh": "机构",
+      "color": "#8B5CF6",
+      "tags": [
+        "世界设计史",
+        "遗漏卡复核"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "other",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1920年成立的苏维埃设计与工业艺术教学机构，由此前的自由艺术工作室发展而来。",
+      "path": "institutions/vkhutemas.md",
+      "primary_domain": "design-history",
+      "secondary_domains": [],
+      "primary_dimension": "B",
+      "primary_theme": "B.2",
+      "secondary_themes": [],
+      "role_in_theme": "key_institution",
+      "topic_memberships": [
+        {
+          "topic": "topics/design-knowledge-and-labor-organization.md",
+          "role": "key_institution"
+        }
+      ],
+      "hierarchy_scope_note": "基础训练与专业工坊并置，教学目标涉及工业生产。"
     },
     {
       "id": "institutions:whitcombe-and-tombs",
@@ -15387,6 +16205,39 @@
       "hierarchy_scope_note": "延续既有逐项语义审阅的单源pilot归属，不表示跨源成熟分类。"
     },
     {
+      "id": "persons:zheng-mantuo",
+      "title": "郑曼陀（Zheng Mantuo）",
+      "name_en": "Zheng Mantuo",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "世界设计史",
+        "两战之间与二战",
+        "来源支持"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "artist",
+      "source_count": "2",
+      "evidence_status": "source_backed",
+      "description": "民国月份牌画家，用擦笔水彩和近距离肖像增强画面层次，表现都市生活姿态。",
+      "path": "persons/zheng-mantuo.md",
+      "primary_domain": "design-history",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.2",
+      "secondary_themes": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/public-images-and-audience-construction.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": "图35.06及35.07展示不同委托中人物、边框和广告文字的组合。"
+    },
+    {
       "id": "persons:zhou-muqiao",
       "title": "周幕桥",
       "name_en": "周幕桥",
@@ -16719,6 +17570,39 @@
       "hierarchy_scope_note": "延续既有逐项语义审阅的单源pilot归属，不表示跨源成熟分类。"
     },
     {
+      "id": "publications:abeceda",
+      "title": "《字母表》（Abeceda）",
+      "name_en": "Abeceda",
+      "type": "publication",
+      "type_zh": "出版物",
+      "color": "#6366F1",
+      "tags": [
+        "世界设计史",
+        "两战之间与二战",
+        "来源支持"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "other",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "捷克先锋派字母书把舞者的身体动作、摄影和大字母相配，卡雷尔·泰格参与版面设计。",
+      "path": "publications/abeceda.md",
+      "primary_domain": "design-history",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "source_publication",
+      "topic_memberships": [
+        {
+          "topic": "topics/writing-and-reproduction-systems.md",
+          "role": "source_publication"
+        }
+      ],
+      "hierarchy_scope_note": "连续页面把表演和字母形态转化为可比较的图文结构。"
+    },
+    {
       "id": "publications:abou-naddara",
       "title": "《阿布·纳达拉》（Abou Naddara）",
       "name_en": "Abou Naddara",
@@ -16840,6 +17724,38 @@
         }
       ],
       "hierarchy_scope_note": "延续既有逐项语义审阅的单源pilot归属，不表示跨源成熟分类。"
+    },
+    {
+      "id": "publications:bantu-world",
+      "title": "《班图世界》（Bantu World）",
+      "name_en": "Bantu World",
+      "type": "publication",
+      "type_zh": "出版物",
+      "color": "#6366F1",
+      "tags": [
+        "世界设计史",
+        "遗漏卡复核"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "serial_publication",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1932年创刊的南非报纸，面向中产黑人读者。",
+      "path": "publications/bantu-world.md",
+      "primary_domain": "design-history",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.2",
+      "secondary_themes": [],
+      "role_in_theme": "source_publication",
+      "topic_memberships": [
+        {
+          "topic": "topics/public-images-and-audience-construction.md",
+          "role": "source_publication"
+        }
+      ],
+      "hierarchy_scope_note": "报纸的版面和语言服务于读者市场，置于当时的出版集团与商业广告环境中。"
     },
     {
       "id": "publications:banu-musa-ingenious-devices",
@@ -17259,6 +18175,38 @@
       "hierarchy_scope_note": "按逐项语义裁决挂载的单源pilot位置；本次不改议题成员文件、不生成正式关系，跨来源成熟度待研究。"
     },
     {
+      "id": "publications:claridade",
+      "title": "《光》（Claridade）",
+      "name_en": "Claridade",
+      "type": "publication",
+      "type_zh": "出版物",
+      "color": "#6366F1",
+      "tags": [
+        "世界设计史",
+        "遗漏卡复核"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "serial_publication",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1936年在佛得角创刊的文学期刊。",
+      "path": "publications/claridade.md",
+      "primary_domain": "design-history",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "source_publication",
+      "topic_memberships": [
+        {
+          "topic": "topics/writing-and-reproduction-systems.md",
+          "role": "source_publication"
+        }
+      ],
+      "hierarchy_scope_note": "当地创作者借刊物促进现代文学与文化表达。"
+    },
+    {
       "id": "publications:commercial-political-atlas",
       "title": "商业与政治图解（The Commercial and Political Atlas）",
       "name_en": "The Commercial and Political Atlas",
@@ -17391,6 +18339,71 @@
       "hierarchy_scope_note": "沿用逐项语义审阅的单源pilot归属，不代表跨源成熟分类。"
     },
     {
+      "id": "publications:de-stijl",
+      "title": "《风格》（De Stijl）",
+      "name_en": "De Stijl",
+      "type": "publication",
+      "type_zh": "出版物",
+      "color": "#6366F1",
+      "tags": [
+        "世界设计史",
+        "遗漏卡复核"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "serial_publication",
+      "source_count": "2",
+      "evidence_status": "source_backed",
+      "description": "凡·杜斯伯格创办的先锋期刊，以刊物传播风格派主张。",
+      "path": "publications/de-stijl.md",
+      "primary_domain": "design-history",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "source_publication",
+      "topic_memberships": [
+        {
+          "topic": "topics/writing-and-reproduction-systems.md",
+          "role": "source_publication"
+        }
+      ],
+      "hierarchy_scope_note": "创刊号刊登蒙德里安的理论文章，刊头及字形把几何形式用于印件。"
+    },
+    {
+      "id": "publications:depero-futurista",
+      "title": "《德佩罗未来主义》（Depero Futurista）",
+      "name_en": "Depero Futurista",
+      "type": "publication",
+      "type_zh": "出版物",
+      "color": "#6366F1",
+      "tags": [
+        "世界设计史",
+        "两战之间与二战",
+        "来源支持"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "monograph",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "德佩罗以螺栓装订、变向文字和变化的字形组织个人作品展示。",
+      "path": "publications/depero-futurista.md",
+      "primary_domain": "design-history",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "source_publication",
+      "topic_memberships": [
+        {
+          "topic": "topics/writing-and-reproduction-systems.md",
+          "role": "source_publication"
+        }
+      ],
+      "hierarchy_scope_note": "装订结构和字形同为阅读形式的一部分。"
+    },
+    {
       "id": "publications:der-blaue-reiter-almanac",
       "title": "青骑士年历（Blaue Reiter Almanach）",
       "name_en": "Blaue Reiter Almanach",
@@ -17515,6 +18528,38 @@
         }
       ],
       "hierarchy_scope_note": "逐对象审查的本批pilot归属，不迁移既有KU，不代表跨独立来源的成熟分类。"
+    },
+    {
+      "id": "publications:die-neue-typographie",
+      "title": "《新版式》（Die Neue Typographie）",
+      "name_en": "Die Neue Typographie",
+      "type": "publication",
+      "type_zh": "出版物",
+      "color": "#6366F1",
+      "tags": [
+        "世界设计史",
+        "遗漏卡复核"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "monograph",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "扬·奇肖尔德把新版式的主张整理成适用于印刷品的著作。",
+      "path": "publications/die-neue-typographie.md",
+      "primary_domain": "design-history",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "source_publication",
+      "topic_memberships": [
+        {
+          "topic": "topics/writing-and-reproduction-systems.md",
+          "role": "source_publication"
+        }
+      ],
+      "hierarchy_scope_note": "书中从海报到商务文具讨论排版组织，出版物本身为该设计主张的可定位载体。"
     },
     {
       "id": "publications:documents-decoratifs",
@@ -17740,6 +18785,38 @@
       "role_in_theme": "",
       "topic_memberships": [],
       "hierarchy_scope_note": ""
+    },
+    {
+      "id": "publications:front-tohosha",
+      "title": "远东社《前线》（FRONT）",
+      "name_en": "FRONT",
+      "type": "publication",
+      "type_zh": "出版物",
+      "color": "#6366F1",
+      "tags": [
+        "世界设计史",
+        "遗漏卡复核"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "serial_publication",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "二战期间远东社编辑的日本多语宣传画报。",
+      "path": "publications/front-tohosha.md",
+      "primary_domain": "design-history",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.2",
+      "secondary_themes": [],
+      "role_in_theme": "source_publication",
+      "topic_memberships": [
+        {
+          "topic": "topics/public-images-and-audience-construction.md",
+          "role": "source_publication"
+        }
+      ],
+      "hierarchy_scope_note": "用分期主题、纪实摄影、凹印与蒙太奇面向帝国海外读者。"
     },
     {
       "id": "publications:gazette-du-bon-ton",
@@ -18165,6 +19242,38 @@
       "hierarchy_scope_note": "单源pilot议题材料，基于本段具体语义；不视为影响或因果关系。"
     },
     {
+      "id": "publications:iran-e-emruz",
+      "title": "《今日伊朗》（Iran-e Emruz）",
+      "name_en": "Iran-e Emruz",
+      "type": "publication",
+      "type_zh": "出版物",
+      "color": "#6366F1",
+      "tags": [
+        "世界设计史",
+        "遗漏卡复核"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "serial_publication",
+      "source_count": "2",
+      "evidence_status": "source_backed",
+      "description": "礼萨时期刊行的伊朗图文杂志，章节记1939年开始发行。",
+      "path": "publications/iran-e-emruz.md",
+      "primary_domain": "design-history",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.2",
+      "secondary_themes": [],
+      "role_in_theme": "source_publication",
+      "topic_memberships": [
+        {
+          "topic": "topics/public-images-and-audience-construction.md",
+          "role": "source_publication"
+        }
+      ],
+      "hierarchy_scope_note": "排版和摄影组合呈现现代生活的主题，图32.46是可定位的内页实例。"
+    },
+    {
       "id": "publications:journal-design-manufactures",
       "title": "《设计与制造学报》（Journal of Design and Manufactures）",
       "name_en": "Journal of Design and Manufactures",
@@ -18291,6 +19400,70 @@
       "hierarchy_scope_note": "本段具体材料的单源pilot归属；不建立正式因果或影响关系。"
     },
     {
+      "id": "publications:kino-fot",
+      "title": "《电影》杂志（Kino-fot）",
+      "name_en": "Kino-fot",
+      "type": "publication",
+      "type_zh": "出版物",
+      "color": "#6366F1",
+      "tags": [
+        "世界设计史",
+        "遗漏卡复核"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "serial_publication",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "苏俄构成主义电影刊物，罗德琴科参与封面设计。",
+      "path": "publications/kino-fot.md",
+      "primary_domain": "design-history",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "source_publication",
+      "topic_memberships": [
+        {
+          "topic": "topics/writing-and-reproduction-systems.md",
+          "role": "source_publication"
+        }
+      ],
+      "hierarchy_scope_note": "粗体刊名和放大的期号把封面组织成连续系列。"
+    },
+    {
+      "id": "publications:kitchen-planning",
+      "title": "《厨房规划》（Kitchen Planning）",
+      "name_en": "Kitchen Planning",
+      "type": "publication",
+      "type_zh": "出版物",
+      "color": "#6366F1",
+      "tags": [
+        "世界设计史",
+        "遗漏卡复核"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "other",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "简·德鲁参与编制的1944年厨房方案书册。",
+      "path": "publications/kitchen-planning.md",
+      "primary_domain": "design-history",
+      "secondary_domains": [],
+      "primary_dimension": "B",
+      "primary_theme": "B.2",
+      "secondary_themes": [],
+      "role_in_theme": "source_publication",
+      "topic_memberships": [
+        {
+          "topic": "topics/design-knowledge-and-labor-organization.md",
+          "role": "source_publication"
+        }
+      ],
+      "hierarchy_scope_note": "以不同厨房空间和设备摆放实例处理工作流程与燃气设备需求。"
+    },
+    {
       "id": "publications:klange",
       "title": "和谐（Klänge）",
       "name_en": "Klänge",
@@ -18316,6 +19489,39 @@
       "role_in_theme": "",
       "topic_memberships": [],
       "hierarchy_scope_note": ""
+    },
+    {
+      "id": "publications:klaxon",
+      "title": "《喇叭》（Klaxon）",
+      "name_en": "Klaxon",
+      "type": "publication",
+      "type_zh": "出版物",
+      "color": "#6366F1",
+      "tags": [
+        "世界设计史",
+        "两战之间与二战",
+        "来源支持"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "serial_publication",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "圣保罗现代艺术活动催生的刊物用试验排版和跨语交流表达先锋文学与艺术。",
+      "path": "publications/klaxon.md",
+      "primary_domain": "design-history",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "source_publication",
+      "topic_memberships": [
+        {
+          "topic": "topics/writing-and-reproduction-systems.md",
+          "role": "source_publication"
+        }
+      ],
+      "hierarchy_scope_note": "把排印实验与印刷厂和铅字的生产条件放在同一案例。"
     },
     {
       "id": "publications:la-premiere-aventure-celeste",
@@ -18399,6 +19605,38 @@
       "hierarchy_scope_note": ""
     },
     {
+      "id": "publications:liangyou",
+      "title": "《良友画报》（Liangyou Pictorial）",
+      "name_en": "Liangyou Pictorial",
+      "type": "publication",
+      "type_zh": "出版物",
+      "color": "#6366F1",
+      "tags": [
+        "世界设计史",
+        "遗漏卡复核"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "serial_publication",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "上海的生活画报，由伍联德创办，广用摄影。",
+      "path": "publications/liangyou.md",
+      "primary_domain": "design-history",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.2",
+      "secondary_themes": [],
+      "role_in_theme": "source_publication",
+      "topic_memberships": [
+        {
+          "topic": "topics/public-images-and-audience-construction.md",
+          "role": "source_publication"
+        }
+      ],
+      "hierarchy_scope_note": "用人物封面、都市图片故事及蒙太奇营造阅读体验，创刊确年暂不作卡片断言。"
+    },
+    {
       "id": "publications:london-gazette",
       "title": "伦敦宪报（London Gazette）",
       "name_en": "London Gazette",
@@ -18430,6 +19668,39 @@
         }
       ],
       "hierarchy_scope_note": "按逐项语义裁决挂载的单源pilot位置；本次不改议题成员文件、不生成正式关系，跨来源成熟度待研究。"
+    },
+    {
+      "id": "publications:mavo",
+      "title": "《马沃》（MAVO）",
+      "name_en": "MAVO",
+      "type": "publication",
+      "type_zh": "出版物",
+      "color": "#6366F1",
+      "tags": [
+        "世界设计史",
+        "两战之间与二战",
+        "来源支持"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "serial_publication",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "日本马沃团体刊物以粗栏线、罗马字与片假名及拼贴试验封面。",
+      "path": "publications/mavo.md",
+      "primary_domain": "design-history",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "source_publication",
+      "topic_memberships": [
+        {
+          "topic": "topics/writing-and-reproduction-systems.md",
+          "role": "source_publication"
+        }
+      ],
+      "hierarchy_scope_note": "图36.09支持首期版面辨认，收录对象为刊物。"
     },
     {
       "id": "publications:melbourne-punch",
@@ -18597,6 +19868,39 @@
       "hierarchy_scope_note": "本段具体材料的单源pilot归属；不建立正式因果或影响关系。"
     },
     {
+      "id": "publications:nippon-magazine",
+      "title": "《日本》（NIPPON）",
+      "name_en": "NIPPON",
+      "type": "publication",
+      "type_zh": "出版物",
+      "color": "#6366F1",
+      "tags": [
+        "世界设计史",
+        "两战之间与二战",
+        "来源支持"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "serial_publication",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "日本工房的多语画刊把传统景观、工业化和帝国形象置于同一连续版面。",
+      "path": "publications/nippon-magazine.md",
+      "primary_domain": "design-history",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.2",
+      "secondary_themes": [],
+      "role_in_theme": "source_publication",
+      "topic_memberships": [
+        {
+          "topic": "topics/public-images-and-audience-construction.md",
+          "role": "source_publication"
+        }
+      ],
+      "hierarchy_scope_note": "出版目标、海外公众和现代摄影在一项传播实践中相连。"
+    },
+    {
       "id": "publications:north-star-newspaper",
       "title": "北极星（North Star）",
       "name_en": "North Star",
@@ -18690,6 +19994,39 @@
       "hierarchy_scope_note": "沿用既有逐项Agent语义审阅的单源pilot位置；本次不批准正式关系。"
     },
     {
+      "id": "publications:pathe-baby",
+      "title": "《百代宝贝》（Pathé-Baby）",
+      "name_en": "Pathé-Baby",
+      "type": "publication",
+      "type_zh": "出版物",
+      "color": "#6366F1",
+      "tags": [
+        "世界设计史",
+        "两战之间与二战",
+        "来源支持"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "monograph",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "巴西书籍借用连续图像与展开页面组织近似电影帧序的阅读。",
+      "path": "publications/pathe-baby.md",
+      "primary_domain": "design-history",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "source_publication",
+      "topic_memberships": [
+        {
+          "topic": "topics/writing-and-reproduction-systems.md",
+          "role": "source_publication"
+        }
+      ],
+      "hierarchy_scope_note": "图文顺序和折页给静态印件提供移动与时间感。"
+    },
+    {
       "id": "publications:pennsylvania-gazette",
       "title": "宾夕法尼亚公报（Pennsylvania Gazette）",
       "name_en": "Pennsylvania Gazette",
@@ -18721,6 +20058,38 @@
         }
       ],
       "hierarchy_scope_note": "按逐项语义裁决挂载的单源pilot位置；本次不改议题成员文件、不生成正式关系，跨来源成熟度待研究。"
+    },
+    {
+      "id": "publications:picture-post",
+      "title": "《图片邮报》（Picture Post）",
+      "name_en": "Picture Post",
+      "type": "publication",
+      "type_zh": "出版物",
+      "color": "#6366F1",
+      "tags": [
+        "世界设计史",
+        "遗漏卡复核"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "serial_publication",
+      "source_count": "2",
+      "evidence_status": "source_backed",
+      "description": "由斯蒂芬·劳伦特创办的英国摄影周刊，源文记1938年面世。",
+      "path": "publications/picture-post.md",
+      "primary_domain": "design-history",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.2",
+      "secondary_themes": [],
+      "role_in_theme": "source_publication",
+      "topic_memberships": [
+        {
+          "topic": "topics/public-images-and-audience-construction.md",
+          "role": "source_publication"
+        }
+      ],
+      "hierarchy_scope_note": "以图片故事和连续版式呈现战时生活，图37.26为1940年封面实例。"
     },
     {
       "id": "publications:poesia-magazine",
@@ -18841,6 +20210,38 @@
         }
       ],
       "hierarchy_scope_note": "沿用既有逐项Agent语义审阅的单源pilot位置；本次不批准正式关系。"
+    },
+    {
+      "id": "publications:revista-de-antropofagia",
+      "title": "《食人族评论》（Revista de Antropofagia）",
+      "name_en": "Revista de Antropofagia",
+      "type": "publication",
+      "type_zh": "出版物",
+      "color": "#6366F1",
+      "tags": [
+        "世界设计史",
+        "遗漏卡复核"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "serial_publication",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1928年创刊的巴西先锋刊物，刊发《食人族宣言》。",
+      "path": "publications/revista-de-antropofagia.md",
+      "primary_domain": "design-history",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "source_publication",
+      "topic_memberships": [
+        {
+          "topic": "topics/writing-and-reproduction-systems.md",
+          "role": "source_publication"
+        }
+      ],
+      "hierarchy_scope_note": "其刊行形态后来改变，编辑继续进行排字和版面实验。"
     },
     {
       "id": "publications:revista-ilustrada",
@@ -19560,6 +20961,39 @@
       "hierarchy_scope_note": ""
     },
     {
+      "id": "publications:the-fleuron",
+      "title": "《花饰》（The Fleuron）",
+      "name_en": "The Fleuron",
+      "type": "publication",
+      "type_zh": "出版物",
+      "color": "#6366F1",
+      "tags": [
+        "世界设计史",
+        "两战之间与二战",
+        "来源支持"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "serial_publication",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "英国排印刊物，为私营印坊、历史字体研究与现代商业印刷提供交流平台。",
+      "path": "publications/the-fleuron.md",
+      "primary_domain": "design-history",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "source_publication",
+      "topic_memberships": [
+        {
+          "topic": "topics/writing-and-reproduction-systems.md",
+          "role": "source_publication"
+        }
+      ],
+      "hierarchy_scope_note": "本章以莫里森的参与展示字体研究怎样跨越手工印刷和机器排印。"
+    },
+    {
       "id": "publications:the-golden-hills-news",
       "title": "金山新闻（Golden Hills News）",
       "name_en": "Golden Hills News",
@@ -19620,6 +21054,38 @@
       "hierarchy_scope_note": "延续逐项审阅的单源pilot归属，不代表跨源成熟分类。"
     },
     {
+      "id": "publications:the-minimum-dwelling",
+      "title": "《最小住宅》（The Minimum Dwelling）",
+      "name_en": "The Minimum Dwelling",
+      "type": "publication",
+      "type_zh": "出版物",
+      "color": "#6366F1",
+      "tags": [
+        "世界设计史",
+        "遗漏卡复核"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "monograph",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "卡雷尔·泰格1932年出版的住宅设计著作。",
+      "path": "publications/the-minimum-dwelling.md",
+      "primary_domain": "design-history",
+      "secondary_domains": [],
+      "primary_dimension": "B",
+      "primary_theme": "B.2",
+      "secondary_themes": [],
+      "role_in_theme": "source_publication",
+      "topic_memberships": [
+        {
+          "topic": "topics/design-knowledge-and-labor-organization.md",
+          "role": "source_publication"
+        }
+      ],
+      "hierarchy_scope_note": "以公共设施和家庭劳动的重新组织讨论最小住宅。"
+    },
+    {
       "id": "publications:the-negro-artisan",
       "title": "黑人工匠（The Negro Artisan）",
       "name_en": "The Negro Artisan",
@@ -19678,6 +21144,38 @@
         }
       ],
       "hierarchy_scope_note": "延续逐项审阅的单源pilot归属，不代表跨源成熟分类。"
+    },
+    {
+      "id": "publications:the-true-record",
+      "title": "《真相画报》（The True Record）",
+      "name_en": "The True Record",
+      "type": "publication",
+      "type_zh": "出版物",
+      "color": "#6366F1",
+      "tags": [
+        "世界设计史",
+        "遗漏卡复核"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "serial_publication",
+      "source_count": "2",
+      "evidence_status": "source_backed",
+      "description": "1912年在上海发行的图文期刊，高氏兄弟参与创办。",
+      "path": "publications/the-true-record.md",
+      "primary_domain": "design-history",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.2",
+      "secondary_themes": [],
+      "role_in_theme": "source_publication",
+      "topic_memberships": [
+        {
+          "topic": "topics/public-images-and-audience-construction.md",
+          "role": "source_publication"
+        }
+      ],
+      "hierarchy_scope_note": "封面、漫画和新闻摄影是其显著的视觉构成，图35.09可回查。"
     },
     {
       "id": "publications:toronto-art-students-league-calendars",
@@ -19892,6 +21390,39 @@
       "hierarchy_scope_note": "本批pilot挂载；部分引文获得外部摘要/题录核验，不代表综述全部结论或全库成熟。"
     },
     {
+      "id": "publications:ussr-in-construction",
+      "title": "《苏联建设》（USSR in Construction）",
+      "name_en": "USSR in Construction",
+      "type": "publication",
+      "type_zh": "出版物",
+      "color": "#6366F1",
+      "tags": [
+        "世界设计史",
+        "两战之间与二战",
+        "来源支持"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "serial_publication",
+      "source_count": "3",
+      "evidence_status": "source_backed",
+      "description": "该多语国家画报用凹版、跨页与折页报道建设项目。",
+      "path": "publications/ussr-in-construction.md",
+      "primary_domain": "design-history",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.2",
+      "secondary_themes": [],
+      "role_in_theme": "source_publication",
+      "topic_memberships": [
+        {
+          "topic": "topics/public-images-and-audience-construction.md",
+          "role": "source_publication"
+        }
+      ],
+      "hierarchy_scope_note": "结合发行受众和物质版面，分析工业化形象如何形成。"
+    },
+    {
       "id": "publications:ver-sacrum",
       "title": "圣春杂志（Ver Sacrum）",
       "name_en": "Ver Sacrum",
@@ -19923,6 +21454,39 @@
         }
       ],
       "hierarchy_scope_note": "既有逐项Agent审阅明确的单源pilot位置；本次不批准正式关系。"
+    },
+    {
+      "id": "publications:woodcut-world",
+      "title": "《木刻界》（Woodcut World）",
+      "name_en": "Woodcut World",
+      "type": "publication",
+      "type_zh": "出版物",
+      "color": "#6366F1",
+      "tags": [
+        "世界设计史",
+        "两战之间与二战",
+        "来源支持"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "serial_publication",
+      "source_count": "2",
+      "evidence_status": "source_backed",
+      "description": "广州现代版画会1936年创办的刊物，由唐英伟主编，以图像、刊名及目录组成封面。",
+      "path": "publications/woodcut-world.md",
+      "primary_domain": "design-history",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "source_publication",
+      "topic_memberships": [
+        {
+          "topic": "topics/writing-and-reproduction-systems.md",
+          "role": "source_publication"
+        }
+      ],
+      "hierarchy_scope_note": "图35.12保留可辨认的版面，但仅据缩图不判定为正文所举第四期。"
     },
     {
       "id": "publications:wrens-city-churches",
@@ -20243,6 +21807,39 @@
       "hierarchy_scope_note": ""
     },
     {
+      "id": "terms:bamum-script",
+      "title": "巴穆姆文字（Bamum Script）",
+      "name_en": "Bamum Script",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "世界设计史",
+        "两战之间与二战",
+        "来源支持"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept_name",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "恩乔亚相关的本地文字用于历史、行政及历法记录，章中还讨论插图制作。",
+      "path": "terms/bamum-script.md",
+      "primary_domain": "design-history",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/writing-and-reproduction-systems.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "与章内传教印刷并列，展示本地书写形成的路径。"
+    },
+    {
       "id": "terms:banausoi",
       "title": "手工匠人（banausoi）",
       "name_en": "banausoi",
@@ -20472,6 +22069,38 @@
         }
       ],
       "hierarchy_scope_note": "按逐项语义裁决挂载的单源pilot位置；本次不改议题成员文件、不生成正式关系，跨来源成熟度待研究。"
+    },
+    {
+      "id": "terms:buenos-aires-colectivo",
+      "title": "布宜诺斯艾利斯集体小客车（Buenos Aires Colectivo）",
+      "name_en": "Buenos Aires Colectivo",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "世界设计史",
+        "遗漏卡复核"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept_name",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "两战之间在布宜诺斯艾利斯使用的小型公共交通工具类型。",
+      "path": "terms/buenos-aires-colectivo.md",
+      "primary_domain": "design-history",
+      "secondary_domains": [],
+      "primary_dimension": "B",
+      "primary_theme": "B.1",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/materials-components-and-distribution.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "客车从已有汽车部件及本地车身制作发展，服务与当时电车形成竞争。"
     },
     {
       "id": "terms:calico",
@@ -21160,6 +22789,39 @@
       "hierarchy_scope_note": "延续逐项审阅的单源pilot归属，不代表跨源成熟分类。"
     },
     {
+      "id": "terms:frank-ruhl",
+      "title": "弗兰克–吕尔体（Frank-Rühl）",
+      "name_en": "Frank-Rühl",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "世界设计史",
+        "两战之间与二战",
+        "来源支持"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept_name",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "本章讨论的希伯来印刷字体，以有别于早期字样的笔画反差参与现代排印。",
+      "path": "terms/frank-ruhl.md",
+      "primary_domain": "design-history",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/writing-and-reproduction-systems.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "可与同章讨论的其他商业字型比较。"
+    },
+    {
       "id": "terms:greek-alphabet",
       "title": "希腊字母表（Greek Alphabet）",
       "name_en": "Greek alphabet",
@@ -21191,6 +22853,71 @@
         }
       ],
       "hierarchy_scope_note": "文字书写及复制组织的形式或流程材料；单源pilot材料，不建立正式影响或因果关系。"
+    },
+    {
+      "id": "terms:guffa",
+      "title": "库筏圆舟（Guffa）",
+      "name_en": "Guffa",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "世界设计史",
+        "遗漏卡复核"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept_name",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "章节记载的伊拉克河运圆形舟，采用编织结构。",
+      "path": "terms/guffa.md",
+      "primary_domain": "design-history",
+      "secondary_domains": [],
+      "primary_dimension": "B",
+      "primary_theme": "B.1",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/materials-components-and-distribution.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "以河运用途、地方案例和用材特征界定舟型。"
+    },
+    {
+      "id": "terms:haim",
+      "title": "哈伊姆体（勒维特版）（Haim）",
+      "name_en": "Haim",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "世界设计史",
+        "两战之间与二战",
+        "来源支持"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept_name",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "本章图32.40为扬·勒维特于1929年设计的希伯来字体。横竖与斜向笔画支撑其几何形态。",
+      "path": "terms/haim.md",
+      "primary_domain": "design-history",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/writing-and-reproduction-systems.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "另有伊尔沙伊的同名手绘字母方案，证据不足以合并或把可能影响写成事实。"
     },
     {
       "id": "terms:hallstatt-culture",
@@ -21422,6 +23149,39 @@
         }
       ],
       "hierarchy_scope_note": "按逐项语义裁决挂载的单源pilot位置；本次不改议题成员文件、不生成正式关系，跨来源成熟度待研究。"
+    },
+    {
+      "id": "terms:isotype",
+      "title": "国际图画教育系统（ISOTYPE）",
+      "name_en": "ISOTYPE",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "世界设计史",
+        "两战之间与二战",
+        "来源支持"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "methodology",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "由维也纳图形统计发展而来的图像教育系统。本章说明数量由等大的重复图符表达，类别借图形及颜色区分。",
+      "path": "terms/isotype.md",
+      "primary_domain": "design-history",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.2",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/public-images-and-audience-construction.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "界定的是历史视觉系统，团队工作分工与1930年图集提供使用证据。"
     },
     {
       "id": "terms:kamon",
@@ -22146,6 +23906,39 @@
         }
       ],
       "hierarchy_scope_note": "公共信息或消费意义的图像传播材料；单源pilot材料，不建立正式影响或因果关系。"
+    },
+    {
+      "id": "terms:rosta-windows",
+      "title": "罗斯塔之窗（ROSTA Windows）",
+      "name_en": "ROSTA Windows",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "世界设计史",
+        "两战之间与二战",
+        "来源支持"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "concept_name",
+      "source_count": "2",
+      "evidence_status": "source_backed",
+      "description": "俄国革命时期通讯社陈列的系列化图文宣传，以连续画面、短诗和窗橱展示组织时事叙述。",
+      "path": "terms/rosta-windows.md",
+      "primary_domain": "design-history",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.2",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/public-images-and-audience-construction.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "第37章的塔斯案例采用另一战时机构及出版安排。"
     },
     {
       "id": "terms:russian-civil-type",
@@ -23160,6 +24953,38 @@
       "hierarchy_scope_note": "按逐项语义裁决挂载的单源pilot位置；本次不改议题成员文件、不生成正式关系，跨来源成熟度待研究。"
     },
     {
+      "id": "works:anglepoise-lamp-1932",
+      "title": "安格泡灯（Anglepoise Lamp）",
+      "name_en": "Anglepoise Lamp",
+      "type": "work",
+      "type_zh": "作品",
+      "color": "#F59E0B",
+      "tags": [
+        "世界设计史",
+        "遗漏卡复核"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "",
+      "source_count": "2",
+      "evidence_status": "source_backed",
+      "description": "乔治·卡沃丹于1932年发明的可调工作灯。",
+      "path": "works/anglepoise-lamp-1932.md",
+      "primary_domain": "design-history",
+      "secondary_domains": [],
+      "primary_dimension": "B",
+      "primary_theme": "B.1",
+      "secondary_themes": [],
+      "role_in_theme": "representative_work",
+      "topic_memberships": [
+        {
+          "topic": "topics/materials-components-and-distribution.md",
+          "role": "representative_work"
+        }
+      ],
+      "hierarchy_scope_note": "弹簧平衡使灯体可移动并保持所设位置，用于工业、办公和家庭。1932为第23章所载发明年，第26章提到1934年的参考设计，所指具体型号未明。"
+    },
+    {
       "id": "works:apolinere-enameled",
       "title": "阿波利奈尔改字广告（Apolinère Enameled）",
       "name_en": "Apolinère Enameled",
@@ -23318,6 +25143,39 @@
         }
       ],
       "hierarchy_scope_note": "沿用既有逐项Agent语义审阅的单源pilot位置；本次不批准正式关系。"
+    },
+    {
+      "id": "works:awa-r52-radio-1936",
+      "title": "AWA R52 收音机（AWA R52 Radio）",
+      "name_en": "AWA R52 Radio",
+      "type": "work",
+      "type_zh": "作品",
+      "color": "#F59E0B",
+      "tags": [
+        "世界设计史",
+        "两战之间与二战",
+        "来源支持"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "澳大利亚 AWA 的家用收音机以纵向层累的机柜造型让人联想到摩天大楼。",
+      "path": "works/awa-r52-radio-1936.md",
+      "primary_domain": "design-history",
+      "secondary_domains": [],
+      "primary_dimension": "B",
+      "primary_theme": "B.1",
+      "secondary_themes": [],
+      "role_in_theme": "representative_work",
+      "topic_memberships": [
+        {
+          "topic": "topics/materials-components-and-distribution.md",
+          "role": "representative_work"
+        }
+      ],
+      "hierarchy_scope_note": "将当地广播消费和家电外观的变化落到具体对象。"
     },
     {
       "id": "works:aztec-sun-stone",
@@ -23551,6 +25409,72 @@
       "hierarchy_scope_note": "逐对象审查的本批pilot归属，不迁移既有KU，不代表跨独立来源的成熟分类。"
     },
     {
+      "id": "works:bkf-chair-1938",
+      "title": "BKF 椅（BKF Chair）",
+      "name_en": "BKF Chair",
+      "type": "work",
+      "type_zh": "作品",
+      "color": "#F59E0B",
+      "tags": [
+        "世界设计史",
+        "两战之间与二战",
+        "来源支持"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "Grupo Austral 三位设计者用细金属框架承托悬挂的皮革座面。",
+      "path": "works/bkf-chair-1938.md",
+      "primary_domain": "design-history",
+      "secondary_domains": [],
+      "primary_dimension": "B",
+      "primary_theme": "B.1",
+      "secondary_themes": [],
+      "role_in_theme": "representative_work",
+      "topic_memberships": [
+        {
+          "topic": "topics/materials-components-and-distribution.md",
+          "role": "representative_work"
+        }
+      ],
+      "hierarchy_scope_note": "框架和座面的清晰分工形成可识别的产品构造。"
+    },
+    {
+      "id": "works:bolivarian-games-poster-1938",
+      "title": "玻利瓦尔运动会海报（Bolivarian Games Poster）",
+      "name_en": "Bolivarian Games Poster",
+      "type": "work",
+      "type_zh": "作品",
+      "color": "#F59E0B",
+      "tags": [
+        "世界设计史",
+        "两战之间与二战",
+        "来源支持"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "Trujillo Magnenat 为1938年波哥大运动会设计海报。",
+      "path": "works/bolivarian-games-poster-1938.md",
+      "primary_domain": "design-history",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.2",
+      "secondary_themes": [],
+      "role_in_theme": "representative_work",
+      "topic_memberships": [
+        {
+          "topic": "topics/public-images-and-audience-construction.md",
+          "role": "representative_work"
+        }
+      ],
+      "hierarchy_scope_note": "一件可定位的赛事公共传播委托，也是设计师商业图形与教育作品之外的案例。"
+    },
+    {
       "id": "works:boomerang",
       "title": "回飞镖（boomerang）（Boomerang）",
       "name_en": "Boomerang",
@@ -23638,6 +25562,39 @@
       "hierarchy_scope_note": ""
     },
     {
+      "id": "works:bruynzeel-kitchen-1938",
+      "title": "Bruynzeel 厨房（Bruynzeel Kitchen）",
+      "name_en": "Bruynzeel Kitchen",
+      "type": "work",
+      "type_zh": "作品",
+      "color": "#F59E0B",
+      "tags": [
+        "世界设计史",
+        "两战之间与二战",
+        "来源支持"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "皮特·兹瓦特的厨房方案以厂制标准部件组合，可按家庭空间装配。",
+      "path": "works/bruynzeel-kitchen-1938.md",
+      "primary_domain": "design-history",
+      "secondary_domains": [],
+      "primary_dimension": "B",
+      "primary_theme": "B.1",
+      "secondary_themes": [],
+      "role_in_theme": "representative_work",
+      "topic_memberships": [
+        {
+          "topic": "topics/materials-components-and-distribution.md",
+          "role": "representative_work"
+        }
+      ],
+      "hierarchy_scope_note": "此例将使用布局与可重复生产的部件合在同一设计问题。"
+    },
+    {
       "id": "works:bugatti-type-13",
       "title": "布加蒂13型赛车",
       "name_en": "布加蒂13型赛车",
@@ -23669,6 +25626,39 @@
         }
       ],
       "hierarchy_scope_note": "延续既有逐项语义审阅的单源pilot归属，不表示跨源成熟分类。"
+    },
+    {
+      "id": "works:buick-y-job-1938",
+      "title": "别克 Y-Job（Buick Y-Job）",
+      "name_en": "Buick Y-Job",
+      "type": "work",
+      "type_zh": "作品",
+      "color": "#F59E0B",
+      "tags": [
+        "世界设计史",
+        "两战之间与二战",
+        "来源支持"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "哈利·厄尔的试验车把新造型特征集中到一件整车中，作为公众反应的试验对象。",
+      "path": "works/buick-y-job-1938.md",
+      "primary_domain": "design-history",
+      "secondary_domains": [],
+      "primary_dimension": "B",
+      "primary_theme": "B.1",
+      "secondary_themes": [],
+      "role_in_theme": "representative_work",
+      "topic_memberships": [
+        {
+          "topic": "topics/materials-components-and-distribution.md",
+          "role": "representative_work"
+        }
+      ],
+      "hierarchy_scope_note": "其角色属于概念试验，超出例行年度改款。"
     },
     {
       "id": "works:calaveras-del-monton",
@@ -23927,6 +25917,38 @@
         }
       ],
       "hierarchy_scope_note": "按逐项语义裁决挂载的单源pilot位置；本次不改议题成员文件、不生成正式关系，跨来源成熟度待研究。"
+    },
+    {
+      "id": "works:coldspot-refrigerator-1935",
+      "title": "Coldspot 冰箱（Coldspot Refrigerator）",
+      "name_en": "Coldspot Refrigerator",
+      "type": "work",
+      "type_zh": "作品",
+      "color": "#F59E0B",
+      "tags": [
+        "世界设计史",
+        "遗漏卡复核"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "Sears 的冰箱改型项目，图注将1935年款归于罗维和克莱尔·霍奇曼。",
+      "path": "works/coldspot-refrigerator-1935.md",
+      "primary_domain": "design-history",
+      "secondary_domains": [],
+      "primary_dimension": "B",
+      "primary_theme": "B.1",
+      "secondary_themes": [],
+      "role_in_theme": "representative_work",
+      "topic_memberships": [
+        {
+          "topic": "topics/materials-components-and-distribution.md",
+          "role": "representative_work"
+        }
+      ],
+      "hierarchy_scope_note": "圆化外壳、竖向棱条与镀铬细节用于组织家用商品外观，保留两位设计者的署名。"
     },
     {
       "id": "works:columbia-electric-car",
@@ -24347,6 +26369,39 @@
       "hierarchy_scope_note": "本批单源pilot归属建议，需根Agent审批。"
     },
     {
+      "id": "works:eames-plywood-leg-splint-1943",
+      "title": "伊姆斯模压胶合板夹板（Eames Molded Plywood Leg Splint）",
+      "name_en": "Eames Molded Plywood Leg Splint",
+      "type": "work",
+      "type_zh": "作品",
+      "color": "#F59E0B",
+      "tags": [
+        "世界设计史",
+        "两战之间与二战",
+        "来源支持"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "伊姆斯夫妇将模压胶合板用于轻量腿夹，随后由伊文斯体系组织生产。",
+      "path": "works/eames-plywood-leg-splint-1943.md",
+      "primary_domain": "design-history",
+      "secondary_domains": [],
+      "primary_dimension": "B",
+      "primary_theme": "B.1",
+      "secondary_themes": [],
+      "role_in_theme": "representative_work",
+      "topic_memberships": [
+        {
+          "topic": "topics/materials-components-and-distribution.md",
+          "role": "representative_work"
+        }
+      ],
+      "hierarchy_scope_note": "图37.17提供可辨认的侧面轮廓，重点在材料成形和生产协作。"
+    },
+    {
       "id": "works:eckmann-type",
       "title": "艾克曼体（Eckmann type）",
       "name_en": "Eckmann type",
@@ -24378,6 +26433,38 @@
         }
       ],
       "hierarchy_scope_note": "既有逐项Agent审阅明确的单源pilot位置；本次不批准正式关系。"
+    },
+    {
+      "id": "works:ekco-ad65-1934",
+      "title": "EKCO AD65 收音机（EKCO AD65 Radio）",
+      "name_en": "EKCO AD65 Radio",
+      "type": "work",
+      "type_zh": "作品",
+      "color": "#F59E0B",
+      "tags": [
+        "世界设计史",
+        "遗漏卡复核"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "威尔斯·科茨设计的圆形外壳收音机，正文记首版于1934年问世。",
+      "path": "works/ekco-ad65-1934.md",
+      "primary_domain": "design-history",
+      "secondary_domains": [],
+      "primary_dimension": "B",
+      "primary_theme": "B.1",
+      "secondary_themes": [],
+      "role_in_theme": "representative_work",
+      "topic_memberships": [
+        {
+          "topic": "topics/materials-components-and-distribution.md",
+          "role": "representative_work"
+        }
+      ],
+      "hierarchy_scope_note": "圆形壳体及简化的小部件在家用产品中结合了造型与制造条件。"
     },
     {
       "id": "works:ericsson-telephone",
@@ -24444,6 +26531,39 @@
         }
       ],
       "hierarchy_scope_note": "按逐项语义裁决挂载的单源pilot位置；本次不改议题成员文件、不生成正式关系，跨来源成熟度待研究。"
+    },
+    {
+      "id": "works:fiesta-dinnerware-1936",
+      "title": "Fiesta 餐具（Fiesta Dinnerware）",
+      "name_en": "Fiesta Dinnerware",
+      "type": "work",
+      "type_zh": "作品",
+      "color": "#F59E0B",
+      "tags": [
+        "世界设计史",
+        "两战之间与二战",
+        "来源支持"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "雷德设计的系列餐具以重复圈纹和多种颜色组织产品，可按单件混搭。",
+      "path": "works/fiesta-dinnerware-1936.md",
+      "primary_domain": "design-history",
+      "secondary_domains": [],
+      "primary_dimension": "B",
+      "primary_theme": "B.1",
+      "secondary_themes": [],
+      "role_in_theme": "representative_work",
+      "topic_memberships": [
+        {
+          "topic": "topics/materials-components-and-distribution.md",
+          "role": "representative_work"
+        }
+      ],
+      "hierarchy_scope_note": "销售单位和形态的一致性共同扩大使用组合。"
     },
     {
       "id": "works:fluyt",
@@ -24578,6 +26698,38 @@
       "hierarchy_scope_note": "沿用逐项语义审阅的单源pilot归属，不代表跨源成熟分类。"
     },
     {
+      "id": "works:frankfurt-kitchen",
+      "title": "法兰克福厨房（Frankfurt Kitchen）",
+      "name_en": "Frankfurt Kitchen",
+      "type": "work",
+      "type_zh": "作品",
+      "color": "#F59E0B",
+      "tags": [
+        "世界设计史",
+        "遗漏卡复核"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "",
+      "source_count": "2",
+      "evidence_status": "source_backed",
+      "description": "格蕾特·舒特–利霍茨基设计的家务效率方案。",
+      "path": "works/frankfurt-kitchen.md",
+      "primary_domain": "design-history",
+      "secondary_domains": [],
+      "primary_dimension": "B",
+      "primary_theme": "B.1",
+      "secondary_themes": [],
+      "role_in_theme": "representative_work",
+      "topic_memberships": [
+        {
+          "topic": "topics/materials-components-and-distribution.md",
+          "role": "representative_work"
+        }
+      ],
+      "hierarchy_scope_note": "第24章用其布局与荷兰住户条件的差异讨论设计移植。第37章将其放入设备与空间的厨房规划谱系。"
+    },
+    {
       "id": "works:franklin-gothic",
       "title": "富兰克林哥特体",
       "name_en": "富兰克林哥特体",
@@ -24669,6 +26821,38 @@
         }
       ],
       "hierarchy_scope_note": "本批单源pilot归属建议，需根Agent审批。"
+    },
+    {
+      "id": "works:futura-1927",
+      "title": "未来体（Futura）",
+      "name_en": "Futura",
+      "type": "work",
+      "type_zh": "作品",
+      "color": "#F59E0B",
+      "tags": [
+        "世界设计史",
+        "遗漏卡复核"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "保罗·伦纳设计的几何无衬线字系，1927年由鲍尔铸字厂采用。",
+      "path": "works/futura-1927.md",
+      "primary_domain": "design-history",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.1",
+      "secondary_themes": [],
+      "role_in_theme": "representative_work",
+      "topic_memberships": [
+        {
+          "topic": "topics/writing-and-reproduction-systems.md",
+          "role": "representative_work"
+        }
+      ],
+      "hierarchy_scope_note": "设计兼顾面向广告的大号字样与用于连续文字的小号字样。"
     },
     {
       "id": "works:gibson-girl",
@@ -25165,6 +27349,72 @@
       "hierarchy_scope_note": "沿用既有逐项Agent语义审阅的单源pilot位置；本次不批准正式关系。"
     },
     {
+      "id": "works:kali-cigarettes-calendar-1908",
+      "title": "卡莉香烟月份牌（Kali Cigarettes Calendar）",
+      "name_en": "Kali Cigarettes Calendar",
+      "type": "work",
+      "type_zh": "作品",
+      "color": "#F59E0B",
+      "tags": [
+        "世界设计史",
+        "两战之间与二战",
+        "来源支持"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1908年的卷烟月份牌在同一印件上并置卡莉女神和制造商标识，作者将图像置于印度抵制进口货的语境。",
+      "path": "works/kali-cigarettes-calendar-1908.md",
+      "primary_domain": "design-history",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.2",
+      "secondary_themes": [],
+      "role_in_theme": "representative_work",
+      "topic_memberships": [
+        {
+          "topic": "topics/public-images-and-audience-construction.md",
+          "role": "representative_work"
+        }
+      ],
+      "hierarchy_scope_note": "图34.04支持主构图，细小符号需回查图注和原件。"
+    },
+    {
+      "id": "works:kalyan-khajina-poster-1924",
+      "title": "《卡利安的珍宝》海报（Kalyan Khajina Poster）",
+      "name_en": "Kalyan Khajina Poster",
+      "type": "work",
+      "type_zh": "作品",
+      "color": "#F59E0B",
+      "tags": [
+        "世界设计史",
+        "两战之间与二战",
+        "来源支持"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "巴伯拉·佩因特以希瓦吉发现宝藏的戏剧场景组织1924年海报，主要人物和片名集中呈现。",
+      "path": "works/kalyan-khajina-poster-1924.md",
+      "primary_domain": "design-history",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.2",
+      "secondary_themes": [],
+      "role_in_theme": "representative_work",
+      "topic_memberships": [
+        {
+          "topic": "topics/public-images-and-audience-construction.md",
+          "role": "representative_work"
+        }
+      ],
+      "hierarchy_scope_note": "可见关键场景取自电影但延续了戏剧海报策略。"
+    },
+    {
       "id": "works:kanban",
       "title": "看板（kanban）",
       "name_en": "kanban",
@@ -25396,6 +27646,72 @@
       "hierarchy_scope_note": "沿用既有逐项Agent语义审阅的单源pilot位置；本次不批准正式关系。"
     },
     {
+      "id": "works:landi-chair-1938",
+      "title": "兰迪椅（Landi Chair）",
+      "name_en": "Landi Chair",
+      "type": "work",
+      "type_zh": "作品",
+      "color": "#F59E0B",
+      "tags": [
+        "世界设计史",
+        "两战之间与二战",
+        "来源支持"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "与1939年瑞士国家展览相连的座椅，以成形轻金属构造出简明的座背与支架。",
+      "path": "works/landi-chair-1938.md",
+      "primary_domain": "design-history",
+      "secondary_domains": [],
+      "primary_dimension": "B",
+      "primary_theme": "B.1",
+      "secondary_themes": [],
+      "role_in_theme": "representative_work",
+      "topic_memberships": [
+        {
+          "topic": "topics/materials-components-and-distribution.md",
+          "role": "representative_work"
+        }
+      ],
+      "hierarchy_scope_note": "展览为工业材料进入公共家具场景提供了一次可定位的委托。"
+    },
+    {
+      "id": "works:levant-fair-flying-camel-1932",
+      "title": "黎凡特博览会飞骆驼标志（Flying Camel emblem of the Levant Fair）",
+      "name_en": "Flying Camel emblem of the Levant Fair",
+      "type": "work",
+      "type_zh": "作品",
+      "color": "#F59E0B",
+      "tags": [
+        "世界设计史",
+        "两战之间与二战",
+        "来源支持"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "阿里耶·埃尔-哈纳尼为1932年黎凡特博览会设计飞骆驼标志。它与现代展馆及印件共同承担展会识别。",
+      "path": "works/levant-fair-flying-camel-1932.md",
+      "primary_domain": "design-history",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.2",
+      "secondary_themes": [],
+      "role_in_theme": "representative_work",
+      "topic_memberships": [
+        {
+          "topic": "topics/public-images-and-audience-construction.md",
+          "role": "representative_work"
+        }
+      ],
+      "hierarchy_scope_note": "标志将本地动物意象与飞行形式相接。"
+    },
+    {
       "id": "works:levha",
       "title": "书法铭文板（levha）",
       "name_en": "levha",
@@ -25522,6 +27838,39 @@
       "hierarchy_scope_note": "本批单源pilot归属建议，需根Agent审批。"
     },
     {
+      "id": "works:london-underground-diagram-1933",
+      "title": "伦敦地铁线路图（London Underground Diagram）",
+      "name_en": "London Underground Diagram",
+      "type": "work",
+      "type_zh": "作品",
+      "color": "#F59E0B",
+      "tags": [
+        "世界设计史",
+        "两战之间与二战",
+        "来源支持"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "贝克以水平、竖直与斜向线条梳理线路，以车站和换乘关系组织版面。",
+      "path": "works/london-underground-diagram-1933.md",
+      "primary_domain": "design-history",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.2",
+      "secondary_themes": [],
+      "role_in_theme": "representative_work",
+      "topic_memberships": [
+        {
+          "topic": "topics/public-images-and-audience-construction.md",
+          "role": "representative_work"
+        }
+      ],
+      "hierarchy_scope_note": "映射的核心是网络连通性，真实地理距离被概括。"
+    },
+    {
       "id": "works:london-underground-roundel",
       "title": "伦敦地铁圆环标志",
       "name_en": "伦敦地铁圆环标志",
@@ -25646,6 +27995,38 @@
         }
       ],
       "hierarchy_scope_note": "既有逐项Agent审阅明确的单源pilot位置；本次不批准正式关系。"
+    },
+    {
+      "id": "works:massey-harris-no-20-combine-1937",
+      "title": "马西–哈里斯20号联合收割机（Massey-Harris Number 20 Combine）",
+      "name_en": "Massey-Harris Number 20 Combine",
+      "type": "work",
+      "type_zh": "作品",
+      "color": "#F59E0B",
+      "tags": [
+        "世界设计史",
+        "遗漏卡复核"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "由汤姆·卡罗尔领衔团队在1937年完成的加拿大自走式联合收割机。",
+      "path": "works/massey-harris-no-20-combine-1937.md",
+      "primary_domain": "design-history",
+      "secondary_domains": [],
+      "primary_dimension": "B",
+      "primary_theme": "B.1",
+      "secondary_themes": [],
+      "role_in_theme": "representative_work",
+      "topic_memberships": [
+        {
+          "topic": "topics/materials-components-and-distribution.md",
+          "role": "representative_work"
+        }
+      ],
+      "hierarchy_scope_note": "同一机器集成收割、脱粒和谷物输送，可由单人操作。"
     },
     {
       "id": "works:maya-polychrome-vase",
@@ -25780,6 +28161,38 @@
       "hierarchy_scope_note": "按逐项语义裁决挂载的单源pilot位置；本次不改议题成员文件、不生成正式关系，跨来源成熟度待研究。"
     },
     {
+      "id": "works:moka-express-1933",
+      "title": "比亚乐堤摩卡壶（Moka Express）",
+      "name_en": "Moka Express",
+      "type": "work",
+      "type_zh": "作品",
+      "color": "#F59E0B",
+      "tags": [
+        "世界设计史",
+        "遗漏卡复核"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "阿方索·比亚乐堤于1933年开始销售的炉面咖啡器。",
+      "path": "works/moka-express-1933.md",
+      "primary_domain": "design-history",
+      "secondary_domains": [],
+      "primary_dimension": "B",
+      "primary_theme": "B.1",
+      "secondary_themes": [],
+      "role_in_theme": "representative_work",
+      "topic_memberships": [
+        {
+          "topic": "topics/materials-components-and-distribution.md",
+          "role": "representative_work"
+        }
+      ],
+      "hierarchy_scope_note": "铝制多面体壶身将工业材料与家用器皿造型相连。"
+    },
+    {
       "id": "works:moulin-rouge-poster-1891",
       "title": "1891年《红磨坊》海报（Moulin Rouge Poster 1891）",
       "name_en": "Moulin Rouge Poster 1891",
@@ -25910,6 +28323,38 @@
         }
       ],
       "hierarchy_scope_note": "按逐项语义裁决挂载的单源pilot位置；本次不改议题成员文件、不生成正式关系，跨来源成熟度待研究。"
+    },
+    {
+      "id": "works:normandie-grand-salon-1935",
+      "title": "诺曼底号主沙龙室内（Normandie Grand Salon）",
+      "name_en": "Normandie Grand Salon",
+      "type": "work",
+      "type_zh": "作品",
+      "color": "#F59E0B",
+      "tags": [
+        "世界设计史",
+        "遗漏卡复核"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "1935年图注所示的远洋客轮主沙龙由罗杰-亨利·艾斯珀特主持设计。",
+      "path": "works/normandie-grand-salon-1935.md",
+      "primary_domain": "design-history",
+      "secondary_domains": [],
+      "primary_dimension": "B",
+      "primary_theme": "B.1",
+      "secondary_themes": [],
+      "role_in_theme": "representative_work",
+      "topic_memberships": [
+        {
+          "topic": "topics/materials-components-and-distribution.md",
+          "role": "representative_work"
+        }
+      ],
+      "hierarchy_scope_note": "室内把建筑布置、装饰墙面和家具纳入多方制作委托。"
     },
     {
       "id": "works:officials-hat-chair",
@@ -26108,6 +28553,71 @@
         }
       ],
       "hierarchy_scope_note": "单源pilot议题材料，基于本段具体语义；不视为影响或因果关系。"
+    },
+    {
+      "id": "works:perriand-bamboo-chaise-1940",
+      "title": "佩里安竹躺椅（Charlotte Perriand’s Bamboo Chaise Longue）",
+      "name_en": "Charlotte Perriand’s Bamboo Chaise Longue",
+      "type": "work",
+      "type_zh": "作品",
+      "color": "#F59E0B",
+      "tags": [
+        "世界设计史",
+        "两战之间与二战",
+        "来源支持"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "佩里安在日本的设计样品以竹条与底架构成连续弧面，图37.11标为1940年。",
+      "path": "works/perriand-bamboo-chaise-1940.md",
+      "primary_domain": "design-history",
+      "secondary_domains": [],
+      "primary_dimension": "B",
+      "primary_theme": "B.1",
+      "secondary_themes": [],
+      "role_in_theme": "representative_work",
+      "topic_memberships": [
+        {
+          "topic": "topics/materials-components-and-distribution.md",
+          "role": "representative_work"
+        }
+      ],
+      "hierarchy_scope_note": "与次年高岛屋《传统—选择—创造》的材料与工艺讨论相连。"
+    },
+    {
+      "id": "works:ph-4-3-table-lamp-1927",
+      "title": "PH 4-3 台灯（PH 4-3 Table Lamp）",
+      "name_en": "PH 4-3 Table Lamp",
+      "type": "work",
+      "type_zh": "作品",
+      "color": "#F59E0B",
+      "tags": [
+        "世界设计史",
+        "遗漏卡复核"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "章中图26.09标示的波尔·亨宁森台灯，标年1927。",
+      "path": "works/ph-4-3-table-lamp-1927.md",
+      "primary_domain": "design-history",
+      "secondary_domains": [],
+      "primary_dimension": "B",
+      "primary_theme": "B.1",
+      "secondary_themes": [],
+      "role_in_theme": "representative_work",
+      "topic_memberships": [
+        {
+          "topic": "topics/materials-components-and-distribution.md",
+          "role": "representative_work"
+        }
+      ],
+      "hierarchy_scope_note": "用多层灯罩控制灯泡眩光，本卡范围为图注所指的台灯款。"
     },
     {
       "id": "works:pneumatic-bicycle-tyre",
@@ -26520,6 +29030,70 @@
       "hierarchy_scope_note": "本批单源pilot归属建议，需根Agent审批。"
     },
     {
+      "id": "works:rietveld-red-and-blue-chair-1918",
+      "title": "里特维德红蓝椅（Red and Blue Chair）",
+      "name_en": "Red and Blue Chair",
+      "type": "work",
+      "type_zh": "作品",
+      "color": "#F59E0B",
+      "tags": [
+        "世界设计史",
+        "遗漏卡复核"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "格里特·里特维德于1918年设计后来被称为红蓝椅的座椅。",
+      "path": "works/rietveld-red-and-blue-chair-1918.md",
+      "primary_domain": "design-history",
+      "secondary_domains": [],
+      "primary_dimension": "B",
+      "primary_theme": "B.1",
+      "secondary_themes": [],
+      "role_in_theme": "representative_work",
+      "topic_memberships": [
+        {
+          "topic": "topics/materials-components-and-distribution.md",
+          "role": "representative_work"
+        }
+      ],
+      "hierarchy_scope_note": "条杆和木板构成同一件家具，名称中的配色属于其后版本的发展。"
+    },
+    {
+      "id": "works:rodchenko-workers-club-1925",
+      "title": "罗德琴科工人俱乐部展陈（Rodchenko’s Workers’ Club）",
+      "name_en": "Rodchenko’s Workers’ Club",
+      "type": "work",
+      "type_zh": "作品",
+      "color": "#F59E0B",
+      "tags": [
+        "世界设计史",
+        "遗漏卡复核"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "",
+      "source_count": "2",
+      "evidence_status": "source_backed",
+      "description": "为1925年巴黎博览会苏联展馆设计的工人俱乐部陈设。",
+      "path": "works/rodchenko-workers-club-1925.md",
+      "primary_domain": "design-history",
+      "secondary_domains": [],
+      "primary_dimension": "B",
+      "primary_theme": "B.2",
+      "secondary_themes": [],
+      "role_in_theme": "representative_work",
+      "topic_memberships": [
+        {
+          "topic": "topics/design-knowledge-and-labor-organization.md",
+          "role": "representative_work"
+        }
+      ],
+      "hierarchy_scope_note": "阅读、观影、游戏及讨论有相应的空间和家具配置，可观察展陈如何表达集体使用。"
+    },
+    {
       "id": "works:rolls-royce-silver-ghost",
       "title": "劳斯莱斯银魂",
       "name_en": "劳斯莱斯银魂",
@@ -26716,6 +29290,39 @@
         }
       ],
       "hierarchy_scope_note": "材料、成形和部件组织的历史材料或分类锚点；单源pilot材料，不建立正式影响或因果关系。"
+    },
+    {
+      "id": "works:siamese-garuda-insignia",
+      "title": "暹罗金翅鸟官服标志（Siamese Garuda Insignia）",
+      "name_en": "Siamese Garuda Insignia",
+      "type": "work",
+      "type_zh": "作品",
+      "color": "#F59E0B",
+      "tags": [
+        "世界设计史",
+        "两战之间与二战",
+        "来源支持"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "本章记载拉利斯王子将官服标志中多神图式减为金翅鸟。",
+      "path": "works/siamese-garuda-insignia.md",
+      "primary_domain": "design-history",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.2",
+      "secondary_themes": [],
+      "role_in_theme": "representative_work",
+      "topic_memberships": [
+        {
+          "topic": "topics/public-images-and-audience-construction.md",
+          "role": "representative_work"
+        }
+      ],
+      "hierarchy_scope_note": "可定位为官方服章图形，显示宗教意象怎样进入近代国家识别。"
     },
     {
       "id": "works:sitzmaschine",
@@ -27035,6 +29642,39 @@
         }
       ],
       "hierarchy_scope_note": "逐对象审查的本批pilot归属，不迁移既有KU，不代表跨独立来源的成熟分类。"
+    },
+    {
+      "id": "works:tiger-balm-packaging-1909",
+      "title": "虎标万金油商标与包装（Tiger Balm Trademark and Packaging）",
+      "name_en": "Tiger Balm Trademark and Packaging",
+      "type": "work",
+      "type_zh": "作品",
+      "color": "#F59E0B",
+      "tags": [
+        "世界设计史",
+        "两战之间与二战",
+        "来源支持"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "虎标以跃虎维持不同市场的产品识别，罐及外盒提供共同形式，而广告语言随市场更换。",
+      "path": "works/tiger-balm-packaging-1909.md",
+      "primary_domain": "design-history",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.2",
+      "secondary_themes": [],
+      "role_in_theme": "representative_work",
+      "topic_memberships": [
+        {
+          "topic": "topics/public-images-and-audience-construction.md",
+          "role": "representative_work"
+        }
+      ],
+      "hierarchy_scope_note": "图34.09作为具体包装实例，支持比较图像识别与市场在地化。"
     },
     {
       "id": "works:trellis-wallpaper",
@@ -27392,6 +30032,71 @@
         }
       ],
       "hierarchy_scope_note": "按逐项语义裁决挂载的单源pilot位置；本次不改议题成员文件、不生成正式关系，跨来源成熟度待研究。"
+    },
+    {
+      "id": "works:wassily-chair-1925",
+      "title": "瓦西里椅（Wassily Chair）",
+      "name_en": "Wassily Chair",
+      "type": "work",
+      "type_zh": "作品",
+      "color": "#F59E0B",
+      "tags": [
+        "世界设计史",
+        "遗漏卡复核"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "马塞尔·布劳耶1925年的钢管座椅，早期方案用镀镍管材和织物。",
+      "path": "works/wassily-chair-1925.md",
+      "primary_domain": "design-history",
+      "secondary_domains": [],
+      "primary_dimension": "B",
+      "primary_theme": "B.1",
+      "secondary_themes": [],
+      "role_in_theme": "representative_work",
+      "topic_memberships": [
+        {
+          "topic": "topics/materials-components-and-distribution.md",
+          "role": "representative_work"
+        }
+      ],
+      "hierarchy_scope_note": "框架、座面和靠背的材料分工清楚，织物与后续皮革版本可区分。"
+    },
+    {
+      "id": "works:we-can-do-it-1942",
+      "title": "《我们能做到！》海报（We Can Do It!）",
+      "name_en": "We Can Do It!",
+      "type": "work",
+      "type_zh": "作品",
+      "color": "#F59E0B",
+      "tags": [
+        "世界设计史",
+        "两战之间与二战",
+        "来源支持"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "霍华德·米勒为西屋厂内推广制作的海报，由女性工人形象、屈臂姿势与对话标题构成画面。",
+      "path": "works/we-can-do-it-1942.md",
+      "primary_domain": "design-history",
+      "secondary_domains": [],
+      "primary_dimension": "C",
+      "primary_theme": "C.2",
+      "secondary_themes": [],
+      "role_in_theme": "representative_work",
+      "topic_memberships": [
+        {
+          "topic": "topics/public-images-and-audience-construction.md",
+          "role": "representative_work"
+        }
+      ],
+      "hierarchy_scope_note": "第37章记述其战时传播范围主要在公司内部。"
     },
     {
       "id": "works:weiss-fraktur",
@@ -27970,29 +30675,29 @@
     ]
   },
   "stats": {
-    "total_nodes": 868,
+    "total_nodes": 951,
     "total_links": 8,
-    "relation_index_total": 1422,
-    "skipped_non_unit_relations": 1414,
+    "relation_index_total": 1578,
+    "skipped_non_unit_relations": 1570,
     "by_type": {
-      "person": 315,
-      "institution": 111,
+      "person": 316,
+      "institution": 125,
       "place": 2,
-      "work": 143,
-      "publication": 109,
-      "term": 92,
+      "work": 171,
+      "publication": 131,
+      "term": 99,
       "procedure": 34,
-      "event": 21,
+      "event": 27,
       "family": 0,
       "polity": 3,
-      "architecture": 29,
+      "architecture": 34,
       "archive": 9
     },
     "hierarchy": {
-      "domain_assigned": 728,
-      "dimension_assigned": 697,
-      "theme_assigned": 697,
-      "topic_assigned": 697
+      "domain_assigned": 811,
+      "dimension_assigned": 780,
+      "theme_assigned": 780,
+      "topic_assigned": 780
     },
     "structure_nodes": {
       "domains": 1,

@@ -1,0 +1,39 @@
+{
+  "batch_status": "verified",
+  "release_gate": "blocked_generated_snapshot_diff",
+  "checked_at": "2026-12-13T22:39:16+08:00",
+  "commands": [
+    {
+      "command": ".\\.venv\\Scripts\\python.exe scripts\\validate_processing_package.py 03-processing\\2026-unknown-world-design-history-ch20-ch37",
+      "exit_code": 0,
+      "result": "处理包校验通过，无问题。"
+    },
+    {
+      "command": ".\\.venv\\Scripts\\python.exe -m pytest tests",
+      "exit_code": 0,
+      "result": "286项测试及21项子测试通过。"
+    },
+    {
+      "command": ".\\.venv\\Scripts\\python.exe scripts\\audit_system_upgrade_chain.py",
+      "exit_code": 0,
+      "result": "18项通过。"
+    },
+    {
+      "command": ".\\.venv\\Scripts\\python.exe scripts\\run_sync_closure.py --refresh-generated --full --check-generated",
+      "exit_code": 1,
+      "result": "索引刷新和第1–16步通过。第17步生成快照与 Git HEAD 有差异，发布门禁阻断。"
+    }
+  ],
+  "local_validation": {
+    "applied_candidates_in_index": 34,
+    "new_card_refs_in_graph": 34,
+    "cards_with_verified_hashes": 83,
+    "original_cards_unchanged": 49
+  },
+  "release_log": "new-card-audit-release.log",
+  "release_exit_code": 1,
+  "test_counts": {
+    "passed": 286,
+    "subtests_passed": 21
+  }
+}

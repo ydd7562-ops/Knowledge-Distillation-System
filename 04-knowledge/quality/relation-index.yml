@@ -1,7 +1,7 @@
 # Relation Index v2.1
-# generated: 2026-12-08
-# total: 1422
-# sources: {'inferred_by_rule': 1350, 'explicit': 72}
+# generated: 2026-12-13
+# total: 1578
+# sources: {'inferred_by_rule': 1506, 'explicit': 72}
 
 - source: persons/abd-allah-zakhir.md
   source_type: person
@@ -5427,6 +5427,28 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: persons/zheng-mantuo.md
+  source_type: person
+  target: structure/themes/commercial-and-public-visual-communication.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: key_person'
+  evidence: 'hierarchy.role_in_theme: key_person'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: persons/zheng-mantuo.md
+  source_type: person
+  target: structure/topics/public-images-and-audience-construction.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: key_person'
+  evidence: 'hierarchy.topic_memberships.role: key_person'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: persons/zhou-muqiao.md
   source_type: person
   target: structure/themes/commercial-and-public-visual-communication.md
@@ -5471,6 +5493,28 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: institutions/achimota-college.md
+  source_type: institution
+  target: structure/themes/design-labor-education-and-reform.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: key_institution'
+  evidence: 'hierarchy.role_in_theme: key_institution'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: institutions/achimota-college.md
+  source_type: institution
+  target: structure/topics/design-knowledge-and-labor-organization.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: key_institution'
+  evidence: 'hierarchy.topic_memberships.role: key_institution'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: institutions/aiga.md
   source_type: institution
   target: structure/themes/writing-type-and-book-systems.md
@@ -5483,6 +5527,28 @@
   bidirectional_required: false
   review_status: auto_validated
 - source: institutions/aiga.md
+  source_type: institution
+  target: structure/topics/writing-and-reproduction-systems.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: key_institution'
+  evidence: 'hierarchy.topic_memberships.role: key_institution'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: institutions/american-mission-press-beirut.md
+  source_type: institution
+  target: structure/themes/writing-type-and-book-systems.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: key_institution'
+  evidence: 'hierarchy.role_in_theme: key_institution'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: institutions/american-mission-press-beirut.md
   source_type: institution
   target: structure/topics/writing-and-reproduction-systems.md
   target_type: topic
@@ -5571,6 +5637,28 @@
   bidirectional_required: false
   review_status: auto_validated
 - source: institutions/art-workers-guild.md
+  source_type: institution
+  target: structure/topics/design-knowledge-and-labor-organization.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: key_institution'
+  evidence: 'hierarchy.topic_memberships.role: key_institution'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: institutions/artek.md
+  source_type: institution
+  target: structure/themes/design-labor-education-and-reform.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: key_institution'
+  evidence: 'hierarchy.role_in_theme: key_institution'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: institutions/artek.md
   source_type: institution
   target: structure/topics/design-knowledge-and-labor-organization.md
   target_type: topic
@@ -5713,6 +5801,28 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: institutions/bauhaus.md
+  source_type: institution
+  target: structure/themes/design-labor-education-and-reform.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: key_institution'
+  evidence: 'hierarchy.role_in_theme: key_institution'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: institutions/bauhaus.md
+  source_type: institution
+  target: structure/topics/design-knowledge-and-labor-organization.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: key_institution'
+  evidence: 'hierarchy.topic_memberships.role: key_institution'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: institutions/bon-marche.md
   source_type: institution
   target: structure/themes/commercial-and-public-visual-communication.md
@@ -5835,6 +5945,28 @@
   bidirectional_required: false
   review_status: auto_validated
 - source: institutions/century-guild.md
+  source_type: institution
+  target: structure/topics/design-knowledge-and-labor-organization.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: key_institution'
+  evidence: 'hierarchy.topic_memberships.role: key_institution'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: institutions/chilean-school-of-applied-arts.md
+  source_type: institution
+  target: structure/themes/design-labor-education-and-reform.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: key_institution'
+  evidence: 'hierarchy.role_in_theme: key_institution'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: institutions/chilean-school-of-applied-arts.md
   source_type: institution
   target: structure/topics/design-knowledge-and-labor-organization.md
   target_type: topic
@@ -6043,6 +6175,28 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: institutions/ecole-du-meuble.md
+  source_type: institution
+  target: structure/themes/design-labor-education-and-reform.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: key_institution'
+  evidence: 'hierarchy.role_in_theme: key_institution'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: institutions/ecole-du-meuble.md
+  source_type: institution
+  target: structure/topics/design-knowledge-and-labor-organization.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: key_institution'
+  evidence: 'hierarchy.topic_memberships.role: key_institution'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: institutions/ehl-i-hiref.md
   source_type: institution
   target: structure/themes/design-labor-education-and-reform.md
@@ -6057,6 +6211,28 @@
 - source: institutions/ehl-i-hiref.md
   source_type: institution
   target: structure/topics/design-knowledge-and-labor-organization.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: key_institution'
+  evidence: 'hierarchy.topic_memberships.role: key_institution'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: institutions/elektrit.md
+  source_type: institution
+  target: structure/themes/materials-and-scaled-production.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: key_institution'
+  evidence: 'hierarchy.role_in_theme: key_institution'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: institutions/elektrit.md
+  source_type: institution
+  target: structure/topics/materials-components-and-distribution.md
   target_type: topic
   relation_type: member_of
   note: 'hierarchy Topic role: key_institution'
@@ -6417,6 +6593,28 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: institutions/industrial-arts-research-institute.md
+  source_type: institution
+  target: structure/themes/design-labor-education-and-reform.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: key_institution'
+  evidence: 'hierarchy.role_in_theme: key_institution'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: institutions/industrial-arts-research-institute.md
+  source_type: institution
+  target: structure/topics/design-knowledge-and-labor-organization.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: key_institution'
+  evidence: 'hierarchy.topic_memberships.role: key_institution'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: institutions/insel-verlag.md
   source_type: institution
   target: structure/themes/writing-type-and-book-systems.md
@@ -6517,6 +6715,28 @@
   bidirectional_required: false
   review_status: auto_validated
 - source: institutions/kanazawa-industrial-school.md
+  source_type: institution
+  target: structure/topics/design-knowledge-and-labor-organization.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: key_institution'
+  evidence: 'hierarchy.topic_memberships.role: key_institution'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: institutions/keiji-kobo.md
+  source_type: institution
+  target: structure/themes/design-labor-education-and-reform.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: key_institution'
+  evidence: 'hierarchy.role_in_theme: key_institution'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: institutions/keiji-kobo.md
   source_type: institution
   target: structure/topics/design-knowledge-and-labor-organization.md
   target_type: topic
@@ -7319,6 +7539,28 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: institutions/studio-boggeri.md
+  source_type: institution
+  target: structure/themes/design-labor-education-and-reform.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: key_institution'
+  evidence: 'hierarchy.role_in_theme: key_institution'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: institutions/studio-boggeri.md
+  source_type: institution
+  target: structure/topics/design-knowledge-and-labor-organization.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: key_institution'
+  evidence: 'hierarchy.topic_memberships.role: key_institution'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: institutions/summerly-art-manufactures.md
   source_type: institution
   target: structure/themes/design-labor-education-and-reform.md
@@ -7341,6 +7583,28 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: institutions/ta-lung-machinery-works.md
+  source_type: institution
+  target: structure/themes/materials-and-scaled-production.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: key_institution'
+  evidence: 'hierarchy.role_in_theme: key_institution'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: institutions/ta-lung-machinery-works.md
+  source_type: institution
+  target: structure/topics/materials-components-and-distribution.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: key_institution'
+  evidence: 'hierarchy.topic_memberships.role: key_institution'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: institutions/talashkino.md
   source_type: institution
   target: structure/themes/design-labor-education-and-reform.md
@@ -7355,6 +7619,50 @@
 - source: institutions/talashkino.md
   source_type: institution
   target: structure/topics/design-knowledge-and-labor-organization.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: key_institution'
+  evidence: 'hierarchy.topic_memberships.role: key_institution'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: institutions/taller-de-grafica-popular.md
+  source_type: institution
+  target: structure/themes/commercial-and-public-visual-communication.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: key_institution'
+  evidence: 'hierarchy.role_in_theme: key_institution'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: institutions/taller-de-grafica-popular.md
+  source_type: institution
+  target: structure/topics/public-images-and-audience-construction.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: key_institution'
+  evidence: 'hierarchy.topic_memberships.role: key_institution'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: institutions/tass-windows-studio.md
+  source_type: institution
+  target: structure/themes/commercial-and-public-visual-communication.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: key_institution'
+  evidence: 'hierarchy.role_in_theme: key_institution'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: institutions/tass-windows-studio.md
+  source_type: institution
+  target: structure/topics/public-images-and-audience-construction.md
   target_type: topic
   relation_type: member_of
   note: 'hierarchy Topic role: key_institution'
@@ -7441,6 +7749,28 @@
   bidirectional_required: false
   review_status: auto_validated
 - source: institutions/vienna-secession.md
+  source_type: institution
+  target: structure/topics/design-knowledge-and-labor-organization.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: key_institution'
+  evidence: 'hierarchy.topic_memberships.role: key_institution'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: institutions/vkhutemas.md
+  source_type: institution
+  target: structure/themes/design-labor-education-and-reform.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: key_institution'
+  evidence: 'hierarchy.role_in_theme: key_institution'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: institutions/vkhutemas.md
   source_type: institution
   target: structure/topics/design-knowledge-and-labor-organization.md
   target_type: topic
@@ -7671,6 +8001,28 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: works/anglepoise-lamp-1932.md
+  source_type: work
+  target: structure/themes/materials-and-scaled-production.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: representative_work'
+  evidence: 'hierarchy.role_in_theme: representative_work'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: works/anglepoise-lamp-1932.md
+  source_type: work
+  target: structure/topics/materials-components-and-distribution.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: representative_work'
+  evidence: 'hierarchy.topic_memberships.role: representative_work'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: works/arrow-collar-man.md
   source_type: work
   target: structure/themes/commercial-and-public-visual-communication.md
@@ -7751,6 +8103,28 @@
 - source: works/auriol-type.md
   source_type: work
   target: structure/topics/writing-and-reproduction-systems.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: representative_work'
+  evidence: 'hierarchy.topic_memberships.role: representative_work'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: works/awa-r52-radio-1936.md
+  source_type: work
+  target: structure/themes/materials-and-scaled-production.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: representative_work'
+  evidence: 'hierarchy.role_in_theme: representative_work'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: works/awa-r52-radio-1936.md
+  source_type: work
+  target: structure/topics/materials-components-and-distribution.md
   target_type: topic
   relation_type: member_of
   note: 'hierarchy Topic role: representative_work'
@@ -7913,6 +8287,50 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: works/bkf-chair-1938.md
+  source_type: work
+  target: structure/themes/materials-and-scaled-production.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: representative_work'
+  evidence: 'hierarchy.role_in_theme: representative_work'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: works/bkf-chair-1938.md
+  source_type: work
+  target: structure/topics/materials-components-and-distribution.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: representative_work'
+  evidence: 'hierarchy.topic_memberships.role: representative_work'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: works/bolivarian-games-poster-1938.md
+  source_type: work
+  target: structure/themes/commercial-and-public-visual-communication.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: representative_work'
+  evidence: 'hierarchy.role_in_theme: representative_work'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: works/bolivarian-games-poster-1938.md
+  source_type: work
+  target: structure/topics/public-images-and-audience-construction.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: representative_work'
+  evidence: 'hierarchy.topic_memberships.role: representative_work'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: works/boomerang.md
   source_type: work
   target: structure/themes/materials-and-scaled-production.md
@@ -7935,6 +8353,28 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: works/bruynzeel-kitchen-1938.md
+  source_type: work
+  target: structure/themes/materials-and-scaled-production.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: representative_work'
+  evidence: 'hierarchy.role_in_theme: representative_work'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: works/bruynzeel-kitchen-1938.md
+  source_type: work
+  target: structure/topics/materials-components-and-distribution.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: representative_work'
+  evidence: 'hierarchy.topic_memberships.role: representative_work'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: works/bugatti-type-13.md
   source_type: work
   target: structure/themes/materials-and-scaled-production.md
@@ -7947,6 +8387,28 @@
   bidirectional_required: false
   review_status: auto_validated
 - source: works/bugatti-type-13.md
+  source_type: work
+  target: structure/topics/materials-components-and-distribution.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: representative_work'
+  evidence: 'hierarchy.topic_memberships.role: representative_work'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: works/buick-y-job-1938.md
+  source_type: work
+  target: structure/themes/materials-and-scaled-production.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: representative_work'
+  evidence: 'hierarchy.role_in_theme: representative_work'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: works/buick-y-job-1938.md
   source_type: work
   target: structure/topics/materials-components-and-distribution.md
   target_type: topic
@@ -8101,6 +8563,28 @@
   bidirectional_required: false
   review_status: auto_validated
 - source: works/clermont-steamboat.md
+  source_type: work
+  target: structure/topics/materials-components-and-distribution.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: representative_work'
+  evidence: 'hierarchy.topic_memberships.role: representative_work'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: works/coldspot-refrigerator-1935.md
+  source_type: work
+  target: structure/themes/materials-and-scaled-production.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: representative_work'
+  evidence: 'hierarchy.role_in_theme: representative_work'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: works/coldspot-refrigerator-1935.md
   source_type: work
   target: structure/topics/materials-components-and-distribution.md
   target_type: topic
@@ -8353,6 +8837,28 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: works/eames-plywood-leg-splint-1943.md
+  source_type: work
+  target: structure/themes/materials-and-scaled-production.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: representative_work'
+  evidence: 'hierarchy.role_in_theme: representative_work'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: works/eames-plywood-leg-splint-1943.md
+  source_type: work
+  target: structure/topics/materials-components-and-distribution.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: representative_work'
+  evidence: 'hierarchy.topic_memberships.role: representative_work'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: works/eckmann-type.md
   source_type: work
   target: structure/themes/writing-type-and-book-systems.md
@@ -8367,6 +8873,28 @@
 - source: works/eckmann-type.md
   source_type: work
   target: structure/topics/writing-and-reproduction-systems.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: representative_work'
+  evidence: 'hierarchy.topic_memberships.role: representative_work'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: works/ekco-ad65-1934.md
+  source_type: work
+  target: structure/themes/materials-and-scaled-production.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: representative_work'
+  evidence: 'hierarchy.role_in_theme: representative_work'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: works/ekco-ad65-1934.md
+  source_type: work
+  target: structure/topics/materials-components-and-distribution.md
   target_type: topic
   relation_type: member_of
   note: 'hierarchy Topic role: representative_work'
@@ -8411,6 +8939,28 @@
 - source: works/fell-types.md
   source_type: work
   target: structure/topics/writing-and-reproduction-systems.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: representative_work'
+  evidence: 'hierarchy.topic_memberships.role: representative_work'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: works/fiesta-dinnerware-1936.md
+  source_type: work
+  target: structure/themes/materials-and-scaled-production.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: representative_work'
+  evidence: 'hierarchy.role_in_theme: representative_work'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: works/fiesta-dinnerware-1936.md
+  source_type: work
+  target: structure/topics/materials-components-and-distribution.md
   target_type: topic
   relation_type: member_of
   note: 'hierarchy Topic role: representative_work'
@@ -8507,6 +9057,28 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: works/frankfurt-kitchen.md
+  source_type: work
+  target: structure/themes/materials-and-scaled-production.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: representative_work'
+  evidence: 'hierarchy.role_in_theme: representative_work'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: works/frankfurt-kitchen.md
+  source_type: work
+  target: structure/topics/materials-components-and-distribution.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: representative_work'
+  evidence: 'hierarchy.topic_memberships.role: representative_work'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: works/franklin-gothic.md
   source_type: work
   target: structure/themes/writing-type-and-book-systems.md
@@ -8543,6 +9115,28 @@
 - source: works/furphy-water-cart.md
   source_type: work
   target: structure/topics/materials-components-and-distribution.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: representative_work'
+  evidence: 'hierarchy.topic_memberships.role: representative_work'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: works/futura-1927.md
+  source_type: work
+  target: structure/themes/writing-type-and-book-systems.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: representative_work'
+  evidence: 'hierarchy.role_in_theme: representative_work'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: works/futura-1927.md
+  source_type: work
+  target: structure/topics/writing-and-reproduction-systems.md
   target_type: topic
   relation_type: member_of
   note: 'hierarchy Topic role: representative_work'
@@ -8881,6 +9475,50 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: works/kali-cigarettes-calendar-1908.md
+  source_type: work
+  target: structure/themes/commercial-and-public-visual-communication.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: representative_work'
+  evidence: 'hierarchy.role_in_theme: representative_work'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: works/kali-cigarettes-calendar-1908.md
+  source_type: work
+  target: structure/topics/public-images-and-audience-construction.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: representative_work'
+  evidence: 'hierarchy.topic_memberships.role: representative_work'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: works/kalyan-khajina-poster-1924.md
+  source_type: work
+  target: structure/themes/commercial-and-public-visual-communication.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: representative_work'
+  evidence: 'hierarchy.role_in_theme: representative_work'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: works/kalyan-khajina-poster-1924.md
+  source_type: work
+  target: structure/topics/public-images-and-audience-construction.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: representative_work'
+  evidence: 'hierarchy.topic_memberships.role: representative_work'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: works/kanban.md
   source_type: work
   target: structure/themes/commercial-and-public-visual-communication.md
@@ -9035,6 +9673,50 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: works/landi-chair-1938.md
+  source_type: work
+  target: structure/themes/materials-and-scaled-production.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: representative_work'
+  evidence: 'hierarchy.role_in_theme: representative_work'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: works/landi-chair-1938.md
+  source_type: work
+  target: structure/topics/materials-components-and-distribution.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: representative_work'
+  evidence: 'hierarchy.topic_memberships.role: representative_work'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: works/levant-fair-flying-camel-1932.md
+  source_type: work
+  target: structure/themes/commercial-and-public-visual-communication.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: representative_work'
+  evidence: 'hierarchy.role_in_theme: representative_work'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: works/levant-fair-flying-camel-1932.md
+  source_type: work
+  target: structure/topics/public-images-and-audience-construction.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: representative_work'
+  evidence: 'hierarchy.topic_memberships.role: representative_work'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: works/levha.md
   source_type: work
   target: structure/themes/commercial-and-public-visual-communication.md
@@ -9101,6 +9783,28 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: works/london-underground-diagram-1933.md
+  source_type: work
+  target: structure/themes/commercial-and-public-visual-communication.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: representative_work'
+  evidence: 'hierarchy.role_in_theme: representative_work'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: works/london-underground-diagram-1933.md
+  source_type: work
+  target: structure/topics/public-images-and-audience-construction.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: representative_work'
+  evidence: 'hierarchy.topic_memberships.role: representative_work'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: works/london-underground-roundel.md
   source_type: work
   target: structure/themes/commercial-and-public-visual-communication.md
@@ -9157,6 +9861,28 @@
   bidirectional_required: false
   review_status: auto_validated
 - source: works/maschinenmobel.md
+  source_type: work
+  target: structure/topics/materials-components-and-distribution.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: representative_work'
+  evidence: 'hierarchy.topic_memberships.role: representative_work'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: works/massey-harris-no-20-combine-1937.md
+  source_type: work
+  target: structure/themes/materials-and-scaled-production.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: representative_work'
+  evidence: 'hierarchy.role_in_theme: representative_work'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: works/massey-harris-no-20-combine-1937.md
   source_type: work
   target: structure/topics/materials-components-and-distribution.md
   target_type: topic
@@ -9255,6 +9981,28 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: works/moka-express-1933.md
+  source_type: work
+  target: structure/themes/materials-and-scaled-production.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: representative_work'
+  evidence: 'hierarchy.role_in_theme: representative_work'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: works/moka-express-1933.md
+  source_type: work
+  target: structure/topics/materials-components-and-distribution.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: representative_work'
+  evidence: 'hierarchy.topic_memberships.role: representative_work'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: works/moulin-rouge-poster-1891.md
   source_type: work
   target: structure/themes/commercial-and-public-visual-communication.md
@@ -9333,6 +10081,28 @@
   bidirectional_required: false
   review_status: auto_validated
 - source: works/nok-terracotta.md
+  source_type: work
+  target: structure/topics/materials-components-and-distribution.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: representative_work'
+  evidence: 'hierarchy.topic_memberships.role: representative_work'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: works/normandie-grand-salon-1935.md
+  source_type: work
+  target: structure/themes/materials-and-scaled-production.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: representative_work'
+  evidence: 'hierarchy.role_in_theme: representative_work'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: works/normandie-grand-salon-1935.md
   source_type: work
   target: structure/topics/materials-components-and-distribution.md
   target_type: topic
@@ -9467,6 +10237,50 @@
 - source: works/pears-bubbles-advertisement.md
   source_type: work
   target: structure/topics/public-images-and-audience-construction.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: representative_work'
+  evidence: 'hierarchy.topic_memberships.role: representative_work'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: works/perriand-bamboo-chaise-1940.md
+  source_type: work
+  target: structure/themes/materials-and-scaled-production.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: representative_work'
+  evidence: 'hierarchy.role_in_theme: representative_work'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: works/perriand-bamboo-chaise-1940.md
+  source_type: work
+  target: structure/topics/materials-components-and-distribution.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: representative_work'
+  evidence: 'hierarchy.topic_memberships.role: representative_work'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: works/ph-4-3-table-lamp-1927.md
+  source_type: work
+  target: structure/themes/materials-and-scaled-production.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: representative_work'
+  evidence: 'hierarchy.role_in_theme: representative_work'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: works/ph-4-3-table-lamp-1927.md
+  source_type: work
+  target: structure/topics/materials-components-and-distribution.md
   target_type: topic
   relation_type: member_of
   note: 'hierarchy Topic role: representative_work'
@@ -9695,6 +10509,50 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: works/rietveld-red-and-blue-chair-1918.md
+  source_type: work
+  target: structure/themes/materials-and-scaled-production.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: representative_work'
+  evidence: 'hierarchy.role_in_theme: representative_work'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: works/rietveld-red-and-blue-chair-1918.md
+  source_type: work
+  target: structure/topics/materials-components-and-distribution.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: representative_work'
+  evidence: 'hierarchy.topic_memberships.role: representative_work'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: works/rodchenko-workers-club-1925.md
+  source_type: work
+  target: structure/themes/design-labor-education-and-reform.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: representative_work'
+  evidence: 'hierarchy.role_in_theme: representative_work'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: works/rodchenko-workers-club-1925.md
+  source_type: work
+  target: structure/topics/design-knowledge-and-labor-organization.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: representative_work'
+  evidence: 'hierarchy.topic_memberships.role: representative_work'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: works/rolls-royce-silver-ghost.md
   source_type: work
   target: structure/themes/materials-and-scaled-production.md
@@ -9827,6 +10685,28 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: works/siamese-garuda-insignia.md
+  source_type: work
+  target: structure/themes/commercial-and-public-visual-communication.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: representative_work'
+  evidence: 'hierarchy.role_in_theme: representative_work'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: works/siamese-garuda-insignia.md
+  source_type: work
+  target: structure/topics/public-images-and-audience-construction.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: representative_work'
+  evidence: 'hierarchy.topic_memberships.role: representative_work'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: works/sitzmaschine.md
   source_type: work
   target: structure/themes/materials-and-scaled-production.md
@@ -9995,6 +10875,28 @@
 - source: works/thonet-chair-14.md
   source_type: work
   target: structure/topics/materials-components-and-distribution.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: representative_work'
+  evidence: 'hierarchy.topic_memberships.role: representative_work'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: works/tiger-balm-packaging-1909.md
+  source_type: work
+  target: structure/themes/commercial-and-public-visual-communication.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: representative_work'
+  evidence: 'hierarchy.role_in_theme: representative_work'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: works/tiger-balm-packaging-1909.md
+  source_type: work
+  target: structure/topics/public-images-and-audience-construction.md
   target_type: topic
   relation_type: member_of
   note: 'hierarchy Topic role: representative_work'
@@ -10213,6 +11115,50 @@
   bidirectional_required: false
   review_status: auto_validated
 - source: works/warrens-blacking-advertisement.md
+  source_type: work
+  target: structure/topics/public-images-and-audience-construction.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: representative_work'
+  evidence: 'hierarchy.topic_memberships.role: representative_work'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: works/wassily-chair-1925.md
+  source_type: work
+  target: structure/themes/materials-and-scaled-production.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: representative_work'
+  evidence: 'hierarchy.role_in_theme: representative_work'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: works/wassily-chair-1925.md
+  source_type: work
+  target: structure/topics/materials-components-and-distribution.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: representative_work'
+  evidence: 'hierarchy.topic_memberships.role: representative_work'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: works/we-can-do-it-1942.md
+  source_type: work
+  target: structure/themes/commercial-and-public-visual-communication.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: representative_work'
+  evidence: 'hierarchy.role_in_theme: representative_work'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: works/we-can-do-it-1942.md
   source_type: work
   target: structure/topics/public-images-and-audience-construction.md
   target_type: topic
@@ -10389,6 +11335,28 @@
   bidirectional_required: false
   review_status: auto_validated
 - source: publications/a-grammar-of-the-bengali-language.md
+  source_type: publication
+  target: structure/topics/writing-and-reproduction-systems.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: source_publication'
+  evidence: 'hierarchy.topic_memberships.role: source_publication'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: publications/abeceda.md
+  source_type: publication
+  target: structure/themes/writing-type-and-book-systems.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: source_publication'
+  evidence: 'hierarchy.role_in_theme: source_publication'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: publications/abeceda.md
   source_type: publication
   target: structure/topics/writing-and-reproduction-systems.md
   target_type: topic
@@ -10455,6 +11423,28 @@
   bidirectional_required: false
   review_status: auto_validated
 - source: publications/bangkok-recorder.md
+  source_type: publication
+  target: structure/topics/public-images-and-audience-construction.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: source_publication'
+  evidence: 'hierarchy.topic_memberships.role: source_publication'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: publications/bantu-world.md
+  source_type: publication
+  target: structure/themes/commercial-and-public-visual-communication.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: source_publication'
+  evidence: 'hierarchy.role_in_theme: source_publication'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: publications/bantu-world.md
   source_type: publication
   target: structure/topics/public-images-and-audience-construction.md
   target_type: topic
@@ -10707,6 +11697,28 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: publications/claridade.md
+  source_type: publication
+  target: structure/themes/writing-type-and-book-systems.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: source_publication'
+  evidence: 'hierarchy.role_in_theme: source_publication'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: publications/claridade.md
+  source_type: publication
+  target: structure/topics/writing-and-reproduction-systems.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: source_publication'
+  evidence: 'hierarchy.topic_memberships.role: source_publication'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: publications/commercial-political-atlas.md
   source_type: publication
   target: structure/themes/commercial-and-public-visual-communication.md
@@ -10795,6 +11807,50 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: publications/de-stijl.md
+  source_type: publication
+  target: structure/themes/writing-type-and-book-systems.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: source_publication'
+  evidence: 'hierarchy.role_in_theme: source_publication'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: publications/de-stijl.md
+  source_type: publication
+  target: structure/topics/writing-and-reproduction-systems.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: source_publication'
+  evidence: 'hierarchy.topic_memberships.role: source_publication'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: publications/depero-futurista.md
+  source_type: publication
+  target: structure/themes/writing-type-and-book-systems.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: source_publication'
+  evidence: 'hierarchy.role_in_theme: source_publication'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: publications/depero-futurista.md
+  source_type: publication
+  target: structure/topics/writing-and-reproduction-systems.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: source_publication'
+  evidence: 'hierarchy.topic_memberships.role: source_publication'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: publications/description-de-legypte.md
   source_type: publication
   target: structure/themes/writing-type-and-book-systems.md
@@ -10853,6 +11909,28 @@
 - source: publications/dianshizhai-pictorial.md
   source_type: publication
   target: structure/topics/public-images-and-audience-construction.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: source_publication'
+  evidence: 'hierarchy.topic_memberships.role: source_publication'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: publications/die-neue-typographie.md
+  source_type: publication
+  target: structure/themes/writing-type-and-book-systems.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: source_publication'
+  evidence: 'hierarchy.role_in_theme: source_publication'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: publications/die-neue-typographie.md
+  source_type: publication
+  target: structure/topics/writing-and-reproduction-systems.md
   target_type: topic
   relation_type: member_of
   note: 'hierarchy Topic role: source_publication'
@@ -10983,6 +12061,28 @@
   bidirectional_required: false
   review_status: auto_validated
 - source: publications/ephemeris-1790.md
+  source_type: publication
+  target: structure/topics/public-images-and-audience-construction.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: source_publication'
+  evidence: 'hierarchy.topic_memberships.role: source_publication'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: publications/front-tohosha.md
+  source_type: publication
+  target: structure/themes/commercial-and-public-visual-communication.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: source_publication'
+  evidence: 'hierarchy.role_in_theme: source_publication'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: publications/front-tohosha.md
   source_type: publication
   target: structure/topics/public-images-and-audience-construction.md
   target_type: topic
@@ -11257,6 +12357,28 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: publications/iran-e-emruz.md
+  source_type: publication
+  target: structure/themes/commercial-and-public-visual-communication.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: source_publication'
+  evidence: 'hierarchy.role_in_theme: source_publication'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: publications/iran-e-emruz.md
+  source_type: publication
+  target: structure/topics/public-images-and-audience-construction.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: source_publication'
+  evidence: 'hierarchy.topic_memberships.role: source_publication'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: publications/journal-design-manufactures.md
   source_type: publication
   target: structure/themes/design-labor-education-and-reform.md
@@ -11323,6 +12445,94 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: publications/kino-fot.md
+  source_type: publication
+  target: structure/themes/writing-type-and-book-systems.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: source_publication'
+  evidence: 'hierarchy.role_in_theme: source_publication'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: publications/kino-fot.md
+  source_type: publication
+  target: structure/topics/writing-and-reproduction-systems.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: source_publication'
+  evidence: 'hierarchy.topic_memberships.role: source_publication'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: publications/kitchen-planning.md
+  source_type: publication
+  target: structure/themes/design-labor-education-and-reform.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: source_publication'
+  evidence: 'hierarchy.role_in_theme: source_publication'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: publications/kitchen-planning.md
+  source_type: publication
+  target: structure/topics/design-knowledge-and-labor-organization.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: source_publication'
+  evidence: 'hierarchy.topic_memberships.role: source_publication'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: publications/klaxon.md
+  source_type: publication
+  target: structure/themes/writing-type-and-book-systems.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: source_publication'
+  evidence: 'hierarchy.role_in_theme: source_publication'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: publications/klaxon.md
+  source_type: publication
+  target: structure/topics/writing-and-reproduction-systems.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: source_publication'
+  evidence: 'hierarchy.topic_memberships.role: source_publication'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: publications/liangyou.md
+  source_type: publication
+  target: structure/themes/commercial-and-public-visual-communication.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: source_publication'
+  evidence: 'hierarchy.role_in_theme: source_publication'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: publications/liangyou.md
+  source_type: publication
+  target: structure/topics/public-images-and-audience-construction.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: source_publication'
+  evidence: 'hierarchy.topic_memberships.role: source_publication'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: publications/london-gazette.md
   source_type: publication
   target: structure/themes/commercial-and-public-visual-communication.md
@@ -11337,6 +12547,28 @@
 - source: publications/london-gazette.md
   source_type: publication
   target: structure/topics/public-images-and-audience-construction.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: source_publication'
+  evidence: 'hierarchy.topic_memberships.role: source_publication'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: publications/mavo.md
+  source_type: publication
+  target: structure/themes/writing-type-and-book-systems.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: source_publication'
+  evidence: 'hierarchy.role_in_theme: source_publication'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: publications/mavo.md
+  source_type: publication
+  target: structure/topics/writing-and-reproduction-systems.md
   target_type: topic
   relation_type: member_of
   note: 'hierarchy Topic role: source_publication'
@@ -11455,6 +12687,28 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: publications/nippon-magazine.md
+  source_type: publication
+  target: structure/themes/commercial-and-public-visual-communication.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: source_publication'
+  evidence: 'hierarchy.role_in_theme: source_publication'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: publications/nippon-magazine.md
+  source_type: publication
+  target: structure/topics/public-images-and-audience-construction.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: source_publication'
+  evidence: 'hierarchy.topic_memberships.role: source_publication'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: publications/nuremberg-chronicle.md
   source_type: publication
   target: structure/themes/writing-type-and-book-systems.md
@@ -11499,6 +12753,28 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: publications/pathe-baby.md
+  source_type: publication
+  target: structure/themes/writing-type-and-book-systems.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: source_publication'
+  evidence: 'hierarchy.role_in_theme: source_publication'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: publications/pathe-baby.md
+  source_type: publication
+  target: structure/topics/writing-and-reproduction-systems.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: source_publication'
+  evidence: 'hierarchy.topic_memberships.role: source_publication'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: publications/pennsylvania-gazette.md
   source_type: publication
   target: structure/themes/commercial-and-public-visual-communication.md
@@ -11511,6 +12787,28 @@
   bidirectional_required: false
   review_status: auto_validated
 - source: publications/pennsylvania-gazette.md
+  source_type: publication
+  target: structure/topics/public-images-and-audience-construction.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: source_publication'
+  evidence: 'hierarchy.topic_memberships.role: source_publication'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: publications/picture-post.md
+  source_type: publication
+  target: structure/themes/commercial-and-public-visual-communication.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: source_publication'
+  evidence: 'hierarchy.role_in_theme: source_publication'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: publications/picture-post.md
   source_type: publication
   target: structure/topics/public-images-and-audience-construction.md
   target_type: topic
@@ -11555,6 +12853,28 @@
   bidirectional_required: false
   review_status: auto_validated
 - source: publications/quatre-fils-aymon-grasset.md
+  source_type: publication
+  target: structure/topics/writing-and-reproduction-systems.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: source_publication'
+  evidence: 'hierarchy.topic_memberships.role: source_publication'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: publications/revista-de-antropofagia.md
+  source_type: publication
+  target: structure/themes/writing-type-and-book-systems.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: source_publication'
+  evidence: 'hierarchy.role_in_theme: source_publication'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: publications/revista-de-antropofagia.md
   source_type: publication
   target: structure/topics/writing-and-reproduction-systems.md
   target_type: topic
@@ -11917,6 +13237,28 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: publications/the-fleuron.md
+  source_type: publication
+  target: structure/themes/writing-type-and-book-systems.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: source_publication'
+  evidence: 'hierarchy.role_in_theme: source_publication'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: publications/the-fleuron.md
+  source_type: publication
+  target: structure/topics/writing-and-reproduction-systems.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: source_publication'
+  evidence: 'hierarchy.topic_memberships.role: source_publication'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: publications/the-imprint.md
   source_type: publication
   target: structure/themes/writing-type-and-book-systems.md
@@ -11939,6 +13281,28 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: publications/the-minimum-dwelling.md
+  source_type: publication
+  target: structure/themes/design-labor-education-and-reform.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: source_publication'
+  evidence: 'hierarchy.role_in_theme: source_publication'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: publications/the-minimum-dwelling.md
+  source_type: publication
+  target: structure/topics/design-knowledge-and-labor-organization.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: source_publication'
+  evidence: 'hierarchy.topic_memberships.role: source_publication'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: publications/the-theory-of-advertising.md
   source_type: publication
   target: structure/themes/commercial-and-public-visual-communication.md
@@ -11951,6 +13315,28 @@
   bidirectional_required: false
   review_status: auto_validated
 - source: publications/the-theory-of-advertising.md
+  source_type: publication
+  target: structure/topics/public-images-and-audience-construction.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: source_publication'
+  evidence: 'hierarchy.topic_memberships.role: source_publication'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: publications/the-true-record.md
+  source_type: publication
+  target: structure/themes/commercial-and-public-visual-communication.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: source_publication'
+  evidence: 'hierarchy.role_in_theme: source_publication'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: publications/the-true-record.md
   source_type: publication
   target: structure/topics/public-images-and-audience-construction.md
   target_type: topic
@@ -12126,6 +13512,28 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: publications/ussr-in-construction.md
+  source_type: publication
+  target: structure/themes/commercial-and-public-visual-communication.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: source_publication'
+  evidence: 'hierarchy.role_in_theme: source_publication'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: publications/ussr-in-construction.md
+  source_type: publication
+  target: structure/topics/public-images-and-audience-construction.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: source_publication'
+  evidence: 'hierarchy.topic_memberships.role: source_publication'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: publications/ver-sacrum.md
   source_type: publication
   target: structure/themes/writing-type-and-book-systems.md
@@ -12138,6 +13546,28 @@
   bidirectional_required: false
   review_status: auto_validated
 - source: publications/ver-sacrum.md
+  source_type: publication
+  target: structure/topics/writing-and-reproduction-systems.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: source_publication'
+  evidence: 'hierarchy.topic_memberships.role: source_publication'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: publications/woodcut-world.md
+  source_type: publication
+  target: structure/themes/writing-type-and-book-systems.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: source_publication'
+  evidence: 'hierarchy.role_in_theme: source_publication'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: publications/woodcut-world.md
   source_type: publication
   target: structure/topics/writing-and-reproduction-systems.md
   target_type: topic
@@ -12316,6 +13746,28 @@
 - source: terms/automatic-fluid-control.md
   source_type: term
   target: structure/topics/materials-components-and-distribution.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: term_anchor'
+  evidence: 'hierarchy.topic_memberships.role: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/bamum-script.md
+  source_type: term
+  target: structure/themes/writing-type-and-book-systems.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/bamum-script.md
+  source_type: term
+  target: structure/topics/writing-and-reproduction-systems.md
   target_type: topic
   relation_type: member_of
   note: 'hierarchy Topic role: term_anchor'
@@ -12470,6 +13922,28 @@
 - source: terms/braille.md
   source_type: term
   target: structure/topics/writing-and-reproduction-systems.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: term_anchor'
+  evidence: 'hierarchy.topic_memberships.role: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/buenos-aires-colectivo.md
+  source_type: term
+  target: structure/themes/materials-and-scaled-production.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/buenos-aires-colectivo.md
+  source_type: term
+  target: structure/topics/materials-components-and-distribution.md
   target_type: topic
   relation_type: member_of
   note: 'hierarchy Topic role: term_anchor'
@@ -12808,6 +14282,28 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: terms/frank-ruhl.md
+  source_type: term
+  target: structure/themes/writing-type-and-book-systems.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/frank-ruhl.md
+  source_type: term
+  target: structure/topics/writing-and-reproduction-systems.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: term_anchor'
+  evidence: 'hierarchy.topic_memberships.role: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: terms/greek-alphabet.md
   source_type: term
   target: structure/themes/writing-type-and-book-systems.md
@@ -12820,6 +14316,50 @@
   bidirectional_required: false
   review_status: auto_validated
 - source: terms/greek-alphabet.md
+  source_type: term
+  target: structure/topics/writing-and-reproduction-systems.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: term_anchor'
+  evidence: 'hierarchy.topic_memberships.role: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/guffa.md
+  source_type: term
+  target: structure/themes/materials-and-scaled-production.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/guffa.md
+  source_type: term
+  target: structure/topics/materials-components-and-distribution.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: term_anchor'
+  evidence: 'hierarchy.topic_memberships.role: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/haim.md
+  source_type: term
+  target: structure/themes/writing-type-and-book-systems.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/haim.md
   source_type: term
   target: structure/topics/writing-and-reproduction-systems.md
   target_type: topic
@@ -12976,6 +14516,28 @@
 - source: terms/interchangeable-parts.md
   source_type: term
   target: structure/topics/design-knowledge-and-labor-organization.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: term_anchor'
+  evidence: 'hierarchy.topic_memberships.role: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/isotype.md
+  source_type: term
+  target: structure/themes/commercial-and-public-visual-communication.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/isotype.md
+  source_type: term
+  target: structure/topics/public-images-and-audience-construction.md
   target_type: topic
   relation_type: member_of
   note: 'hierarchy Topic role: term_anchor'
@@ -13337,6 +14899,28 @@
   bidirectional_required: false
   review_status: auto_validated
 - source: terms/roman-shop-sign.md
+  source_type: term
+  target: structure/topics/public-images-and-audience-construction.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: term_anchor'
+  evidence: 'hierarchy.topic_memberships.role: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/rosta-windows.md
+  source_type: term
+  target: structure/themes/commercial-and-public-visual-communication.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/rosta-windows.md
   source_type: term
   target: structure/topics/public-images-and-audience-construction.md
   target_type: topic
@@ -14601,6 +16185,28 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: events/futurama-1939.md
+  source_type: event
+  target: structure/themes/commercial-and-public-visual-communication.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: evidence_event'
+  evidence: 'hierarchy.role_in_theme: evidence_event'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: events/futurama-1939.md
+  source_type: event
+  target: structure/topics/public-images-and-audience-construction.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: evidence_event'
+  evidence: 'hierarchy.topic_memberships.role: evidence_event'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: events/great-exhibition-1851.md
   source_type: event
   target: structure/themes/design-labor-education-and-reform.md
@@ -14681,6 +16287,28 @@
 - source: events/jaipur-exhibition-1883.md
   source_type: event
   target: structure/topics/design-knowledge-and-labor-organization.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: evidence_event'
+  evidence: 'hierarchy.topic_memberships.role: evidence_event'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: events/kao-soap-advertising-campaign-1931.md
+  source_type: event
+  target: structure/themes/commercial-and-public-visual-communication.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: evidence_event'
+  evidence: 'hierarchy.role_in_theme: evidence_event'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: events/kao-soap-advertising-campaign-1931.md
+  source_type: event
+  target: structure/topics/public-images-and-audience-construction.md
   target_type: topic
   relation_type: member_of
   note: 'hierarchy Topic role: evidence_event'
@@ -14777,6 +16405,50 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: events/paris-exposition-1925.md
+  source_type: event
+  target: structure/themes/commercial-and-public-visual-communication.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: evidence_event'
+  evidence: 'hierarchy.role_in_theme: evidence_event'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: events/paris-exposition-1925.md
+  source_type: event
+  target: structure/topics/public-images-and-audience-construction.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: evidence_event'
+  evidence: 'hierarchy.topic_memberships.role: evidence_event'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: events/road-to-victory-exhibition-1942.md
+  source_type: event
+  target: structure/themes/commercial-and-public-visual-communication.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: evidence_event'
+  evidence: 'hierarchy.role_in_theme: evidence_event'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: events/road-to-victory-exhibition-1942.md
+  source_type: event
+  target: structure/topics/public-images-and-audience-construction.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: evidence_event'
+  evidence: 'hierarchy.topic_memberships.role: evidence_event'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: events/self-strengthening-movement.md
   source_type: event
   target: structure/themes/design-labor-education-and-reform.md
@@ -14813,6 +16485,50 @@
 - source: events/semarang-colonial-exhibition-1914.md
   source_type: event
   target: structure/topics/public-images-and-audience-construction.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: evidence_event'
+  evidence: 'hierarchy.topic_memberships.role: evidence_event'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: events/stockholm-exhibition-1930.md
+  source_type: event
+  target: structure/themes/design-labor-education-and-reform.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: evidence_event'
+  evidence: 'hierarchy.role_in_theme: evidence_event'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: events/stockholm-exhibition-1930.md
+  source_type: event
+  target: structure/topics/design-knowledge-and-labor-organization.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: evidence_event'
+  evidence: 'hierarchy.topic_memberships.role: evidence_event'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: events/uk-utility-furniture-scheme-1942.md
+  source_type: event
+  target: structure/themes/design-labor-education-and-reform.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: evidence_event'
+  evidence: 'hierarchy.role_in_theme: evidence_event'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: events/uk-utility-furniture-scheme-1942.md
+  source_type: event
+  target: structure/topics/design-knowledge-and-labor-organization.md
   target_type: topic
   relation_type: member_of
   note: 'hierarchy Topic role: evidence_event'
