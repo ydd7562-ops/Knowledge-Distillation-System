@@ -1,0 +1,81 @@
+{
+  "status": "applied_and_verified",
+  "created_count": 2,
+  "verified_at": "2026-12-14T13:58:54+08:00",
+  "results": [
+    {
+      "candidate_id": "DHSUPR2-20261214-U-university-of-illinois-chicago",
+      "path": "04-knowledge/units/institutions/university-of-illinois-chicago.md",
+      "slug": "university-of-illinois-chicago",
+      "type": "institution",
+      "content_sha256": "effbca86b26a1547142c1747b80343a67832602b8176fcb1cdee45f0688596e0",
+      "file_result": "created_and_hash_verified",
+      "evidence_refs": [
+        {
+          "evidence_id": "DHSUPR2-20261214-U-university-of-illinois-chicago-e1",
+          "doc_id": "2026-margolin-world-design-history-supplement",
+          "source_file": "02-sources/2026-margolin-world-design-history-supplement/3总论.md",
+          "chapter_id": "supp-3",
+          "line_start": 33,
+          "line_end": 33,
+          "source_block_refs": [
+            "supp-3-l0027"
+          ],
+          "span_sha256": "0850e3f65066ba04e77bc89701664c020a748df588da20ab69af2be13d5e4195"
+        },
+        {
+          "evidence_id": "DHSUPR2-20261214-U-university-of-illinois-chicago-e2",
+          "doc_id": "2026-margolin-world-design-history-supplement",
+          "source_file": "02-sources/2026-margolin-world-design-history-supplement/4个人附记.md",
+          "chapter_id": "supp-4",
+          "line_start": 3,
+          "line_end": 5,
+          "source_block_refs": [
+            "supp-4-l0001"
+          ],
+          "span_sha256": "e943fae28aecc9657d5c6a15f4b628fec7f521e1014cda07a83833949a6b5de8"
+        },
+        {
+          "evidence_id": "DHSUPR2-20261214-U-university-of-illinois-chicago-e3",
+          "doc_id": "2026-margolin-world-design-history-supplement",
+          "source_file": "02-sources/2026-margolin-world-design-history-supplement/4个人附记.md",
+          "chapter_id": "supp-4",
+          "line_start": 15,
+          "line_end": 17,
+          "source_block_refs": [
+            "supp-4-l0014"
+          ],
+          "span_sha256": "1648c44e2fb679f30e2ebe5cdcd0660ecc0115d65ce8530debcc6937d2872256"
+        }
+      ]
+    },
+    {
+      "candidate_id": "DHSUPR2-20261214-U-barcelona-design-history-symposium-1999",
+      "path": "04-knowledge/units/events/barcelona-design-history-symposium-1999.md",
+      "slug": "barcelona-design-history-symposium-1999",
+      "type": "event",
+      "content_sha256": "e4009b39a1a424797ff69ac17d6e282403b78490df27fa799e5949292e89e59e",
+      "file_result": "created_and_hash_verified",
+      "evidence_refs": [
+        {
+          "evidence_id": "DHSUPR2-20261214-U-barcelona-design-history-symposium-1999-e1",
+          "doc_id": "2026-margolin-world-design-history-supplement",
+          "source_file": "02-sources/2026-margolin-world-design-history-supplement/3总论.md",
+          "chapter_id": "supp-3",
+          "line_start": 33,
+          "line_end": 33,
+          "source_block_refs": [
+            "supp-3-l0027"
+          ],
+          "span_sha256": "0850e3f65066ba04e77bc89701664c020a748df588da20ab69af2be13d5e4195"
+        }
+      ]
+    }
+  ],
+  "plan_sha256": "sha256:c33217a7882f76cd523effbb21cafad4d947dc5bcd79968183cc78aee3d67a7a",
+  "checks": {
+    "old_units_unchanged": 991,
+    "prior_supplement_cards": 40,
+    "exact_preview_check": "passed"
+  }
+}

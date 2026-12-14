@@ -1,0 +1,1097 @@
+{
+  "status": "applied_and_verified",
+  "plan_sha256": "sha256:70b94ac74b9748904e969e24635a1577ed54a1f31c407d9bc75c04f4142784aa",
+  "created_count": 42,
+  "results": [
+    {
+      "candidate_id": "DHSUP20261214-U-liu-guanzhong",
+      "path": "04-knowledge/units/persons/liu-guanzhong.md",
+      "content_sha256": "ab583f8152cd867d97bfadacb16c2da57e9e2b0902414bc89277de14287f53a1",
+      "file_result": "created_and_hash_verified",
+      "slug": "liu-guanzhong",
+      "type": "person",
+      "evidence_refs": [
+        {
+          "evidence_id": "DHSUP20261214-U-liu-guanzhong-e1",
+          "doc_id": "2026-margolin-world-design-history-supplement",
+          "source_file": "02-sources/2026-margolin-world-design-history-supplement/2主编序作者序.md",
+          "chapter_id": "supp-2",
+          "line_start": 5,
+          "line_end": 5,
+          "source_block_refs": [
+            "supp-2-l0001"
+          ],
+          "span_sha256": "d5d88cbb585efe6e80bbf3306c6f855bd20521d7c7fe7de55f88c4a03e810c83"
+        }
+      ]
+    },
+    {
+      "candidate_id": "DHSUP20261214-U-wang-mingzhi",
+      "path": "04-knowledge/units/persons/wang-mingzhi.md",
+      "content_sha256": "b52280bb7401dbdb4727fd8ebc47024dc2c7af60ad9b025359d881cb27d228ea",
+      "file_result": "created_and_hash_verified",
+      "slug": "wang-mingzhi",
+      "type": "person",
+      "evidence_refs": [
+        {
+          "evidence_id": "DHSUP20261214-U-wang-mingzhi-e1",
+          "doc_id": "2026-margolin-world-design-history-supplement",
+          "source_file": "02-sources/2026-margolin-world-design-history-supplement/2主编序作者序.md",
+          "chapter_id": "supp-2",
+          "line_start": 5,
+          "line_end": 5,
+          "source_block_refs": [
+            "supp-2-l0001"
+          ],
+          "span_sha256": "d5d88cbb585efe6e80bbf3306c6f855bd20521d7c7fe7de55f88c4a03e810c83"
+        }
+      ]
+    },
+    {
+      "candidate_id": "DHSUP20261214-U-design-culture-industrial-design-essays",
+      "path": "04-knowledge/units/publications/design-culture-industrial-design-essays.md",
+      "content_sha256": "9e75544ca1dbf2fb78c6da7aa9c9f5af98b5139762c25e7749f79a537fd35286",
+      "file_result": "created_and_hash_verified",
+      "slug": "design-culture-industrial-design-essays",
+      "type": "publication",
+      "evidence_refs": [
+        {
+          "evidence_id": "DHSUP20261214-U-design-culture-industrial-design-essays-e1",
+          "doc_id": "2026-margolin-world-design-history-supplement",
+          "source_file": "02-sources/2026-margolin-world-design-history-supplement/2主编序作者序.md",
+          "chapter_id": "supp-2",
+          "line_start": 5,
+          "line_end": 5,
+          "source_block_refs": [
+            "supp-2-l0001"
+          ],
+          "span_sha256": "d5d88cbb585efe6e80bbf3306c6f855bd20521d7c7fe7de55f88c4a03e810c83"
+        }
+      ]
+    },
+    {
+      "candidate_id": "DHSUP20261214-U-world-modern-design-history-wang-shouzhi",
+      "path": "04-knowledge/units/publications/world-modern-design-history-wang-shouzhi.md",
+      "content_sha256": "255a4645b44f37cb32c026efde45d5b291e20ffb1ca2db307dff7c7511b16779",
+      "file_result": "created_and_hash_verified",
+      "slug": "world-modern-design-history-wang-shouzhi",
+      "type": "publication",
+      "evidence_refs": [
+        {
+          "evidence_id": "DHSUP20261214-U-world-modern-design-history-wang-shouzhi-e1",
+          "doc_id": "2026-margolin-world-design-history-supplement",
+          "source_file": "02-sources/2026-margolin-world-design-history-supplement/2主编序作者序.md",
+          "chapter_id": "supp-2",
+          "line_start": 9,
+          "line_end": 9,
+          "source_block_refs": [
+            "supp-2-l0009"
+          ],
+          "span_sha256": "379ae5800212157644b0674832c2110008aaa312f19e6fb9eae55b4cfe21ba70"
+        }
+      ]
+    },
+    {
+      "candidate_id": "DHSUP20261214-U-industrial-design-history-he-renke",
+      "path": "04-knowledge/units/publications/industrial-design-history-he-renke.md",
+      "content_sha256": "32f3a4db917b71e20cdb6de75fefca8881bd148208debe140ee9cde7b526ee17",
+      "file_result": "created_and_hash_verified",
+      "slug": "industrial-design-history-he-renke",
+      "type": "publication",
+      "evidence_refs": [
+        {
+          "evidence_id": "DHSUP20261214-U-industrial-design-history-he-renke-e1",
+          "doc_id": "2026-margolin-world-design-history-supplement",
+          "source_file": "02-sources/2026-margolin-world-design-history-supplement/2主编序作者序.md",
+          "chapter_id": "supp-2",
+          "line_start": 9,
+          "line_end": 9,
+          "source_block_refs": [
+            "supp-2-l0009"
+          ],
+          "span_sha256": "379ae5800212157644b0674832c2110008aaa312f19e6fb9eae55b4cfe21ba70"
+        }
+      ]
+    },
+    {
+      "candidate_id": "DHSUP20261214-U-history-of-modern-design-david-raizman",
+      "path": "04-knowledge/units/publications/history-of-modern-design-david-raizman.md",
+      "content_sha256": "39557ef2ab36b69cb099ade6376a5d8f2d2053149fc3772695f927479e209574",
+      "file_result": "created_and_hash_verified",
+      "slug": "history-of-modern-design-david-raizman",
+      "type": "publication",
+      "evidence_refs": [
+        {
+          "evidence_id": "DHSUP20261214-U-history-of-modern-design-david-raizman-e1",
+          "doc_id": "2026-margolin-world-design-history-supplement",
+          "source_file": "02-sources/2026-margolin-world-design-history-supplement/2主编序作者序.md",
+          "chapter_id": "supp-2",
+          "line_start": 9,
+          "line_end": 11,
+          "source_block_refs": [
+            "supp-2-l0009"
+          ],
+          "span_sha256": "7029f0ae3ae6dfbe8c2aecdafb2955ff17a19cd8f4600a43f1a7e01a8bf7336d"
+        }
+      ]
+    },
+    {
+      "candidate_id": "DHSUP20261214-U-victor-margolin",
+      "path": "04-knowledge/units/persons/victor-margolin.md",
+      "content_sha256": "2b55fbaa15f9792fcb581282ee3992989d1967330e8ffdb10405f0fd6bbc619a",
+      "file_result": "created_and_hash_verified",
+      "slug": "victor-margolin",
+      "type": "person",
+      "evidence_refs": [
+        {
+          "evidence_id": "DHSUP20261214-U-victor-margolin-e1",
+          "doc_id": "2026-margolin-world-design-history-supplement",
+          "source_file": "02-sources/2026-margolin-world-design-history-supplement/2主编序作者序.md",
+          "chapter_id": "supp-2",
+          "line_start": 29,
+          "line_end": 35,
+          "source_block_refs": [
+            "supp-2-l0017",
+            "supp-2-l0031"
+          ],
+          "span_sha256": "afe87ae2e952c414fb4b26d11819e6ac7a5c30d12e9bfc491917fcfd6bc7be75"
+        },
+        {
+          "evidence_id": "DHSUP20261214-U-victor-margolin-e2",
+          "doc_id": "2026-margolin-world-design-history-supplement",
+          "source_file": "02-sources/2026-margolin-world-design-history-supplement/4个人附记.md",
+          "chapter_id": "supp-4",
+          "line_start": 3,
+          "line_end": 11,
+          "source_block_refs": [
+            "supp-4-l0001"
+          ],
+          "span_sha256": "15748275888decd48c6b0f734e1d84f31e6b8d12c25e36c9519b98c6b0cf3f5b"
+        },
+        {
+          "evidence_id": "DHSUP20261214-U-victor-margolin-e3",
+          "doc_id": "2026-margolin-world-design-history-supplement",
+          "source_file": "02-sources/2026-margolin-world-design-history-supplement/4个人附记.md",
+          "chapter_id": "supp-4",
+          "line_start": 15,
+          "line_end": 19,
+          "source_block_refs": [
+            "supp-4-l0014"
+          ],
+          "span_sha256": "f1e1515969bd10a5962e9c8e8df4cba3b1896de752ac991d4997cb0bc2f41015"
+        }
+      ]
+    },
+    {
+      "candidate_id": "DHSUP20261214-U-world-history-of-design-victor-margolin",
+      "path": "04-knowledge/units/publications/world-history-of-design-victor-margolin.md",
+      "content_sha256": "dba1e510d9c5b2d89fb1c5e4d9efb7d5cbc288a1cbf0d5a6695e068a68e54d66",
+      "file_result": "created_and_hash_verified",
+      "slug": "world-history-of-design-victor-margolin",
+      "type": "publication",
+      "evidence_refs": [
+        {
+          "evidence_id": "DHSUP20261214-U-world-history-of-design-victor-margolin-e1",
+          "doc_id": "2026-margolin-world-design-history-supplement",
+          "source_file": "02-sources/2026-margolin-world-design-history-supplement/2主编序作者序.md",
+          "chapter_id": "supp-2",
+          "line_start": 37,
+          "line_end": 53,
+          "source_block_refs": [
+            "supp-2-l0037"
+          ],
+          "span_sha256": "81328b95a4e53ba8a1d524448a0722ab464c2590906ea60019070137123e5baa"
+        },
+        {
+          "evidence_id": "DHSUP20261214-U-world-history-of-design-victor-margolin-e2",
+          "doc_id": "2026-margolin-world-design-history-supplement",
+          "source_file": "02-sources/2026-margolin-world-design-history-supplement/4个人附记.md",
+          "chapter_id": "supp-4",
+          "line_start": 7,
+          "line_end": 11,
+          "source_block_refs": [
+            "supp-4-l0001"
+          ],
+          "span_sha256": "bb3cefa9737a727a0eccb19225ef8cf7d183069725901f534cfee79ae1cb4138"
+        }
+      ]
+    },
+    {
+      "candidate_id": "DHSUP20261214-U-margolin-lowercase-and-uppercase-design",
+      "path": "04-knowledge/units/terms/margolin-lowercase-and-uppercase-design.md",
+      "content_sha256": "80063e3e897e3996e33f836d269c43169e91b833621c0fc05f1fd7417363863a",
+      "file_result": "created_and_hash_verified",
+      "slug": "margolin-lowercase-and-uppercase-design",
+      "type": "term",
+      "evidence_refs": [
+        {
+          "evidence_id": "DHSUP20261214-U-margolin-lowercase-and-uppercase-design-e1",
+          "doc_id": "2026-margolin-world-design-history-supplement",
+          "source_file": "02-sources/2026-margolin-world-design-history-supplement/2主编序作者序.md",
+          "chapter_id": "supp-2",
+          "line_start": 41,
+          "line_end": 45,
+          "source_block_refs": [
+            "supp-2-l0037"
+          ],
+          "span_sha256": "02476f2f2f24d97237a38e0684b87c1c138cfb2f50fb111ce80090d13891d13b"
+        },
+        {
+          "evidence_id": "DHSUP20261214-U-margolin-lowercase-and-uppercase-design-e2",
+          "doc_id": "2026-margolin-world-design-history-supplement",
+          "source_file": "02-sources/2026-margolin-world-design-history-supplement/3总论.md",
+          "chapter_id": "supp-3",
+          "line_start": 11,
+          "line_end": 13,
+          "source_block_refs": [
+            "supp-3-l0009"
+          ],
+          "span_sha256": "a04a6a9ee7bbc8952bd9931aeddd30622787dea186da88db6546b8971bfe4726"
+        }
+      ]
+    },
+    {
+      "candidate_id": "DHSUP20261214-U-the-semantic-turn-krippendorff",
+      "path": "04-knowledge/units/publications/the-semantic-turn-krippendorff.md",
+      "content_sha256": "3577ef59ed9568b1c095b7adf0fd431efd47754e9a49d066d8f587cdc9948433",
+      "file_result": "created_and_hash_verified",
+      "slug": "the-semantic-turn-krippendorff",
+      "type": "publication",
+      "evidence_refs": [
+        {
+          "evidence_id": "DHSUP20261214-U-the-semantic-turn-krippendorff-e1",
+          "doc_id": "2026-margolin-world-design-history-supplement",
+          "source_file": "02-sources/2026-margolin-world-design-history-supplement/3总论.md",
+          "chapter_id": "supp-3",
+          "line_start": 21,
+          "line_end": 25,
+          "source_block_refs": [
+            "supp-3-l0019"
+          ],
+          "span_sha256": "069949995e1189fc5fb60b00aa79ac3809ddbf9bb4c0453952d374417c130a89"
+        }
+      ]
+    },
+    {
+      "candidate_id": "DHSUP20261214-U-pioneers-of-the-modern-movement",
+      "path": "04-knowledge/units/publications/pioneers-of-the-modern-movement.md",
+      "content_sha256": "2906033fcfe82dd3965707a2523be5199c460354b70f667244298e09ab75c60c",
+      "file_result": "created_and_hash_verified",
+      "slug": "pioneers-of-the-modern-movement",
+      "type": "publication",
+      "evidence_refs": [
+        {
+          "evidence_id": "DHSUP20261214-U-pioneers-of-the-modern-movement-e1",
+          "doc_id": "2026-margolin-world-design-history-supplement",
+          "source_file": "02-sources/2026-margolin-world-design-history-supplement/3总论.md",
+          "chapter_id": "supp-3",
+          "line_start": 29,
+          "line_end": 29,
+          "source_block_refs": [
+            "supp-3-l0027"
+          ],
+          "span_sha256": "d5fd52b9f52b8b904d178166dad502f1ff05edc5fc6f8175aee780de4e0dafdd"
+        },
+        {
+          "evidence_id": "DHSUP20261214-U-pioneers-of-the-modern-movement-e2",
+          "doc_id": "2026-margolin-world-design-history-supplement",
+          "source_file": "02-sources/2026-margolin-world-design-history-supplement/2主编序作者序.md",
+          "chapter_id": "supp-2",
+          "line_start": 9,
+          "line_end": 9,
+          "source_block_refs": [
+            "supp-2-l0009"
+          ],
+          "span_sha256": "379ae5800212157644b0674832c2110008aaa312f19e6fb9eae55b4cfe21ba70"
+        }
+      ]
+    },
+    {
+      "candidate_id": "DHSUP20261214-U-mechanization-takes-command",
+      "path": "04-knowledge/units/publications/mechanization-takes-command.md",
+      "content_sha256": "1094bebcea8cbcf7db42f5b4bfdba6466cec7bc8ff1d8f1a13e910d9d23f4366",
+      "file_result": "created_and_hash_verified",
+      "slug": "mechanization-takes-command",
+      "type": "publication",
+      "evidence_refs": [
+        {
+          "evidence_id": "DHSUP20261214-U-mechanization-takes-command-e1",
+          "doc_id": "2026-margolin-world-design-history-supplement",
+          "source_file": "02-sources/2026-margolin-world-design-history-supplement/3总论.md",
+          "chapter_id": "supp-3",
+          "line_start": 27,
+          "line_end": 31,
+          "source_block_refs": [
+            "supp-3-l0027"
+          ],
+          "span_sha256": "7189057cfe9e37295f28d401b7d0f07bacb2cf0f5b6bbc5a62be32d884c498f5"
+        }
+      ]
+    },
+    {
+      "candidate_id": "DHSUP20261214-U-design-history-society",
+      "path": "04-knowledge/units/institutions/design-history-society.md",
+      "content_sha256": "6bf27e132d1182d4e2daf2d88e3a63d7ae58779549f52eb7eab78556125685b7",
+      "file_result": "created_and_hash_verified",
+      "slug": "design-history-society",
+      "type": "institution",
+      "evidence_refs": [
+        {
+          "evidence_id": "DHSUP20261214-U-design-history-society-e1",
+          "doc_id": "2026-margolin-world-design-history-supplement",
+          "source_file": "02-sources/2026-margolin-world-design-history-supplement/3总论.md",
+          "chapter_id": "supp-3",
+          "line_start": 29,
+          "line_end": 35,
+          "source_block_refs": [
+            "supp-3-l0027"
+          ],
+          "span_sha256": "df5a9e4a6df4f84b13cc94d6a5a0e86f64e021255c5e07131c2ffb80a23f55a3"
+        }
+      ]
+    },
+    {
+      "candidate_id": "DHSUP20261214-U-design-history-forum-us",
+      "path": "04-knowledge/units/institutions/design-history-forum-us.md",
+      "content_sha256": "ccee2705580223b5739bf2bf7c9f674b86693e6e4b0b9d83e4a2a549b6b343ce",
+      "file_result": "created_and_hash_verified",
+      "slug": "design-history-forum-us",
+      "type": "institution",
+      "evidence_refs": [
+        {
+          "evidence_id": "DHSUP20261214-U-design-history-forum-us-e1",
+          "doc_id": "2026-margolin-world-design-history-supplement",
+          "source_file": "02-sources/2026-margolin-world-design-history-supplement/3总论.md",
+          "chapter_id": "supp-3",
+          "line_start": 27,
+          "line_end": 31,
+          "source_block_refs": [
+            "supp-3-l0027"
+          ],
+          "span_sha256": "7189057cfe9e37295f28d401b7d0f07bacb2cf0f5b6bbc5a62be32d884c498f5"
+        }
+      ]
+    },
+    {
+      "candidate_id": "DHSUP20261214-U-icdhs",
+      "path": "04-knowledge/units/institutions/icdhs.md",
+      "content_sha256": "f70e1f257ca334c4f217d6ada7e0a6ec21490534cbe9f9889ac99d40ab212a47",
+      "file_result": "created_and_hash_verified",
+      "slug": "icdhs",
+      "type": "institution",
+      "evidence_refs": [
+        {
+          "evidence_id": "DHSUP20261214-U-icdhs-e1",
+          "doc_id": "2026-margolin-world-design-history-supplement",
+          "source_file": "02-sources/2026-margolin-world-design-history-supplement/3总论.md",
+          "chapter_id": "supp-3",
+          "line_start": 33,
+          "line_end": 35,
+          "source_block_refs": [
+            "supp-3-l0027"
+          ],
+          "span_sha256": "7d6adc49464f6eed3975c50f0b02ffe5df81458090d293ef940cc80d9f2f89fb"
+        }
+      ]
+    },
+    {
+      "candidate_id": "DHSUP20261214-U-design-issues-journal",
+      "path": "04-knowledge/units/publications/design-issues-journal.md",
+      "content_sha256": "d6efa7538a4deccc541cd2cdfea1816bcd6bceea88bd895634aed2ae1b269635",
+      "file_result": "created_and_hash_verified",
+      "slug": "design-issues-journal",
+      "type": "publication",
+      "evidence_refs": [
+        {
+          "evidence_id": "DHSUP20261214-U-design-issues-journal-e1",
+          "doc_id": "2026-margolin-world-design-history-supplement",
+          "source_file": "02-sources/2026-margolin-world-design-history-supplement/3总论.md",
+          "chapter_id": "supp-3",
+          "line_start": 33,
+          "line_end": 35,
+          "source_block_refs": [
+            "supp-3-l0027"
+          ],
+          "span_sha256": "7d6adc49464f6eed3975c50f0b02ffe5df81458090d293ef940cc80d9f2f89fb"
+        },
+        {
+          "evidence_id": "DHSUP20261214-U-design-issues-journal-e2",
+          "doc_id": "2026-margolin-world-design-history-supplement",
+          "source_file": "02-sources/2026-margolin-world-design-history-supplement/4个人附记.md",
+          "chapter_id": "supp-4",
+          "line_start": 15,
+          "line_end": 17,
+          "source_block_refs": [
+            "supp-4-l0014"
+          ],
+          "span_sha256": "1648c44e2fb679f30e2ebe5cdcd0660ecc0115d65ce8530debcc6937d2872256"
+        }
+      ]
+    },
+    {
+      "candidate_id": "DHSUP20261214-U-journal-of-design-history",
+      "path": "04-knowledge/units/publications/journal-of-design-history.md",
+      "content_sha256": "3693d2f9031af036f3e71f03e0940733e18b47cb94aacce1d1db7b7d39880811",
+      "file_result": "created_and_hash_verified",
+      "slug": "journal-of-design-history",
+      "type": "publication",
+      "evidence_refs": [
+        {
+          "evidence_id": "DHSUP20261214-U-journal-of-design-history-e1",
+          "doc_id": "2026-margolin-world-design-history-supplement",
+          "source_file": "02-sources/2026-margolin-world-design-history-supplement/3总论.md",
+          "chapter_id": "supp-3",
+          "line_start": 33,
+          "line_end": 35,
+          "source_block_refs": [
+            "supp-3-l0027"
+          ],
+          "span_sha256": "7d6adc49464f6eed3975c50f0b02ffe5df81458090d293ef940cc80d9f2f89fb"
+        },
+        {
+          "evidence_id": "DHSUP20261214-U-journal-of-design-history-e2",
+          "doc_id": "2026-margolin-world-design-history-supplement",
+          "source_file": "02-sources/2026-margolin-world-design-history-supplement/4个人附记.md",
+          "chapter_id": "supp-4",
+          "line_start": 19,
+          "line_end": 19,
+          "source_block_refs": [
+            "supp-4-l0014"
+          ],
+          "span_sha256": "120b16395485c14c1e24cc69305addcdbf22da9adc21c792d85ec3273e5dde09"
+        }
+      ]
+    },
+    {
+      "candidate_id": "DHSUP20261214-U-history-of-design-decorative-arts-material-culture",
+      "path": "04-knowledge/units/publications/history-of-design-decorative-arts-material-culture.md",
+      "content_sha256": "7810f77054451197cc7e41a2781de79199beb0b609d36cb3b86370f28e08f802",
+      "file_result": "created_and_hash_verified",
+      "slug": "history-of-design-decorative-arts-material-culture",
+      "type": "publication",
+      "evidence_refs": [
+        {
+          "evidence_id": "DHSUP20261214-U-history-of-design-decorative-arts-material-culture-e1",
+          "doc_id": "2026-margolin-world-design-history-supplement",
+          "source_file": "02-sources/2026-margolin-world-design-history-supplement/3总论.md",
+          "chapter_id": "supp-3",
+          "line_start": 29,
+          "line_end": 31,
+          "source_block_refs": [
+            "supp-3-l0027"
+          ],
+          "span_sha256": "5c7d5d30135f27632a40110e0c5d5001874ce432255d282e52af50547421ae96"
+        }
+      ]
+    },
+    {
+      "candidate_id": "DHSUP20261214-U-meggs-a-history-of-graphic-design",
+      "path": "04-knowledge/units/publications/meggs-a-history-of-graphic-design.md",
+      "content_sha256": "a24a549e6c5df032039837a89a191de1ff5d1dc520e760f943f6f1b8a40c7521",
+      "file_result": "created_and_hash_verified",
+      "slug": "meggs-a-history-of-graphic-design",
+      "type": "publication",
+      "evidence_refs": [
+        {
+          "evidence_id": "DHSUP20261214-U-meggs-a-history-of-graphic-design-e1",
+          "doc_id": "2026-margolin-world-design-history-supplement",
+          "source_file": "02-sources/2026-margolin-world-design-history-supplement/3总论.md",
+          "chapter_id": "supp-3",
+          "line_start": 31,
+          "line_end": 31,
+          "source_block_refs": [
+            "supp-3-l0027"
+          ],
+          "span_sha256": "63d4f8db893e37f04b577205904ac108d971097968c8ff4ff25729f23a649add"
+        },
+        {
+          "evidence_id": "DHSUP20261214-U-meggs-a-history-of-graphic-design-e2",
+          "doc_id": "2026-margolin-world-design-history-supplement",
+          "source_file": "02-sources/2026-margolin-world-design-history-supplement/3总论.md",
+          "chapter_id": "supp-3",
+          "line_start": 37,
+          "line_end": 41,
+          "source_block_refs": [
+            "supp-3-l0037"
+          ],
+          "span_sha256": "26a0323b529563b21d5e6c76ee7bc20584259c3bf1e8bb3572ef13928d74bd9f"
+        }
+      ]
+    },
+    {
+      "candidate_id": "DHSUP20261214-U-graphic-design-reproduction-and-representation-since-1800",
+      "path": "04-knowledge/units/publications/graphic-design-reproduction-and-representation-since-1800.md",
+      "content_sha256": "5efee258cddb74889033837c672cf4a73f4d719c86c1ab253f68f61d6b503f6b",
+      "file_result": "created_and_hash_verified",
+      "slug": "graphic-design-reproduction-and-representation-since-1800",
+      "type": "publication",
+      "evidence_refs": [
+        {
+          "evidence_id": "DHSUP20261214-U-graphic-design-reproduction-and-representation-since-1800-e1",
+          "doc_id": "2026-margolin-world-design-history-supplement",
+          "source_file": "02-sources/2026-margolin-world-design-history-supplement/3总论.md",
+          "chapter_id": "supp-3",
+          "line_start": 39,
+          "line_end": 41,
+          "source_block_refs": [
+            "supp-3-l0037"
+          ],
+          "span_sha256": "d8b6de5d9c08951251ef48b151d999a43beb510c607be5bfef27b9aa48044433"
+        }
+      ]
+    },
+    {
+      "candidate_id": "DHSUP20261214-U-furniture-edward-lucie-smith",
+      "path": "04-knowledge/units/publications/furniture-edward-lucie-smith.md",
+      "content_sha256": "44483157fd194121b7ecb28ad052c057d9fccff7dd5d62a8821a06366b041f28",
+      "file_result": "created_and_hash_verified",
+      "slug": "furniture-edward-lucie-smith",
+      "type": "publication",
+      "evidence_refs": [
+        {
+          "evidence_id": "DHSUP20261214-U-furniture-edward-lucie-smith-e1",
+          "doc_id": "2026-margolin-world-design-history-supplement",
+          "source_file": "02-sources/2026-margolin-world-design-history-supplement/3总论.md",
+          "chapter_id": "supp-3",
+          "line_start": 43,
+          "line_end": 45,
+          "source_block_refs": [
+            "supp-3-l0037"
+          ],
+          "span_sha256": "ad0be02db9413dba4d05e49d4e086dcb99243fd5355bd0d1865632a2eeb5b15d"
+        }
+      ]
+    },
+    {
+      "candidate_id": "DHSUP20261214-U-global-design-history-adamson-riello-teasley",
+      "path": "04-knowledge/units/publications/global-design-history-adamson-riello-teasley.md",
+      "content_sha256": "7605a2f9216b0b7f249b572e6921e9ab9547b2e3b35920b2e2093cc8ca9f9670",
+      "file_result": "created_and_hash_verified",
+      "slug": "global-design-history-adamson-riello-teasley",
+      "type": "publication",
+      "evidence_refs": [
+        {
+          "evidence_id": "DHSUP20261214-U-global-design-history-adamson-riello-teasley-e1",
+          "doc_id": "2026-margolin-world-design-history-supplement",
+          "source_file": "02-sources/2026-margolin-world-design-history-supplement/3总论.md",
+          "chapter_id": "supp-3",
+          "line_start": 55,
+          "line_end": 61,
+          "source_block_refs": [
+            "supp-3-l0047",
+            "supp-3-l0061"
+          ],
+          "span_sha256": "ad716376417f0055a7a80beaef8cd7e0ba80e2ede2382c1ea3424975be75cd90"
+        }
+      ]
+    },
+    {
+      "candidate_id": "DHSUP20261214-U-civilization-and-capitalism-braudel",
+      "path": "04-knowledge/units/publications/civilization-and-capitalism-braudel.md",
+      "content_sha256": "1e2b539114834ffd760b0d5028c030ff8a30cfa55a35d450afd4a2a2333d6522",
+      "file_result": "created_and_hash_verified",
+      "slug": "civilization-and-capitalism-braudel",
+      "type": "publication",
+      "evidence_refs": [
+        {
+          "evidence_id": "DHSUP20261214-U-civilization-and-capitalism-braudel-e1",
+          "doc_id": "2026-margolin-world-design-history-supplement",
+          "source_file": "02-sources/2026-margolin-world-design-history-supplement/3总论.md",
+          "chapter_id": "supp-3",
+          "line_start": 61,
+          "line_end": 63,
+          "source_block_refs": [
+            "supp-3-l0061"
+          ],
+          "span_sha256": "e4914a20ade014e41129d3256c5aaab776269b1b1bf6b214639d129dbd659d7b"
+        }
+      ]
+    },
+    {
+      "candidate_id": "DHSUP20261214-U-culture-of-design-guy-julier",
+      "path": "04-knowledge/units/terms/culture-of-design-guy-julier.md",
+      "content_sha256": "2bf1410cccde0242efb2f5d70f2ea72e8619a30a76be39410ef010b2a818df2c",
+      "file_result": "created_and_hash_verified",
+      "slug": "culture-of-design-guy-julier",
+      "type": "term",
+      "evidence_refs": [
+        {
+          "evidence_id": "DHSUP20261214-U-culture-of-design-guy-julier-e1",
+          "doc_id": "2026-margolin-world-design-history-supplement",
+          "source_file": "02-sources/2026-margolin-world-design-history-supplement/3总论.md",
+          "chapter_id": "supp-3",
+          "line_start": 67,
+          "line_end": 67,
+          "source_block_refs": [
+            "supp-3-l0061"
+          ],
+          "span_sha256": "c1663acc9ea19d809cab0005bfb8bac99bf2227ee395ab8cd914e561737a22b4"
+        }
+      ]
+    },
+    {
+      "candidate_id": "DHSUP20261214-U-technics-and-civilization",
+      "path": "04-knowledge/units/publications/technics-and-civilization.md",
+      "content_sha256": "2148b4f7f37305d9a368b59d9bf6dddb42d90f9a382d6dc1246254f5ad604fb6",
+      "file_result": "created_and_hash_verified",
+      "slug": "technics-and-civilization",
+      "type": "publication",
+      "evidence_refs": [
+        {
+          "evidence_id": "DHSUP20261214-U-technics-and-civilization-e1",
+          "doc_id": "2026-margolin-world-design-history-supplement",
+          "source_file": "02-sources/2026-margolin-world-design-history-supplement/4个人附记.md",
+          "chapter_id": "supp-4",
+          "line_start": 7,
+          "line_end": 9,
+          "source_block_refs": [
+            "supp-4-l0001"
+          ],
+          "span_sha256": "6521bb4e3ba9f8ab6f9c636192ce2f44334f5012f7e00614cb7e911cef8667e3"
+        }
+      ]
+    },
+    {
+      "candidate_id": "DHSUP20261214-U-the-state-of-design-history-dilnot",
+      "path": "04-knowledge/units/publications/the-state-of-design-history-dilnot.md",
+      "content_sha256": "8c2497414444506855772faa5295458b324b2e6ed5de8470e0ba7212755df29d",
+      "file_result": "created_and_hash_verified",
+      "slug": "the-state-of-design-history-dilnot",
+      "type": "publication",
+      "evidence_refs": [
+        {
+          "evidence_id": "DHSUP20261214-U-the-state-of-design-history-dilnot-e1",
+          "doc_id": "2026-margolin-world-design-history-supplement",
+          "source_file": "02-sources/2026-margolin-world-design-history-supplement/4个人附记.md",
+          "chapter_id": "supp-4",
+          "line_start": 15,
+          "line_end": 17,
+          "source_block_refs": [
+            "supp-4-l0014"
+          ],
+          "span_sha256": "1648c44e2fb679f30e2ebe5cdcd0660ecc0115d65ce8530debcc6937d2872256"
+        }
+      ]
+    },
+    {
+      "candidate_id": "DHSUP20261214-U-design-discourse-margolin",
+      "path": "04-knowledge/units/publications/design-discourse-margolin.md",
+      "content_sha256": "023f137bcb5e435df495c261ece8db5c88b7bc2ba22d56b12fae1fa7623b5cb4",
+      "file_result": "created_and_hash_verified",
+      "slug": "design-discourse-margolin",
+      "type": "publication",
+      "evidence_refs": [
+        {
+          "evidence_id": "DHSUP20261214-U-design-discourse-margolin-e1",
+          "doc_id": "2026-margolin-world-design-history-supplement",
+          "source_file": "02-sources/2026-margolin-world-design-history-supplement/4个人附记.md",
+          "chapter_id": "supp-4",
+          "line_start": 15,
+          "line_end": 19,
+          "source_block_refs": [
+            "supp-4-l0014"
+          ],
+          "span_sha256": "f1e1515969bd10a5962e9c8e8df4cba3b1896de752ac991d4997cb0bc2f41015"
+        }
+      ]
+    },
+    {
+      "candidate_id": "DHSUPR20261214-U-china-fine-arts-newspaper",
+      "path": "04-knowledge/units/publications/china-fine-arts-newspaper.md",
+      "content_sha256": "6cf10c2c06f04850226d633c5d963bc019b63ac9274b9d4e90b6e6cc5df9300d",
+      "file_result": "created_and_hash_verified",
+      "slug": "china-fine-arts-newspaper",
+      "type": "publication",
+      "evidence_refs": [
+        {
+          "evidence_id": "DHSUPR20261214-U-china-fine-arts-newspaper-e1",
+          "doc_id": "2026-margolin-world-design-history-supplement",
+          "source_file": "02-sources/2026-margolin-world-design-history-supplement/2主编序作者序.md",
+          "chapter_id": "supp-2",
+          "line_start": 3,
+          "line_end": 3,
+          "source_block_refs": [
+            "supp-2-l0001"
+          ],
+          "span_sha256": "fa1a79568aadfb5820b212975ffeeab42a1a4a98d00063d0618beeeabc7cf589"
+        }
+      ]
+    },
+    {
+      "candidate_id": "DHSUPR20261214-U-central-academy-of-arts-and-crafts-china",
+      "path": "04-knowledge/units/institutions/central-academy-of-arts-and-crafts-china.md",
+      "content_sha256": "8e395d3c959570662feddbeddca854ee9a722b6db591d01bf26f09c647b231c6",
+      "file_result": "created_and_hash_verified",
+      "slug": "central-academy-of-arts-and-crafts-china",
+      "type": "institution",
+      "evidence_refs": [
+        {
+          "evidence_id": "DHSUPR20261214-U-central-academy-of-arts-and-crafts-china-e1",
+          "doc_id": "2026-margolin-world-design-history-supplement",
+          "source_file": "02-sources/2026-margolin-world-design-history-supplement/2主编序作者序.md",
+          "chapter_id": "supp-2",
+          "line_start": 3,
+          "line_end": 7,
+          "source_block_refs": [
+            "supp-2-l0001"
+          ],
+          "span_sha256": "2078b1280324daee6e7e0a88b72bed3676611098f3329d187029848b82677c54"
+        }
+      ]
+    },
+    {
+      "candidate_id": "DHSUPR20261214-U-industrial-design-as-a-new-cultural-form-liu",
+      "path": "04-knowledge/units/publications/industrial-design-as-a-new-cultural-form-liu.md",
+      "content_sha256": "4d155620f66b67f79eac5e39d065ec8101bd059da9d7416750bb3f0661621435",
+      "file_result": "created_and_hash_verified",
+      "slug": "industrial-design-as-a-new-cultural-form-liu",
+      "type": "publication",
+      "evidence_refs": [
+        {
+          "evidence_id": "DHSUPR20261214-U-industrial-design-as-a-new-cultural-form-liu-e1",
+          "doc_id": "2026-margolin-world-design-history-supplement",
+          "source_file": "02-sources/2026-margolin-world-design-history-supplement/2主编序作者序.md",
+          "chapter_id": "supp-2",
+          "line_start": 5,
+          "line_end": 5,
+          "source_block_refs": [
+            "supp-2-l0001"
+          ],
+          "span_sha256": "d5d88cbb585efe6e80bbf3306c6f855bd20521d7c7fe7de55f88c4a03e810c83"
+        }
+      ]
+    },
+    {
+      "candidate_id": "DHSUPR20261214-U-designer-or-stylist-wang-mingzhi",
+      "path": "04-knowledge/units/publications/designer-or-stylist-wang-mingzhi.md",
+      "content_sha256": "cd8194aa7098dfe81270b1cfd3b644e4295871912b357f5602652a2e10ef20bd",
+      "file_result": "created_and_hash_verified",
+      "slug": "designer-or-stylist-wang-mingzhi",
+      "type": "publication",
+      "evidence_refs": [
+        {
+          "evidence_id": "DHSUPR20261214-U-designer-or-stylist-wang-mingzhi-e1",
+          "doc_id": "2026-margolin-world-design-history-supplement",
+          "source_file": "02-sources/2026-margolin-world-design-history-supplement/2主编序作者序.md",
+          "chapter_id": "supp-2",
+          "line_start": 5,
+          "line_end": 5,
+          "source_block_refs": [
+            "supp-2-l0001"
+          ],
+          "span_sha256": "d5d88cbb585efe6e80bbf3306c6f855bd20521d7c7fe7de55f88c4a03e810c83"
+        }
+      ]
+    },
+    {
+      "candidate_id": "DHSUPR20261214-U-introduction-to-design-and-culture-sparke",
+      "path": "04-knowledge/units/publications/introduction-to-design-and-culture-sparke.md",
+      "content_sha256": "4285b9271ec45f94ebcba2b376fb0f52b9b4962ed577c5d6a4084ef1628e894c",
+      "file_result": "created_and_hash_verified",
+      "slug": "introduction-to-design-and-culture-sparke",
+      "type": "publication",
+      "evidence_refs": [
+        {
+          "evidence_id": "DHSUPR20261214-U-introduction-to-design-and-culture-sparke-e1",
+          "doc_id": "2026-margolin-world-design-history-supplement",
+          "source_file": "02-sources/2026-margolin-world-design-history-supplement/3总论.md",
+          "chapter_id": "supp-3",
+          "line_start": 29,
+          "line_end": 31,
+          "source_block_refs": [
+            "supp-3-l0027"
+          ],
+          "span_sha256": "5c7d5d30135f27632a40110e0c5d5001874ce432255d282e52af50547421ae96"
+        }
+      ]
+    },
+    {
+      "candidate_id": "DHSUPR20261214-U-history-of-design-from-industrial-era-ferebee",
+      "path": "04-knowledge/units/publications/history-of-design-from-industrial-era-ferebee.md",
+      "content_sha256": "f85c7e23cb4bbc7df28e52da0e4e3b70745476e8c5a345c123ead06857809ddf",
+      "file_result": "created_and_hash_verified",
+      "slug": "history-of-design-from-industrial-era-ferebee",
+      "type": "publication",
+      "evidence_refs": [
+        {
+          "evidence_id": "DHSUPR20261214-U-history-of-design-from-industrial-era-ferebee-e1",
+          "doc_id": "2026-margolin-world-design-history-supplement",
+          "source_file": "02-sources/2026-margolin-world-design-history-supplement/3总论.md",
+          "chapter_id": "supp-3",
+          "line_start": 29,
+          "line_end": 31,
+          "source_block_refs": [
+            "supp-3-l0027"
+          ],
+          "span_sha256": "5c7d5d30135f27632a40110e0c5d5001874ce432255d282e52af50547421ae96"
+        }
+      ]
+    },
+    {
+      "candidate_id": "DHSUPR20261214-U-industrial-design-john-heskett",
+      "path": "04-knowledge/units/publications/industrial-design-john-heskett.md",
+      "content_sha256": "a2299745924367364790773020dffcc3e5a36e4c41e1d7616295b1d5eda40a7c",
+      "file_result": "created_and_hash_verified",
+      "slug": "industrial-design-john-heskett",
+      "type": "publication",
+      "evidence_refs": [
+        {
+          "evidence_id": "DHSUPR20261214-U-industrial-design-john-heskett-e1",
+          "doc_id": "2026-margolin-world-design-history-supplement",
+          "source_file": "02-sources/2026-margolin-world-design-history-supplement/3总论.md",
+          "chapter_id": "supp-3",
+          "line_start": 29,
+          "line_end": 31,
+          "source_block_refs": [
+            "supp-3-l0027"
+          ],
+          "span_sha256": "5c7d5d30135f27632a40110e0c5d5001874ce432255d282e52af50547421ae96"
+        },
+        {
+          "evidence_id": "DHSUPR20261214-U-industrial-design-john-heskett-e2",
+          "doc_id": "2026-margolin-world-design-history-supplement",
+          "source_file": "02-sources/2026-margolin-world-design-history-supplement/3总论.md",
+          "chapter_id": "supp-3",
+          "line_start": 65,
+          "line_end": 65,
+          "source_block_refs": [
+            "supp-3-l0061"
+          ],
+          "span_sha256": "6bab28478c211eb78eaddb22b1e6472ffe9f881d7f5a21dba151ed0738f20fd6"
+        }
+      ]
+    },
+    {
+      "candidate_id": "DHSUPR20261214-U-the-film-till-now-rotha",
+      "path": "04-knowledge/units/publications/the-film-till-now-rotha.md",
+      "content_sha256": "0dd453d371a52073f1743f188a47ee8042095fbdcf126073dd4c2dde6d41553e",
+      "file_result": "created_and_hash_verified",
+      "slug": "the-film-till-now-rotha",
+      "type": "publication",
+      "evidence_refs": [
+        {
+          "evidence_id": "DHSUPR20261214-U-the-film-till-now-rotha-e1",
+          "doc_id": "2026-margolin-world-design-history-supplement",
+          "source_file": "02-sources/2026-margolin-world-design-history-supplement/4个人附记.md",
+          "chapter_id": "supp-4",
+          "line_start": 7,
+          "line_end": 9,
+          "source_block_refs": [
+            "supp-4-l0001"
+          ],
+          "span_sha256": "6521bb4e3ba9f8ab6f9c636192ce2f44334f5012f7e00614cb7e911cef8667e3"
+        }
+      ]
+    },
+    {
+      "candidate_id": "DHSUPR20261214-U-contemporary-art-world-currents-smith",
+      "path": "04-knowledge/units/publications/contemporary-art-world-currents-smith.md",
+      "content_sha256": "9a0723d9151850589e4116754c7e5e5a8acce50b016396a5ff11a07d4ba218c4",
+      "file_result": "created_and_hash_verified",
+      "slug": "contemporary-art-world-currents-smith",
+      "type": "publication",
+      "evidence_refs": [
+        {
+          "evidence_id": "DHSUPR20261214-U-contemporary-art-world-currents-smith-e1",
+          "doc_id": "2026-margolin-world-design-history-supplement",
+          "source_file": "02-sources/2026-margolin-world-design-history-supplement/4个人附记.md",
+          "chapter_id": "supp-4",
+          "line_start": 9,
+          "line_end": 9,
+          "source_block_refs": [
+            "supp-4-l0001"
+          ],
+          "span_sha256": "911e8b17514cd0b39f793e41f6cb19b85917f05d5070bf744445a38bb27185ca"
+        }
+      ]
+    },
+    {
+      "candidate_id": "DHSUPR20261214-U-a-global-history-of-architecture",
+      "path": "04-knowledge/units/publications/a-global-history-of-architecture.md",
+      "content_sha256": "d62132bafbb3da581b9250f52dca12969708223fdfc2febc80f594b093cc3652",
+      "file_result": "created_and_hash_verified",
+      "slug": "a-global-history-of-architecture",
+      "type": "publication",
+      "evidence_refs": [
+        {
+          "evidence_id": "DHSUPR20261214-U-a-global-history-of-architecture-e1",
+          "doc_id": "2026-margolin-world-design-history-supplement",
+          "source_file": "02-sources/2026-margolin-world-design-history-supplement/4个人附记.md",
+          "chapter_id": "supp-4",
+          "line_start": 9,
+          "line_end": 9,
+          "source_block_refs": [
+            "supp-4-l0001"
+          ],
+          "span_sha256": "911e8b17514cd0b39f793e41f6cb19b85917f05d5070bf744445a38bb27185ca"
+        }
+      ]
+    },
+    {
+      "candidate_id": "DHSUPR20261214-U-technology-and-world-civilization-pacey",
+      "path": "04-knowledge/units/publications/technology-and-world-civilization-pacey.md",
+      "content_sha256": "6f081240355bb21e71c9660368f966403d054e3a6381a5cc96c7a651acf66821",
+      "file_result": "created_and_hash_verified",
+      "slug": "technology-and-world-civilization-pacey",
+      "type": "publication",
+      "evidence_refs": [
+        {
+          "evidence_id": "DHSUPR20261214-U-technology-and-world-civilization-pacey-e1",
+          "doc_id": "2026-margolin-world-design-history-supplement",
+          "source_file": "02-sources/2026-margolin-world-design-history-supplement/4个人附记.md",
+          "chapter_id": "supp-4",
+          "line_start": 9,
+          "line_end": 9,
+          "source_block_refs": [
+            "supp-4-l0001"
+          ],
+          "span_sha256": "911e8b17514cd0b39f793e41f6cb19b85917f05d5070bf744445a38bb27185ca"
+        }
+      ]
+    },
+    {
+      "candidate_id": "DHSUPR20261214-U-technology-and-culture-journal",
+      "path": "04-knowledge/units/publications/technology-and-culture-journal.md",
+      "content_sha256": "911bfa1928b525bdf16e5c370bb65f17a0cfd21696925c21c6cb3a890c726345",
+      "file_result": "created_and_hash_verified",
+      "slug": "technology-and-culture-journal",
+      "type": "publication",
+      "evidence_refs": [
+        {
+          "evidence_id": "DHSUPR20261214-U-technology-and-culture-journal-e1",
+          "doc_id": "2026-margolin-world-design-history-supplement",
+          "source_file": "02-sources/2026-margolin-world-design-history-supplement/4个人附记.md",
+          "chapter_id": "supp-4",
+          "line_start": 15,
+          "line_end": 19,
+          "source_block_refs": [
+            "supp-4-l0014"
+          ],
+          "span_sha256": "f1e1515969bd10a5962e9c8e8df4cba3b1896de752ac991d4997cb0bc2f41015"
+        }
+      ]
+    },
+    {
+      "candidate_id": "DHSUPR20261214-U-margolin-phenomenological-design-history",
+      "path": "04-knowledge/units/terms/margolin-phenomenological-design-history.md",
+      "content_sha256": "0a86a50680b3bf970de410dd06d695923a22a6bf0ecd9c0c2ba586f66f8dbbdf",
+      "file_result": "created_and_hash_verified",
+      "slug": "margolin-phenomenological-design-history",
+      "type": "term",
+      "evidence_refs": [
+        {
+          "evidence_id": "DHSUPR20261214-U-margolin-phenomenological-design-history-e1",
+          "doc_id": "2026-margolin-world-design-history-supplement",
+          "source_file": "02-sources/2026-margolin-world-design-history-supplement/3总论.md",
+          "chapter_id": "supp-3",
+          "line_start": 61,
+          "line_end": 63,
+          "source_block_refs": [
+            "supp-3-l0061"
+          ],
+          "span_sha256": "e4914a20ade014e41129d3256c5aaab776269b1b1bf6b214639d129dbd659d7b"
+        },
+        {
+          "evidence_id": "DHSUPR20261214-U-margolin-phenomenological-design-history-e2",
+          "doc_id": "2026-margolin-world-design-history-supplement",
+          "source_file": "02-sources/2026-margolin-world-design-history-supplement/3总论.md",
+          "chapter_id": "supp-3",
+          "line_start": 67,
+          "line_end": 71,
+          "source_block_refs": [
+            "supp-3-l0061",
+            "supp-3-l0069"
+          ],
+          "span_sha256": "044ccc7627e50b4bd28fbdc4a64d6a6e2e6aa517c085e72e25061b3032fe8cb6"
+        }
+      ]
+    },
+    {
+      "candidate_id": "DHSUPR2-20261214-U-university-of-illinois-chicago",
+      "path": "04-knowledge/units/institutions/university-of-illinois-chicago.md",
+      "slug": "university-of-illinois-chicago",
+      "type": "institution",
+      "content_sha256": "effbca86b26a1547142c1747b80343a67832602b8176fcb1cdee45f0688596e0",
+      "file_result": "created_and_hash_verified",
+      "evidence_refs": [
+        {
+          "evidence_id": "DHSUPR2-20261214-U-university-of-illinois-chicago-e1",
+          "doc_id": "2026-margolin-world-design-history-supplement",
+          "source_file": "02-sources/2026-margolin-world-design-history-supplement/3总论.md",
+          "chapter_id": "supp-3",
+          "line_start": 33,
+          "line_end": 33,
+          "source_block_refs": [
+            "supp-3-l0027"
+          ],
+          "span_sha256": "0850e3f65066ba04e77bc89701664c020a748df588da20ab69af2be13d5e4195"
+        },
+        {
+          "evidence_id": "DHSUPR2-20261214-U-university-of-illinois-chicago-e2",
+          "doc_id": "2026-margolin-world-design-history-supplement",
+          "source_file": "02-sources/2026-margolin-world-design-history-supplement/4个人附记.md",
+          "chapter_id": "supp-4",
+          "line_start": 3,
+          "line_end": 5,
+          "source_block_refs": [
+            "supp-4-l0001"
+          ],
+          "span_sha256": "e943fae28aecc9657d5c6a15f4b628fec7f521e1014cda07a83833949a6b5de8"
+        },
+        {
+          "evidence_id": "DHSUPR2-20261214-U-university-of-illinois-chicago-e3",
+          "doc_id": "2026-margolin-world-design-history-supplement",
+          "source_file": "02-sources/2026-margolin-world-design-history-supplement/4个人附记.md",
+          "chapter_id": "supp-4",
+          "line_start": 15,
+          "line_end": 17,
+          "source_block_refs": [
+            "supp-4-l0014"
+          ],
+          "span_sha256": "1648c44e2fb679f30e2ebe5cdcd0660ecc0115d65ce8530debcc6937d2872256"
+        }
+      ]
+    },
+    {
+      "candidate_id": "DHSUPR2-20261214-U-barcelona-design-history-symposium-1999",
+      "path": "04-knowledge/units/events/barcelona-design-history-symposium-1999.md",
+      "slug": "barcelona-design-history-symposium-1999",
+      "type": "event",
+      "content_sha256": "e4009b39a1a424797ff69ac17d6e282403b78490df27fa799e5949292e89e59e",
+      "file_result": "created_and_hash_verified",
+      "evidence_refs": [
+        {
+          "evidence_id": "DHSUPR2-20261214-U-barcelona-design-history-symposium-1999-e1",
+          "doc_id": "2026-margolin-world-design-history-supplement",
+          "source_file": "02-sources/2026-margolin-world-design-history-supplement/3总论.md",
+          "chapter_id": "supp-3",
+          "line_start": 33,
+          "line_end": 33,
+          "source_block_refs": [
+            "supp-3-l0027"
+          ],
+          "span_sha256": "0850e3f65066ba04e77bc89701664c020a748df588da20ab69af2be13d5e4195"
+        }
+      ]
+    }
+  ],
+  "verified_at": "2026-12-14T13:58:54+08:00",
+  "checks": {
+    "targets": 27,
+    "existing_units_unchanged": 951,
+    "previous_batch_cards_unchanged": 83,
+    "graph_html_sha256": "1a53e1cff66a0c80c4f00a0c2e809e06a47af542545e1ab21c7baad2729e163f",
+    "exact_dry_run_git_apply_check": "passed"
+  },
+  "reread": {
+    "previous_created": 27,
+    "reread_created": 13,
+    "result": "reread-apply-result.json",
+    "existing_units_preserved": 978
+  },
+  "second_reread": {
+    "created": 2,
+    "prior_created": 40,
+    "result": "recheck-apply-result.json"
+  }
+}

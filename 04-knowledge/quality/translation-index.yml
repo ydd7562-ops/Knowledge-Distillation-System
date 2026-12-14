@@ -1,5 +1,5 @@
-generated: '2026-12-13'
-total: 842
+generated: '2026-12-14'
+total: 883
 index:
 - slug: persons/abd-allah-zakhir
   type: persons
@@ -1213,6 +1213,12 @@ index:
   title: 莉莲·吉尔布雷斯（Lillian Gilbreth）
   name_original: ''
   language_original: ''
+- slug: persons/liu-guanzhong
+  type: persons
+  name_en: Liu Guanzhong
+  title: 柳冠中（Liu Guanzhong）
+  name_original: ''
+  language_original: ''
 - slug: persons/livingston-hopkins
   type: persons
   name_en: Livingston Hopkins
@@ -1765,6 +1771,12 @@ index:
   title: 维克多·霍塔（Victor Horta）
   name_original: ''
   language_original: ''
+- slug: persons/victor-margolin
+  type: persons
+  name_en: Victor Margolin
+  title: 维克多·马格林（Victor Margolin）
+  name_original: ''
+  language_original: ''
 - slug: persons/villard-de-honnecourt
   type: persons
   name_en: Villard de Honnecourt
@@ -1793,6 +1805,12 @@ index:
   type: persons
   name_en: Walter Smith
   title: 沃尔特·史密斯（Walter Smith）
+  name_original: ''
+  language_original: ''
+- slug: persons/wang-mingzhi
+  type: persons
+  name_en: Wang Mingzhi
+  title: 王明旨（Wang Mingzhi）
   name_original: ''
   language_original: ''
 - slug: persons/was-benson
@@ -2047,6 +2065,12 @@ index:
   title: 文化现代性（Cultural modernity）
   name_original: ''
   language_original: ''
+- slug: terms/culture-of-design-guy-julier
+  type: terms
+  name_en: Culture of Design (Guy Julier)
+  title: 设计文化（尤利耶尔）（Culture of Design (Guy Julier)）
+  name_original: ''
+  language_original: ''
 - slug: terms/dada
   type: terms
   name_en: dada
@@ -2231,6 +2255,18 @@ index:
   type: terms
   name_en: Libelli
   title: 罗马公告（libelli）
+  name_original: ''
+  language_original: ''
+- slug: terms/margolin-lowercase-and-uppercase-design
+  type: terms
+  name_en: Margolin’s lowercase design and uppercase Design
+  title: 马格林的 design／Design 区分（Margolin’s lowercase design and uppercase Design）
+  name_original: ''
+  language_original: ''
+- slug: terms/margolin-phenomenological-design-history
+  type: terms
+  name_en: Phenomenology in Margolin’s Design History
+  title: 马格林的设计史现象学方法（Phenomenology in Margolin’s Design History）
   name_original: ''
   language_original: ''
 - slug: terms/medieval-inn-sign
@@ -2503,6 +2539,12 @@ index:
   title: 《391》文学报刊
   name_original: ''
   language_original: ''
+- slug: publications/a-global-history-of-architecture
+  type: publications
+  name_en: A Global History of Architecture
+  title: 《全球建筑史》（A Global History of Architecture）
+  name_original: ''
+  language_original: ''
 - slug: publications/a-grammar-of-the-bengali-language
   type: publications
   name_en: ''
@@ -2623,6 +2665,18 @@ index:
   title: 鲜花遍野（Champ Fleury）
   name_original: ''
   language_original: ''
+- slug: publications/china-fine-arts-newspaper
+  type: publications
+  name_en: China Fine Arts Newspaper
+  title: 《中国美术报》（China Fine Arts Newspaper）
+  name_original: ''
+  language_original: ''
+- slug: publications/civilization-and-capitalism-braudel
+  type: publications
+  name_en: Civilization and Capitalism, 15th–18th Centuries
+  title: 《15到18世纪的文明和资本主义》（Civilization and Capitalism, 15th–18th Centuries）
+  name_original: ''
+  language_original: ''
 - slug: publications/claridade
   type: publications
   name_en: Claridade
@@ -2633,6 +2687,12 @@ index:
   type: publications
   name_en: The Commercial and Political Atlas
   title: 商业与政治图解（The Commercial and Political Atlas）
+  name_original: ''
+  language_original: ''
+- slug: publications/contemporary-art-world-currents-smith
+  type: publications
+  name_en: 'Contemporary Art: World Currents'
+  title: '''《当代艺术：世界潮流》（Contemporary Art: World Currents）'''
   name_original: ''
   language_original: ''
 - slug: publications/contrasts-pugin
@@ -2675,6 +2735,30 @@ index:
   type: publications
   name_en: ''
   title: 《描述埃及》
+  name_original: ''
+  language_original: ''
+- slug: publications/design-culture-industrial-design-essays
+  type: publications
+  name_en: 'The Culture of Design: Selected Essays on Industrial Design'
+  title: '''《设计的文化·工业设计论文选》（The Culture of Design: Selected Essays on Industrial Design）'''
+  name_original: ''
+  language_original: ''
+- slug: publications/design-discourse-margolin
+  type: publications
+  name_en: Design Discourse
+  title: 《设计论述》（Design Discourse）
+  name_original: ''
+  language_original: ''
+- slug: publications/design-issues-journal
+  type: publications
+  name_en: Design Issues
+  title: 《设计问题》期刊（Design Issues）
+  name_original: ''
+  language_original: ''
+- slug: publications/designer-or-stylist-wang-mingzhi
+  type: publications
+  name_en: Designer or Stylist?
+  title: 《是设计师还是美工》（Designer or Stylist?）
   name_original: ''
   language_original: ''
 - slug: publications/diamond-sutra-868
@@ -2743,16 +2827,34 @@ index:
   title: 远东社《前线》（FRONT）
   name_original: ''
   language_original: ''
+- slug: publications/furniture-edward-lucie-smith
+  type: publications
+  name_en: Furniture (Edward Lucie-Smith)
+  title: 《家具》（爱德华·卢西·史密斯）（Furniture (Edward Lucie-Smith)）
+  name_original: ''
+  language_original: ''
 - slug: publications/gazette-du-bon-ton
   type: publications
   name_en: ''
   title: 《时尚公报》
   name_original: ''
   language_original: ''
+- slug: publications/global-design-history-adamson-riello-teasley
+  type: publications
+  name_en: Global Design History
+  title: 《全球设计史》（Global Design History）
+  name_original: ''
+  language_original: ''
 - slug: publications/grammar-of-ornament
   type: publications
   name_en: The Grammar of Ornament
   title: 《装饰法则》（The Grammar of Ornament）
+  name_original: ''
+  language_original: ''
+- slug: publications/graphic-design-reproduction-and-representation-since-1800
+  type: publications
+  name_en: 'Graphic Design: Reproduction and Representation since 1800'
+  title: '''《平面设计：1800年以来的再现与表现》（Graphic Design: Reproduction and Representation since'
   name_original: ''
   language_original: ''
 - slug: publications/gutenberg-bible
@@ -2777,6 +2879,24 @@ index:
   type: publications
   name_en: Hints on Household Taste
   title: 《家居品位指导》（Hints on Household Taste）
+  name_original: ''
+  language_original: ''
+- slug: publications/history-of-design-decorative-arts-material-culture
+  type: publications
+  name_en: 'History of Design: Decorative Arts and Material Culture 1400–2000'
+  title: '''《设计史：1400—2000年的装饰艺术和物质文化》（History of Design: Decorative Arts and Material'
+  name_original: ''
+  language_original: ''
+- slug: publications/history-of-design-from-industrial-era-ferebee
+  type: publications
+  name_en: A History of Design from the Industrial Era to the Present
+  title: 《从工业时代到现在的设计历史》（A History of Design from the Industrial Era）
+  name_original: ''
+  language_original: ''
+- slug: publications/history-of-modern-design-david-raizman
+  type: publications
+  name_en: History of Modern Design (David Raizman)
+  title: 《现代设计史》（大卫·瑞兹曼）（History of Modern Design (David Raizman)）
   name_original: ''
   language_original: ''
 - slug: publications/hobby-horse
@@ -2821,6 +2941,30 @@ index:
   title: 《十九世纪工业艺术》（The Industrial Art of the Nineteenth Century）
   name_original: ''
   language_original: ''
+- slug: publications/industrial-design-as-a-new-cultural-form-liu
+  type: publications
+  name_en: Industrial Design as a New Cultural Form
+  title: 《当代文化的新形式——工业设计》（Industrial Design as a New Cultural Form）
+  name_original: ''
+  language_original: ''
+- slug: publications/industrial-design-history-he-renke
+  type: publications
+  name_en: History of Industrial Design (He Renke)
+  title: 《工业设计史》（何人可）（History of Industrial Design (He Renke)）
+  name_original: ''
+  language_original: ''
+- slug: publications/industrial-design-john-heskett
+  type: publications
+  name_en: Industrial Design
+  title: 《工业设计》（约翰·赫斯克特）（Industrial Design）
+  name_original: ''
+  language_original: ''
+- slug: publications/introduction-to-design-and-culture-sparke
+  type: publications
+  name_en: Introduction to Design and Culture in the 20th Century
+  title: 《20世纪的设计与文化导论》（Introduction to Design and Culture）
+  name_original: ''
+  language_original: ''
 - slug: publications/iran-e-emruz
   type: publications
   name_en: Iran-e Emruz
@@ -2831,6 +2975,12 @@ index:
   type: publications
   name_en: Journal of Design and Manufactures
   title: 《设计与制造学报》（Journal of Design and Manufactures）
+  name_original: ''
+  language_original: ''
+- slug: publications/journal-of-design-history
+  type: publications
+  name_en: Journal of Design History
+  title: 《设计史学报》（Journal of Design History）
   name_original: ''
   language_original: ''
 - slug: publications/jugend
@@ -2911,6 +3061,18 @@ index:
   title: 《马沃》（MAVO）
   name_original: ''
   language_original: ''
+- slug: publications/mechanization-takes-command
+  type: publications
+  name_en: Mechanization Takes Command
+  title: 《机械至上》（Mechanization Takes Command）
+  name_original: ''
+  language_original: ''
+- slug: publications/meggs-a-history-of-graphic-design
+  type: publications
+  name_en: A History of Graphic Design
+  title: 《平面设计史》（菲利普·梅格斯）（A History of Graphic Design）
+  name_original: ''
+  language_original: ''
 - slug: publications/melbourne-punch
   type: publications
   name_en: Melbourne Punch
@@ -2981,6 +3143,12 @@ index:
   type: publications
   name_en: Picture Post
   title: 《图片邮报》（Picture Post）
+  name_original: ''
+  language_original: ''
+- slug: publications/pioneers-of-the-modern-movement
+  type: publications
+  name_en: Pioneers of the Modern Movement from William Morris to Walter Gropius
+  title: 《现代运动的先驱》（Pioneers of the Modern Movement from William Morris to Walter Gropius）
   name_original: ''
   language_original: ''
 - slug: publications/poesia-magazine
@@ -3121,6 +3289,24 @@ index:
   title: 《军舰鸟报》（Te Hokioi）
   name_original: ''
   language_original: ''
+- slug: publications/technics-and-civilization
+  type: publications
+  name_en: Technics and Civilization
+  title: 《技术与文明》（Technics and Civilization）
+  name_original: ''
+  language_original: ''
+- slug: publications/technology-and-culture-journal
+  type: publications
+  name_en: Technology and Culture
+  title: 《科技与文化》期刊（Technology and Culture）
+  name_original: ''
+  language_original: ''
+- slug: publications/technology-and-world-civilization-pacey
+  type: publications
+  name_en: Technology and World Civilization
+  title: 《科技与世界文明》（Technology and World Civilization）
+  name_original: ''
+  language_original: ''
 - slug: publications/the-altar-book
   type: publications
   name_en: The Altar Book
@@ -3151,6 +3337,12 @@ index:
   title: 手工艺者（The Craftsman）
   name_original: ''
   language_original: ''
+- slug: publications/the-film-till-now-rotha
+  type: publications
+  name_en: The Film Till Now
+  title: 《迄今为止的电影》（The Film Till Now）
+  name_original: ''
+  language_original: ''
 - slug: publications/the-fleuron
   type: publications
   name_en: The Fleuron
@@ -3179,6 +3371,18 @@ index:
   type: publications
   name_en: The Negro Artisan
   title: 黑人工匠（The Negro Artisan）
+  name_original: ''
+  language_original: ''
+- slug: publications/the-semantic-turn-krippendorff
+  type: publications
+  name_en: The Semantic Turn
+  title: 《语义转折》（The Semantic Turn）
+  name_original: ''
+  language_original: ''
+- slug: publications/the-state-of-design-history-dilnot
+  type: publications
+  name_en: The State of Design History
+  title: 《设计史状态》（The State of Design History）
   name_original: ''
   language_original: ''
 - slug: publications/the-theory-of-advertising
@@ -3245,6 +3449,18 @@ index:
   type: publications
   name_en: Woodcut World
   title: 《木刻界》（Woodcut World）
+  name_original: ''
+  language_original: ''
+- slug: publications/world-history-of-design-victor-margolin
+  type: publications
+  name_en: World History of Design
+  title: 《世界设计史》（维克多·马格林）（World History of Design）
+  name_original: ''
+  language_original: ''
+- slug: publications/world-modern-design-history-wang-shouzhi
+  type: publications
+  name_en: History of World Modern Design
+  title: 《世界现代设计史》（History of World Modern Design）
   name_original: ''
   language_original: ''
 - slug: publications/wrens-city-churches
@@ -4435,6 +4651,12 @@ index:
   title: 加拿大太平洋铁路公司（Canadian Pacific Railway Company）
   name_original: ''
   language_original: ''
+- slug: institutions/central-academy-of-arts-and-crafts-china
+  type: institutions
+  name_en: Central Academy of Arts and Crafts
+  title: 中央工艺美术学院（Central Academy of Arts and Crafts）
+  name_original: ''
+  language_original: ''
 - slug: institutions/central-school-arts-crafts
   type: institutions
   name_en: Central School of Arts and Crafts
@@ -4493,6 +4715,18 @@ index:
   type: institutions
   name_en: ''
   title: 设计与产业协会
+  name_original: ''
+  language_original: ''
+- slug: institutions/design-history-forum-us
+  type: institutions
+  name_en: Design History Forum
+  title: 美国设计史论坛（Design History Forum）
+  name_original: ''
+  language_original: ''
+- slug: institutions/design-history-society
+  type: institutions
+  name_en: Design History Society
+  title: 英国设计史学会（Design History Society）
   name_original: ''
   language_original: ''
 - slug: institutions/deutscher-werkbund
@@ -4655,6 +4889,12 @@ index:
   type: institutions
   name_en: ''
   title: 霍恩与哈达特自动餐厅
+  name_original: ''
+  language_original: ''
+- slug: institutions/icdhs
+  type: institutions
+  name_en: International Committee for Design History and Design Studies
+  title: 国际设计史和设计研究委员会（International Committee for Design History and Design Studies）
   name_original: ''
   language_original: ''
 - slug: institutions/iittala
@@ -4997,6 +5237,12 @@ index:
   type: institutions
   name_en: Thames Ironworks and Ship Building Company
   title: 泰晤士钢铁与造船公司（Thames Ironworks and Ship Building Company）
+  name_original: ''
+  language_original: ''
+- slug: institutions/university-of-illinois-chicago
+  type: institutions
+  name_en: University of Illinois Chicago
+  title: 伊利诺伊大学芝加哥分校（University of Illinois Chicago）
   name_original: ''
   language_original: ''
 - slug: institutions/venetian-arsenal

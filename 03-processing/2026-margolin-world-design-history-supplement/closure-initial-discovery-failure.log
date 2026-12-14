@@ -1,0 +1,34 @@
+[1/19] build relation index
+build_relation_index.py v2.1
+  关系总数: 1632
+  来源: explicit=72 inferred_by_rule=1560 migrated_from_related=0
+  双向补全: 4
+  类型覆盖: 11/75
+  written: F:\知识蒸馏系统\my-agent\04-knowledge\quality\relation-index.yml
+[2/19] build relation candidates
+plan_relation_candidates.py v2.3
+  已排除正式 relation pairs: 1594
+  已排除 weak_associations pairs: 0
+  候选关系总数: 0
+  [DRY RUN]
+[3/19] build runtime index
+wrote=F:\知识蒸馏系统\my-agent\06-runtime\automation\index.md
+[4/19] build translation index
+  written: F:\知识蒸馏系统\my-agent\04-knowledge\quality\translation-index.yml (869 entries)
+[5/19] build knowledge graph data
+Generated F:\知识蒸馏系统\my-agent\05-outputs\knowledge-graph-data.json and F:\知识蒸馏系统\my-agent\05-outputs\knowledge-graph-data.js: 978 nodes, 8 links
+  architecture: 34
+  archive: 9
+  event: 27
+  family: 0
+  institution: 128
+  person: 319
+  place: 2
+  polity: 3
+  procedure: 34
+  publication: 150
+  term: 101
+  work: 171
+[6/19] build discovery index
+{"issues": ["DHSUP20261214-U-art-nouveau: invalid decision status", "DHSUP20261214-U-art-nouveau: terminal write-back requires approved decision", "DHSUP20261214-U-arts-and-crafts-movement: invalid decision status", "DHSUP20261214-U-arts-and-crafts-movement: terminal write-back requires approved decision", "DHSUP20261214-U-book-of-kells: invalid decision status", "DHSUP20261214-U-book-of-kells: terminal write-back requires approved decision", "DHSUP20261214-U-great-exhibition-1851: invalid decision status", "DHSUP20261214-U-great-exhibition-1851: terminal write-back requires approved decision", "DHSUP20261214-U-henry-cole: invalid decision status", "DHSUP20261214-U-henry-cole: terminal write-back requires approved decision", "DHSUP20261214-U-isambard-kingdom-brunel: invalid decision status", "DHSUP20261214-U-isambard-kingdom-brunel: terminal write-back requires approved decision", "DHSUP20261214-U-john-ruskin: invalid decision status", "DHSUP20261214-U-john-ruskin: terminal write-back requires approved decision", "DHSUP20261214-U-lewis-mumford: invalid decision status", "DHSUP20261214-U-lewis-mumford: terminal write-back requires approved decision", "DHSUP20261214-U-movable-type-printing: invalid decision status", "DHSUP20261214-U-movable-type-printing: terminal write-back requires approved decision", "DHSUP20261214-U-south-kensington-museum: invalid decision status", "DHSUP20261214-U-south-kensington-museum: terminal write-back requires approved decision", "DHSUP20261214-U-thomas-carlyle: invalid decision status", "DHSUP20261214-U-thomas-carlyle: terminal write-back requires approved decision", "DHSUP20261214-U-william-morris: invalid decision status", "DHSUP20261214-U-william-morris: terminal write-back requires approved decision"], "published": false}
+FAILED: build discovery index (exit=1)

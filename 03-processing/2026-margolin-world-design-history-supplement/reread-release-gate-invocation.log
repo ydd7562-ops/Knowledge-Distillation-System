@@ -1,0 +1,3 @@
+usage: run_sync_closure.py [-h] [--full] [--refresh-generated]
+                           [--check-generated]
+run_sync_closure.py: error: --check-generated requires --refresh-generated

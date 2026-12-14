@@ -1,0 +1,402 @@
+{
+  "doc_id": "2026-margolin-world-design-history-supplement",
+  "processing_profile": "compact-v4",
+  "status": "completed",
+  "registered_at": "2026-12-14",
+  "fingerprint_mode": "text_crlf_to_lf_v1",
+  "input_fingerprint": "sha256:719a0eed1025e050174c436e54063ccc5924e0fddf8f0e7b5317dd06e6dd6f9c",
+  "source_assets": [
+    {
+      "path": "02-sources/2026-margolin-world-design-history-supplement/1目录.md",
+      "sha256": "sha256:20898e4cf80f36aed9813e015f51ad60d025da56156584ba2ec3185ed140aa76",
+      "raw_sha256": "28990f00b21ae605833d77e0636241569ba3a8903cc0f9e3d4974ba688c2482d",
+      "role": "supporting_text",
+      "language": "zh",
+      "line_count": 72
+    },
+    {
+      "path": "02-sources/2026-margolin-world-design-history-supplement/2主编序作者序.md",
+      "sha256": "sha256:4158e68df51869cfe18f6dcfd171087201965d00ca4956165c35edf8ea45eb5f",
+      "raw_sha256": "79ed03363ce4fe7dc0ef4255dfee16df16463b9e713811959189851cdf66bbcb",
+      "role": "supporting_text",
+      "language": "zh",
+      "line_count": 53
+    },
+    {
+      "path": "02-sources/2026-margolin-world-design-history-supplement/3总论.md",
+      "sha256": "sha256:0e2be7fbcaef80731ddc9364abebf83223673bfc3687bf58dcd10803ccdfb3b9",
+      "raw_sha256": "c3faf3a9997bc6ee8ab562b1e368d5313eb7708f046a3bab9ab44d3d69ae8400",
+      "role": "supporting_text",
+      "language": "zh",
+      "line_count": 71
+    },
+    {
+      "path": "02-sources/2026-margolin-world-design-history-supplement/4个人附记.md",
+      "sha256": "sha256:a6c02793e235bb819624afb9d7beac864ff7d614000c883cb2511bd10deba547",
+      "raw_sha256": "790a2d79d3523cf43d3a46d302084021af920a04e89e77316ad494f3264d4e22",
+      "role": "supporting_text",
+      "language": "zh",
+      "line_count": 75
+    },
+    {
+      "path": "02-sources/2026-margolin-world-design-history-supplement/images/1目录/0a68fa27677f2415c9895569f1118bcdb218fe66e819993f50c14b602d06b6f9.jpg",
+      "sha256": "sha256:848453e0ef7bccc36700588448b895d6b0f6533151404331cf23e4873185471f",
+      "raw_sha256": "848453e0ef7bccc36700588448b895d6b0f6533151404331cf23e4873185471f",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-margolin-world-design-history-supplement/images/1目录/10c87353c7051aad465d134a619420f556873ca5fb406535b77056695b1f3713.jpg",
+      "sha256": "sha256:332290605afd09991bec30affc614ac2618231f568fe8860bdd030745466f5d8",
+      "raw_sha256": "eff800d0587a98cd4cb5182753cf68e1ad1fa022569fb5f2e11cda5721452e6e",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-margolin-world-design-history-supplement/images/1目录/4f112cd50dd33baade3aef0f704e876143d25065f01b0a8e957855ab57ddb460.jpg",
+      "sha256": "sha256:8eaead940b8ce629377c0ba99c11bd555633930e0b7d376a002e3245a9a53a56",
+      "raw_sha256": "8eaead940b8ce629377c0ba99c11bd555633930e0b7d376a002e3245a9a53a56",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-margolin-world-design-history-supplement/images/1目录/80bb685a4585ff58352534799d3dae3110d5d0be8ce106de432383020e34a03e.jpg",
+      "sha256": "sha256:cbaa0a259121477fcc46be98372a721745d827c25d99e52f493906eea90c7c67",
+      "raw_sha256": "cbaa0a259121477fcc46be98372a721745d827c25d99e52f493906eea90c7c67",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-margolin-world-design-history-supplement/images/1目录/8133774e6d6e57a9de7fb733e4b8b3a1bbbab6acf622dc84183c6479e46df483.jpg",
+      "sha256": "sha256:4d82b205510173fa56ac9bdb4999ce4737fdd914d3311883e66300e8774d780a",
+      "raw_sha256": "977e9668990276a3900987a05b5fa538535242277774305b58d9ab9da8f06221",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-margolin-world-design-history-supplement/images/1目录/876146c04b25951c9b99d5c9b47fc00ac26c4788ae0639911a602cff2a8f7c10.jpg",
+      "sha256": "sha256:308a86078d0e427e77d13b1ef164e1d76393e435acaaac4bcd09370c6929c63c",
+      "raw_sha256": "29cd5f7def130274d4ac36b1134fc170c80f644f99260bb8626ebb135116a95f",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-margolin-world-design-history-supplement/images/1目录/962afc4588001c533158c5fedea968707469c4523286845d4e01b8881ea376a6.jpg",
+      "sha256": "sha256:83cd6a9e2cf077f028c14392280b9f474448a0784210bafdfb855bcf2c5202a3",
+      "raw_sha256": "83cd6a9e2cf077f028c14392280b9f474448a0784210bafdfb855bcf2c5202a3",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-margolin-world-design-history-supplement/images/1目录/9e65e329ecdcc52eeb896656e4faf07670e75025b16920e4fa73db36352d56fa.jpg",
+      "sha256": "sha256:10b3f6618acb6b2a364a15c9e12d5f9fea1827bc06d3a1ca54577241a0f5ffcd",
+      "raw_sha256": "10b3f6618acb6b2a364a15c9e12d5f9fea1827bc06d3a1ca54577241a0f5ffcd",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-margolin-world-design-history-supplement/images/1目录/a2cba6814e8dfaaa3e6b679cb86abaaa6f043a65ee9e2c91e1b4f813003e90fe.jpg",
+      "sha256": "sha256:882126d684e0afb4350f19b427c7034f778a28e8600147974df485076707c50c",
+      "raw_sha256": "882126d684e0afb4350f19b427c7034f778a28e8600147974df485076707c50c",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-margolin-world-design-history-supplement/images/1目录/a6e08e1621c90055a66ec45522d0bb45d91a15245bbf80d8bea86668b261c6e0.jpg",
+      "sha256": "sha256:8d2f1bd4500487ab24c30279808bdbb0ad512b145bdc0d1a7d9151c3d043e50e",
+      "raw_sha256": "8d2f1bd4500487ab24c30279808bdbb0ad512b145bdc0d1a7d9151c3d043e50e",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-margolin-world-design-history-supplement/images/1目录/b88af36296dd6361b61824114529f06cb99a96b7a81ce6843712a30bbd01d16c.jpg",
+      "sha256": "sha256:048ecdb5f9b365142afe056ef8061be76f8314bd0823896ab988f4fb28afa2fc",
+      "raw_sha256": "048ecdb5f9b365142afe056ef8061be76f8314bd0823896ab988f4fb28afa2fc",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-margolin-world-design-history-supplement/images/1目录/be5cd3100c9eb7027e609f0b9cbc0050e428e537dbc28478183af335dee69913.jpg",
+      "sha256": "sha256:f027e38b26f64d5b555501acbf0b90de00520a000b86f299305a717bc01591fe",
+      "raw_sha256": "f027e38b26f64d5b555501acbf0b90de00520a000b86f299305a717bc01591fe",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-margolin-world-design-history-supplement/images/1目录/c7b2eb60e04db933be1beca2fff3c94df40b130b4073a7e7f7c69f2c1e883d71.jpg",
+      "sha256": "sha256:dc0f041c66891640b2f7d390f9b660982881696c650d74254063bc7e9abd0902",
+      "raw_sha256": "c428b1d6c99dadffaf27b6c69e9b0a057a0cec24718e30de0c605f77600972ec",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-margolin-world-design-history-supplement/images/1目录/d3bdfe8c774ccc160093ee00c47ead715391e689b79ef94192ad7275b21c8b2a.jpg",
+      "sha256": "sha256:1a7ae95fbf1f2bad903c5dc21d3f80d03e50ec6422d279782576c7d4523ddf37",
+      "raw_sha256": "1a7ae95fbf1f2bad903c5dc21d3f80d03e50ec6422d279782576c7d4523ddf37",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-margolin-world-design-history-supplement/images/1目录/e41c88c8ebb2750bcd351476b4c57da801ff5806472fa005b630c97c3f72c74f.jpg",
+      "sha256": "sha256:8dde8a955a49ea3aa3c284dd9456036c0bea309d9060bf6332c3ae741b38febe",
+      "raw_sha256": "8dde8a955a49ea3aa3c284dd9456036c0bea309d9060bf6332c3ae741b38febe",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-margolin-world-design-history-supplement/images/1目录/e51a1dede4b9283c6e6b7b919d0e78e915760151949f12cac63a89bfb40b1ccf.jpg",
+      "sha256": "sha256:221c892b8bdde37a85e8f48be554181f4a75675b6f50c062b82900dd876bff77",
+      "raw_sha256": "221c892b8bdde37a85e8f48be554181f4a75675b6f50c062b82900dd876bff77",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-margolin-world-design-history-supplement/images/1目录/e7b74f3be2cd0f2e97725e74bbf94eb10f2ac6c12974d5cf9c10731b8fb276a2.jpg",
+      "sha256": "sha256:5f0018ee80861c601cb0f3565fffdbcc72dc1a2ea7cfa11b89d2679db309b68e",
+      "raw_sha256": "5f0018ee80861c601cb0f3565fffdbcc72dc1a2ea7cfa11b89d2679db309b68e",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-margolin-world-design-history-supplement/images/1目录/eec5260986019e6edf9f930000944e5671a3ffaf8726c1ee04f127963dc8447e.jpg",
+      "sha256": "sha256:5117bcc133b1309fd585c530a25e8dd54ccd00b8838f92c578f24e261d468676",
+      "raw_sha256": "5117bcc133b1309fd585c530a25e8dd54ccd00b8838f92c578f24e261d468676",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-margolin-world-design-history-supplement/images/1目录/f6ef53560b79fcc875e446bd4ab633deaa614d3cae4f46fbf2f4d3421e5de20f.jpg",
+      "sha256": "sha256:f7a2a1c5a231a699f3dd38a6c5971fbf6d318f67bc2012134ef241424f21453d",
+      "raw_sha256": "f7a2a1c5a231a699f3dd38a6c5971fbf6d318f67bc2012134ef241424f21453d",
+      "role": "image"
+    },
+    {
+      "path": "02-sources/2026-margolin-world-design-history-supplement/images/1目录/f989959ac0c5734777e442c1a3aa27e8cdd1820870d6124a908d6153a1b6bf7f.jpg",
+      "sha256": "sha256:3f16c342826871c460546f9c227e8fa4a6aa82973ec0c2647949e144d6705d29",
+      "raw_sha256": "3f16c342826871c460546f9c227e8fa4a6aa82973ec0c2647949e144d6705d29",
+      "role": "image"
+    }
+  ],
+  "processing_scope": {
+    "mode": "full_asset",
+    "assets": [
+      "02-sources/2026-margolin-world-design-history-supplement/1目录.md",
+      "02-sources/2026-margolin-world-design-history-supplement/2主编序作者序.md",
+      "02-sources/2026-margolin-world-design-history-supplement/3总论.md",
+      "02-sources/2026-margolin-world-design-history-supplement/4个人附记.md"
+    ],
+    "notes": "原始 Markdown 全文及图像独立目视审读"
+  },
+  "coverage": {
+    "source_blocks_total": 26,
+    "source_blocks_reviewed": 26,
+    "unread_blocks": 0,
+    "blocks_without_candidate_review": 0,
+    "scope_assets_total": 4,
+    "scope_assets_reviewed": 4,
+    "scope_lines_total": 271,
+    "scope_lines_reviewed": 271
+  },
+  "actual_review": {
+    "markdown_lines_read": 271,
+    "markdown_lines_total": 271,
+    "markdown_assets_fully_read": 4,
+    "images_visually_reviewed": 20,
+    "images_total": 20
+  },
+  "candidate_counts": {
+    "applied": 42,
+    "no_delta": 15,
+    "deferred": 19
+  },
+  "baseline": {
+    "head": "0e731182d50bb5594cb0eace40edf5d54802579e",
+    "unit_markdown_count": 951
+  },
+  "new_card_audit": {
+    "ledger": "new-card-audit.jsonl",
+    "decision_counts": {
+      "novel": 42,
+      "existing_target": 15,
+      "potential_duplicate": 2,
+      "needs_evidence": 17,
+      "no_candidate": 4
+    },
+    "review_scope": [
+      {
+        "source_file": "02-sources/2026-margolin-world-design-history-supplement/1目录.md",
+        "read_lines": 72,
+        "total_lines": 72,
+        "coverage_percent": 100.0,
+        "mapped_slices": 3
+      },
+      {
+        "source_file": "02-sources/2026-margolin-world-design-history-supplement/2主编序作者序.md",
+        "read_lines": 53,
+        "total_lines": 53,
+        "coverage_percent": 100.0,
+        "mapped_slices": 5
+      },
+      {
+        "source_file": "02-sources/2026-margolin-world-design-history-supplement/3总论.md",
+        "read_lines": 71,
+        "total_lines": 71,
+        "coverage_percent": 100.0,
+        "mapped_slices": 8
+      },
+      {
+        "source_file": "02-sources/2026-margolin-world-design-history-supplement/4个人附记.md",
+        "read_lines": 75,
+        "total_lines": 75,
+        "coverage_percent": 100.0,
+        "mapped_slices": 10
+      }
+    ]
+  },
+  "writeback": {
+    "status": "applied_and_verified",
+    "created": 42,
+    "artifact_hashes": {
+      "apply-plan.jsonl": "sha256:70b94ac74b9748904e969e24635a1577ed54a1f31c407d9bc75c04f4142784aa",
+      "dry-run.diff": "sha256:adac47e5a006d34467a33b0e368cbb8746566fcdecda29a748a35ef66237cf45",
+      "new-card-audit.jsonl": "sha256:e1fc34f69e9efcdfbdb486154832fbeb34b5d1712582ffa74e028074064a13b5",
+      "evidence.jsonl": "sha256:0e143841965e8f1269c206a94ab3dedd972559e2c96eeb2f3e6b0cef0ee839d7",
+      "image-review.jsonl": "sha256:9588a34bee7987093fdf0ef2ae4275d02a1c46381c694902512b29254cbfddc1",
+      "candidate-decision-ledger.jsonl": "sha256:1886b19e4980d60359eb3b0967fbf9fc4b063cdfd51b1039312a975a8f873639",
+      "apply-result.json": "sha256:cccf6d864e2749a9f5a07fef6711d6d18619f19b2f4b5abf100026f249eea5e4",
+      "preapply-check.json": "sha256:5dd5f25ffada1898cf805207ed36cdce769d30c7cb000d2e5aeffee21583bf16",
+      "line-by-line-review.jsonl": "sha256:5958f2e5f64a422977a1b0acb61db221eda1475634569f634e4fe6c7bf5ee707",
+      "reread-apply-plan.jsonl": "sha256:8ee2559aec2cfac14b22f03f929a64cdb98be965aec40653f4caf720bc12a5e4",
+      "reread-dry-run.diff": "sha256:ca95521ff6580e4145fb551757b484a3f8814e36b89ca861c199e091ef592810",
+      "reread-apply-result.json": "sha256:203d26dc10f025fe228ba7fccf8d9360df2ec8679ef682d67b5837407499cfec",
+      "reread-report.md": "sha256:cf4de043c31b41ee309b8f8be2c0d6fc72aa65fb6c08d2ca5ea3d1cfa61f64af",
+      "recheck-line-review.jsonl": "sha256:af97456cf07f263b7cf70acc14158a749739a3c3f995dc52fc971939416edf9c",
+      "recheck-apply-plan.jsonl": "sha256:c33217a7882f76cd523effbb21cafad4d947dc5bcd79968183cc78aee3d67a7a",
+      "recheck-dry-run.diff": "sha256:3b29bc5670975a34899eee4d4a250d593bc3995481ccd93584363d71d9d7ccda",
+      "recheck-apply-result.json": "sha256:c4a19d3d79fdffcfd7cc7c7c8ccd69806428fa4cff0965b187f7d2ffa80b7fb5",
+      "recheck-report.md": "sha256:70c6804352ff7c60fb91ece1860055c10870853987034ba07b11306e60498819"
+    },
+    "plan": "apply-plan.jsonl",
+    "dry_run": "dry-run.diff",
+    "result": "apply-result.json",
+    "state_transitions": "candidate-decision-ledger.jsonl"
+  },
+  "output_hashes": {
+    "source-map.jsonl": "sha256:89d9fa675b60eb4e98c2f1d9b650d52c5c8b67e557df6a07a01198c9e8420052",
+    "semantic-units.jsonl": "sha256:7cfb78e61648c179c91e2abd57a985fde211db1162c3cc5265b24ffb10ae9926",
+    "candidate-ledger.jsonl": "sha256:ef788dd90f55267ab75c0ece6bf8e7ce79eb8e99b16655ff6cb1202025ac8976",
+    "summary.md": "sha256:2b0f3a3a4be32f25e3d236ded06b57f222cb6f74863cde23ce8452263caf3fb2"
+  },
+  "semantic_acceptance": {
+    "reread_status": "accepted_with_findings",
+    "reviewer_kind": "agent",
+    "reviewer_id": "agent:codex",
+    "reviewed_at": "2026-12-14T13:58:54+08:00",
+    "source_version": "sha256:719a0eed1025e050174c436e54063ccc5924e0fddf8f0e7b5317dd06e6dd6f9c",
+    "omission_count": 0,
+    "acceptance_boundary": "同一 Agent 按同一来源版本完整复读 271 行。再次发现及补建两条独立对象；未解决的原版书目与外部证据边界见复读记录。"
+  },
+  "repository_closure": {
+    "status": "release_check_failed_on_uncommitted_generated_diff",
+    "failed_step": "check generated snapshots",
+    "exit_code": 1,
+    "log": "full-closure.log",
+    "initial_discovery_failure": "closure-initial-discovery-failure.log",
+    "package_validation": {
+      "exit_code": 0,
+      "log": "package-validation.log"
+    },
+    "targeted_verification": {
+      "exit_code": 0,
+      "log": "targeted-verification.log"
+    },
+    "validation_without_release_gate": {
+      "exit_code": 0,
+      "tests_passed": 286,
+      "subtests_passed": 21,
+      "log": "validation-without-release-gate.log"
+    },
+    "handoff": "handoff.md"
+  },
+  "reread": {
+    "status": "applied_verified",
+    "previous_created": 27,
+    "read_lines": 271,
+    "source_blocks": 26,
+    "omitted_novel_candidates": 13,
+    "additional_existing_target": 3,
+    "additional_needs_evidence": 8,
+    "review": "line-by-line-review.jsonl",
+    "report": "reread-report.md",
+    "plan": "reread-apply-plan.jsonl",
+    "dry_run": "reread-dry-run.diff",
+    "created": 13,
+    "existing_units_preserved": 978,
+    "result": "reread-apply-result.json",
+    "image_crops_cross_checked": 20,
+    "validation": {
+      "package_validation": {
+        "exit_code": 0,
+        "log": "reread-package-validation.log"
+      },
+      "targeted_verification": {
+        "exit_code": 0,
+        "log": "reread-targeted-verification.log"
+      },
+      "local_closure": {
+        "exit_code": 0,
+        "log": "reread-closure.log",
+        "passed": 286,
+        "subtests": 21
+      },
+      "release_gate": {
+        "exit_code": 1,
+        "step": "check generated snapshots",
+        "reason": "generated snapshots differ from Git HEAD",
+        "log": "reread-release-gate.log",
+        "drift": [
+          "04-knowledge/quality/relation-index.yml",
+          "04-knowledge/quality/translation-index.yml",
+          "05-outputs/index/index.md",
+          "05-outputs/knowledge-graph-data.js",
+          "05-outputs/knowledge-graph-data.json",
+          "06-runtime/governance/governance-backlog.md",
+          "06-runtime/state/candidate-index.jsonl",
+          "06-runtime/state/current-health.json",
+          "06-runtime/state/discovery-manifest.json",
+          "06-runtime/state/generated-projections-manifest.json"
+        ]
+      }
+    },
+    "handoff": "handoff.md"
+  },
+  "second_reread": {
+    "status": "applied_verified",
+    "read_lines": 271,
+    "files": 4,
+    "source_blocks": 26,
+    "novel": 2,
+    "prior_created": 40,
+    "report": "recheck-report.md",
+    "review": "recheck-line-review.jsonl",
+    "plan": "recheck-apply-plan.jsonl",
+    "dry_run": "recheck-dry-run.diff",
+    "created": 2,
+    "existing_unit_hashes_preserved": 991,
+    "result": "recheck-apply-result.json",
+    "validation": {
+      "package": {
+        "exit_code": 0,
+        "log": "recheck-package-validation.log"
+      },
+      "targeted": {
+        "exit_code": 0,
+        "log": "recheck-targeted-verification.log"
+      },
+      "local_closure": {
+        "exit_code": 0,
+        "tests": 286,
+        "subtests": 21,
+        "log": "recheck-closure.log"
+      },
+      "release_snapshot_comparison": {
+        "exit_code": 1,
+        "log": "recheck-release-gate.log",
+        "paths": [
+          "04-knowledge/quality/relation-index.yml",
+          "04-knowledge/quality/translation-index.yml",
+          "05-outputs/index/index.md",
+          "05-outputs/knowledge-graph-data.js",
+          "05-outputs/knowledge-graph-data.json",
+          "06-runtime/governance/governance-backlog.md",
+          "06-runtime/state/candidate-index.jsonl",
+          "06-runtime/state/current-health.json",
+          "06-runtime/state/discovery-manifest.json",
+          "06-runtime/state/generated-projections-manifest.json"
+        ]
+      }
+    }
+  }
+}

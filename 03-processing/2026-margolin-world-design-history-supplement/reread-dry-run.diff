@@ -1,0 +1,839 @@
+diff --git a/04-knowledge/units/publications/china-fine-arts-newspaper.md b/04-knowledge/units/publications/china-fine-arts-newspaper.md
+new file mode 100644
+--- /dev/null
++++ b/04-knowledge/units/publications/china-fine-arts-newspaper.md
+@@ -0,0 +1,58 @@
++---
++title: 《中国美术报》（China Fine Arts Newspaper）
++name_en: China Fine Arts Newspaper
++type: publication
++sub_type: serial_publication
++sources:
++- citation: 《世界设计史》中文版，主编序。用户提供的 Markdown 转写，版次待核。
++  location: Markdown 第3行
++  evidence_ref:
++    evidence_id: DHSUPR20261214-U-china-fine-arts-newspaper-e1
++    doc_id: 2026-margolin-world-design-history-supplement
++    source_file: 02-sources/2026-margolin-world-design-history-supplement/2主编序作者序.md
++    chapter_id: supp-2
++    line_start: 3
++    line_end: 3
++tags:
++- 设计史学
++- 世界设计史
++- 来源支持
++primary_domain: design-history
++primary_dimension: B
++primary_theme: B.2
++role_in_theme: source_publication
++topic_memberships:
++- topic: topics/design-knowledge-and-labor-organization.md
++  role: source_publication
++  primary: true
++  scope_note: 作为设计史知识写作、出版、教学或学科方法的研究材料。
++hierarchy_scope_note: 作为设计史知识写作、出版、教学或学科方法的研究材料。
++created: '2026-12-14'
++updated: '2026-12-14'
++confidence: medium
++consensus: tentative
++source_count: 1
++last_verified: '2026-12-14'
++review_due: '2027-03-14'
++version: 1
++evidence_status: source_backed
++translation_note: 英文依转写所列书名、机构名称的通用译写或中文题名的描述性译写。
++---
++
++## 描述
++
++李砚祖将《中国美术报》列为20世纪80年代中国工艺美术与现代设计论争的载体。
++
++## 核心内容
++
++该报由中国艺术研究院创办，曾集中讨论工艺美术与现代设计的关系。主编序归纳了两种立场：把二者视为对立，以及把现代设计视为工艺美术在新生产方式下的延续。报纸起讫、卷期及文章题名待补。
++
++## 在层级体系中的位置
++
++设计史 → B → B.2 → [设计知识与劳动组织](../../structure/topics/design-knowledge-and-labor-organization.md)。
++
++## 参考文献
++
++1. 《世界设计史》中文版，主编序。用户提供的 Markdown 转写，版次待核。 [原文第3行](<../../../02-sources/2026-margolin-world-design-history-supplement/2主编序作者序.md#L3>)。
++
++[逐行复核记录](../../../03-processing/2026-margolin-world-design-history-supplement/reread-report.md)。
+diff --git a/04-knowledge/units/institutions/central-academy-of-arts-and-crafts-china.md b/04-knowledge/units/institutions/central-academy-of-arts-and-crafts-china.md
+new file mode 100644
+--- /dev/null
++++ b/04-knowledge/units/institutions/central-academy-of-arts-and-crafts-china.md
+@@ -0,0 +1,58 @@
++---
++title: 中央工艺美术学院（Central Academy of Arts and Crafts）
++name_en: Central Academy of Arts and Crafts
++type: institution
++sub_type: university
++sources:
++- citation: 《世界设计史》中文版，主编序。用户提供的 Markdown 转写，版次待核。
++  location: Markdown 第3–7行
++  evidence_ref:
++    evidence_id: DHSUPR20261214-U-central-academy-of-arts-and-crafts-china-e1
++    doc_id: 2026-margolin-world-design-history-supplement
++    source_file: 02-sources/2026-margolin-world-design-history-supplement/2主编序作者序.md
++    chapter_id: supp-2
++    line_start: 3
++    line_end: 7
++tags:
++- 设计史学
++- 世界设计史
++- 来源支持
++primary_domain: design-history
++primary_dimension: B
++primary_theme: B.2
++role_in_theme: key_institution
++topic_memberships:
++- topic: topics/design-knowledge-and-labor-organization.md
++  role: key_institution
++  primary: true
++  scope_note: 作为设计史知识写作、出版、教学或学科方法的研究材料。
++hierarchy_scope_note: 作为设计史知识写作、出版、教学或学科方法的研究材料。
++created: '2026-12-14'
++updated: '2026-12-14'
++confidence: medium
++consensus: tentative
++source_count: 1
++last_verified: '2026-12-14'
++review_due: '2027-03-14'
++version: 1
++evidence_status: source_backed
++translation_note: 英文依转写所列书名、机构名称的通用译写或中文题名的描述性译写。
++---
++
++## 描述
++
++李砚祖把中央工艺美术学院置于改革开放早期中国设计教育与设计观念讨论的中心之一。
++
++## 核心内容
++
++主编序记载柳冠中在该校读建筑装饰、王明旨读工业品美术，两人于1980年完成工业设计研究生阶段；该序另把辛华泉列在早期外国设计史译介者中。学院建制沿革另待校史材料。
++
++## 在层级体系中的位置
++
++设计史 → B → B.2 → [设计知识与劳动组织](../../structure/topics/design-knowledge-and-labor-organization.md)。
++
++## 参考文献
++
++1. 《世界设计史》中文版，主编序。用户提供的 Markdown 转写，版次待核。 [原文第3–7行](<../../../02-sources/2026-margolin-world-design-history-supplement/2主编序作者序.md#L3>)。
++
++[逐行复核记录](../../../03-processing/2026-margolin-world-design-history-supplement/reread-report.md)。
+diff --git a/04-knowledge/units/publications/industrial-design-as-a-new-cultural-form-liu.md b/04-knowledge/units/publications/industrial-design-as-a-new-cultural-form-liu.md
+new file mode 100644
+--- /dev/null
++++ b/04-knowledge/units/publications/industrial-design-as-a-new-cultural-form-liu.md
+@@ -0,0 +1,58 @@
++---
++title: 《当代文化的新形式——工业设计》（Industrial Design as a New Cultural Form）
++name_en: Industrial Design as a New Cultural Form
++type: publication
++sub_type: other
++sources:
++- citation: 《世界设计史》中文版，主编序。用户提供的 Markdown 转写，版次待核。
++  location: Markdown 第5行
++  evidence_ref:
++    evidence_id: DHSUPR20261214-U-industrial-design-as-a-new-cultural-form-liu-e1
++    doc_id: 2026-margolin-world-design-history-supplement
++    source_file: 02-sources/2026-margolin-world-design-history-supplement/2主编序作者序.md
++    chapter_id: supp-2
++    line_start: 5
++    line_end: 5
++tags:
++- 设计史学
++- 世界设计史
++- 来源支持
++primary_domain: design-history
++primary_dimension: B
++primary_theme: B.2
++role_in_theme: source_publication
++topic_memberships:
++- topic: topics/design-knowledge-and-labor-organization.md
++  role: source_publication
++  primary: true
++  scope_note: 作为设计史知识写作、出版、教学或学科方法的研究材料。
++hierarchy_scope_note: 作为设计史知识写作、出版、教学或学科方法的研究材料。
++created: '2026-12-14'
++updated: '2026-12-14'
++confidence: medium
++consensus: tentative
++source_count: 1
++last_verified: '2026-12-14'
++review_due: '2027-03-14'
++version: 1
++evidence_status: source_backed
++translation_note: 英文依转写所列书名、机构名称的通用译写或中文题名的描述性译写。
++---
++
++## 描述
++
++柳冠中在这篇文章中从工业时代的文化与生产变化解释工业设计。
++
++## 核心内容
++
++主编序引其讨论工业设计、工业美术、造型、产品设计等名称的使用，并将其学科形成与现代科技和文化艺术联系起来。原刊和载体待核。
++
++## 在层级体系中的位置
++
++设计史 → B → B.2 → [设计知识与劳动组织](../../structure/topics/design-knowledge-and-labor-organization.md)。
++
++## 参考文献
++
++1. 《世界设计史》中文版，主编序。用户提供的 Markdown 转写，版次待核。 [原文第5行](<../../../02-sources/2026-margolin-world-design-history-supplement/2主编序作者序.md#L5>)。
++
++[逐行复核记录](../../../03-processing/2026-margolin-world-design-history-supplement/reread-report.md)。
+diff --git a/04-knowledge/units/publications/designer-or-stylist-wang-mingzhi.md b/04-knowledge/units/publications/designer-or-stylist-wang-mingzhi.md
+new file mode 100644
+--- /dev/null
++++ b/04-knowledge/units/publications/designer-or-stylist-wang-mingzhi.md
+@@ -0,0 +1,58 @@
++---
++title: 《是设计师还是美工》（Designer or Stylist?）
++name_en: Designer or Stylist?
++type: publication
++sub_type: other
++sources:
++- citation: 《世界设计史》中文版，主编序。用户提供的 Markdown 转写，版次待核。
++  location: Markdown 第5行
++  evidence_ref:
++    evidence_id: DHSUPR20261214-U-designer-or-stylist-wang-mingzhi-e1
++    doc_id: 2026-margolin-world-design-history-supplement
++    source_file: 02-sources/2026-margolin-world-design-history-supplement/2主编序作者序.md
++    chapter_id: supp-2
++    line_start: 5
++    line_end: 5
++tags:
++- 设计史学
++- 世界设计史
++- 来源支持
++primary_domain: design-history
++primary_dimension: B
++primary_theme: B.2
++role_in_theme: source_publication
++topic_memberships:
++- topic: topics/design-knowledge-and-labor-organization.md
++  role: source_publication
++  primary: true
++  scope_note: 作为设计史知识写作、出版、教学或学科方法的研究材料。
++hierarchy_scope_note: 作为设计史知识写作、出版、教学或学科方法的研究材料。
++created: '2026-12-14'
++updated: '2026-12-14'
++confidence: medium
++consensus: tentative
++source_count: 1
++last_verified: '2026-12-14'
++review_due: '2027-03-14'
++version: 1
++evidence_status: source_backed
++translation_note: 英文依转写所列书名、机构名称的通用译写或中文题名的描述性译写。
++---
++
++## 描述
++
++王明旨讨论设计师如何从产品的风格和美化工作走向产品规划。
++
++## 核心内容
++
++主编序所引内容把设计视为构思与定形的过程，涉及产品可用性、使用行为、市场、技术资源与预想方案；作者据此指出当时对样式、概念和形式设计的理解差异。原刊和载体待核。
++
++## 在层级体系中的位置
++
++设计史 → B → B.2 → [设计知识与劳动组织](../../structure/topics/design-knowledge-and-labor-organization.md)。
++
++## 参考文献
++
++1. 《世界设计史》中文版，主编序。用户提供的 Markdown 转写，版次待核。 [原文第5行](<../../../02-sources/2026-margolin-world-design-history-supplement/2主编序作者序.md#L5>)。
++
++[逐行复核记录](../../../03-processing/2026-margolin-world-design-history-supplement/reread-report.md)。
+diff --git a/04-knowledge/units/publications/introduction-to-design-and-culture-sparke.md b/04-knowledge/units/publications/introduction-to-design-and-culture-sparke.md
+new file mode 100644
+--- /dev/null
++++ b/04-knowledge/units/publications/introduction-to-design-and-culture-sparke.md
+@@ -0,0 +1,58 @@
++---
++title: 《20世纪的设计与文化导论》（Introduction to Design and Culture）
++name_en: Introduction to Design and Culture in the 20th Century
++type: publication
++sub_type: textbook
++sources:
++- citation: 《世界设计史》中文版，总论。用户提供的 Markdown 转写，版次待核。
++  location: Markdown 第29–31行
++  evidence_ref:
++    evidence_id: DHSUPR20261214-U-introduction-to-design-and-culture-sparke-e1
++    doc_id: 2026-margolin-world-design-history-supplement
++    source_file: 02-sources/2026-margolin-world-design-history-supplement/3总论.md
++    chapter_id: supp-3
++    line_start: 29
++    line_end: 31
++tags:
++- 设计史学
++- 世界设计史
++- 来源支持
++primary_domain: design-history
++primary_dimension: B
++primary_theme: B.2
++role_in_theme: source_publication
++topic_memberships:
++- topic: topics/design-knowledge-and-labor-organization.md
++  role: source_publication
++  primary: true
++  scope_note: 作为设计史知识写作、出版、教学或学科方法的研究材料。
++hierarchy_scope_note: 作为设计史知识写作、出版、教学或学科方法的研究材料。
++created: '2026-12-14'
++updated: '2026-12-14'
++confidence: medium
++consensus: tentative
++source_count: 1
++last_verified: '2026-12-14'
++review_due: '2027-03-14'
++version: 1
++evidence_status: source_backed
++translation_note: 英文依转写所列书名、机构名称的通用译写或中文题名的描述性译写。
++---
++
++## 描述
++
++潘尼·斯帕克的设计与文化教材。
++
++## 核心内容
++
++马格林用它说明英国设计史教育起步时，设计史写作面向课堂、设计学生和普通读者的情况。中文版出处、原书版次和具体章节有待核对。
++
++## 在层级体系中的位置
++
++设计史 → B → B.2 → [设计知识与劳动组织](../../structure/topics/design-knowledge-and-labor-organization.md)。
++
++## 参考文献
++
++1. 《世界设计史》中文版，总论。用户提供的 Markdown 转写，版次待核。 [原文第29–31行](<../../../02-sources/2026-margolin-world-design-history-supplement/3总论.md#L29>)。
++
++[逐行复核记录](../../../03-processing/2026-margolin-world-design-history-supplement/reread-report.md)。
+diff --git a/04-knowledge/units/publications/history-of-design-from-industrial-era-ferebee.md b/04-knowledge/units/publications/history-of-design-from-industrial-era-ferebee.md
+new file mode 100644
+--- /dev/null
++++ b/04-knowledge/units/publications/history-of-design-from-industrial-era-ferebee.md
+@@ -0,0 +1,58 @@
++---
++title: 《从工业时代到现在的设计历史》（A History of Design from the Industrial Era）
++name_en: A History of Design from the Industrial Era to the Present
++type: publication
++sub_type: textbook
++sources:
++- citation: 《世界设计史》中文版，总论。用户提供的 Markdown 转写，版次待核。
++  location: Markdown 第29–31行
++  evidence_ref:
++    evidence_id: DHSUPR20261214-U-history-of-design-from-industrial-era-ferebee-e1
++    doc_id: 2026-margolin-world-design-history-supplement
++    source_file: 02-sources/2026-margolin-world-design-history-supplement/3总论.md
++    chapter_id: supp-3
++    line_start: 29
++    line_end: 31
++tags:
++- 设计史学
++- 世界设计史
++- 来源支持
++primary_domain: design-history
++primary_dimension: B
++primary_theme: B.2
++role_in_theme: source_publication
++topic_memberships:
++- topic: topics/design-knowledge-and-labor-organization.md
++  role: source_publication
++  primary: true
++  scope_note: 作为设计史知识写作、出版、教学或学科方法的研究材料。
++hierarchy_scope_note: 作为设计史知识写作、出版、教学或学科方法的研究材料。
++created: '2026-12-14'
++updated: '2026-12-14'
++confidence: medium
++consensus: tentative
++source_count: 1
++last_verified: '2026-12-14'
++review_due: '2027-03-14'
++version: 1
++evidence_status: source_backed
++translation_note: 英文依转写所列书名、机构名称的通用译写或中文题名的描述性译写。
++---
++
++## 描述
++
++安·费勒比的设计史教材，题名给出从工业时代走向作者当代的叙述范围。
++
++## 核心内容
++
++马格林将该书列入早期设计史课程书目。作者署名、标题和用途据《总论》，版本和各版结束年代待查。
++
++## 在层级体系中的位置
++
++设计史 → B → B.2 → [设计知识与劳动组织](../../structure/topics/design-knowledge-and-labor-organization.md)。
++
++## 参考文献
++
++1. 《世界设计史》中文版，总论。用户提供的 Markdown 转写，版次待核。 [原文第29–31行](<../../../02-sources/2026-margolin-world-design-history-supplement/3总论.md#L29>)。
++
++[逐行复核记录](../../../03-processing/2026-margolin-world-design-history-supplement/reread-report.md)。
+diff --git a/04-knowledge/units/publications/industrial-design-john-heskett.md b/04-knowledge/units/publications/industrial-design-john-heskett.md
+new file mode 100644
+--- /dev/null
++++ b/04-knowledge/units/publications/industrial-design-john-heskett.md
+@@ -0,0 +1,68 @@
++---
++title: 《工业设计》（约翰·赫斯克特）（Industrial Design）
++name_en: Industrial Design
++type: publication
++sub_type: textbook
++sources:
++- citation: 《世界设计史》中文版，总论。用户提供的 Markdown 转写，版次待核。
++  location: Markdown 第29–31行
++  evidence_ref:
++    evidence_id: DHSUPR20261214-U-industrial-design-john-heskett-e1
++    doc_id: 2026-margolin-world-design-history-supplement
++    source_file: 02-sources/2026-margolin-world-design-history-supplement/3总论.md
++    chapter_id: supp-3
++    line_start: 29
++    line_end: 31
++- citation: 《世界设计史》中文版，总论。用户提供的 Markdown 转写，版次待核。
++  location: Markdown 第65行
++  evidence_ref:
++    evidence_id: DHSUPR20261214-U-industrial-design-john-heskett-e2
++    doc_id: 2026-margolin-world-design-history-supplement
++    source_file: 02-sources/2026-margolin-world-design-history-supplement/3总论.md
++    chapter_id: supp-3
++    line_start: 65
++    line_end: 65
++tags:
++- 设计史学
++- 世界设计史
++- 来源支持
++primary_domain: design-history
++primary_dimension: B
++primary_theme: B.2
++role_in_theme: source_publication
++topic_memberships:
++- topic: topics/design-knowledge-and-labor-organization.md
++  role: source_publication
++  primary: true
++  scope_note: 作为设计史知识写作、出版、教学或学科方法的研究材料。
++hierarchy_scope_note: 作为设计史知识写作、出版、教学或学科方法的研究材料。
++created: '2026-12-14'
++updated: '2026-12-14'
++confidence: medium
++consensus: tentative
++source_count: 2
++last_verified: '2026-12-14'
++review_due: '2027-03-14'
++version: 1
++evidence_status: source_backed
++translation_note: 英文依转写所列书名、机构名称的通用译写或中文题名的描述性译写。
++---
++
++## 描述
++
++约翰·赫斯克特的《工业设计》是马格林列举的早期设计史课程用书。
++
++## 核心内容
++
++《总论》另在方法讨论中把赫斯克特作为扩展设计史对象范围的人物，但未给出相关章节或足以核实优先性的材料。
++
++## 在层级体系中的位置
++
++设计史 → B → B.2 → [设计知识与劳动组织](../../structure/topics/design-knowledge-and-labor-organization.md)。
++
++## 参考文献
++
++1. 《世界设计史》中文版，总论。用户提供的 Markdown 转写，版次待核。 [原文第29–31行](<../../../02-sources/2026-margolin-world-design-history-supplement/3总论.md#L29>)。
++2. 《世界设计史》中文版，总论。用户提供的 Markdown 转写，版次待核。 [原文第65行](<../../../02-sources/2026-margolin-world-design-history-supplement/3总论.md#L65>)。
++
++[逐行复核记录](../../../03-processing/2026-margolin-world-design-history-supplement/reread-report.md)。
+diff --git a/04-knowledge/units/publications/the-film-till-now-rotha.md b/04-knowledge/units/publications/the-film-till-now-rotha.md
+new file mode 100644
+--- /dev/null
++++ b/04-knowledge/units/publications/the-film-till-now-rotha.md
+@@ -0,0 +1,58 @@
++---
++title: 《迄今为止的电影》（The Film Till Now）
++name_en: The Film Till Now
++type: publication
++sub_type: monograph
++sources:
++- citation: 《世界设计史》中文版，个人附记。用户提供的 Markdown 转写，版次待核。
++  location: Markdown 第7–9行
++  evidence_ref:
++    evidence_id: DHSUPR20261214-U-the-film-till-now-rotha-e1
++    doc_id: 2026-margolin-world-design-history-supplement
++    source_file: 02-sources/2026-margolin-world-design-history-supplement/4个人附记.md
++    chapter_id: supp-4
++    line_start: 7
++    line_end: 9
++tags:
++- 设计史学
++- 世界设计史
++- 来源支持
++primary_domain: design-history
++primary_dimension: B
++primary_theme: B.2
++role_in_theme: source_publication
++topic_memberships:
++- topic: topics/design-knowledge-and-labor-organization.md
++  role: source_publication
++  primary: true
++  scope_note: 作为设计史知识写作、出版、教学或学科方法的研究材料。
++hierarchy_scope_note: 作为设计史知识写作、出版、教学或学科方法的研究材料。
++created: '2026-12-14'
++updated: '2026-12-14'
++confidence: medium
++consensus: tentative
++source_count: 1
++last_verified: '2026-12-14'
++review_due: '2027-03-14'
++version: 1
++evidence_status: source_backed
++translation_note: 英文依转写所列书名、机构名称的通用译写或中文题名的描述性译写。
++---
++
++## 描述
++
++保罗·罗萨的世界电影调查著作，马格林在附记中记为1930年出版。
++
++## 核心内容
++
++马格林将此书作为比较研究从文学进入电影研究的例子，并用它解释世界设计史借鉴的跨地区调查传统。
++
++## 在层级体系中的位置
++
++设计史 → B → B.2 → [设计知识与劳动组织](../../structure/topics/design-knowledge-and-labor-organization.md)。
++
++## 参考文献
++
++1. 《世界设计史》中文版，个人附记。用户提供的 Markdown 转写，版次待核。 [原文第7–9行](<../../../02-sources/2026-margolin-world-design-history-supplement/4个人附记.md#L7>)。
++
++[逐行复核记录](../../../03-processing/2026-margolin-world-design-history-supplement/reread-report.md)。
+diff --git a/04-knowledge/units/publications/contemporary-art-world-currents-smith.md b/04-knowledge/units/publications/contemporary-art-world-currents-smith.md
+new file mode 100644
+--- /dev/null
++++ b/04-knowledge/units/publications/contemporary-art-world-currents-smith.md
+@@ -0,0 +1,58 @@
++---
++title: '《当代艺术：世界潮流》（Contemporary Art: World Currents）'
++name_en: 'Contemporary Art: World Currents'
++type: publication
++sub_type: monograph
++sources:
++- citation: 《世界设计史》中文版，个人附记。用户提供的 Markdown 转写，版次待核。
++  location: Markdown 第9行
++  evidence_ref:
++    evidence_id: DHSUPR20261214-U-contemporary-art-world-currents-smith-e1
++    doc_id: 2026-margolin-world-design-history-supplement
++    source_file: 02-sources/2026-margolin-world-design-history-supplement/4个人附记.md
++    chapter_id: supp-4
++    line_start: 9
++    line_end: 9
++tags:
++- 设计史学
++- 世界设计史
++- 来源支持
++primary_domain: design-history
++primary_dimension: B
++primary_theme: B.2
++role_in_theme: source_publication
++topic_memberships:
++- topic: topics/design-knowledge-and-labor-organization.md
++  role: source_publication
++  primary: true
++  scope_note: 作为设计史知识写作、出版、教学或学科方法的研究材料。
++hierarchy_scope_note: 作为设计史知识写作、出版、教学或学科方法的研究材料。
++created: '2026-12-14'
++updated: '2026-12-14'
++confidence: medium
++consensus: tentative
++source_count: 1
++last_verified: '2026-12-14'
++review_due: '2027-03-14'
++version: 1
++evidence_status: source_backed
++translation_note: 英文依转写所列书名、机构名称的通用译写或中文题名的描述性译写。
++---
++
++## 描述
++
++马格林将泰利·史密斯这部著作作为全球视角进入当代艺术研究的例子。
++
++## 核心内容
++
++据附记，该书重点在当代的全球艺术潮流，对各文化艺术实践起源的追溯留在其研究范围之外。
++
++## 在层级体系中的位置
++
++设计史 → B → B.2 → [设计知识与劳动组织](../../structure/topics/design-knowledge-and-labor-organization.md)。
++
++## 参考文献
++
++1. 《世界设计史》中文版，个人附记。用户提供的 Markdown 转写，版次待核。 [原文第9行](<../../../02-sources/2026-margolin-world-design-history-supplement/4个人附记.md#L9>)。
++
++[逐行复核记录](../../../03-processing/2026-margolin-world-design-history-supplement/reread-report.md)。
+diff --git a/04-knowledge/units/publications/a-global-history-of-architecture.md b/04-knowledge/units/publications/a-global-history-of-architecture.md
+new file mode 100644
+--- /dev/null
++++ b/04-knowledge/units/publications/a-global-history-of-architecture.md
+@@ -0,0 +1,58 @@
++---
++title: 《全球建筑史》（A Global History of Architecture）
++name_en: A Global History of Architecture
++type: publication
++sub_type: other
++sources:
++- citation: 《世界设计史》中文版，个人附记。用户提供的 Markdown 转写，版次待核。
++  location: Markdown 第9行
++  evidence_ref:
++    evidence_id: DHSUPR20261214-U-a-global-history-of-architecture-e1
++    doc_id: 2026-margolin-world-design-history-supplement
++    source_file: 02-sources/2026-margolin-world-design-history-supplement/4个人附记.md
++    chapter_id: supp-4
++    line_start: 9
++    line_end: 9
++tags:
++- 设计史学
++- 世界设计史
++- 来源支持
++primary_domain: design-history
++primary_dimension: B
++primary_theme: B.2
++role_in_theme: source_publication
++topic_memberships:
++- topic: topics/design-knowledge-and-labor-organization.md
++  role: source_publication
++  primary: true
++  scope_note: 作为设计史知识写作、出版、教学或学科方法的研究材料。
++hierarchy_scope_note: 作为设计史知识写作、出版、教学或学科方法的研究材料。
++created: '2026-12-14'
++updated: '2026-12-14'
++confidence: medium
++consensus: tentative
++source_count: 1
++last_verified: '2026-12-14'
++review_due: '2027-03-14'
++version: 1
++evidence_status: source_backed
++translation_note: 英文依转写所列书名、机构名称的通用译写或中文题名的描述性译写。
++---
++
++## 描述
++
++弗朗西斯·D. K. 京、马克·哲伯克与维克拉姆帝亚·普拉卡什合作撰写的全球建筑史。
++
++## 核心内容
++
++《个人附记》把该书作为用紧凑篇幅兼顾多地区建筑叙述的跨领域范例。具体版次和章节结构待与原书核对。
++
++## 在层级体系中的位置
++
++设计史 → B → B.2 → [设计知识与劳动组织](../../structure/topics/design-knowledge-and-labor-organization.md)。
++
++## 参考文献
++
++1. 《世界设计史》中文版，个人附记。用户提供的 Markdown 转写，版次待核。 [原文第9行](<../../../02-sources/2026-margolin-world-design-history-supplement/4个人附记.md#L9>)。
++
++[逐行复核记录](../../../03-processing/2026-margolin-world-design-history-supplement/reread-report.md)。
+diff --git a/04-knowledge/units/publications/technology-and-world-civilization-pacey.md b/04-knowledge/units/publications/technology-and-world-civilization-pacey.md
+new file mode 100644
+--- /dev/null
++++ b/04-knowledge/units/publications/technology-and-world-civilization-pacey.md
+@@ -0,0 +1,58 @@
++---
++title: 《科技与世界文明》（Technology and World Civilization）
++name_en: Technology and World Civilization
++type: publication
++sub_type: monograph
++sources:
++- citation: 《世界设计史》中文版，个人附记。用户提供的 Markdown 转写，版次待核。
++  location: Markdown 第9行
++  evidence_ref:
++    evidence_id: DHSUPR20261214-U-technology-and-world-civilization-pacey-e1
++    doc_id: 2026-margolin-world-design-history-supplement
++    source_file: 02-sources/2026-margolin-world-design-history-supplement/4个人附记.md
++    chapter_id: supp-4
++    line_start: 9
++    line_end: 9
++tags:
++- 设计史学
++- 世界设计史
++- 来源支持
++primary_domain: design-history
++primary_dimension: B
++primary_theme: B.2
++role_in_theme: source_publication
++topic_memberships:
++- topic: topics/design-knowledge-and-labor-organization.md
++  role: source_publication
++  primary: true
++  scope_note: 作为设计史知识写作、出版、教学或学科方法的研究材料。
++hierarchy_scope_note: 作为设计史知识写作、出版、教学或学科方法的研究材料。
++created: '2026-12-14'
++updated: '2026-12-14'
++confidence: medium
++consensus: tentative
++source_count: 1
++last_verified: '2026-12-14'
++review_due: '2027-03-14'
++version: 1
++evidence_status: source_backed
++translation_note: 英文依转写所列书名、机构名称的通用译写或中文题名的描述性译写。
++---
++
++## 描述
++
++阿诺德·佩西的世界科技史著作，马格林在附记中记为1991年。
++
++## 核心内容
++
++马格林用该书说明世界科技史框架如何成为设计史跨地区研究的参照。1991年对应的版次、出版者待核。
++
++## 在层级体系中的位置
++
++设计史 → B → B.2 → [设计知识与劳动组织](../../structure/topics/design-knowledge-and-labor-organization.md)。
++
++## 参考文献
++
++1. 《世界设计史》中文版，个人附记。用户提供的 Markdown 转写，版次待核。 [原文第9行](<../../../02-sources/2026-margolin-world-design-history-supplement/4个人附记.md#L9>)。
++
++[逐行复核记录](../../../03-processing/2026-margolin-world-design-history-supplement/reread-report.md)。
+diff --git a/04-knowledge/units/publications/technology-and-culture-journal.md b/04-knowledge/units/publications/technology-and-culture-journal.md
+new file mode 100644
+--- /dev/null
++++ b/04-knowledge/units/publications/technology-and-culture-journal.md
+@@ -0,0 +1,58 @@
++---
++title: 《科技与文化》期刊（Technology and Culture）
++name_en: Technology and Culture
++type: publication
++sub_type: serial_publication
++sources:
++- citation: 《世界设计史》中文版，个人附记。用户提供的 Markdown 转写，版次待核。
++  location: Markdown 第15–19行
++  evidence_ref:
++    evidence_id: DHSUPR20261214-U-technology-and-culture-journal-e1
++    doc_id: 2026-margolin-world-design-history-supplement
++    source_file: 02-sources/2026-margolin-world-design-history-supplement/4个人附记.md
++    chapter_id: supp-4
++    line_start: 15
++    line_end: 19
++tags:
++- 设计史学
++- 世界设计史
++- 来源支持
++primary_domain: design-history
++primary_dimension: B
++primary_theme: B.2
++role_in_theme: source_publication
++topic_memberships:
++- topic: topics/design-knowledge-and-labor-organization.md
++  role: source_publication
++  primary: true
++  scope_note: 作为设计史知识写作、出版、教学或学科方法的研究材料。
++hierarchy_scope_note: 作为设计史知识写作、出版、教学或学科方法的研究材料。
++created: '2026-12-14'
++updated: '2026-12-14'
++confidence: medium
++consensus: tentative
++source_count: 1
++last_verified: '2026-12-14'
++review_due: '2027-03-14'
++version: 1
++evidence_status: source_backed
++translation_note: 英文依转写所列书名、机构名称的通用译写或中文题名的描述性译写。
++---
++
++## 描述
++
++《科技与文化》是马格林编写《世界设计史》时利用的期刊来源之一。
++
++## 核心内容
++
++马格林将其与《设计史学报》并举，用于检索主流设计史教材之外的文献。相关卷期和文章仍需从原书文献表定位。
++
++## 在层级体系中的位置
++
++设计史 → B → B.2 → [设计知识与劳动组织](../../structure/topics/design-knowledge-and-labor-organization.md)。
++
++## 参考文献
++
++1. 《世界设计史》中文版，个人附记。用户提供的 Markdown 转写，版次待核。 [原文第15–19行](<../../../02-sources/2026-margolin-world-design-history-supplement/4个人附记.md#L15>)。
++
++[逐行复核记录](../../../03-processing/2026-margolin-world-design-history-supplement/reread-report.md)。
+diff --git a/04-knowledge/units/terms/margolin-phenomenological-design-history.md b/04-knowledge/units/terms/margolin-phenomenological-design-history.md
+new file mode 100644
+--- /dev/null
++++ b/04-knowledge/units/terms/margolin-phenomenological-design-history.md
+@@ -0,0 +1,68 @@
++---
++title: 马格林的设计史现象学方法（Phenomenology in Margolin’s Design History）
++name_en: Phenomenology in Margolin’s Design History
++type: term
++sub_type: methodology
++sources:
++- citation: 《世界设计史》中文版，总论。用户提供的 Markdown 转写，版次待核。
++  location: Markdown 第61–63行
++  evidence_ref:
++    evidence_id: DHSUPR20261214-U-margolin-phenomenological-design-history-e1
++    doc_id: 2026-margolin-world-design-history-supplement
++    source_file: 02-sources/2026-margolin-world-design-history-supplement/3总论.md
++    chapter_id: supp-3
++    line_start: 61
++    line_end: 63
++- citation: 《世界设计史》中文版，总论。用户提供的 Markdown 转写，版次待核。
++  location: Markdown 第67–71行
++  evidence_ref:
++    evidence_id: DHSUPR20261214-U-margolin-phenomenological-design-history-e2
++    doc_id: 2026-margolin-world-design-history-supplement
++    source_file: 02-sources/2026-margolin-world-design-history-supplement/3总论.md
++    chapter_id: supp-3
++    line_start: 67
++    line_end: 71
++tags:
++- 设计史学
++- 世界设计史
++- 来源支持
++primary_domain: design-history
++primary_dimension: B
++primary_theme: B.2
++role_in_theme: term_anchor
++topic_memberships:
++- topic: topics/design-knowledge-and-labor-organization.md
++  role: term_anchor
++  primary: true
++  scope_note: 作为设计史知识写作、出版、教学或学科方法的研究材料。
++hierarchy_scope_note: 作为设计史知识写作、出版、教学或学科方法的研究材料。
++created: '2026-12-14'
++updated: '2026-12-14'
++confidence: medium
++consensus: tentative
++source_count: 2
++last_verified: '2026-12-14'
++review_due: '2027-03-14'
++version: 1
++evidence_status: source_backed
++translation_note: 英文依转写所列书名、机构名称的通用译写或中文题名的描述性译写。
++---
++
++## 描述
++
++马格林用现象学的视角讨论设计轨迹变化，关注实践者的意识变化、设计活动及社会条件如何共同作用。
++
++## 核心内容
++
++他的叙述从视觉形象和生产入手，考察与既有文化产品的相互作用，再结合社会、经济和文化条件。作者区分渐进改良与意识变化引出的新产品。这里记录马格林在《总论》中陈述的具体方法。
++
++## 在层级体系中的位置
++
++设计史 → B → B.2 → [设计知识与劳动组织](../../structure/topics/design-knowledge-and-labor-organization.md)。
++
++## 参考文献
++
++1. 《世界设计史》中文版，总论。用户提供的 Markdown 转写，版次待核。 [原文第61–63行](<../../../02-sources/2026-margolin-world-design-history-supplement/3总论.md#L61>)。
++2. 《世界设计史》中文版，总论。用户提供的 Markdown 转写，版次待核。 [原文第67–71行](<../../../02-sources/2026-margolin-world-design-history-supplement/3总论.md#L67>)。
++
++[逐行复核记录](../../../03-processing/2026-margolin-world-design-history-supplement/reread-report.md)。

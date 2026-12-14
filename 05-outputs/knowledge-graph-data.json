@@ -1455,6 +1455,35 @@
       "hierarchy_scope_note": "逐对象审查的本批pilot归属，不迁移既有KU，不代表跨独立来源的成熟分类。"
     },
     {
+      "id": "events:barcelona-design-history-symposium-1999",
+      "title": "1999年巴塞罗那设计史研讨会（Barcelona Design History Symposium, 1999）",
+      "name_en": "Barcelona Design History Symposium, 1999",
+      "type": "event",
+      "type_zh": "事件",
+      "color": "#EF4444",
+      "tags": [],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "conference",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "据马格林《总论》，1999年一批设计史家和理论家在巴塞罗那组织了一场设计史研讨会。",
+      "path": "events/barcelona-design-history-symposium-1999.md",
+      "primary_domain": "design-history",
+      "secondary_domains": [],
+      "primary_dimension": "B",
+      "primary_theme": "B.2",
+      "secondary_themes": [],
+      "role_in_theme": "evidence_event",
+      "topic_memberships": [
+        {
+          "topic": "topics/design-knowledge-and-labor-organization.md",
+          "role": "evidence_event"
+        }
+      ],
+      "hierarchy_scope_note": "用于追踪设计史学科的教育、出版和跨国组织。"
+    },
+    {
       "id": "events:bugra-1914",
       "title": "1914年莱比锡图书工业与图形艺术国际展",
       "name_en": "1914年莱比锡图书工业与图形艺术国际展",
@@ -2945,6 +2974,39 @@
       "hierarchy_scope_note": "本批单源pilot归属建议，需根Agent审批。"
     },
     {
+      "id": "institutions:central-academy-of-arts-and-crafts-china",
+      "title": "中央工艺美术学院（Central Academy of Arts and Crafts）",
+      "name_en": "Central Academy of Arts and Crafts",
+      "type": "institution",
+      "type_zh": "机构",
+      "color": "#8B5CF6",
+      "tags": [
+        "设计史学",
+        "世界设计史",
+        "来源支持"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "university",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "李砚祖把中央工艺美术学院置于改革开放早期中国设计教育与设计观念讨论的中心之一。",
+      "path": "institutions/central-academy-of-arts-and-crafts-china.md",
+      "primary_domain": "design-history",
+      "secondary_domains": [],
+      "primary_dimension": "B",
+      "primary_theme": "B.2",
+      "secondary_themes": [],
+      "role_in_theme": "key_institution",
+      "topic_memberships": [
+        {
+          "topic": "topics/design-knowledge-and-labor-organization.md",
+          "role": "key_institution"
+        }
+      ],
+      "hierarchy_scope_note": "作为设计史知识写作、出版、教学或学科方法的研究材料。"
+    },
+    {
       "id": "institutions:central-school-arts-crafts",
       "title": "中央工艺美术学校（Central School of Arts and Crafts）",
       "name_en": "Central School of Arts and Crafts",
@@ -3255,6 +3317,72 @@
         }
       ],
       "hierarchy_scope_note": "沿用逐项语义审阅的单源pilot归属，不代表跨源成熟分类。"
+    },
+    {
+      "id": "institutions:design-history-forum-us",
+      "title": "美国设计史论坛（Design History Forum）",
+      "name_en": "Design History Forum",
+      "type": "institution",
+      "type_zh": "机构",
+      "color": "#8B5CF6",
+      "tags": [
+        "世界设计史",
+        "设计史学",
+        "来源支持"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "other",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "《总论》记载美国设计史论坛于1983年在美国大学艺术学会框架内成立。",
+      "path": "institutions/design-history-forum-us.md",
+      "primary_domain": "design-history",
+      "secondary_domains": [],
+      "primary_dimension": "B",
+      "primary_theme": "B.2",
+      "secondary_themes": [],
+      "role_in_theme": "key_institution",
+      "topic_memberships": [
+        {
+          "topic": "topics/design-knowledge-and-labor-organization.md",
+          "role": "key_institution"
+        }
+      ],
+      "hierarchy_scope_note": "美国设计史论坛用于追踪设计史知识的撰写、教学、传播或学术组织。"
+    },
+    {
+      "id": "institutions:design-history-society",
+      "title": "英国设计史学会（Design History Society）",
+      "name_en": "Design History Society",
+      "type": "institution",
+      "type_zh": "机构",
+      "color": "#8B5CF6",
+      "tags": [
+        "世界设计史",
+        "设计史学",
+        "来源支持"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "other",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "《总论》记载英国设计史学会于1976年在设计教育背景下成立。",
+      "path": "institutions/design-history-society.md",
+      "primary_domain": "design-history",
+      "secondary_domains": [],
+      "primary_dimension": "B",
+      "primary_theme": "B.2",
+      "secondary_themes": [],
+      "role_in_theme": "key_institution",
+      "topic_memberships": [
+        {
+          "topic": "topics/design-knowledge-and-labor-organization.md",
+          "role": "key_institution"
+        }
+      ],
+      "hierarchy_scope_note": "英国设计史学会用于追踪设计史知识的撰写、教学、传播或学术组织。"
     },
     {
       "id": "institutions:deutscher-werkbund",
@@ -4122,6 +4250,39 @@
         }
       ],
       "hierarchy_scope_note": "延续逐项审阅的单源pilot归属，不代表跨源成熟分类。"
+    },
+    {
+      "id": "institutions:icdhs",
+      "title": "国际设计史和设计研究委员会（International Committee for Design History and Design Studies）",
+      "name_en": "International Committee for Design History and Design Studies",
+      "type": "institution",
+      "type_zh": "机构",
+      "color": "#8B5CF6",
+      "tags": [
+        "世界设计史",
+        "设计史学",
+        "来源支持"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "other",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "马格林将委员会的形成追溯到1999年巴塞罗那设计史研讨会。",
+      "path": "institutions/icdhs.md",
+      "primary_domain": "design-history",
+      "secondary_domains": [],
+      "primary_dimension": "B",
+      "primary_theme": "B.2",
+      "secondary_themes": [],
+      "role_in_theme": "key_institution",
+      "topic_memberships": [
+        {
+          "topic": "topics/design-knowledge-and-labor-organization.md",
+          "role": "key_institution"
+        }
+      ],
+      "hierarchy_scope_note": "国际设计史和设计研究委员会用于追踪设计史知识的撰写、教学、传播或学术组织。"
     },
     {
       "id": "institutions:iittala",
@@ -5967,6 +6128,35 @@
         }
       ],
       "hierarchy_scope_note": "单源pilot议题材料，基于本段具体语义；不视为影响或因果关系。"
+    },
+    {
+      "id": "institutions:university-of-illinois-chicago",
+      "title": "伊利诺伊大学芝加哥分校（University of Illinois Chicago）",
+      "name_en": "University of Illinois Chicago",
+      "type": "institution",
+      "type_zh": "机构",
+      "color": "#8B5CF6",
+      "tags": [],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "university",
+      "source_count": "3",
+      "evidence_status": "source_backed",
+      "description": "马格林自述曾在伊利诺伊大学芝加哥分校教授设计史二十多年。《总论》以附件异名“芝加哥伊利诺伊大学”提及该校，并将其与《设计问题》1984年的首次出版联系起来。",
+      "path": "institutions/university-of-illinois-chicago.md",
+      "primary_domain": "design-history",
+      "secondary_domains": [],
+      "primary_dimension": "B",
+      "primary_theme": "B.2",
+      "secondary_themes": [],
+      "role_in_theme": "key_institution",
+      "topic_memberships": [
+        {
+          "topic": "topics/design-knowledge-and-labor-organization.md",
+          "role": "key_institution"
+        }
+      ],
+      "hierarchy_scope_note": "用于追踪设计史学科的教育、出版和跨国组织。"
     },
     {
       "id": "institutions:venetian-arsenal",
@@ -12696,6 +12886,39 @@
       "hierarchy_scope_note": "逐对象审查的本批pilot归属，不迁移既有KU，不代表跨独立来源的成熟分类。"
     },
     {
+      "id": "persons:liu-guanzhong",
+      "title": "柳冠中（Liu Guanzhong）",
+      "name_en": "Liu Guanzhong",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "世界设计史",
+        "设计史学",
+        "来源支持"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "scholar",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "李砚祖回顾柳冠中在中央工艺美术学院受训及在德国进修工业设计的经历。",
+      "path": "persons/liu-guanzhong.md",
+      "primary_domain": "design-history",
+      "secondary_domains": [],
+      "primary_dimension": "B",
+      "primary_theme": "B.2",
+      "secondary_themes": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/design-knowledge-and-labor-organization.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": "柳冠中用于追踪设计史知识的撰写、教学、传播或学术组织。"
+    },
+    {
       "id": "persons:livingston-hopkins",
       "title": "利文斯顿·霍普金斯（Livingston Hopkins）",
       "name_en": "Livingston Hopkins",
@@ -15569,6 +15792,39 @@
       "hierarchy_scope_note": "沿用既有逐项Agent语义审阅的单源pilot位置；本次不批准正式关系。"
     },
     {
+      "id": "persons:victor-margolin",
+      "title": "维克多·马格林（Victor Margolin）",
+      "name_en": "Victor Margolin",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "世界设计史",
+        "设计史学",
+        "来源支持"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "scholar",
+      "source_count": "3",
+      "evidence_status": "source_backed",
+      "description": "马格林以设计史教学、期刊编辑和历史研究推动全球范围的设计史写作。",
+      "path": "persons/victor-margolin.md",
+      "primary_domain": "design-history",
+      "secondary_domains": [],
+      "primary_dimension": "B",
+      "primary_theme": "B.2",
+      "secondary_themes": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/design-knowledge-and-labor-organization.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": "维克多·马格林用于追踪设计史知识的撰写、教学、传播或学术组织。"
+    },
+    {
       "id": "persons:villard-de-honnecourt",
       "title": "维拉尔·德·奥内库尔（Villard de Honnecourt）",
       "name_en": "Villard de Honnecourt",
@@ -15720,6 +15976,39 @@
       "role_in_theme": "",
       "topic_memberships": [],
       "hierarchy_scope_note": ""
+    },
+    {
+      "id": "persons:wang-mingzhi",
+      "title": "王明旨（Wang Mingzhi）",
+      "name_en": "Wang Mingzhi",
+      "type": "person",
+      "type_zh": "人物",
+      "color": "#3B82F6",
+      "tags": [
+        "世界设计史",
+        "设计史学",
+        "来源支持"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "scholar",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "李砚祖回顾王明旨的工业设计教育和赴日本筑波大学进修的经历。",
+      "path": "persons/wang-mingzhi.md",
+      "primary_domain": "design-history",
+      "secondary_domains": [],
+      "primary_dimension": "B",
+      "primary_theme": "B.2",
+      "secondary_themes": [],
+      "role_in_theme": "key_person",
+      "topic_memberships": [
+        {
+          "topic": "topics/design-knowledge-and-labor-organization.md",
+          "role": "key_person"
+        }
+      ],
+      "hierarchy_scope_note": "王明旨用于追踪设计史知识的撰写、教学、传播或学术组织。"
     },
     {
       "id": "persons:was-benson",
@@ -17537,6 +17826,39 @@
       "hierarchy_scope_note": "未组织：本批只裁定对象类型，不以同章共现硬挂议题。"
     },
     {
+      "id": "publications:a-global-history-of-architecture",
+      "title": "《全球建筑史》（A Global History of Architecture）",
+      "name_en": "A Global History of Architecture",
+      "type": "publication",
+      "type_zh": "出版物",
+      "color": "#6366F1",
+      "tags": [
+        "设计史学",
+        "世界设计史",
+        "来源支持"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "other",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "弗朗西斯·D. K. 京、马克·哲伯克与维克拉姆帝亚·普拉卡什合作撰写的全球建筑史。",
+      "path": "publications/a-global-history-of-architecture.md",
+      "primary_domain": "design-history",
+      "secondary_domains": [],
+      "primary_dimension": "B",
+      "primary_theme": "B.2",
+      "secondary_themes": [],
+      "role_in_theme": "source_publication",
+      "topic_memberships": [
+        {
+          "topic": "topics/design-knowledge-and-labor-organization.md",
+          "role": "source_publication"
+        }
+      ],
+      "hierarchy_scope_note": "作为设计史知识写作、出版、教学或学科方法的研究材料。"
+    },
+    {
       "id": "publications:a-grammar-of-the-bengali-language",
       "title": "《孟加拉语语法》",
       "name_en": "《孟加拉语语法》",
@@ -18175,6 +18497,72 @@
       "hierarchy_scope_note": "按逐项语义裁决挂载的单源pilot位置；本次不改议题成员文件、不生成正式关系，跨来源成熟度待研究。"
     },
     {
+      "id": "publications:china-fine-arts-newspaper",
+      "title": "《中国美术报》（China Fine Arts Newspaper）",
+      "name_en": "China Fine Arts Newspaper",
+      "type": "publication",
+      "type_zh": "出版物",
+      "color": "#6366F1",
+      "tags": [
+        "设计史学",
+        "世界设计史",
+        "来源支持"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "serial_publication",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "李砚祖将《中国美术报》列为20世纪80年代中国工艺美术与现代设计论争的载体。",
+      "path": "publications/china-fine-arts-newspaper.md",
+      "primary_domain": "design-history",
+      "secondary_domains": [],
+      "primary_dimension": "B",
+      "primary_theme": "B.2",
+      "secondary_themes": [],
+      "role_in_theme": "source_publication",
+      "topic_memberships": [
+        {
+          "topic": "topics/design-knowledge-and-labor-organization.md",
+          "role": "source_publication"
+        }
+      ],
+      "hierarchy_scope_note": "作为设计史知识写作、出版、教学或学科方法的研究材料。"
+    },
+    {
+      "id": "publications:civilization-and-capitalism-braudel",
+      "title": "《15到18世纪的文明和资本主义》（Civilization and Capitalism, 15th–18th Centuries）",
+      "name_en": "Civilization and Capitalism, 15th–18th Centuries",
+      "type": "publication",
+      "type_zh": "出版物",
+      "color": "#6366F1",
+      "tags": [
+        "世界设计史",
+        "设计史学",
+        "来源支持"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "monograph",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "布罗代尔用三册跨学科著作讨论近代早期世界，借技术、手工艺和室内陈设描绘欧洲城镇日常生活。",
+      "path": "publications/civilization-and-capitalism-braudel.md",
+      "primary_domain": "design-history",
+      "secondary_domains": [],
+      "primary_dimension": "B",
+      "primary_theme": "B.2",
+      "secondary_themes": [],
+      "role_in_theme": "source_publication",
+      "topic_memberships": [
+        {
+          "topic": "topics/design-knowledge-and-labor-organization.md",
+          "role": "source_publication"
+        }
+      ],
+      "hierarchy_scope_note": "《15到18世纪的文明和资本主义》用于追踪设计史知识的撰写、教学、传播或学术组织。"
+    },
+    {
       "id": "publications:claridade",
       "title": "《光》（Claridade）",
       "name_en": "Claridade",
@@ -18238,6 +18626,39 @@
         }
       ],
       "hierarchy_scope_note": "按逐项语义裁决挂载的单源pilot位置；本次不改议题成员文件、不生成正式关系，跨来源成熟度待研究。"
+    },
+    {
+      "id": "publications:contemporary-art-world-currents-smith",
+      "title": "《当代艺术：世界潮流》（Contemporary Art: World Currents）",
+      "name_en": "Contemporary Art: World Currents",
+      "type": "publication",
+      "type_zh": "出版物",
+      "color": "#6366F1",
+      "tags": [
+        "设计史学",
+        "世界设计史",
+        "来源支持"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "monograph",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "马格林将泰利·史密斯这部著作作为全球视角进入当代艺术研究的例子。",
+      "path": "publications/contemporary-art-world-currents-smith.md",
+      "primary_domain": "design-history",
+      "secondary_domains": [],
+      "primary_dimension": "B",
+      "primary_theme": "B.2",
+      "secondary_themes": [],
+      "role_in_theme": "source_publication",
+      "topic_memberships": [
+        {
+          "topic": "topics/design-knowledge-and-labor-organization.md",
+          "role": "source_publication"
+        }
+      ],
+      "hierarchy_scope_note": "作为设计史知识写作、出版、教学或学科方法的研究材料。"
     },
     {
       "id": "publications:contrasts-pugin",
@@ -18462,6 +18883,138 @@
         }
       ],
       "hierarchy_scope_note": "延续既有逐项语义审阅的单源pilot归属，不表示跨源成熟分类。"
+    },
+    {
+      "id": "publications:design-culture-industrial-design-essays",
+      "title": "《设计的文化·工业设计论文选》（The Culture of Design: Selected Essays on Industrial Design）",
+      "name_en": "The Culture of Design: Selected Essays on Industrial Design",
+      "type": "publication",
+      "type_zh": "出版物",
+      "color": "#6366F1",
+      "tags": [
+        "世界设计史",
+        "设计史学",
+        "来源支持"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "edited_volume",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "柳冠中与王明旨编著的工业设计论文选。",
+      "path": "publications/design-culture-industrial-design-essays.md",
+      "primary_domain": "design-history",
+      "secondary_domains": [],
+      "primary_dimension": "B",
+      "primary_theme": "B.2",
+      "secondary_themes": [],
+      "role_in_theme": "source_publication",
+      "topic_memberships": [
+        {
+          "topic": "topics/design-knowledge-and-labor-organization.md",
+          "role": "source_publication"
+        }
+      ],
+      "hierarchy_scope_note": "《设计的文化·工业设计论文选》用于追踪设计史知识的撰写、教学、传播或学术组织。"
+    },
+    {
+      "id": "publications:design-discourse-margolin",
+      "title": "《设计论述》（Design Discourse）",
+      "name_en": "Design Discourse",
+      "type": "publication",
+      "type_zh": "出版物",
+      "color": "#6366F1",
+      "tags": [
+        "世界设计史",
+        "设计史学",
+        "来源支持"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "edited_volume",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "马格林在1989年编辑的《设计问题》文献合集。",
+      "path": "publications/design-discourse-margolin.md",
+      "primary_domain": "design-history",
+      "secondary_domains": [],
+      "primary_dimension": "B",
+      "primary_theme": "B.2",
+      "secondary_themes": [],
+      "role_in_theme": "source_publication",
+      "topic_memberships": [
+        {
+          "topic": "topics/design-knowledge-and-labor-organization.md",
+          "role": "source_publication"
+        }
+      ],
+      "hierarchy_scope_note": "《设计论述》用于追踪设计史知识的撰写、教学、传播或学术组织。"
+    },
+    {
+      "id": "publications:design-issues-journal",
+      "title": "《设计问题》期刊（Design Issues）",
+      "name_en": "Design Issues",
+      "type": "publication",
+      "type_zh": "出版物",
+      "color": "#6366F1",
+      "tags": [
+        "世界设计史",
+        "设计史学",
+        "来源支持"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "serial_publication",
+      "source_count": "2",
+      "evidence_status": "source_backed",
+      "description": "《设计问题》于1984年首次出版，马格林自述参与前期创办与后续编辑。",
+      "path": "publications/design-issues-journal.md",
+      "primary_domain": "design-history",
+      "secondary_domains": [],
+      "primary_dimension": "B",
+      "primary_theme": "B.2",
+      "secondary_themes": [],
+      "role_in_theme": "source_publication",
+      "topic_memberships": [
+        {
+          "topic": "topics/design-knowledge-and-labor-organization.md",
+          "role": "source_publication"
+        }
+      ],
+      "hierarchy_scope_note": "《设计问题》期刊用于追踪设计史知识的撰写、教学、传播或学术组织。"
+    },
+    {
+      "id": "publications:designer-or-stylist-wang-mingzhi",
+      "title": "《是设计师还是美工》（Designer or Stylist?）",
+      "name_en": "Designer or Stylist?",
+      "type": "publication",
+      "type_zh": "出版物",
+      "color": "#6366F1",
+      "tags": [
+        "设计史学",
+        "世界设计史",
+        "来源支持"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "other",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "王明旨讨论设计师如何从产品的风格和美化工作走向产品规划。",
+      "path": "publications/designer-or-stylist-wang-mingzhi.md",
+      "primary_domain": "design-history",
+      "secondary_domains": [],
+      "primary_dimension": "B",
+      "primary_theme": "B.2",
+      "secondary_themes": [],
+      "role_in_theme": "source_publication",
+      "topic_memberships": [
+        {
+          "topic": "topics/design-knowledge-and-labor-organization.md",
+          "role": "source_publication"
+        }
+      ],
+      "hierarchy_scope_note": "作为设计史知识写作、出版、教学或学科方法的研究材料。"
     },
     {
       "id": "publications:diamond-sutra-868",
@@ -18819,6 +19372,39 @@
       "hierarchy_scope_note": "用分期主题、纪实摄影、凹印与蒙太奇面向帝国海外读者。"
     },
     {
+      "id": "publications:furniture-edward-lucie-smith",
+      "title": "《家具》（爱德华·卢西·史密斯）（Furniture (Edward Lucie-Smith)）",
+      "name_en": "Furniture (Edward Lucie-Smith)",
+      "type": "publication",
+      "type_zh": "出版物",
+      "color": "#6366F1",
+      "tags": [
+        "世界设计史",
+        "设计史学",
+        "来源支持"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "monograph",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "卢西·史密斯的家具史从古埃及例子讲到20世纪六七十年代的现代家具。",
+      "path": "publications/furniture-edward-lucie-smith.md",
+      "primary_domain": "design-history",
+      "secondary_domains": [],
+      "primary_dimension": "B",
+      "primary_theme": "B.2",
+      "secondary_themes": [],
+      "role_in_theme": "source_publication",
+      "topic_memberships": [
+        {
+          "topic": "topics/design-knowledge-and-labor-organization.md",
+          "role": "source_publication"
+        }
+      ],
+      "hierarchy_scope_note": "《家具》（爱德华·卢西·史密斯）用于追踪设计史知识的撰写、教学、传播或学术组织。"
+    },
+    {
       "id": "publications:gazette-du-bon-ton",
       "title": "《时尚公报》",
       "name_en": "《时尚公报》",
@@ -18852,6 +19438,39 @@
       "hierarchy_scope_note": "沿用逐项语义审阅的单源pilot归属，不代表跨源成熟分类。"
     },
     {
+      "id": "publications:global-design-history-adamson-riello-teasley",
+      "title": "《全球设计史》（Global Design History）",
+      "name_en": "Global Design History",
+      "type": "publication",
+      "type_zh": "出版物",
+      "color": "#6366F1",
+      "tags": [
+        "世界设计史",
+        "设计史学",
+        "来源支持"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "other",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "马格林将格伦·亚当森、乔治·雷诺士和萨拉·特斯勒的《全球设计史》作为全球视角进入设计史工作的例子。",
+      "path": "publications/global-design-history-adamson-riello-teasley.md",
+      "primary_domain": "design-history",
+      "secondary_domains": [],
+      "primary_dimension": "B",
+      "primary_theme": "B.2",
+      "secondary_themes": [],
+      "role_in_theme": "source_publication",
+      "topic_memberships": [
+        {
+          "topic": "topics/design-knowledge-and-labor-organization.md",
+          "role": "source_publication"
+        }
+      ],
+      "hierarchy_scope_note": "《全球设计史》用于追踪设计史知识的撰写、教学、传播或学术组织。"
+    },
+    {
       "id": "publications:grammar-of-ornament",
       "title": "《装饰法则》（The Grammar of Ornament）",
       "name_en": "The Grammar of Ornament",
@@ -18883,6 +19502,39 @@
         }
       ],
       "hierarchy_scope_note": "逐对象审查的本批pilot归属，不迁移既有KU，不代表跨独立来源的成熟分类。"
+    },
+    {
+      "id": "publications:graphic-design-reproduction-and-representation-since-1800",
+      "title": "《平面设计：1800年以来的再现与表现》（Graphic Design: Reproduction and Representation since 1800）",
+      "name_en": "Graphic Design: Reproduction and Representation since 1800",
+      "type": "publication",
+      "type_zh": "出版物",
+      "color": "#6366F1",
+      "tags": [
+        "世界设计史",
+        "设计史学",
+        "来源支持"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "other",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "保罗·乔布林和大卫·克罗利合著的平面设计史书。《总论》记其出版于1996年。",
+      "path": "publications/graphic-design-reproduction-and-representation-since-1800.md",
+      "primary_domain": "design-history",
+      "secondary_domains": [],
+      "primary_dimension": "B",
+      "primary_theme": "B.2",
+      "secondary_themes": [],
+      "role_in_theme": "source_publication",
+      "topic_memberships": [
+        {
+          "topic": "topics/design-knowledge-and-labor-organization.md",
+          "role": "source_publication"
+        }
+      ],
+      "hierarchy_scope_note": "《平面设计：1800年以来的再现与表现》用于追踪设计史知识的撰写、教学、传播或学术组织。"
     },
     {
       "id": "publications:gutenberg-bible",
@@ -19009,6 +19661,105 @@
         }
       ],
       "hierarchy_scope_note": "本段具体材料的单源pilot归属；不建立正式因果或影响关系。"
+    },
+    {
+      "id": "publications:history-of-design-decorative-arts-material-culture",
+      "title": "《设计史：1400—2000年的装饰艺术和物质文化》（History of Design: Decorative Arts and Material Culture 1400–2000）",
+      "name_en": "History of Design: Decorative Arts and Material Culture 1400–2000",
+      "type": "publication",
+      "type_zh": "出版物",
+      "color": "#6366F1",
+      "tags": [
+        "世界设计史",
+        "设计史学",
+        "来源支持"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "edited_volume",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "帕特·克拉姆和苏珊·韦伯编的设计史文集，题名界定1400至2000年装饰艺术及物质文化的研究范围。",
+      "path": "publications/history-of-design-decorative-arts-material-culture.md",
+      "primary_domain": "design-history",
+      "secondary_domains": [],
+      "primary_dimension": "B",
+      "primary_theme": "B.2",
+      "secondary_themes": [],
+      "role_in_theme": "source_publication",
+      "topic_memberships": [
+        {
+          "topic": "topics/design-knowledge-and-labor-organization.md",
+          "role": "source_publication"
+        }
+      ],
+      "hierarchy_scope_note": "《设计史：1400—2000年的装饰艺术和物质文化》用于追踪设计史知识的撰写、教学、传播或学术组织。"
+    },
+    {
+      "id": "publications:history-of-design-from-industrial-era-ferebee",
+      "title": "《从工业时代到现在的设计历史》（A History of Design from the Industrial Era）",
+      "name_en": "A History of Design from the Industrial Era to the Present",
+      "type": "publication",
+      "type_zh": "出版物",
+      "color": "#6366F1",
+      "tags": [
+        "设计史学",
+        "世界设计史",
+        "来源支持"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "textbook",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "安·费勒比的设计史教材，题名给出从工业时代走向作者当代的叙述范围。",
+      "path": "publications/history-of-design-from-industrial-era-ferebee.md",
+      "primary_domain": "design-history",
+      "secondary_domains": [],
+      "primary_dimension": "B",
+      "primary_theme": "B.2",
+      "secondary_themes": [],
+      "role_in_theme": "source_publication",
+      "topic_memberships": [
+        {
+          "topic": "topics/design-knowledge-and-labor-organization.md",
+          "role": "source_publication"
+        }
+      ],
+      "hierarchy_scope_note": "作为设计史知识写作、出版、教学或学科方法的研究材料。"
+    },
+    {
+      "id": "publications:history-of-modern-design-david-raizman",
+      "title": "《现代设计史》（大卫·瑞兹曼）（History of Modern Design (David Raizman)）",
+      "name_en": "History of Modern Design (David Raizman)",
+      "type": "publication",
+      "type_zh": "出版物",
+      "color": "#6366F1",
+      "tags": [
+        "世界设计史",
+        "设计史学",
+        "来源支持"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "monograph",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "李砚祖将大卫·瑞兹曼的《现代设计史》列为中国引进的设计史著作。",
+      "path": "publications/history-of-modern-design-david-raizman.md",
+      "primary_domain": "design-history",
+      "secondary_domains": [],
+      "primary_dimension": "B",
+      "primary_theme": "B.2",
+      "secondary_themes": [],
+      "role_in_theme": "source_publication",
+      "topic_memberships": [
+        {
+          "topic": "topics/design-knowledge-and-labor-organization.md",
+          "role": "source_publication"
+        }
+      ],
+      "hierarchy_scope_note": "《现代设计史》（大卫·瑞兹曼）用于追踪设计史知识的撰写、教学、传播或学术组织。"
     },
     {
       "id": "publications:hobby-horse",
@@ -19242,6 +19993,138 @@
       "hierarchy_scope_note": "单源pilot议题材料，基于本段具体语义；不视为影响或因果关系。"
     },
     {
+      "id": "publications:industrial-design-as-a-new-cultural-form-liu",
+      "title": "《当代文化的新形式——工业设计》（Industrial Design as a New Cultural Form）",
+      "name_en": "Industrial Design as a New Cultural Form",
+      "type": "publication",
+      "type_zh": "出版物",
+      "color": "#6366F1",
+      "tags": [
+        "设计史学",
+        "世界设计史",
+        "来源支持"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "other",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "柳冠中在这篇文章中从工业时代的文化与生产变化解释工业设计。",
+      "path": "publications/industrial-design-as-a-new-cultural-form-liu.md",
+      "primary_domain": "design-history",
+      "secondary_domains": [],
+      "primary_dimension": "B",
+      "primary_theme": "B.2",
+      "secondary_themes": [],
+      "role_in_theme": "source_publication",
+      "topic_memberships": [
+        {
+          "topic": "topics/design-knowledge-and-labor-organization.md",
+          "role": "source_publication"
+        }
+      ],
+      "hierarchy_scope_note": "作为设计史知识写作、出版、教学或学科方法的研究材料。"
+    },
+    {
+      "id": "publications:industrial-design-history-he-renke",
+      "title": "《工业设计史》（何人可）（History of Industrial Design (He Renke)）",
+      "name_en": "History of Industrial Design (He Renke)",
+      "type": "publication",
+      "type_zh": "出版物",
+      "color": "#6366F1",
+      "tags": [
+        "世界设计史",
+        "设计史学",
+        "来源支持"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "textbook",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "何人可编著的《工业设计史》用于工业设计专业教学。",
+      "path": "publications/industrial-design-history-he-renke.md",
+      "primary_domain": "design-history",
+      "secondary_domains": [],
+      "primary_dimension": "B",
+      "primary_theme": "B.2",
+      "secondary_themes": [],
+      "role_in_theme": "source_publication",
+      "topic_memberships": [
+        {
+          "topic": "topics/design-knowledge-and-labor-organization.md",
+          "role": "source_publication"
+        }
+      ],
+      "hierarchy_scope_note": "《工业设计史》（何人可）用于追踪设计史知识的撰写、教学、传播或学术组织。"
+    },
+    {
+      "id": "publications:industrial-design-john-heskett",
+      "title": "《工业设计》（约翰·赫斯克特）（Industrial Design）",
+      "name_en": "Industrial Design",
+      "type": "publication",
+      "type_zh": "出版物",
+      "color": "#6366F1",
+      "tags": [
+        "设计史学",
+        "世界设计史",
+        "来源支持"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "textbook",
+      "source_count": "2",
+      "evidence_status": "source_backed",
+      "description": "约翰·赫斯克特的《工业设计》是马格林列举的早期设计史课程用书。",
+      "path": "publications/industrial-design-john-heskett.md",
+      "primary_domain": "design-history",
+      "secondary_domains": [],
+      "primary_dimension": "B",
+      "primary_theme": "B.2",
+      "secondary_themes": [],
+      "role_in_theme": "source_publication",
+      "topic_memberships": [
+        {
+          "topic": "topics/design-knowledge-and-labor-organization.md",
+          "role": "source_publication"
+        }
+      ],
+      "hierarchy_scope_note": "作为设计史知识写作、出版、教学或学科方法的研究材料。"
+    },
+    {
+      "id": "publications:introduction-to-design-and-culture-sparke",
+      "title": "《20世纪的设计与文化导论》（Introduction to Design and Culture）",
+      "name_en": "Introduction to Design and Culture in the 20th Century",
+      "type": "publication",
+      "type_zh": "出版物",
+      "color": "#6366F1",
+      "tags": [
+        "设计史学",
+        "世界设计史",
+        "来源支持"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "textbook",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "潘尼·斯帕克的设计与文化教材。",
+      "path": "publications/introduction-to-design-and-culture-sparke.md",
+      "primary_domain": "design-history",
+      "secondary_domains": [],
+      "primary_dimension": "B",
+      "primary_theme": "B.2",
+      "secondary_themes": [],
+      "role_in_theme": "source_publication",
+      "topic_memberships": [
+        {
+          "topic": "topics/design-knowledge-and-labor-organization.md",
+          "role": "source_publication"
+        }
+      ],
+      "hierarchy_scope_note": "作为设计史知识写作、出版、教学或学科方法的研究材料。"
+    },
+    {
       "id": "publications:iran-e-emruz",
       "title": "《今日伊朗》（Iran-e Emruz）",
       "name_en": "Iran-e Emruz",
@@ -19305,6 +20188,39 @@
         }
       ],
       "hierarchy_scope_note": "单源pilot议题材料，基于本段具体语义；不视为影响或因果关系。"
+    },
+    {
+      "id": "publications:journal-of-design-history",
+      "title": "《设计史学报》（Journal of Design History）",
+      "name_en": "Journal of Design History",
+      "type": "publication",
+      "type_zh": "出版物",
+      "color": "#6366F1",
+      "tags": [
+        "世界设计史",
+        "设计史学",
+        "来源支持"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "serial_publication",
+      "source_count": "2",
+      "evidence_status": "source_backed",
+      "description": "《设计史学报》由设计史学会自1988年开始出版。",
+      "path": "publications/journal-of-design-history.md",
+      "primary_domain": "design-history",
+      "secondary_domains": [],
+      "primary_dimension": "B",
+      "primary_theme": "B.2",
+      "secondary_themes": [],
+      "role_in_theme": "source_publication",
+      "topic_memberships": [
+        {
+          "topic": "topics/design-knowledge-and-labor-organization.md",
+          "role": "source_publication"
+        }
+      ],
+      "hierarchy_scope_note": "《设计史学报》用于追踪设计史知识的撰写、教学、传播或学术组织。"
     },
     {
       "id": "publications:jugend",
@@ -19703,6 +20619,72 @@
       "hierarchy_scope_note": "图36.09支持首期版面辨认，收录对象为刊物。"
     },
     {
+      "id": "publications:mechanization-takes-command",
+      "title": "《机械至上》（Mechanization Takes Command）",
+      "name_en": "Mechanization Takes Command",
+      "type": "publication",
+      "type_zh": "出版物",
+      "color": "#6366F1",
+      "tags": [
+        "世界设计史",
+        "设计史学",
+        "来源支持"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "monograph",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "齐格弗里德·吉迪恩撰写的专题著作。",
+      "path": "publications/mechanization-takes-command.md",
+      "primary_domain": "design-history",
+      "secondary_domains": [],
+      "primary_dimension": "B",
+      "primary_theme": "B.2",
+      "secondary_themes": [],
+      "role_in_theme": "source_publication",
+      "topic_memberships": [
+        {
+          "topic": "topics/design-knowledge-and-labor-organization.md",
+          "role": "source_publication"
+        }
+      ],
+      "hierarchy_scope_note": "《机械至上》用于追踪设计史知识的撰写、教学、传播或学术组织。"
+    },
+    {
+      "id": "publications:meggs-a-history-of-graphic-design",
+      "title": "《平面设计史》（菲利普·梅格斯）（A History of Graphic Design）",
+      "name_en": "A History of Graphic Design",
+      "type": "publication",
+      "type_zh": "出版物",
+      "color": "#6366F1",
+      "tags": [
+        "世界设计史",
+        "设计史学",
+        "来源支持"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "textbook",
+      "source_count": "2",
+      "evidence_status": "source_backed",
+      "description": "梅格斯的平面设计史教材把洞穴艺术和早期符号、多个地区的印刷活动纳入长时段叙述。",
+      "path": "publications/meggs-a-history-of-graphic-design.md",
+      "primary_domain": "design-history",
+      "secondary_domains": [],
+      "primary_dimension": "B",
+      "primary_theme": "B.2",
+      "secondary_themes": [],
+      "role_in_theme": "source_publication",
+      "topic_memberships": [
+        {
+          "topic": "topics/design-knowledge-and-labor-organization.md",
+          "role": "source_publication"
+        }
+      ],
+      "hierarchy_scope_note": "《平面设计史》（菲利普·梅格斯）用于追踪设计史知识的撰写、教学、传播或学术组织。"
+    },
+    {
       "id": "publications:melbourne-punch",
       "title": "《墨尔本潘趣》（Melbourne Punch）",
       "name_en": "Melbourne Punch",
@@ -20090,6 +21072,39 @@
         }
       ],
       "hierarchy_scope_note": "以图片故事和连续版式呈现战时生活，图37.26为1940年封面实例。"
+    },
+    {
+      "id": "publications:pioneers-of-the-modern-movement",
+      "title": "《现代运动的先驱》（Pioneers of the Modern Movement from William Morris to Walter Gropius）",
+      "name_en": "Pioneers of the Modern Movement from William Morris to Walter Gropius",
+      "type": "publication",
+      "type_zh": "出版物",
+      "color": "#6366F1",
+      "tags": [
+        "世界设计史",
+        "设计史学",
+        "来源支持"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "monograph",
+      "source_count": "2",
+      "evidence_status": "source_backed",
+      "description": "尼古拉·佩夫斯纳的早期专题设计史著作，题名标明由威廉·莫里斯至沃尔特·格罗皮乌斯的叙述范围。",
+      "path": "publications/pioneers-of-the-modern-movement.md",
+      "primary_domain": "design-history",
+      "secondary_domains": [],
+      "primary_dimension": "B",
+      "primary_theme": "B.2",
+      "secondary_themes": [],
+      "role_in_theme": "source_publication",
+      "topic_memberships": [
+        {
+          "topic": "topics/design-knowledge-and-labor-organization.md",
+          "role": "source_publication"
+        }
+      ],
+      "hierarchy_scope_note": "《现代运动的先驱》用于追踪设计史知识的撰写、教学、传播或学术组织。"
     },
     {
       "id": "publications:poesia-magazine",
@@ -20820,6 +21835,105 @@
       "hierarchy_scope_note": "本批单源pilot归属建议，需根Agent审批。"
     },
     {
+      "id": "publications:technics-and-civilization",
+      "title": "《技术与文明》（Technics and Civilization）",
+      "name_en": "Technics and Civilization",
+      "type": "publication",
+      "type_zh": "出版物",
+      "color": "#6366F1",
+      "tags": [
+        "世界设计史",
+        "设计史学",
+        "来源支持"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "monograph",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "刘易斯·芒福德以跨地区视角考察工艺与技术怎样影响生活。",
+      "path": "publications/technics-and-civilization.md",
+      "primary_domain": "design-history",
+      "secondary_domains": [],
+      "primary_dimension": "B",
+      "primary_theme": "B.2",
+      "secondary_themes": [],
+      "role_in_theme": "source_publication",
+      "topic_memberships": [
+        {
+          "topic": "topics/design-knowledge-and-labor-organization.md",
+          "role": "source_publication"
+        }
+      ],
+      "hierarchy_scope_note": "《技术与文明》用于追踪设计史知识的撰写、教学、传播或学术组织。"
+    },
+    {
+      "id": "publications:technology-and-culture-journal",
+      "title": "《科技与文化》期刊（Technology and Culture）",
+      "name_en": "Technology and Culture",
+      "type": "publication",
+      "type_zh": "出版物",
+      "color": "#6366F1",
+      "tags": [
+        "设计史学",
+        "世界设计史",
+        "来源支持"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "serial_publication",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "《科技与文化》是马格林编写《世界设计史》时利用的期刊来源之一。",
+      "path": "publications/technology-and-culture-journal.md",
+      "primary_domain": "design-history",
+      "secondary_domains": [],
+      "primary_dimension": "B",
+      "primary_theme": "B.2",
+      "secondary_themes": [],
+      "role_in_theme": "source_publication",
+      "topic_memberships": [
+        {
+          "topic": "topics/design-knowledge-and-labor-organization.md",
+          "role": "source_publication"
+        }
+      ],
+      "hierarchy_scope_note": "作为设计史知识写作、出版、教学或学科方法的研究材料。"
+    },
+    {
+      "id": "publications:technology-and-world-civilization-pacey",
+      "title": "《科技与世界文明》（Technology and World Civilization）",
+      "name_en": "Technology and World Civilization",
+      "type": "publication",
+      "type_zh": "出版物",
+      "color": "#6366F1",
+      "tags": [
+        "设计史学",
+        "世界设计史",
+        "来源支持"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "monograph",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "阿诺德·佩西的世界科技史著作，马格林在附记中记为1991年。",
+      "path": "publications/technology-and-world-civilization-pacey.md",
+      "primary_domain": "design-history",
+      "secondary_domains": [],
+      "primary_dimension": "B",
+      "primary_theme": "B.2",
+      "secondary_themes": [],
+      "role_in_theme": "source_publication",
+      "topic_memberships": [
+        {
+          "topic": "topics/design-knowledge-and-labor-organization.md",
+          "role": "source_publication"
+        }
+      ],
+      "hierarchy_scope_note": "作为设计史知识写作、出版、教学或学科方法的研究材料。"
+    },
+    {
       "id": "publications:the-altar-book",
       "title": "圣坛之书（The Altar Book）",
       "name_en": "The Altar Book",
@@ -20959,6 +22073,39 @@
       "role_in_theme": "",
       "topic_memberships": [],
       "hierarchy_scope_note": ""
+    },
+    {
+      "id": "publications:the-film-till-now-rotha",
+      "title": "《迄今为止的电影》（The Film Till Now）",
+      "name_en": "The Film Till Now",
+      "type": "publication",
+      "type_zh": "出版物",
+      "color": "#6366F1",
+      "tags": [
+        "设计史学",
+        "世界设计史",
+        "来源支持"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "monograph",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "保罗·罗萨的世界电影调查著作，马格林在附记中记为1930年出版。",
+      "path": "publications/the-film-till-now-rotha.md",
+      "primary_domain": "design-history",
+      "secondary_domains": [],
+      "primary_dimension": "B",
+      "primary_theme": "B.2",
+      "secondary_themes": [],
+      "role_in_theme": "source_publication",
+      "topic_memberships": [
+        {
+          "topic": "topics/design-knowledge-and-labor-organization.md",
+          "role": "source_publication"
+        }
+      ],
+      "hierarchy_scope_note": "作为设计史知识写作、出版、教学或学科方法的研究材料。"
     },
     {
       "id": "publications:the-fleuron",
@@ -21111,6 +22258,72 @@
       "role_in_theme": "",
       "topic_memberships": [],
       "hierarchy_scope_note": ""
+    },
+    {
+      "id": "publications:the-semantic-turn-krippendorff",
+      "title": "《语义转折》（The Semantic Turn）",
+      "name_en": "The Semantic Turn",
+      "type": "publication",
+      "type_zh": "出版物",
+      "color": "#6366F1",
+      "tags": [
+        "世界设计史",
+        "设计史学",
+        "来源支持"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "monograph",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "马格林以克劳斯·克里彭多夫的《语义转折》说明设计包含审美、社会和哲学等价值及功能。",
+      "path": "publications/the-semantic-turn-krippendorff.md",
+      "primary_domain": "design-history",
+      "secondary_domains": [],
+      "primary_dimension": "B",
+      "primary_theme": "B.2",
+      "secondary_themes": [],
+      "role_in_theme": "source_publication",
+      "topic_memberships": [
+        {
+          "topic": "topics/design-knowledge-and-labor-organization.md",
+          "role": "source_publication"
+        }
+      ],
+      "hierarchy_scope_note": "《语义转折》用于追踪设计史知识的撰写、教学、传播或学术组织。"
+    },
+    {
+      "id": "publications:the-state-of-design-history-dilnot",
+      "title": "《设计史状态》（The State of Design History）",
+      "name_en": "The State of Design History",
+      "type": "publication",
+      "type_zh": "出版物",
+      "color": "#6366F1",
+      "tags": [
+        "世界设计史",
+        "设计史学",
+        "来源支持"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "journal_article",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "克莱夫·迪尔洛特在《设计问题》创刊初期发表的两部分设计史文章。",
+      "path": "publications/the-state-of-design-history-dilnot.md",
+      "primary_domain": "design-history",
+      "secondary_domains": [],
+      "primary_dimension": "B",
+      "primary_theme": "B.2",
+      "secondary_themes": [],
+      "role_in_theme": "source_publication",
+      "topic_memberships": [
+        {
+          "topic": "topics/design-knowledge-and-labor-organization.md",
+          "role": "source_publication"
+        }
+      ],
+      "hierarchy_scope_note": "《设计史状态》用于追踪设计史知识的撰写、教学、传播或学术组织。"
     },
     {
       "id": "publications:the-theory-of-advertising",
@@ -21487,6 +22700,72 @@
         }
       ],
       "hierarchy_scope_note": "图35.12保留可辨认的版面，但仅据缩图不判定为正文所举第四期。"
+    },
+    {
+      "id": "publications:world-history-of-design-victor-margolin",
+      "title": "《世界设计史》（维克多·马格林）（World History of Design）",
+      "name_en": "World History of Design",
+      "type": "publication",
+      "type_zh": "出版物",
+      "color": "#6366F1",
+      "tags": [
+        "世界设计史",
+        "设计史学",
+        "来源支持"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "monograph",
+      "source_count": "2",
+      "evidence_status": "source_backed",
+      "description": "马格林撰写的《世界设计史》从早期物质文化追溯人类应对需求的设计活动。",
+      "path": "publications/world-history-of-design-victor-margolin.md",
+      "primary_domain": "design-history",
+      "secondary_domains": [],
+      "primary_dimension": "B",
+      "primary_theme": "B.2",
+      "secondary_themes": [],
+      "role_in_theme": "source_publication",
+      "topic_memberships": [
+        {
+          "topic": "topics/design-knowledge-and-labor-organization.md",
+          "role": "source_publication"
+        }
+      ],
+      "hierarchy_scope_note": "《世界设计史》（维克多·马格林）用于追踪设计史知识的撰写、教学、传播或学术组织。"
+    },
+    {
+      "id": "publications:world-modern-design-history-wang-shouzhi",
+      "title": "《世界现代设计史》（History of World Modern Design）",
+      "name_en": "History of World Modern Design",
+      "type": "publication",
+      "type_zh": "出版物",
+      "color": "#6366F1",
+      "tags": [
+        "世界设计史",
+        "设计史学",
+        "来源支持"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "monograph",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "主编序将王受之的《世界现代设计史》列为中国学者撰写的设计史著作。",
+      "path": "publications/world-modern-design-history-wang-shouzhi.md",
+      "primary_domain": "design-history",
+      "secondary_domains": [],
+      "primary_dimension": "B",
+      "primary_theme": "B.2",
+      "secondary_themes": [],
+      "role_in_theme": "source_publication",
+      "topic_memberships": [
+        {
+          "topic": "topics/design-knowledge-and-labor-organization.md",
+          "role": "source_publication"
+        }
+      ],
+      "hierarchy_scope_note": "《世界现代设计史》用于追踪设计史知识的撰写、教学、传播或学术组织。"
     },
     {
       "id": "publications:wrens-city-churches",
@@ -22441,6 +23720,39 @@
         }
       ],
       "hierarchy_scope_note": "沿用既有逐项Agent语义审阅的单源pilot位置；本次不批准正式关系。"
+    },
+    {
+      "id": "terms:culture-of-design-guy-julier",
+      "title": "设计文化（尤利耶尔）（Culture of Design (Guy Julier)）",
+      "name_en": "Culture of Design (Guy Julier)",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "世界设计史",
+        "设计史学",
+        "来源支持"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "theoretical_framework",
+      "source_count": "1",
+      "evidence_status": "source_backed",
+      "description": "马格林借尤利耶尔的“设计文化”把职业实践与围绕它运作的制度及公共活动联系起来。",
+      "path": "terms/culture-of-design-guy-julier.md",
+      "primary_domain": "design-history",
+      "secondary_domains": [],
+      "primary_dimension": "B",
+      "primary_theme": "B.2",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/design-knowledge-and-labor-organization.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "设计文化（尤利耶尔）用于追踪设计史知识的撰写、教学、传播或学术组织。"
     },
     {
       "id": "terms:dada",
@@ -23446,6 +24758,72 @@
         }
       ],
       "hierarchy_scope_note": "公共信息或消费意义的图像传播材料；单源pilot材料，不建立正式影响或因果关系。"
+    },
+    {
+      "id": "terms:margolin-lowercase-and-uppercase-design",
+      "title": "马格林的 design／Design 区分（Margolin’s lowercase design and uppercase Design）",
+      "name_en": "Margolin’s lowercase design and uppercase Design",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "世界设计史",
+        "设计史学",
+        "来源支持"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "classification",
+      "source_count": "2",
+      "evidence_status": "source_backed",
+      "description": "作者用小写 design 指人类为满足需求创造事物的广义活动，用大写 Design 指与工业革命相关的构思与制作实践。",
+      "path": "terms/margolin-lowercase-and-uppercase-design.md",
+      "primary_domain": "design-history",
+      "secondary_domains": [],
+      "primary_dimension": "B",
+      "primary_theme": "B.2",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/design-knowledge-and-labor-organization.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "马格林的 design／Design 区分用于追踪设计史知识的撰写、教学、传播或学术组织。"
+    },
+    {
+      "id": "terms:margolin-phenomenological-design-history",
+      "title": "马格林的设计史现象学方法（Phenomenology in Margolin’s Design History）",
+      "name_en": "Phenomenology in Margolin’s Design History",
+      "type": "term",
+      "type_zh": "术语",
+      "color": "#10B981",
+      "tags": [
+        "设计史学",
+        "世界设计史",
+        "来源支持"
+      ],
+      "confidence": "medium",
+      "consensus": "tentative",
+      "sub_type": "methodology",
+      "source_count": "2",
+      "evidence_status": "source_backed",
+      "description": "马格林用现象学的视角讨论设计轨迹变化，关注实践者的意识变化、设计活动及社会条件如何共同作用。",
+      "path": "terms/margolin-phenomenological-design-history.md",
+      "primary_domain": "design-history",
+      "secondary_domains": [],
+      "primary_dimension": "B",
+      "primary_theme": "B.2",
+      "secondary_themes": [],
+      "role_in_theme": "term_anchor",
+      "topic_memberships": [
+        {
+          "topic": "topics/design-knowledge-and-labor-organization.md",
+          "role": "term_anchor"
+        }
+      ],
+      "hierarchy_scope_note": "作为设计史知识写作、出版、教学或学科方法的研究材料。"
     },
     {
       "id": "terms:medieval-inn-sign",
@@ -30675,29 +32053,29 @@
     ]
   },
   "stats": {
-    "total_nodes": 951,
+    "total_nodes": 993,
     "total_links": 8,
-    "relation_index_total": 1578,
-    "skipped_non_unit_relations": 1570,
+    "relation_index_total": 1662,
+    "skipped_non_unit_relations": 1654,
     "by_type": {
-      "person": 316,
-      "institution": 125,
+      "person": 319,
+      "institution": 130,
       "place": 2,
       "work": 171,
-      "publication": 131,
-      "term": 99,
+      "publication": 161,
+      "term": 102,
       "procedure": 34,
-      "event": 27,
+      "event": 28,
       "family": 0,
       "polity": 3,
       "architecture": 34,
       "archive": 9
     },
     "hierarchy": {
-      "domain_assigned": 811,
-      "dimension_assigned": 780,
-      "theme_assigned": 780,
-      "topic_assigned": 780
+      "domain_assigned": 853,
+      "dimension_assigned": 822,
+      "theme_assigned": 822,
+      "topic_assigned": 822
     },
     "structure_nodes": {
       "domains": 1,

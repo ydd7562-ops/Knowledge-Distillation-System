@@ -1,0 +1,4 @@
+# Snapshot-gate logs embed verbatim Git diffs with whitespace-only context lines.
+full-closure.log -whitespace
+recheck-release-gate.log -whitespace
+reread-release-gate.log -whitespace

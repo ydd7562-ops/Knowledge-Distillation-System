@@ -1,7 +1,7 @@
 # Relation Index v2.1
-# generated: 2026-12-13
-# total: 1578
-# sources: {'inferred_by_rule': 1506, 'explicit': 72}
+# generated: 2026-12-14
+# total: 1662
+# sources: {'inferred_by_rule': 1590, 'explicit': 72}
 
 - source: persons/abd-allah-zakhir.md
   source_type: person
@@ -3631,6 +3631,28 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: persons/liu-guanzhong.md
+  source_type: person
+  target: structure/themes/design-labor-education-and-reform.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: key_person'
+  evidence: 'hierarchy.role_in_theme: key_person'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: persons/liu-guanzhong.md
+  source_type: person
+  target: structure/topics/design-knowledge-and-labor-organization.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: key_person'
+  evidence: 'hierarchy.topic_memberships.role: key_person'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: persons/livingston-hopkins.md
   source_type: person
   target: structure/themes/commercial-and-public-visual-communication.md
@@ -5075,6 +5097,28 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: persons/victor-margolin.md
+  source_type: person
+  target: structure/themes/design-labor-education-and-reform.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: key_person'
+  evidence: 'hierarchy.role_in_theme: key_person'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: persons/victor-margolin.md
+  source_type: person
+  target: structure/topics/design-knowledge-and-labor-organization.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: key_person'
+  evidence: 'hierarchy.topic_memberships.role: key_person'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: persons/villard-de-honnecourt.md
   source_type: person
   target: structure/themes/design-labor-education-and-reform.md
@@ -5133,6 +5177,28 @@
 - source: persons/walter-dill-scott.md
   source_type: person
   target: structure/topics/public-images-and-audience-construction.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: key_person'
+  evidence: 'hierarchy.topic_memberships.role: key_person'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: persons/wang-mingzhi.md
+  source_type: person
+  target: structure/themes/design-labor-education-and-reform.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: key_person'
+  evidence: 'hierarchy.role_in_theme: key_person'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: persons/wang-mingzhi.md
+  source_type: person
+  target: structure/topics/design-knowledge-and-labor-organization.md
   target_type: topic
   relation_type: member_of
   note: 'hierarchy Topic role: key_person'
@@ -5911,6 +5977,28 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: institutions/central-academy-of-arts-and-crafts-china.md
+  source_type: institution
+  target: structure/themes/design-labor-education-and-reform.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: key_institution'
+  evidence: 'hierarchy.role_in_theme: key_institution'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: institutions/central-academy-of-arts-and-crafts-china.md
+  source_type: institution
+  target: structure/topics/design-knowledge-and-labor-organization.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: key_institution'
+  evidence: 'hierarchy.topic_memberships.role: key_institution'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: institutions/central-school-arts-crafts.md
   source_type: institution
   target: structure/themes/design-labor-education-and-reform.md
@@ -6055,6 +6143,50 @@
   bidirectional_required: false
   review_status: auto_validated
 - source: institutions/design-and-industries-association.md
+  source_type: institution
+  target: structure/topics/design-knowledge-and-labor-organization.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: key_institution'
+  evidence: 'hierarchy.topic_memberships.role: key_institution'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: institutions/design-history-forum-us.md
+  source_type: institution
+  target: structure/themes/design-labor-education-and-reform.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: key_institution'
+  evidence: 'hierarchy.role_in_theme: key_institution'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: institutions/design-history-forum-us.md
+  source_type: institution
+  target: structure/topics/design-knowledge-and-labor-organization.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: key_institution'
+  evidence: 'hierarchy.topic_memberships.role: key_institution'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: institutions/design-history-society.md
+  source_type: institution
+  target: structure/themes/design-labor-education-and-reform.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: key_institution'
+  evidence: 'hierarchy.role_in_theme: key_institution'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: institutions/design-history-society.md
   source_type: institution
   target: structure/topics/design-knowledge-and-labor-organization.md
   target_type: topic
@@ -6561,6 +6693,28 @@
   bidirectional_required: false
   review_status: auto_validated
 - source: institutions/horn-and-hardart-automat.md
+  source_type: institution
+  target: structure/topics/design-knowledge-and-labor-organization.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: key_institution'
+  evidence: 'hierarchy.topic_memberships.role: key_institution'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: institutions/icdhs.md
+  source_type: institution
+  target: structure/themes/design-labor-education-and-reform.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: key_institution'
+  evidence: 'hierarchy.role_in_theme: key_institution'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: institutions/icdhs.md
   source_type: institution
   target: structure/topics/design-knowledge-and-labor-organization.md
   target_type: topic
@@ -7685,6 +7839,28 @@
 - source: institutions/thames-ironworks.md
   source_type: institution
   target: structure/topics/materials-components-and-distribution.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: key_institution'
+  evidence: 'hierarchy.topic_memberships.role: key_institution'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: institutions/university-of-illinois-chicago.md
+  source_type: institution
+  target: structure/themes/design-labor-education-and-reform.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: key_institution'
+  evidence: 'hierarchy.role_in_theme: key_institution'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: institutions/university-of-illinois-chicago.md
+  source_type: institution
+  target: structure/topics/design-knowledge-and-labor-organization.md
   target_type: topic
   relation_type: member_of
   note: 'hierarchy Topic role: key_institution'
@@ -11323,6 +11499,28 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: publications/a-global-history-of-architecture.md
+  source_type: publication
+  target: structure/themes/design-labor-education-and-reform.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: source_publication'
+  evidence: 'hierarchy.role_in_theme: source_publication'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: publications/a-global-history-of-architecture.md
+  source_type: publication
+  target: structure/topics/design-knowledge-and-labor-organization.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: source_publication'
+  evidence: 'hierarchy.topic_memberships.role: source_publication'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: publications/a-grammar-of-the-bengali-language.md
   source_type: publication
   target: structure/themes/writing-type-and-book-systems.md
@@ -11697,6 +11895,50 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: publications/china-fine-arts-newspaper.md
+  source_type: publication
+  target: structure/themes/design-labor-education-and-reform.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: source_publication'
+  evidence: 'hierarchy.role_in_theme: source_publication'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: publications/china-fine-arts-newspaper.md
+  source_type: publication
+  target: structure/topics/design-knowledge-and-labor-organization.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: source_publication'
+  evidence: 'hierarchy.topic_memberships.role: source_publication'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: publications/civilization-and-capitalism-braudel.md
+  source_type: publication
+  target: structure/themes/design-labor-education-and-reform.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: source_publication'
+  evidence: 'hierarchy.role_in_theme: source_publication'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: publications/civilization-and-capitalism-braudel.md
+  source_type: publication
+  target: structure/topics/design-knowledge-and-labor-organization.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: source_publication'
+  evidence: 'hierarchy.topic_memberships.role: source_publication'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: publications/claridade.md
   source_type: publication
   target: structure/themes/writing-type-and-book-systems.md
@@ -11733,6 +11975,28 @@
 - source: publications/commercial-political-atlas.md
   source_type: publication
   target: structure/topics/public-images-and-audience-construction.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: source_publication'
+  evidence: 'hierarchy.topic_memberships.role: source_publication'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: publications/contemporary-art-world-currents-smith.md
+  source_type: publication
+  target: structure/themes/design-labor-education-and-reform.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: source_publication'
+  evidence: 'hierarchy.role_in_theme: source_publication'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: publications/contemporary-art-world-currents-smith.md
+  source_type: publication
+  target: structure/topics/design-knowledge-and-labor-organization.md
   target_type: topic
   relation_type: member_of
   note: 'hierarchy Topic role: source_publication'
@@ -11865,6 +12129,94 @@
 - source: publications/description-de-legypte.md
   source_type: publication
   target: structure/topics/writing-and-reproduction-systems.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: source_publication'
+  evidence: 'hierarchy.topic_memberships.role: source_publication'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: publications/design-culture-industrial-design-essays.md
+  source_type: publication
+  target: structure/themes/design-labor-education-and-reform.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: source_publication'
+  evidence: 'hierarchy.role_in_theme: source_publication'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: publications/design-culture-industrial-design-essays.md
+  source_type: publication
+  target: structure/topics/design-knowledge-and-labor-organization.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: source_publication'
+  evidence: 'hierarchy.topic_memberships.role: source_publication'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: publications/design-discourse-margolin.md
+  source_type: publication
+  target: structure/themes/design-labor-education-and-reform.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: source_publication'
+  evidence: 'hierarchy.role_in_theme: source_publication'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: publications/design-discourse-margolin.md
+  source_type: publication
+  target: structure/topics/design-knowledge-and-labor-organization.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: source_publication'
+  evidence: 'hierarchy.topic_memberships.role: source_publication'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: publications/design-issues-journal.md
+  source_type: publication
+  target: structure/themes/design-labor-education-and-reform.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: source_publication'
+  evidence: 'hierarchy.role_in_theme: source_publication'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: publications/design-issues-journal.md
+  source_type: publication
+  target: structure/topics/design-knowledge-and-labor-organization.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: source_publication'
+  evidence: 'hierarchy.topic_memberships.role: source_publication'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: publications/designer-or-stylist-wang-mingzhi.md
+  source_type: publication
+  target: structure/themes/design-labor-education-and-reform.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: source_publication'
+  evidence: 'hierarchy.role_in_theme: source_publication'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: publications/designer-or-stylist-wang-mingzhi.md
+  source_type: publication
+  target: structure/topics/design-knowledge-and-labor-organization.md
   target_type: topic
   relation_type: member_of
   note: 'hierarchy Topic role: source_publication'
@@ -12093,6 +12445,28 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: publications/furniture-edward-lucie-smith.md
+  source_type: publication
+  target: structure/themes/design-labor-education-and-reform.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: source_publication'
+  evidence: 'hierarchy.role_in_theme: source_publication'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: publications/furniture-edward-lucie-smith.md
+  source_type: publication
+  target: structure/topics/design-knowledge-and-labor-organization.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: source_publication'
+  evidence: 'hierarchy.topic_memberships.role: source_publication'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: publications/gazette-du-bon-ton.md
   source_type: publication
   target: structure/themes/commercial-and-public-visual-communication.md
@@ -12115,6 +12489,28 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: publications/global-design-history-adamson-riello-teasley.md
+  source_type: publication
+  target: structure/themes/design-labor-education-and-reform.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: source_publication'
+  evidence: 'hierarchy.role_in_theme: source_publication'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: publications/global-design-history-adamson-riello-teasley.md
+  source_type: publication
+  target: structure/topics/design-knowledge-and-labor-organization.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: source_publication'
+  evidence: 'hierarchy.topic_memberships.role: source_publication'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: publications/grammar-of-ornament.md
   source_type: publication
   target: structure/themes/design-labor-education-and-reform.md
@@ -12127,6 +12523,28 @@
   bidirectional_required: false
   review_status: auto_validated
 - source: publications/grammar-of-ornament.md
+  source_type: publication
+  target: structure/topics/design-knowledge-and-labor-organization.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: source_publication'
+  evidence: 'hierarchy.topic_memberships.role: source_publication'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: publications/graphic-design-reproduction-and-representation-since-1800.md
+  source_type: publication
+  target: structure/themes/design-labor-education-and-reform.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: source_publication'
+  evidence: 'hierarchy.role_in_theme: source_publication'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: publications/graphic-design-reproduction-and-representation-since-1800.md
   source_type: publication
   target: structure/topics/design-knowledge-and-labor-organization.md
   target_type: topic
@@ -12193,6 +12611,72 @@
   bidirectional_required: false
   review_status: auto_validated
 - source: publications/hints-household-taste.md
+  source_type: publication
+  target: structure/topics/design-knowledge-and-labor-organization.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: source_publication'
+  evidence: 'hierarchy.topic_memberships.role: source_publication'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: publications/history-of-design-decorative-arts-material-culture.md
+  source_type: publication
+  target: structure/themes/design-labor-education-and-reform.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: source_publication'
+  evidence: 'hierarchy.role_in_theme: source_publication'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: publications/history-of-design-decorative-arts-material-culture.md
+  source_type: publication
+  target: structure/topics/design-knowledge-and-labor-organization.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: source_publication'
+  evidence: 'hierarchy.topic_memberships.role: source_publication'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: publications/history-of-design-from-industrial-era-ferebee.md
+  source_type: publication
+  target: structure/themes/design-labor-education-and-reform.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: source_publication'
+  evidence: 'hierarchy.role_in_theme: source_publication'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: publications/history-of-design-from-industrial-era-ferebee.md
+  source_type: publication
+  target: structure/topics/design-knowledge-and-labor-organization.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: source_publication'
+  evidence: 'hierarchy.topic_memberships.role: source_publication'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: publications/history-of-modern-design-david-raizman.md
+  source_type: publication
+  target: structure/themes/design-labor-education-and-reform.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: source_publication'
+  evidence: 'hierarchy.role_in_theme: source_publication'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: publications/history-of-modern-design-david-raizman.md
   source_type: publication
   target: structure/topics/design-knowledge-and-labor-organization.md
   target_type: topic
@@ -12357,6 +12841,94 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: publications/industrial-design-as-a-new-cultural-form-liu.md
+  source_type: publication
+  target: structure/themes/design-labor-education-and-reform.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: source_publication'
+  evidence: 'hierarchy.role_in_theme: source_publication'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: publications/industrial-design-as-a-new-cultural-form-liu.md
+  source_type: publication
+  target: structure/topics/design-knowledge-and-labor-organization.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: source_publication'
+  evidence: 'hierarchy.topic_memberships.role: source_publication'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: publications/industrial-design-history-he-renke.md
+  source_type: publication
+  target: structure/themes/design-labor-education-and-reform.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: source_publication'
+  evidence: 'hierarchy.role_in_theme: source_publication'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: publications/industrial-design-history-he-renke.md
+  source_type: publication
+  target: structure/topics/design-knowledge-and-labor-organization.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: source_publication'
+  evidence: 'hierarchy.topic_memberships.role: source_publication'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: publications/industrial-design-john-heskett.md
+  source_type: publication
+  target: structure/themes/design-labor-education-and-reform.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: source_publication'
+  evidence: 'hierarchy.role_in_theme: source_publication'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: publications/industrial-design-john-heskett.md
+  source_type: publication
+  target: structure/topics/design-knowledge-and-labor-organization.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: source_publication'
+  evidence: 'hierarchy.topic_memberships.role: source_publication'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: publications/introduction-to-design-and-culture-sparke.md
+  source_type: publication
+  target: structure/themes/design-labor-education-and-reform.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: source_publication'
+  evidence: 'hierarchy.role_in_theme: source_publication'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: publications/introduction-to-design-and-culture-sparke.md
+  source_type: publication
+  target: structure/topics/design-knowledge-and-labor-organization.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: source_publication'
+  evidence: 'hierarchy.topic_memberships.role: source_publication'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: publications/iran-e-emruz.md
   source_type: publication
   target: structure/themes/commercial-and-public-visual-communication.md
@@ -12391,6 +12963,28 @@
   bidirectional_required: false
   review_status: auto_validated
 - source: publications/journal-design-manufactures.md
+  source_type: publication
+  target: structure/topics/design-knowledge-and-labor-organization.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: source_publication'
+  evidence: 'hierarchy.topic_memberships.role: source_publication'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: publications/journal-of-design-history.md
+  source_type: publication
+  target: structure/themes/design-labor-education-and-reform.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: source_publication'
+  evidence: 'hierarchy.role_in_theme: source_publication'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: publications/journal-of-design-history.md
   source_type: publication
   target: structure/topics/design-knowledge-and-labor-organization.md
   target_type: topic
@@ -12569,6 +13163,50 @@
 - source: publications/mavo.md
   source_type: publication
   target: structure/topics/writing-and-reproduction-systems.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: source_publication'
+  evidence: 'hierarchy.topic_memberships.role: source_publication'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: publications/mechanization-takes-command.md
+  source_type: publication
+  target: structure/themes/design-labor-education-and-reform.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: source_publication'
+  evidence: 'hierarchy.role_in_theme: source_publication'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: publications/mechanization-takes-command.md
+  source_type: publication
+  target: structure/topics/design-knowledge-and-labor-organization.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: source_publication'
+  evidence: 'hierarchy.topic_memberships.role: source_publication'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: publications/meggs-a-history-of-graphic-design.md
+  source_type: publication
+  target: structure/themes/design-labor-education-and-reform.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: source_publication'
+  evidence: 'hierarchy.role_in_theme: source_publication'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: publications/meggs-a-history-of-graphic-design.md
+  source_type: publication
+  target: structure/topics/design-knowledge-and-labor-organization.md
   target_type: topic
   relation_type: member_of
   note: 'hierarchy Topic role: source_publication'
@@ -12811,6 +13449,28 @@
 - source: publications/picture-post.md
   source_type: publication
   target: structure/topics/public-images-and-audience-construction.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: source_publication'
+  evidence: 'hierarchy.topic_memberships.role: source_publication'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: publications/pioneers-of-the-modern-movement.md
+  source_type: publication
+  target: structure/themes/design-labor-education-and-reform.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: source_publication'
+  evidence: 'hierarchy.role_in_theme: source_publication'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: publications/pioneers-of-the-modern-movement.md
+  source_type: publication
+  target: structure/topics/design-knowledge-and-labor-organization.md
   target_type: topic
   relation_type: member_of
   note: 'hierarchy Topic role: source_publication'
@@ -13215,6 +13875,72 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: publications/technics-and-civilization.md
+  source_type: publication
+  target: structure/themes/design-labor-education-and-reform.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: source_publication'
+  evidence: 'hierarchy.role_in_theme: source_publication'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: publications/technics-and-civilization.md
+  source_type: publication
+  target: structure/topics/design-knowledge-and-labor-organization.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: source_publication'
+  evidence: 'hierarchy.topic_memberships.role: source_publication'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: publications/technology-and-culture-journal.md
+  source_type: publication
+  target: structure/themes/design-labor-education-and-reform.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: source_publication'
+  evidence: 'hierarchy.role_in_theme: source_publication'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: publications/technology-and-culture-journal.md
+  source_type: publication
+  target: structure/topics/design-knowledge-and-labor-organization.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: source_publication'
+  evidence: 'hierarchy.topic_memberships.role: source_publication'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: publications/technology-and-world-civilization-pacey.md
+  source_type: publication
+  target: structure/themes/design-labor-education-and-reform.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: source_publication'
+  evidence: 'hierarchy.role_in_theme: source_publication'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: publications/technology-and-world-civilization-pacey.md
+  source_type: publication
+  target: structure/topics/design-knowledge-and-labor-organization.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: source_publication'
+  evidence: 'hierarchy.topic_memberships.role: source_publication'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: publications/the-bulletin-australia.md
   source_type: publication
   target: structure/themes/commercial-and-public-visual-communication.md
@@ -13229,6 +13955,28 @@
 - source: publications/the-bulletin-australia.md
   source_type: publication
   target: structure/topics/public-images-and-audience-construction.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: source_publication'
+  evidence: 'hierarchy.topic_memberships.role: source_publication'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: publications/the-film-till-now-rotha.md
+  source_type: publication
+  target: structure/themes/design-labor-education-and-reform.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: source_publication'
+  evidence: 'hierarchy.role_in_theme: source_publication'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: publications/the-film-till-now-rotha.md
+  source_type: publication
+  target: structure/topics/design-knowledge-and-labor-organization.md
   target_type: topic
   relation_type: member_of
   note: 'hierarchy Topic role: source_publication'
@@ -13293,6 +14041,50 @@
   bidirectional_required: false
   review_status: auto_validated
 - source: publications/the-minimum-dwelling.md
+  source_type: publication
+  target: structure/topics/design-knowledge-and-labor-organization.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: source_publication'
+  evidence: 'hierarchy.topic_memberships.role: source_publication'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: publications/the-semantic-turn-krippendorff.md
+  source_type: publication
+  target: structure/themes/design-labor-education-and-reform.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: source_publication'
+  evidence: 'hierarchy.role_in_theme: source_publication'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: publications/the-semantic-turn-krippendorff.md
+  source_type: publication
+  target: structure/topics/design-knowledge-and-labor-organization.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: source_publication'
+  evidence: 'hierarchy.topic_memberships.role: source_publication'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: publications/the-state-of-design-history-dilnot.md
+  source_type: publication
+  target: structure/themes/design-labor-education-and-reform.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: source_publication'
+  evidence: 'hierarchy.role_in_theme: source_publication'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: publications/the-state-of-design-history-dilnot.md
   source_type: publication
   target: structure/topics/design-knowledge-and-labor-organization.md
   target_type: topic
@@ -13578,6 +14370,50 @@
   relation_source: inferred_by_rule
   bidirectional_required: false
   review_status: auto_validated
+- source: publications/world-history-of-design-victor-margolin.md
+  source_type: publication
+  target: structure/themes/design-labor-education-and-reform.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: source_publication'
+  evidence: 'hierarchy.role_in_theme: source_publication'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: publications/world-history-of-design-victor-margolin.md
+  source_type: publication
+  target: structure/topics/design-knowledge-and-labor-organization.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: source_publication'
+  evidence: 'hierarchy.topic_memberships.role: source_publication'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: publications/world-modern-design-history-wang-shouzhi.md
+  source_type: publication
+  target: structure/themes/design-labor-education-and-reform.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: source_publication'
+  evidence: 'hierarchy.role_in_theme: source_publication'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: publications/world-modern-design-history-wang-shouzhi.md
+  source_type: publication
+  target: structure/topics/design-knowledge-and-labor-organization.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: source_publication'
+  evidence: 'hierarchy.topic_memberships.role: source_publication'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
 - source: publications/wrens-city-churches.md
   source_type: publication
   target: structure/themes/writing-type-and-book-systems.md
@@ -14096,6 +14932,28 @@
   bidirectional_required: false
   review_status: auto_validated
 - source: terms/cultural-modernity.md
+  source_type: term
+  target: structure/topics/design-knowledge-and-labor-organization.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: term_anchor'
+  evidence: 'hierarchy.topic_memberships.role: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/culture-of-design-guy-julier.md
+  source_type: term
+  target: structure/themes/design-labor-education-and-reform.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/culture-of-design-guy-julier.md
   source_type: term
   target: structure/topics/design-knowledge-and-labor-organization.md
   target_type: topic
@@ -14714,6 +15572,50 @@
 - source: terms/libelli.md
   source_type: term
   target: structure/topics/public-images-and-audience-construction.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: term_anchor'
+  evidence: 'hierarchy.topic_memberships.role: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/margolin-lowercase-and-uppercase-design.md
+  source_type: term
+  target: structure/themes/design-labor-education-and-reform.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/margolin-lowercase-and-uppercase-design.md
+  source_type: term
+  target: structure/topics/design-knowledge-and-labor-organization.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: term_anchor'
+  evidence: 'hierarchy.topic_memberships.role: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/margolin-phenomenological-design-history.md
+  source_type: term
+  target: structure/themes/design-labor-education-and-reform.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: term_anchor'
+  evidence: 'hierarchy.role_in_theme: term_anchor'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: terms/margolin-phenomenological-design-history.md
+  source_type: term
+  target: structure/topics/design-knowledge-and-labor-organization.md
   target_type: topic
   relation_type: member_of
   note: 'hierarchy Topic role: term_anchor'
@@ -16087,6 +16989,28 @@
   bidirectional_required: false
   review_status: auto_validated
 - source: events/arts-and-crafts-movement.md
+  source_type: event
+  target: structure/topics/design-knowledge-and-labor-organization.md
+  target_type: topic
+  relation_type: member_of
+  note: 'hierarchy Topic role: evidence_event'
+  evidence: 'hierarchy.topic_memberships.role: evidence_event'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: events/barcelona-design-history-symposium-1999.md
+  source_type: event
+  target: structure/themes/design-labor-education-and-reform.md
+  target_type: theme
+  relation_type: member_of
+  note: 'hierarchy Theme role: evidence_event'
+  evidence: 'hierarchy.role_in_theme: evidence_event'
+  confidence: high
+  relation_source: inferred_by_rule
+  bidirectional_required: false
+  review_status: auto_validated
+- source: events/barcelona-design-history-symposium-1999.md
   source_type: event
   target: structure/topics/design-knowledge-and-labor-organization.md
   target_type: topic
